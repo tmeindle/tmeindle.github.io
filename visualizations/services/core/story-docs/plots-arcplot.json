@@ -1,0 +1,286 @@
+{
+  "components": {
+    "plots-arcplot": {
+      "id": "plots-arcplot",
+      "name": "ArcPlot",
+      "path": "./src/plots/ArcPlot/ArcPlot.stories.tsx",
+      "import": "import { ArcPlot, StackLayout } from 'react-visualizations';\nimport styles from './stories/styles.module.scss';",
+      "stories": {
+        "plots-arcplot--basic": {
+          "id": "plots-arcplot--basic",
+          "name": "Basic",
+          "snippet": "const Basic = () => (\n  <ArcPlot\n    cx={110}\n    cy={110}\n    innerRadius={40}\n    outerRadius={100}\n    data={[\n      { value: 30, style: { fillColor: \"#4cc9f0\" } },\n      { value: 50, style: { fillColor: \"#f72585\" } },\n      { value: 20, style: { fillColor: \"#ffd60a\" } },\n    ]}\n  />\n);",
+          "template": [
+            "const Basic = () => (\n  <ArcPlot",
+            {
+              "kind": "attr",
+              "arg": "cx",
+              "text": "\n    cx={110}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "cy",
+              "text": "\n    cy={110}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "innerRadius",
+              "text": "\n    innerRadius={40}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "outerRadius",
+              "text": "\n    outerRadius={100}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[\n      { value: 30, style: { fillColor: \"#4cc9f0\" } },\n      { value: 50, style: { fillColor: \"#f72585\" } },\n      { value: 20, style: { fillColor: \"#ffd60a\" } },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "cx",
+                "cy",
+                "innerRadius",
+                "outerRadius",
+                "data"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-arcplot--in-stack-layout": {
+          "id": "plots-arcplot--in-stack-layout",
+          "name": "In Stack Layout",
+          "snippet": "const InStackLayout = () => <StackLayout width={280} height={220} padding={[16, 24, 20, 12]}>\n  <ArcPlot innerRadius={40} data={Basic.args!.data} />\n</StackLayout>;",
+          "template": [
+            "const InStackLayout = () => <StackLayout width={280} height={220} padding={[16, 24, 20, 12]}>\n  <ArcPlot",
+            {
+              "kind": "attr",
+              "arg": "innerRadius",
+              "text": " innerRadius={40}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": " data={Basic.args!.data}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "innerRadius",
+                "data"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n</StackLayout>;"
+          ],
+          "warning": "Incomplete snippet: `Basic` could not be resolved statically."
+        },
+        "plots-arcplot--with-corner-radius": {
+          "id": "plots-arcplot--with-corner-radius",
+          "name": "With Corner Radius",
+          "snippet": "const WithCornerRadius = () => (\n  <ArcPlot\n    cx={110}\n    cy={110}\n    innerRadius={50}\n    outerRadius={100}\n    padAngle={3}\n    data={[\n      { value: 1, style: { fillColor: \"#b5179e\", cornerRadius: 12 } },\n      { value: 2, style: { fillColor: \"#7209b7\", cornerRadius: 12 } },\n      { value: 3, style: { fillColor: \"#560bad\", cornerRadius: 12 } },\n    ]}\n  />\n);",
+          "template": [
+            "const WithCornerRadius = () => (\n  <ArcPlot",
+            {
+              "kind": "attr",
+              "arg": "cx",
+              "text": "\n    cx={110}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "cy",
+              "text": "\n    cy={110}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "innerRadius",
+              "text": "\n    innerRadius={50}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "outerRadius",
+              "text": "\n    outerRadius={100}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padAngle",
+              "text": "\n    padAngle={3}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[\n      { value: 1, style: { fillColor: \"#b5179e\", cornerRadius: 12 } },\n      { value: 2, style: { fillColor: \"#7209b7\", cornerRadius: 12 } },\n      { value: 3, style: { fillColor: \"#560bad\", cornerRadius: 12 } },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "cx",
+                "cy",
+                "innerRadius",
+                "outerRadius",
+                "padAngle",
+                "data"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-arcplot--custom-angles": {
+          "id": "plots-arcplot--custom-angles",
+          "name": "Custom Angles",
+          "snippet": "const CustomAngles = () => (\n  <ArcPlot\n    cx={110}\n    cy={110}\n    innerRadius={60}\n    outerRadius={100}\n    startAngle={90}\n    endAngle={270}\n    data={[\n      { value: 1, style: { fillColor: \"#b9fbc0\" } },\n      { value: 2, style: { fillColor: \"#2d6a4f\" } },\n      { value: 1, style: { fillColor: \"#40916c\" } },\n    ]}\n  />\n);",
+          "template": [
+            "const CustomAngles = () => (\n  <ArcPlot",
+            {
+              "kind": "attr",
+              "arg": "cx",
+              "text": "\n    cx={110}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "cy",
+              "text": "\n    cy={110}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "innerRadius",
+              "text": "\n    innerRadius={60}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "outerRadius",
+              "text": "\n    outerRadius={100}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "startAngle",
+              "text": "\n    startAngle={90}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "endAngle",
+              "text": "\n    endAngle={270}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[\n      { value: 1, style: { fillColor: \"#b9fbc0\" } },\n      { value: 2, style: { fillColor: \"#2d6a4f\" } },\n      { value: 1, style: { fillColor: \"#40916c\" } },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "cx",
+                "cy",
+                "innerRadius",
+                "outerRadius",
+                "startAngle",
+                "endAngle",
+                "data"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-arcplot--interactive": {
+          "id": "plots-arcplot--interactive",
+          "name": "Interactive",
+          "snippet": "const Interactive = () => (\n  <ArcPlot\n    cx={110}\n    cy={110}\n    innerRadius={40}\n    outerRadius={100}\n    data={[\n      { value: 2, style: { fillColor: \"#00b4d8\", className: styles.interactive } },\n      { value: 3, style: { fillColor: \"#48cae4\", className: styles.interactive } },\n      { value: 1, style: { fillColor: \"#90e0ef\", className: styles.interactive } },\n    ]}\n    config={{\n      onClick: ({index}) => alert(`Arc ${index+1} clicked!`),\n      onMouseEnter: ({event}) => {\n        const target = event.target as SVGPathElement;\n        target.style.transform = 'scale(1.05)';\n      },\n      onMouseLeave: ({event}) => {\n        const target = event.target as SVGPathElement;\n        target.style.transform = 'scale(1)';\n      }\n    }}\n  />\n);",
+          "template": [
+            "const Interactive = () => (\n  <ArcPlot",
+            {
+              "kind": "attr",
+              "arg": "cx",
+              "text": "\n    cx={110}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "cy",
+              "text": "\n    cy={110}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "innerRadius",
+              "text": "\n    innerRadius={40}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "outerRadius",
+              "text": "\n    outerRadius={100}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[\n      { value: 2, style: { fillColor: \"#00b4d8\", className: styles.interactive } },\n      { value: 3, style: { fillColor: \"#48cae4\", className: styles.interactive } },\n      { value: 1, style: { fillColor: \"#90e0ef\", className: styles.interactive } },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{\n      onClick: ({index}) => alert(`Arc ${index+1} clicked!`),\n      onMouseEnter: ({event}) => {\n        const target = event.target as SVGPathElement;\n        target.style.transform = 'scale(1.05)';\n      },\n      onMouseLeave: ({event}) => {\n        const target = event.target as SVGPathElement;\n        target.style.transform = 'scale(1)';\n      }\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "cx",
+                "cy",
+                "innerRadius",
+                "outerRadius",
+                "data",
+                "config"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

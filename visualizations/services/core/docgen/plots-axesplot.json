@@ -1,0 +1,804 @@
+{
+  "components": {
+    "plots-axesplot": {
+      "id": "plots-axesplot",
+      "path": "./src/plots/AxesPlot/AxesPlot.stories.tsx",
+      "name": "AxesPlot",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "AxesPlot",
+        "exportName": "default",
+        "filePath": "src/plots/AxesPlot/index.ts",
+        "props": {
+          "id": {
+            "name": "id",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "AxesPlotProps",
+              "fileName": "src/plots/AxesPlot/AxesPlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AxesPlotProps",
+                "fileName": "src/plots/AxesPlot/AxesPlot.tsx"
+              }
+            ]
+          },
+          "data": {
+            "name": "data",
+            "required": false,
+            "type": {
+              "name": "AxisDataItem[]",
+              "element": {
+                "name": "AxisDataItem"
+              }
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "[]"
+            },
+            "parent": {
+              "name": "AxesPlotProps",
+              "fileName": "src/plots/AxesPlot/AxesPlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AxesPlotProps",
+                "fileName": "src/plots/AxesPlot/AxesPlot.tsx"
+              }
+            ]
+          },
+          "config": {
+            "name": "config",
+            "required": false,
+            "type": {
+              "name": "AxesPlotConfig"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "{}"
+            },
+            "parent": {
+              "name": "AxesPlotProps",
+              "fileName": "src/plots/AxesPlot/AxesPlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AxesPlotProps",
+                "fileName": "src/plots/AxesPlot/AxesPlot.tsx"
+              }
+            ]
+          },
+          "isTooltipActive": {
+            "name": "isTooltipActive",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "AxesPlotProps",
+              "fileName": "src/plots/AxesPlot/AxesPlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AxesPlotProps",
+                "fileName": "src/plots/AxesPlot/AxesPlot.tsx"
+              }
+            ]
+          },
+          "tooltipContent": {
+            "name": "tooltipContent",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "AxesPlotProps",
+              "fileName": "src/plots/AxesPlot/AxesPlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AxesPlotProps",
+                "fileName": "src/plots/AxesPlot/AxesPlot.tsx"
+              }
+            ]
+          },
+          "tooltipStyle": {
+            "name": "tooltipStyle",
+            "required": false,
+            "type": {
+              "name": "TooltipStyle"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "{}"
+            },
+            "parent": {
+              "name": "AxesPlotProps",
+              "fileName": "src/plots/AxesPlot/AxesPlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AxesPlotProps",
+                "fileName": "src/plots/AxesPlot/AxesPlot.tsx"
+              }
+            ]
+          },
+          "onClick": {
+            "name": "onClick",
+            "required": false,
+            "type": {
+              "name": "MouseEventHandler"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "AxesPlotProps",
+              "fileName": "src/plots/AxesPlot/AxesPlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AxesPlotProps",
+                "fileName": "src/plots/AxesPlot/AxesPlot.tsx"
+              }
+            ]
+          },
+          "onContextMenu": {
+            "name": "onContextMenu",
+            "required": false,
+            "type": {
+              "name": "MouseEventHandler"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "AxesPlotProps",
+              "fileName": "src/plots/AxesPlot/AxesPlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AxesPlotProps",
+                "fileName": "src/plots/AxesPlot/AxesPlot.tsx"
+              }
+            ]
+          },
+          "onDoubleClick": {
+            "name": "onDoubleClick",
+            "required": false,
+            "type": {
+              "name": "MouseEventHandler"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "AxesPlotProps",
+              "fileName": "src/plots/AxesPlot/AxesPlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AxesPlotProps",
+                "fileName": "src/plots/AxesPlot/AxesPlot.tsx"
+              }
+            ]
+          },
+          "onMouseDown": {
+            "name": "onMouseDown",
+            "required": false,
+            "type": {
+              "name": "MouseEventHandler"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "AxesPlotProps",
+              "fileName": "src/plots/AxesPlot/AxesPlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AxesPlotProps",
+                "fileName": "src/plots/AxesPlot/AxesPlot.tsx"
+              }
+            ]
+          },
+          "onMouseUp": {
+            "name": "onMouseUp",
+            "required": false,
+            "type": {
+              "name": "MouseEventHandler"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "AxesPlotProps",
+              "fileName": "src/plots/AxesPlot/AxesPlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AxesPlotProps",
+                "fileName": "src/plots/AxesPlot/AxesPlot.tsx"
+              }
+            ]
+          },
+          "onMouseEnter": {
+            "name": "onMouseEnter",
+            "required": false,
+            "type": {
+              "name": "MouseEventHandler"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "AxesPlotProps",
+              "fileName": "src/plots/AxesPlot/AxesPlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AxesPlotProps",
+                "fileName": "src/plots/AxesPlot/AxesPlot.tsx"
+              }
+            ]
+          },
+          "onMouseLeave": {
+            "name": "onMouseLeave",
+            "required": false,
+            "type": {
+              "name": "MouseEventHandler"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "AxesPlotProps",
+              "fileName": "src/plots/AxesPlot/AxesPlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AxesPlotProps",
+                "fileName": "src/plots/AxesPlot/AxesPlot.tsx"
+              }
+            ]
+          },
+          "onMouseMove": {
+            "name": "onMouseMove",
+            "required": false,
+            "type": {
+              "name": "MouseEventHandler"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "AxesPlotProps",
+              "fileName": "src/plots/AxesPlot/AxesPlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AxesPlotProps",
+                "fileName": "src/plots/AxesPlot/AxesPlot.tsx"
+              }
+            ]
+          },
+          "onMouseOver": {
+            "name": "onMouseOver",
+            "required": false,
+            "type": {
+              "name": "MouseEventHandler"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "AxesPlotProps",
+              "fileName": "src/plots/AxesPlot/AxesPlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AxesPlotProps",
+                "fileName": "src/plots/AxesPlot/AxesPlot.tsx"
+              }
+            ]
+          },
+          "onMouseOut": {
+            "name": "onMouseOut",
+            "required": false,
+            "type": {
+              "name": "MouseEventHandler"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "AxesPlotProps",
+              "fileName": "src/plots/AxesPlot/AxesPlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AxesPlotProps",
+                "fileName": "src/plots/AxesPlot/AxesPlot.tsx"
+              }
+            ]
+          },
+          "onFocus": {
+            "name": "onFocus",
+            "required": false,
+            "type": {
+              "name": "FocusEventHandler"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "AxesPlotProps",
+              "fileName": "src/plots/AxesPlot/AxesPlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AxesPlotProps",
+                "fileName": "src/plots/AxesPlot/AxesPlot.tsx"
+              }
+            ]
+          },
+          "onBlur": {
+            "name": "onBlur",
+            "required": false,
+            "type": {
+              "name": "FocusEventHandler"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "AxesPlotProps",
+              "fileName": "src/plots/AxesPlot/AxesPlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AxesPlotProps",
+                "fileName": "src/plots/AxesPlot/AxesPlot.tsx"
+              }
+            ]
+          },
+          "top": {
+            "name": "top",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "0"
+            },
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/plots/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/plots/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "left": {
+            "name": "left",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "0"
+            },
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/plots/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/plots/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "width": {
+            "name": "width",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/plots/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/plots/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "height": {
+            "name": "height",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/plots/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/plots/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "padding": {
+            "name": "padding",
+            "required": false,
+            "type": {
+              "name": "number | number[] | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/plots/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/plots/Plot/Plot.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "id": {
+          "name": "id",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "data": {
+          "name": "data",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "AxisDataItem[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "AxisDataItem"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "AxisDataItem[]"
+            },
+            "defaultValue": {
+              "summary": "[]"
+            }
+          }
+        },
+        "config": {
+          "name": "config",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "AxesPlotConfig"
+          },
+          "table": {
+            "type": {
+              "summary": "AxesPlotConfig"
+            },
+            "defaultValue": {
+              "summary": "{  }"
+            }
+          }
+        },
+        "isTooltipActive": {
+          "name": "isTooltipActive",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "tooltipContent": {
+          "name": "tooltipContent",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "tooltipStyle": {
+          "name": "tooltipStyle",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "TooltipStyle"
+          },
+          "table": {
+            "type": {
+              "summary": "TooltipStyle"
+            },
+            "defaultValue": {
+              "summary": "{  }"
+            }
+          }
+        },
+        "onClick": {
+          "name": "onClick",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "MouseEventHandler"
+          },
+          "table": {
+            "type": {
+              "summary": "MouseEventHandler"
+            }
+          }
+        },
+        "onContextMenu": {
+          "name": "onContextMenu",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "MouseEventHandler"
+          },
+          "table": {
+            "type": {
+              "summary": "MouseEventHandler"
+            }
+          }
+        },
+        "onDoubleClick": {
+          "name": "onDoubleClick",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "MouseEventHandler"
+          },
+          "table": {
+            "type": {
+              "summary": "MouseEventHandler"
+            }
+          }
+        },
+        "onMouseDown": {
+          "name": "onMouseDown",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "MouseEventHandler"
+          },
+          "table": {
+            "type": {
+              "summary": "MouseEventHandler"
+            }
+          }
+        },
+        "onMouseUp": {
+          "name": "onMouseUp",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "MouseEventHandler"
+          },
+          "table": {
+            "type": {
+              "summary": "MouseEventHandler"
+            }
+          }
+        },
+        "onMouseEnter": {
+          "name": "onMouseEnter",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "MouseEventHandler"
+          },
+          "table": {
+            "type": {
+              "summary": "MouseEventHandler"
+            }
+          }
+        },
+        "onMouseLeave": {
+          "name": "onMouseLeave",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "MouseEventHandler"
+          },
+          "table": {
+            "type": {
+              "summary": "MouseEventHandler"
+            }
+          }
+        },
+        "onMouseMove": {
+          "name": "onMouseMove",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "MouseEventHandler"
+          },
+          "table": {
+            "type": {
+              "summary": "MouseEventHandler"
+            }
+          }
+        },
+        "onMouseOver": {
+          "name": "onMouseOver",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "MouseEventHandler"
+          },
+          "table": {
+            "type": {
+              "summary": "MouseEventHandler"
+            }
+          }
+        },
+        "onMouseOut": {
+          "name": "onMouseOut",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "MouseEventHandler"
+          },
+          "table": {
+            "type": {
+              "summary": "MouseEventHandler"
+            }
+          }
+        },
+        "onFocus": {
+          "name": "onFocus",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "FocusEventHandler"
+          },
+          "table": {
+            "type": {
+              "summary": "FocusEventHandler"
+            }
+          }
+        },
+        "onBlur": {
+          "name": "onBlur",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "FocusEventHandler"
+          },
+          "table": {
+            "type": {
+              "summary": "FocusEventHandler"
+            }
+          }
+        },
+        "top": {
+          "name": "top",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "0"
+            }
+          }
+        },
+        "left": {
+          "name": "left",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "0"
+            }
+          }
+        },
+        "width": {
+          "name": "width",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "height": {
+          "name": "height",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "padding": {
+          "name": "padding",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "number | number[] | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "number | number[] | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

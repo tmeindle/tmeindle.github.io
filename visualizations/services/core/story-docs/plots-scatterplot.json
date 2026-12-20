@@ -1,0 +1,585 @@
+{
+  "components": {
+    "plots-scatterplot": {
+      "id": "plots-scatterplot",
+      "name": "ScatterPlot",
+      "path": "./src/plots/ScatterPlot/ScatterPlot.stories.tsx",
+      "import": "import { ScatterPlot } from 'react-visualizations';\nimport { scaleLinear, scaleLog, scaleTime } from 'd3-scale';\nimport styles from './stories/styles.module.scss';",
+      "stories": {
+        "plots-scatterplot--basic-scatter": {
+          "id": "plots-scatterplot--basic-scatter",
+          "name": "Basic Scatter",
+          "snippet": "const BasicScatter = () => (\n  <ScatterPlot\n    width={500}\n    height={300}\n    padding={20}\n    data={Array.from({ length: 30 }, (_, i) => ({\n      x: 6 + Math.random() * (460 - 12),\n      y: 6 + Math.random() * (260 - 12),\n    }))}\n    config={{\n      defaultSize: 6,\n      fillColor: \"#3a86ff\",\n      strokeColor: \"#000\",\n      strokeWidth: 1,\n    }}\n  />\n);",
+          "template": [
+            "const BasicScatter = () => (\n  <ScatterPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={Array.from({ length: 30 }, (_, i) => ({\n      x: 6 + Math.random() * (460 - 12),\n      y: 6 + Math.random() * (260 - 12),\n    }))}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{\n      defaultSize: 6,\n      fillColor: \"#3a86ff\",\n      strokeColor: \"#000\",\n      strokeWidth: 1,\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data",
+                "config"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-scatterplot--different-shapes": {
+          "id": "plots-scatterplot--different-shapes",
+          "name": "Different Shapes",
+          "snippet": "const DifferentShapes = () => (\n  <ScatterPlot\n    width={500}\n    height={300}\n    padding={20}\n    data={[\n      // Circles\n      ...Array.from({ length: 5 }, (_, i) => ({\n        x: 100,\n        y: 50 * (i + 1),\n        shape: 'circle' as const,\n        size: 8,\n        style: { fillColor: \"#3a86ff\", innerRadius: i/8, }\n      })),\n      \n      // Polygons\n      ...Array.from({ length: 5 }, (_, i) => ({\n        x: 200,\n        y: 50 * (i + 1),\n        shape: 'polygon' as const,\n        size: 8,\n        style: { \n          fillColor: \"#ff006e\",\n          sides: i + 3 // 3 to 7 sides\n        }\n      })),\n      \n      // Stars\n      ...Array.from({ length: 5 }, (_, i) => ({\n        x: 300,\n        y: 50 * (i + 1),\n        shape: 'star' as const,\n        size: 10,\n        style: { \n          fillColor: \"#fb5607\",\n          sides: i + 4, // 4 to 8 points\n          innerRadius: 0.4\n        }\n      })),\n      \n      // Asterisks\n      ...Array.from({ length: 5 }, (_, i) => ({\n        x: 400,\n        y: 50 * (i + 1),\n        shape: 'asterisk' as const,\n        size: 10,\n        style: { \n          fillColor: \"#80b918\",\n          sides: i + 3, // 3 to 7 sides\n          armWidth: 3\n        }\n      })),\n    ]}\n  />\n);",
+          "template": [
+            "const DifferentShapes = () => (\n  <ScatterPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[\n      // Circles\n      ...Array.from({ length: 5 }, (_, i) => ({\n        x: 100,\n        y: 50 * (i + 1),\n        shape: 'circle' as const,\n        size: 8,\n        style: { fillColor: \"#3a86ff\", innerRadius: i/8, }\n      })),\n      \n      // Polygons\n      ...Array.from({ length: 5 }, (_, i) => ({\n        x: 200,\n        y: 50 * (i + 1),\n        shape: 'polygon' as const,\n        size: 8,\n        style: { \n          fillColor: \"#ff006e\",\n          sides: i + 3 // 3 to 7 sides\n        }\n      })),\n      \n      // Stars\n      ...Array.from({ length: 5 }, (_, i) => ({\n        x: 300,\n        y: 50 * (i + 1),\n        shape: 'star' as const,\n        size: 10,\n        style: { \n          fillColor: \"#fb5607\",\n          sides: i + 4, // 4 to 8 points\n          innerRadius: 0.4\n        }\n      })),\n      \n      // Asterisks\n      ...Array.from({ length: 5 }, (_, i) => ({\n        x: 400,\n        y: 50 * (i + 1),\n        shape: 'asterisk' as const,\n        size: 10,\n        style: { \n          fillColor: \"#80b918\",\n          sides: i + 3, // 3 to 7 sides\n          armWidth: 3\n        }\n      })),\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-scatterplot--size-variation": {
+          "id": "plots-scatterplot--size-variation",
+          "name": "Size Variation",
+          "snippet": "const SizeVariation = () => (\n  <ScatterPlot\n    width={500}\n    height={300}\n    padding={20}\n    data={Array.from({ length: 20 }, () => {\n      const size = 3 + Math.random() * 12;\n      return {\n        x: size + Math.random() * (460 - 2 * size),\n        y: size + Math.random() * (260 - 2 * size),\n        size,\n        style: { fillColor: `hsl(${Math.random() * 360}, 70%, 60%)` },\n      };\n    })}\n  />\n);",
+          "template": [
+            "const SizeVariation = () => (\n  <ScatterPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={Array.from({ length: 20 }, () => {\n      const size = 3 + Math.random() * 12;\n      return {\n        x: size + Math.random() * (460 - 2 * size),\n        y: size + Math.random() * (260 - 2 * size),\n        size,\n        style: { fillColor: `hsl(${Math.random() * 360}, 70%, 60%)` },\n      };\n    })}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-scatterplot--shape-groups": {
+          "id": "plots-scatterplot--shape-groups",
+          "name": "Shape Groups",
+          "snippet": "const ShapeGroups = () => (\n  <ScatterPlot\n    width={500}\n    height={300}\n    padding={20}\n    data={Array.from({ length: 60 }, (_, i) => {\n      // Determine category (0-2)\n      const category = Math.floor(i / 20);\n      \n      // Pick shape based on category\n      let shape: 'circle' | 'star' | 'polygon';\n      let fillColor: string;\n      \n      switch(category) {\n        case 0:\n          shape = 'circle';\n          fillColor = \"#3a86ff\";\n          break;\n        case 1:\n          shape = 'star';\n          fillColor = \"#ff006e\";\n          break;\n        case 2:\n        default:\n          shape = 'polygon';\n          fillColor = \"#fb5607\";\n          break;\n      }\n      \n      return {\n        x: 8 + Math.random() * (460 - 16),\n        y: 8 + Math.random() * (260 - 16),\n        shape,\n        style: { fillColor }\n      };\n    })}\n    config={{\n      defaultSize: 8,\n      strokeColor: \"#000\",\n      strokeWidth: 1,\n    }}\n  />\n);",
+          "template": [
+            "const ShapeGroups = () => (\n  <ScatterPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={Array.from({ length: 60 }, (_, i) => {\n      // Determine category (0-2)\n      const category = Math.floor(i / 20);\n      \n      // Pick shape based on category\n      let shape: 'circle' | 'star' | 'polygon';\n      let fillColor: string;\n      \n      switch(category) {\n        case 0:\n          shape = 'circle';\n          fillColor = \"#3a86ff\";\n          break;\n        case 1:\n          shape = 'star';\n          fillColor = \"#ff006e\";\n          break;\n        case 2:\n        default:\n          shape = 'polygon';\n          fillColor = \"#fb5607\";\n          break;\n      }\n      \n      return {\n        x: 8 + Math.random() * (460 - 16),\n        y: 8 + Math.random() * (260 - 16),\n        shape,\n        style: { fillColor }\n      };\n    })}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{\n      defaultSize: 8,\n      strokeColor: \"#000\",\n      strokeWidth: 1,\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data",
+                "config"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-scatterplot--with-scales": {
+          "id": "plots-scatterplot--with-scales",
+          "name": "With Scales",
+          "snippet": "const WithScales = () => (\n  <ScatterPlot\n    width={500}\n    height={300}\n    padding={[40, 20, 30, 40]}\n    data={Array.from({ length: 50 }, (_, i) => ({\n      x: Math.random() * 100,\n      y: Math.random() * 100,\n      shape: (['circle', 'polygon', 'star', 'asterisk'] as const)[Math.floor(Math.random() * 4)],\n      style: {\n        fillColor: `hsl(${Math.random() * 360}, 70%, 60%)`,\n        fillOpacity: 0.7,\n      }\n    }))}\n    xScale={scaleLinear().domain([0, 100])}\n    yScale={scaleLinear().domain([0, 100])}\n    invertYAxis\n    config={{\n      defaultSize: 6,\n      strokeColor: \"#000\",\n      strokeWidth: 1,\n    }}\n  />\n);",
+          "template": [
+            "const WithScales = () => (\n  <ScatterPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={[40, 20, 30, 40]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={Array.from({ length: 50 }, (_, i) => ({\n      x: Math.random() * 100,\n      y: Math.random() * 100,\n      shape: (['circle', 'polygon', 'star', 'asterisk'] as const)[Math.floor(Math.random() * 4)],\n      style: {\n        fillColor: `hsl(${Math.random() * 360}, 70%, 60%)`,\n        fillOpacity: 0.7,\n      }\n    }))}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xScale",
+              "text": "\n    xScale={scaleLinear().domain([0, 100])}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yScale",
+              "text": "\n    yScale={scaleLinear().domain([0, 100])}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "invertYAxis",
+              "text": "\n    invertYAxis",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{\n      defaultSize: 6,\n      strokeColor: \"#000\",\n      strokeWidth: 1,\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data",
+                "xScale",
+                "yScale",
+                "invertYAxis",
+                "config"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-scatterplot--log-scales": {
+          "id": "plots-scatterplot--log-scales",
+          "name": "Log Scales",
+          "snippet": "const LogScales = () => (\n  <ScatterPlot\n    width={500}\n    height={300}\n    padding={[40, 20, 30, 40]}\n    data={Array.from({ length: 40 }, (_, i) => ({\n      x: Math.pow(10, Math.random() * 3), // Values between 1 and 1000\n      y: Math.pow(10, Math.random() * 3),\n      shape: (['circle', 'polygon', 'star'] as const)[Math.floor(Math.random() * 3)],\n      style: {\n        fillColor: `hsl(${Math.random() * 360}, 70%, 60%)`,\n        fillOpacity: 0.7,\n      }\n    }))}\n    xScale={scaleLog().domain([1, 1000])}\n    yScale={scaleLog().domain([1, 1000])}\n    invertYAxis\n    config={{\n      defaultSize: 6,\n      strokeColor: \"#000\",\n      strokeWidth: 1,\n    }}\n  />\n);",
+          "template": [
+            "const LogScales = () => (\n  <ScatterPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={[40, 20, 30, 40]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={Array.from({ length: 40 }, (_, i) => ({\n      x: Math.pow(10, Math.random() * 3), // Values between 1 and 1000\n      y: Math.pow(10, Math.random() * 3),\n      shape: (['circle', 'polygon', 'star'] as const)[Math.floor(Math.random() * 3)],\n      style: {\n        fillColor: `hsl(${Math.random() * 360}, 70%, 60%)`,\n        fillOpacity: 0.7,\n      }\n    }))}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xScale",
+              "text": "\n    xScale={scaleLog().domain([1, 1000])}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yScale",
+              "text": "\n    yScale={scaleLog().domain([1, 1000])}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "invertYAxis",
+              "text": "\n    invertYAxis",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{\n      defaultSize: 6,\n      strokeColor: \"#000\",\n      strokeWidth: 1,\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data",
+                "xScale",
+                "yScale",
+                "invertYAxis",
+                "config"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-scatterplot--time-series-scatter": {
+          "id": "plots-scatterplot--time-series-scatter",
+          "name": "Time Series Scatter",
+          "snippet": "const TimeSeriesScatter = () => (\n  <ScatterPlot\n    width={500}\n    height={300}\n    padding={[40, 20, 30, 40]}\n    data={Array.from({ length: 50 }, (_, i) => {\n      // Random date in 2023\n      const date = new Date(2023, 0, 1 + Math.floor(Math.random() * 365));\n      \n      return {\n        x: date.getTime(),\n        y: 20 + Math.random() * 60, // Value between 20 and 80\n        shape: Math.random() > 0.5 ? 'circle' : 'star',\n        size: 5 + Math.random() * 5,\n        style: {\n          fillColor: date.getMonth() < 6 ? \"#3a86ff\" : \"#ff006e\", // Different colors for first and second half of year\n          strokeColor: \"#000\",\n          strokeWidth: 1,\n        }\n      };\n    })}\n    xScale={scaleTime().domain([new Date(2023, 0, 1), new Date(2023, 11, 31)])}\n    yScale={scaleLinear().domain([0, 100])}\n    invertYAxis\n  />\n);",
+          "template": [
+            "const TimeSeriesScatter = () => (\n  <ScatterPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={[40, 20, 30, 40]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={Array.from({ length: 50 }, (_, i) => {\n      // Random date in 2023\n      const date = new Date(2023, 0, 1 + Math.floor(Math.random() * 365));\n      \n      return {\n        x: date.getTime(),\n        y: 20 + Math.random() * 60, // Value between 20 and 80\n        shape: Math.random() > 0.5 ? 'circle' : 'star',\n        size: 5 + Math.random() * 5,\n        style: {\n          fillColor: date.getMonth() < 6 ? \"#3a86ff\" : \"#ff006e\", // Different colors for first and second half of year\n          strokeColor: \"#000\",\n          strokeWidth: 1,\n        }\n      };\n    })}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xScale",
+              "text": "\n    xScale={scaleTime().domain([new Date(2023, 0, 1), new Date(2023, 11, 31)])}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yScale",
+              "text": "\n    yScale={scaleLinear().domain([0, 100])}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "invertYAxis",
+              "text": "\n    invertYAxis",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data",
+                "xScale",
+                "yScale",
+                "invertYAxis"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-scatterplot--interactive-scatter": {
+          "id": "plots-scatterplot--interactive-scatter",
+          "name": "Interactive Scatter",
+          "snippet": "const InteractiveScatter = () => (\n  <ScatterPlot\n    width={500}\n    height={300}\n    padding={20}\n    data={Array.from({ length: 8 }, (_, i) => ({\n      x: 30 + i * 55,\n      y: 40 + (i % 3) * 80,\n      shape: (['circle', 'polygon', 'star', 'asterisk'] as const)[i % 4],\n      style: {\n        fillColor: `hsl(${i * 45}, 70%, 60%)`,\n        fillOpacity: 0.6,\n        className: styles.interactive,\n      }\n    }))}\n    config={{\n      defaultSize: 8,\n      strokeColor: \"#000\",\n      strokeWidth: 1,\n      onMouseEnter: ({ event, index }) => {\n        const target = event.target as SVGElement;\n        target.style.transform = \"scale(1.3)\";\n        target.style.fillOpacity = \"1\";\n        console.log(`Point ${index} hovered`);\n      },\n      onMouseLeave: ({ event }) => {\n        const target = event.target as SVGElement;\n        target.style.transform = \"scale(1)\";\n        target.style.fillOpacity = \"0.6\";\n      },\n      onClick: ({ index }) => {\n        alert(`Clicked point ${index}`);\n      },\n    }}\n  />\n);",
+          "template": [
+            "const InteractiveScatter = () => (\n  <ScatterPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={Array.from({ length: 8 }, (_, i) => ({\n      x: 30 + i * 55,\n      y: 40 + (i % 3) * 80,\n      shape: (['circle', 'polygon', 'star', 'asterisk'] as const)[i % 4],\n      style: {\n        fillColor: `hsl(${i * 45}, 70%, 60%)`,\n        fillOpacity: 0.6,\n        className: styles.interactive,\n      }\n    }))}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{\n      defaultSize: 8,\n      strokeColor: \"#000\",\n      strokeWidth: 1,\n      onMouseEnter: ({ event, index }) => {\n        const target = event.target as SVGElement;\n        target.style.transform = \"scale(1.3)\";\n        target.style.fillOpacity = \"1\";\n        console.log(`Point ${index} hovered`);\n      },\n      onMouseLeave: ({ event }) => {\n        const target = event.target as SVGElement;\n        target.style.transform = \"scale(1)\";\n        target.style.fillOpacity = \"0.6\";\n      },\n      onClick: ({ index }) => {\n        alert(`Clicked point ${index}`);\n      },\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data",
+                "config"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-scatterplot--custom-shapes-example": {
+          "id": "plots-scatterplot--custom-shapes-example",
+          "name": "Custom Shapes Example",
+          "snippet": "const CustomShapesExample = () => (\n  <ScatterPlot\n    width={500}\n    height={300}\n    padding={30}\n    data={[\n      // Custom polygon examples\n      { x: 100, y: 75, shape: 'polygon', size: 15, style: { sides: 3, rotation: 0, fillColor: \"#3a86ff\" } }, // Triangle\n      { x: 200, y: 75, shape: 'polygon', size: 15, style: { sides: 4, rotation: 45, fillColor: \"#ff006e\" } }, // Diamond\n      { x: 300, y: 75, shape: 'polygon', size: 15, style: { sides: 6, rotation: 0, fillColor: \"#fb5607\" } }, // Hexagon\n      { x: 400, y: 75, shape: 'polygon', size: 15, style: { sides: 8, rotation: 0, fillColor: \"#80b918\" } }, // Octagon\n      \n      // Custom star examples\n      { x: 100, y: 175, shape: 'star', size: 18, style: { sides: 4, innerRadius: 0.5, fillColor: \"#8338ec\" } }, // 4-point star\n      { x: 200, y: 175, shape: 'star', size: 18, style: { sides: 5, innerRadius: 0.4, fillColor: \"#ffbe0b\" } }, // 5-point star\n      { x: 300, y: 175, shape: 'star', size: 18, style: { sides: 6, innerRadius: 0.3, fillColor: \"#3a0ca3\" } }, // 6-point star\n      { x: 400, y: 175, shape: 'star', size: 18, style: { sides: 8, innerRadius: 0.2, fillColor: \"#f72585\" } }, // 8-point star\n      \n      // Custom asterisk examples\n      { x: 100, y: 275, shape: 'asterisk', size: 15, style: { sides: 3, armWidth: 4, fillColor: \"#4cc9f0\" } },\n      { x: 200, y: 275, shape: 'asterisk', size: 15, style: { sides: 4, armWidth: 4, fillColor: \"#f94144\" } },\n      { x: 300, y: 275, shape: 'asterisk', size: 15, style: { sides: 5, armWidth: 4, fillColor: \"#90be6d\" } },\n      { x: 400, y: 275, shape: 'asterisk', size: 15, style: { sides: 6, armWidth: 4, fillColor: \"#43aa8b\" } },\n    ]}\n    config={{\n      strokeColor: \"#333\",\n      strokeWidth: 1,\n    }}\n  />\n);",
+          "template": [
+            "const CustomShapesExample = () => (\n  <ScatterPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={30}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[\n      // Custom polygon examples\n      { x: 100, y: 75, shape: 'polygon', size: 15, style: { sides: 3, rotation: 0, fillColor: \"#3a86ff\" } }, // Triangle\n      { x: 200, y: 75, shape: 'polygon', size: 15, style: { sides: 4, rotation: 45, fillColor: \"#ff006e\" } }, // Diamond\n      { x: 300, y: 75, shape: 'polygon', size: 15, style: { sides: 6, rotation: 0, fillColor: \"#fb5607\" } }, // Hexagon\n      { x: 400, y: 75, shape: 'polygon', size: 15, style: { sides: 8, rotation: 0, fillColor: \"#80b918\" } }, // Octagon\n      \n      // Custom star examples\n      { x: 100, y: 175, shape: 'star', size: 18, style: { sides: 4, innerRadius: 0.5, fillColor: \"#8338ec\" } }, // 4-point star\n      { x: 200, y: 175, shape: 'star', size: 18, style: { sides: 5, innerRadius: 0.4, fillColor: \"#ffbe0b\" } }, // 5-point star\n      { x: 300, y: 175, shape: 'star', size: 18, style: { sides: 6, innerRadius: 0.3, fillColor: \"#3a0ca3\" } }, // 6-point star\n      { x: 400, y: 175, shape: 'star', size: 18, style: { sides: 8, innerRadius: 0.2, fillColor: \"#f72585\" } }, // 8-point star\n      \n      // Custom asterisk examples\n      { x: 100, y: 275, shape: 'asterisk', size: 15, style: { sides: 3, armWidth: 4, fillColor: \"#4cc9f0\" } },\n      { x: 200, y: 275, shape: 'asterisk', size: 15, style: { sides: 4, armWidth: 4, fillColor: \"#f94144\" } },\n      { x: 300, y: 275, shape: 'asterisk', size: 15, style: { sides: 5, armWidth: 4, fillColor: \"#90be6d\" } },\n      { x: 400, y: 275, shape: 'asterisk', size: 15, style: { sides: 6, armWidth: 4, fillColor: \"#43aa8b\" } },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{\n      strokeColor: \"#333\",\n      strokeWidth: 1,\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data",
+                "config"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-scatterplot--circles-with-inner-radius": {
+          "id": "plots-scatterplot--circles-with-inner-radius",
+          "name": "Circles With Inner Radius",
+          "snippet": "const CirclesWithInnerRadius = () => (\n  <ScatterPlot\n    width={500}\n    height={300}\n    padding={30}\n    data={[\n      // Row 1: Regular circles vs circles with innerRadius\n      { x: 80, y: 40, shape: 'circle', size: 20, style: { fillColor: \"#3a86ff\" } }, // Regular circle\n      { x: 180, y: 40, shape: 'circle', size: 20, style: { innerRadius: 0.3, fillColor: \"#3a86ff\" } }, // Circle with innerRadius=0.3\n      { x: 280, y: 40, shape: 'circle', size: 20, style: { innerRadius: 0.5, fillColor: \"#3a86ff\" } }, // Circle with innerRadius=0.5\n      { x: 380, y: 40, shape: 'circle', size: 20, style: { innerRadius: 0.7, fillColor: \"#3a86ff\" } }, // Circle with innerRadius=0.7\n      \n      // Row 2: Different colors with strokes\n      { x: 80, y: 120, shape: 'circle', size: 20, style: { innerRadius: 0.4, fillColor: \"#ff006e\", strokeColor: \"#000\", strokeWidth: 2 } },\n      { x: 180, y: 120, shape: 'circle', size: 20, style: { innerRadius: 0.4, fillColor: \"#fb5607\", strokeColor: \"#000\", strokeWidth: 2 } },\n      { x: 280, y: 120, shape: 'circle', size: 20, style: { innerRadius: 0.4, fillColor: \"#ffbe0b\", strokeColor: \"#000\", strokeWidth: 2 } },\n      { x: 380, y: 120, shape: 'circle', size: 20, style: { innerRadius: 0.4, fillColor: \"#8338ec\", strokeColor: \"#000\", strokeWidth: 2 } },\n      \n      // Row 3: Varying sizes\n      { x: 80, y: 200, shape: 'circle', size: 12, style: { innerRadius: 0.5, fillColor: \"#06d6a0\" } },\n      { x: 180, y: 200, shape: 'circle', size: 16, style: { innerRadius: 0.5, fillColor: \"#06d6a0\" } },\n      { x: 280, y: 200, shape: 'circle', size: 20, style: { innerRadius: 0.5, fillColor: \"#06d6a0\" } },\n      { x: 380, y: 200, shape: 'circle', size: 24, style: { innerRadius: 0.5, fillColor: \"#06d6a0\" } },\n    ]}\n    config={{\n      strokeColor: \"#333\",\n      strokeWidth: 1,\n    }}\n  />\n);",
+          "template": [
+            "const CirclesWithInnerRadius = () => (\n  <ScatterPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={30}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[\n      // Row 1: Regular circles vs circles with innerRadius\n      { x: 80, y: 40, shape: 'circle', size: 20, style: { fillColor: \"#3a86ff\" } }, // Regular circle\n      { x: 180, y: 40, shape: 'circle', size: 20, style: { innerRadius: 0.3, fillColor: \"#3a86ff\" } }, // Circle with innerRadius=0.3\n      { x: 280, y: 40, shape: 'circle', size: 20, style: { innerRadius: 0.5, fillColor: \"#3a86ff\" } }, // Circle with innerRadius=0.5\n      { x: 380, y: 40, shape: 'circle', size: 20, style: { innerRadius: 0.7, fillColor: \"#3a86ff\" } }, // Circle with innerRadius=0.7\n      \n      // Row 2: Different colors with strokes\n      { x: 80, y: 120, shape: 'circle', size: 20, style: { innerRadius: 0.4, fillColor: \"#ff006e\", strokeColor: \"#000\", strokeWidth: 2 } },\n      { x: 180, y: 120, shape: 'circle', size: 20, style: { innerRadius: 0.4, fillColor: \"#fb5607\", strokeColor: \"#000\", strokeWidth: 2 } },\n      { x: 280, y: 120, shape: 'circle', size: 20, style: { innerRadius: 0.4, fillColor: \"#ffbe0b\", strokeColor: \"#000\", strokeWidth: 2 } },\n      { x: 380, y: 120, shape: 'circle', size: 20, style: { innerRadius: 0.4, fillColor: \"#8338ec\", strokeColor: \"#000\", strokeWidth: 2 } },\n      \n      // Row 3: Varying sizes\n      { x: 80, y: 200, shape: 'circle', size: 12, style: { innerRadius: 0.5, fillColor: \"#06d6a0\" } },\n      { x: 180, y: 200, shape: 'circle', size: 16, style: { innerRadius: 0.5, fillColor: \"#06d6a0\" } },\n      { x: 280, y: 200, shape: 'circle', size: 20, style: { innerRadius: 0.5, fillColor: \"#06d6a0\" } },\n      { x: 380, y: 200, shape: 'circle', size: 24, style: { innerRadius: 0.5, fillColor: \"#06d6a0\" } },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{\n      strokeColor: \"#333\",\n      strokeWidth: 1,\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data",
+                "config"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

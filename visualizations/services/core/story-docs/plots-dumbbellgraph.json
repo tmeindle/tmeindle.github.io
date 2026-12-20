@@ -1,0 +1,214 @@
+{
+  "components": {
+    "plots-dumbbellgraph": {
+      "id": "plots-dumbbellgraph",
+      "name": "DumbbellGraph",
+      "path": "./src/plots/DumbbellGraph/DumbbellGraph.stories.tsx",
+      "import": "import { DumbbellGraph } from 'react-visualizations';",
+      "stories": {
+        "plots-dumbbellgraph--vertical-dumbbells": {
+          "id": "plots-dumbbellgraph--vertical-dumbbells",
+          "name": "Vertical Dumbbells",
+          "snippet": "const VerticalDumbbells = () => (\n  <DumbbellGraph\n    width={300}\n    height={200}\n    data={[\n      { x1: 60, y1: 40, y2: 120, style: { fillColor1: \"#00b894\", fillColor2: \"#00b894\", radius1: 14, radius2: 10 } },\n      { x1: 120, y1: 60, y2: 180, style: { fillColor1: \"#fdcb6e\", fillColor2: \"#fdcb6e\", radius1: 10, radius2: 16 } },\n      { x1: 200, y1: 100, y2: 160, style: { fillColor1: \"#e17055\", fillColor2: \"#e17055\", lineWidth: 6 } },\n      { x1: 250, y1: 80, style: { fillColor1: \"#3a86ff\", fillColor2: \"#3a86ff\" } }, // y2 omitted, should go to 0\n    ]}\n    config={{\n      strokeColor: \"#222\",\n      strokeWidth: 1,\n    }}\n    vertical\n  />\n);",
+          "template": [
+            "const VerticalDumbbells = () => (\n  <DumbbellGraph",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={200}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[\n      { x1: 60, y1: 40, y2: 120, style: { fillColor1: \"#00b894\", fillColor2: \"#00b894\", radius1: 14, radius2: 10 } },\n      { x1: 120, y1: 60, y2: 180, style: { fillColor1: \"#fdcb6e\", fillColor2: \"#fdcb6e\", radius1: 10, radius2: 16 } },\n      { x1: 200, y1: 100, y2: 160, style: { fillColor1: \"#e17055\", fillColor2: \"#e17055\", lineWidth: 6 } },\n      { x1: 250, y1: 80, style: { fillColor1: \"#3a86ff\", fillColor2: \"#3a86ff\" } }, // y2 omitted, should go to 0\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{\n      strokeColor: \"#222\",\n      strokeWidth: 1,\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "vertical",
+              "text": "\n    vertical",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "data",
+                "config",
+                "vertical"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-dumbbellgraph--horizontal-dumbbells": {
+          "id": "plots-dumbbellgraph--horizontal-dumbbells",
+          "name": "Horizontal Dumbbells",
+          "snippet": "const HorizontalDumbbells = () => (\n  <DumbbellGraph\n    width={300}\n    height={200}\n    data={[\n      { y1: 40, x1: 40, x2: 120, style: { fillColor1: \"#3498db\", fillColor2: \"#e74c3c\" } },\n      { y1: 80, x1: 60, x2: 200, style: { fillColor1: \"#00b894\", fillColor2: \"#fdcb6e\", radius1: 12, radius2: 16 } },\n      { y1: 120, x1: 120, x2: 220, style: { fillColor1: \"#fd79a8\", fillColor2: \"#fd79a8\", lineWidth: 8 } },\n      { y1: 160, x1: 180, style: { fillColor1: \"#ffbe0b\", fillColor2: \"#ffbe0b\" } }, // x2 omitted, should go to 0\n    ]}\n    config={{\n      strokeColor: \"#333\",\n      strokeWidth: 1,\n    }}\n    vertical={false}\n  />\n);",
+          "template": [
+            "const HorizontalDumbbells = () => (\n  <DumbbellGraph",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={200}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[\n      { y1: 40, x1: 40, x2: 120, style: { fillColor1: \"#3498db\", fillColor2: \"#e74c3c\" } },\n      { y1: 80, x1: 60, x2: 200, style: { fillColor1: \"#00b894\", fillColor2: \"#fdcb6e\", radius1: 12, radius2: 16 } },\n      { y1: 120, x1: 120, x2: 220, style: { fillColor1: \"#fd79a8\", fillColor2: \"#fd79a8\", lineWidth: 8 } },\n      { y1: 160, x1: 180, style: { fillColor1: \"#ffbe0b\", fillColor2: \"#ffbe0b\" } }, // x2 omitted, should go to 0\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{\n      strokeColor: \"#333\",\n      strokeWidth: 1,\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "vertical",
+              "text": "\n    vertical={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "data",
+                "config",
+                "vertical"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-dumbbellgraph--with-bounds-and-padding": {
+          "id": "plots-dumbbellgraph--with-bounds-and-padding",
+          "name": "With Bounds And Padding",
+          "snippet": "const WithBoundsAndPadding = () => (\n  <DumbbellGraph\n    left={10}\n    top={15}\n    width={300}\n    height={200}\n    padding={[20, 30, 10, 40]}\n    xMin={0}\n    xMax={10}\n    yMin={0}\n    yMax={100}\n    invertYAxis\n    data={[\n      { x1: 2, y1: 20, y2: 70 },\n      { x1: 6, y1: 90, y2: 40, style: { fillColor1: '#3498db', fillColor2: '#e74c3c' } },\n    ]}\n  />\n);",
+          "template": [
+            "const WithBoundsAndPadding = () => (\n  <DumbbellGraph",
+            {
+              "kind": "attr",
+              "arg": "left",
+              "text": "\n    left={10}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "top",
+              "text": "\n    top={15}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={200}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={[20, 30, 10, 40]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xMin",
+              "text": "\n    xMin={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xMax",
+              "text": "\n    xMax={10}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yMin",
+              "text": "\n    yMin={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yMax",
+              "text": "\n    yMax={100}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "invertYAxis",
+              "text": "\n    invertYAxis",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[\n      { x1: 2, y1: 20, y2: 70 },\n      { x1: 6, y1: 90, y2: 40, style: { fillColor1: '#3498db', fillColor2: '#e74c3c' } },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "left",
+                "top",
+                "width",
+                "height",
+                "padding",
+                "xMin",
+                "xMax",
+                "yMin",
+                "yMax",
+                "invertYAxis",
+                "data"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

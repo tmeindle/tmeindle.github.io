@@ -1,0 +1,306 @@
+{
+  "components": {
+    "plots-plot": {
+      "id": "plots-plot",
+      "path": "./src/plots/Plot/Plot.stories.tsx",
+      "name": "Plot",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Plot",
+        "exportName": "default",
+        "filePath": "src/plots/Plot/index.ts",
+        "props": {
+          "overflow": {
+            "name": "overflow",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"visible\" | \"hidden\"",
+              "value": [
+                {
+                  "value": "\"visible\""
+                },
+                {
+                  "value": "\"hidden\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'visible'"
+            },
+            "parent": {
+              "name": "PlotProps",
+              "fileName": "src/plots/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotProps",
+                "fileName": "src/plots/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "renderContent": {
+            "name": "renderContent",
+            "required": true,
+            "type": {
+              "name": "(bounds: PlotContentBounds) => ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotProps",
+              "fileName": "src/plots/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotProps",
+                "fileName": "src/plots/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "top": {
+            "name": "top",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "0"
+            },
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/plots/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/plots/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "left": {
+            "name": "left",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "0"
+            },
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/plots/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/plots/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "width": {
+            "name": "width",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/plots/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/plots/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "height": {
+            "name": "height",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/plots/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/plots/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "padding": {
+            "name": "padding",
+            "required": false,
+            "type": {
+              "name": "number | number[] | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/plots/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/plots/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/plots/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/plots/Plot/Plot.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "overflow": {
+          "name": "overflow",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"visible\" | \"hidden\"",
+            "name": "enum",
+            "value": [
+              "visible",
+              "hidden"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"visible\" | \"hidden\""
+            },
+            "defaultValue": {
+              "summary": "'visible'"
+            }
+          }
+        },
+        "renderContent": {
+          "name": "renderContent",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(bounds: PlotContentBounds) => ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "(bounds: PlotContentBounds) => ReactNode"
+            }
+          }
+        },
+        "top": {
+          "name": "top",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "0"
+            }
+          }
+        },
+        "left": {
+          "name": "left",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "0"
+            }
+          }
+        },
+        "width": {
+          "name": "width",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "height": {
+          "name": "height",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "padding": {
+          "name": "padding",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "number | number[] | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "number | number[] | undefined"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

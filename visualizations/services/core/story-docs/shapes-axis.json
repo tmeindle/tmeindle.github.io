@@ -1,0 +1,1210 @@
+{
+  "components": {
+    "shapes-axis": {
+      "id": "shapes-axis",
+      "name": "Axis",
+      "path": "./src/shapes/Axis/Axis.stories.tsx",
+      "import": "import { Axis, CrossAxesExample } from 'react-visualizations';",
+      "stories": {
+        "shapes-axis--horizontal-axis": {
+          "id": "shapes-axis--horizontal-axis",
+          "name": "Horizontal Axis",
+          "snippet": "const HorizontalAxis = () => (\n  <Axis\n    x={50}\n    y={150}\n    tickSize={10}\n    axisAnchor=\"start\"\n    tickValues={[0, 75, 150, 225, 300]}\n    orientation=\"horizontal\"\n    tickAnchor=\"start\"\n    showTicks\n    strokeColor=\"black\"\n    strokeWidth={2}\n  />\n);",
+          "template": [
+            "const HorizontalAxis = () => (\n  <Axis",
+            {
+              "kind": "attr",
+              "arg": "x",
+              "text": "\n    x={50}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "y",
+              "text": "\n    y={150}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tickSize",
+              "text": "\n    tickSize={10}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "axisAnchor",
+              "text": "\n    axisAnchor=\"start\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tickValues",
+              "text": "\n    tickValues={[0, 75, 150, 225, 300]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "orientation",
+              "text": "\n    orientation=\"horizontal\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tickAnchor",
+              "text": "\n    tickAnchor=\"start\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showTicks",
+              "text": "\n    showTicks",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeColor",
+              "text": "\n    strokeColor=\"black\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeWidth",
+              "text": "\n    strokeWidth={2}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "x",
+                "y",
+                "tickSize",
+                "axisAnchor",
+                "tickValues",
+                "orientation",
+                "tickAnchor",
+                "showTicks",
+                "strokeColor",
+                "strokeWidth"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "shapes-axis--vertical-axis": {
+          "id": "shapes-axis--vertical-axis",
+          "name": "Vertical Axis",
+          "snippet": "const VerticalAxis = () => (\n  <Axis\n    x={200}\n    y={50}\n    tickSize={10}\n    axisAnchor=\"start\"\n    tickValues={[0, 50, 100, 150, 200]}\n    orientation=\"vertical\"\n    tickAnchor=\"start\"\n    showTicks\n    strokeColor=\"black\"\n    strokeWidth={2}\n  />\n);",
+          "template": [
+            "const VerticalAxis = () => (\n  <Axis",
+            {
+              "kind": "attr",
+              "arg": "x",
+              "text": "\n    x={200}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "y",
+              "text": "\n    y={50}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tickSize",
+              "text": "\n    tickSize={10}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "axisAnchor",
+              "text": "\n    axisAnchor=\"start\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tickValues",
+              "text": "\n    tickValues={[0, 50, 100, 150, 200]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "orientation",
+              "text": "\n    orientation=\"vertical\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tickAnchor",
+              "text": "\n    tickAnchor=\"start\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showTicks",
+              "text": "\n    showTicks",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeColor",
+              "text": "\n    strokeColor=\"black\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeWidth",
+              "text": "\n    strokeWidth={2}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "x",
+                "y",
+                "tickSize",
+                "axisAnchor",
+                "tickValues",
+                "orientation",
+                "tickAnchor",
+                "showTicks",
+                "strokeColor",
+                "strokeWidth"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "shapes-axis--centered-horizontal-axis": {
+          "id": "shapes-axis--centered-horizontal-axis",
+          "name": "Centered Horizontal Axis",
+          "snippet": "const CenteredHorizontalAxis = () => (\n  <Axis\n    x={200}\n    y={150}\n    tickSize={8}\n    axisAnchor=\"middle\"\n    tickValues={[0, 60, 120, 180, 240, 300]}\n    orientation=\"horizontal\"\n    tickAnchor=\"middle\"\n    showTicks\n    strokeColor=\"#2563eb\"\n    strokeWidth={2}\n    tickStrokeColor=\"#3b82f6\"\n  />\n);",
+          "template": [
+            "const CenteredHorizontalAxis = () => (\n  <Axis",
+            {
+              "kind": "attr",
+              "arg": "x",
+              "text": "\n    x={200}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "y",
+              "text": "\n    y={150}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tickSize",
+              "text": "\n    tickSize={8}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "axisAnchor",
+              "text": "\n    axisAnchor=\"middle\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tickValues",
+              "text": "\n    tickValues={[0, 60, 120, 180, 240, 300]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "orientation",
+              "text": "\n    orientation=\"horizontal\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tickAnchor",
+              "text": "\n    tickAnchor=\"middle\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showTicks",
+              "text": "\n    showTicks",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeColor",
+              "text": "\n    strokeColor=\"#2563eb\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeWidth",
+              "text": "\n    strokeWidth={2}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tickStrokeColor",
+              "text": "\n    tickStrokeColor=\"#3b82f6\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "x",
+                "y",
+                "tickSize",
+                "axisAnchor",
+                "tickValues",
+                "orientation",
+                "tickAnchor",
+                "showTicks",
+                "strokeColor",
+                "strokeWidth",
+                "tickStrokeColor"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "shapes-axis--centered-vertical-axis": {
+          "id": "shapes-axis--centered-vertical-axis",
+          "name": "Centered Vertical Axis",
+          "snippet": "const CenteredVerticalAxis = () => (\n  <Axis\n    x={200}\n    y={150}\n    tickSize={8}\n    axisAnchor=\"middle\"\n    tickValues={[0, 40, 80, 120, 160, 200]}\n    orientation=\"vertical\"\n    tickAnchor=\"middle\"\n    showTicks\n    strokeColor=\"#dc2626\"\n    strokeWidth={2}\n    tickStrokeColor=\"#ef4444\"\n  />\n);",
+          "template": [
+            "const CenteredVerticalAxis = () => (\n  <Axis",
+            {
+              "kind": "attr",
+              "arg": "x",
+              "text": "\n    x={200}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "y",
+              "text": "\n    y={150}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tickSize",
+              "text": "\n    tickSize={8}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "axisAnchor",
+              "text": "\n    axisAnchor=\"middle\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tickValues",
+              "text": "\n    tickValues={[0, 40, 80, 120, 160, 200]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "orientation",
+              "text": "\n    orientation=\"vertical\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tickAnchor",
+              "text": "\n    tickAnchor=\"middle\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showTicks",
+              "text": "\n    showTicks",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeColor",
+              "text": "\n    strokeColor=\"#dc2626\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeWidth",
+              "text": "\n    strokeWidth={2}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tickStrokeColor",
+              "text": "\n    tickStrokeColor=\"#ef4444\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "x",
+                "y",
+                "tickSize",
+                "axisAnchor",
+                "tickValues",
+                "orientation",
+                "tickAnchor",
+                "showTicks",
+                "strokeColor",
+                "strokeWidth",
+                "tickStrokeColor"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "shapes-axis--styled-axis": {
+          "id": "shapes-axis--styled-axis",
+          "name": "Styled Axis",
+          "snippet": "const StyledAxis = () => (\n  <Axis\n    x={50}\n    y={150}\n    tickSize={15}\n    axisAnchor=\"start\"\n    tickValues={[0, 50, 100, 150, 200, 250, 300]}\n    orientation=\"horizontal\"\n    tickAnchor=\"end\"\n    showTicks\n    strokeColor=\"#059669\"\n    strokeWidth={3}\n    strokeDasharray=\"5,5\"\n    tickStrokeColor=\"#10b981\"\n    tickStrokeWidth={2}\n    opacity={0.8}\n  />\n);",
+          "template": [
+            "const StyledAxis = () => (\n  <Axis",
+            {
+              "kind": "attr",
+              "arg": "x",
+              "text": "\n    x={50}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "y",
+              "text": "\n    y={150}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tickSize",
+              "text": "\n    tickSize={15}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "axisAnchor",
+              "text": "\n    axisAnchor=\"start\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tickValues",
+              "text": "\n    tickValues={[0, 50, 100, 150, 200, 250, 300]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "orientation",
+              "text": "\n    orientation=\"horizontal\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tickAnchor",
+              "text": "\n    tickAnchor=\"end\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showTicks",
+              "text": "\n    showTicks",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeColor",
+              "text": "\n    strokeColor=\"#059669\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeWidth",
+              "text": "\n    strokeWidth={3}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeDasharray",
+              "text": "\n    strokeDasharray=\"5,5\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tickStrokeColor",
+              "text": "\n    tickStrokeColor=\"#10b981\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tickStrokeWidth",
+              "text": "\n    tickStrokeWidth={2}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "opacity",
+              "text": "\n    opacity={0.8}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "x",
+                "y",
+                "tickSize",
+                "axisAnchor",
+                "tickValues",
+                "orientation",
+                "tickAnchor",
+                "showTicks",
+                "strokeColor",
+                "strokeWidth",
+                "strokeDasharray",
+                "tickStrokeColor",
+                "tickStrokeWidth",
+                "opacity"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "shapes-axis--no-ticks": {
+          "id": "shapes-axis--no-ticks",
+          "name": "No Ticks",
+          "snippet": "const NoTicks = () => (\n  <Axis\n    x={50}\n    y={150}\n    tickSize={10}\n    axisAnchor=\"start\"\n    tickValues={[0, 75, 150, 225, 300]}\n    orientation=\"horizontal\"\n    showTicks={false}\n    strokeColor=\"#6366f1\"\n    strokeWidth={4}\n  />\n);",
+          "template": [
+            "const NoTicks = () => (\n  <Axis",
+            {
+              "kind": "attr",
+              "arg": "x",
+              "text": "\n    x={50}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "y",
+              "text": "\n    y={150}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tickSize",
+              "text": "\n    tickSize={10}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "axisAnchor",
+              "text": "\n    axisAnchor=\"start\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tickValues",
+              "text": "\n    tickValues={[0, 75, 150, 225, 300]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "orientation",
+              "text": "\n    orientation=\"horizontal\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showTicks",
+              "text": "\n    showTicks={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeColor",
+              "text": "\n    strokeColor=\"#6366f1\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeWidth",
+              "text": "\n    strokeWidth={4}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "x",
+                "y",
+                "tickSize",
+                "axisAnchor",
+                "tickValues",
+                "orientation",
+                "showTicks",
+                "strokeColor",
+                "strokeWidth"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "shapes-axis--large-ticks": {
+          "id": "shapes-axis--large-ticks",
+          "name": "Large Ticks",
+          "snippet": "const LargeTicks = () => (\n  <Axis\n    x={200}\n    y={50}\n    tickSize={20}\n    axisAnchor=\"start\"\n    tickValues={[0, 40, 80, 120, 160, 200]}\n    orientation=\"vertical\"\n    tickAnchor=\"start\"\n    showTicks\n    strokeColor=\"#7c3aed\"\n    strokeWidth={2}\n    tickStrokeColor=\"#8b5cf6\"\n    tickStrokeWidth={3}\n  />\n);",
+          "template": [
+            "const LargeTicks = () => (\n  <Axis",
+            {
+              "kind": "attr",
+              "arg": "x",
+              "text": "\n    x={200}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "y",
+              "text": "\n    y={50}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tickSize",
+              "text": "\n    tickSize={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "axisAnchor",
+              "text": "\n    axisAnchor=\"start\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tickValues",
+              "text": "\n    tickValues={[0, 40, 80, 120, 160, 200]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "orientation",
+              "text": "\n    orientation=\"vertical\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tickAnchor",
+              "text": "\n    tickAnchor=\"start\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showTicks",
+              "text": "\n    showTicks",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeColor",
+              "text": "\n    strokeColor=\"#7c3aed\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeWidth",
+              "text": "\n    strokeWidth={2}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tickStrokeColor",
+              "text": "\n    tickStrokeColor=\"#8b5cf6\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tickStrokeWidth",
+              "text": "\n    tickStrokeWidth={3}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "x",
+                "y",
+                "tickSize",
+                "axisAnchor",
+                "tickValues",
+                "orientation",
+                "tickAnchor",
+                "showTicks",
+                "strokeColor",
+                "strokeWidth",
+                "tickStrokeColor",
+                "tickStrokeWidth"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "shapes-axis--dashed-ticks": {
+          "id": "shapes-axis--dashed-ticks",
+          "name": "Dashed Ticks",
+          "snippet": "const DashedTicks = () => (\n  <Axis\n    x={50}\n    y={150}\n    tickSize={12}\n    axisAnchor=\"start\"\n    tickValues={[0, 60, 120, 180, 240, 300]}\n    orientation=\"horizontal\"\n    tickAnchor=\"start\"\n    showTicks\n    strokeColor=\"#f59e0b\"\n    strokeWidth={2}\n    tickStrokeColor=\"#fbbf24\"\n    tickStrokeWidth={2}\n    tickStrokeDasharray={[3, 2]}\n  />\n);",
+          "template": [
+            "const DashedTicks = () => (\n  <Axis",
+            {
+              "kind": "attr",
+              "arg": "x",
+              "text": "\n    x={50}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "y",
+              "text": "\n    y={150}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tickSize",
+              "text": "\n    tickSize={12}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "axisAnchor",
+              "text": "\n    axisAnchor=\"start\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tickValues",
+              "text": "\n    tickValues={[0, 60, 120, 180, 240, 300]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "orientation",
+              "text": "\n    orientation=\"horizontal\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tickAnchor",
+              "text": "\n    tickAnchor=\"start\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showTicks",
+              "text": "\n    showTicks",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeColor",
+              "text": "\n    strokeColor=\"#f59e0b\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeWidth",
+              "text": "\n    strokeWidth={2}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tickStrokeColor",
+              "text": "\n    tickStrokeColor=\"#fbbf24\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tickStrokeWidth",
+              "text": "\n    tickStrokeWidth={2}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tickStrokeDasharray",
+              "text": "\n    tickStrokeDasharray={[3, 2]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "x",
+                "y",
+                "tickSize",
+                "axisAnchor",
+                "tickValues",
+                "orientation",
+                "tickAnchor",
+                "showTicks",
+                "strokeColor",
+                "strokeWidth",
+                "tickStrokeColor",
+                "tickStrokeWidth",
+                "tickStrokeDasharray"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "shapes-axis--with-tooltip": {
+          "id": "shapes-axis--with-tooltip",
+          "name": "With Tooltip",
+          "snippet": "const WithTooltip = () => (\n  <Axis\n    x={50}\n    y={150}\n    tickSize={10}\n    axisAnchor=\"start\"\n    tickValues={[0, 75, 150, 225, 300]}\n    orientation=\"horizontal\"\n    tickAnchor=\"start\"\n    showTicks\n    strokeColor=\"black\"\n    strokeWidth={2}\n    isTooltipActive\n    tooltipContent={<span style={{ color: 'white', fontSize: '12px' }}>\n      This is a horizontal axis with pixel-based positioning\n    </span>}\n    tooltipStyle={{\n      backgroundColor: '#333',\n      padding: '8px',\n      borderRadius: '4px',\n    }}\n  />\n);",
+          "template": [
+            "const WithTooltip = () => (\n  <Axis",
+            {
+              "kind": "attr",
+              "arg": "x",
+              "text": "\n    x={50}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "y",
+              "text": "\n    y={150}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tickSize",
+              "text": "\n    tickSize={10}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "axisAnchor",
+              "text": "\n    axisAnchor=\"start\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tickValues",
+              "text": "\n    tickValues={[0, 75, 150, 225, 300]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "orientation",
+              "text": "\n    orientation=\"horizontal\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tickAnchor",
+              "text": "\n    tickAnchor=\"start\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showTicks",
+              "text": "\n    showTicks",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeColor",
+              "text": "\n    strokeColor=\"black\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeWidth",
+              "text": "\n    strokeWidth={2}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isTooltipActive",
+              "text": "\n    isTooltipActive",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tooltipContent",
+              "text": "\n    tooltipContent={<span style={{ color: 'white', fontSize: '12px' }}>\n      This is a horizontal axis with pixel-based positioning\n    </span>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tooltipStyle",
+              "text": "\n    tooltipStyle={{\n      backgroundColor: '#333',\n      padding: '8px',\n      borderRadius: '4px',\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "x",
+                "y",
+                "tickSize",
+                "axisAnchor",
+                "tickValues",
+                "orientation",
+                "tickAnchor",
+                "showTicks",
+                "strokeColor",
+                "strokeWidth",
+                "isTooltipActive",
+                "tooltipContent",
+                "tooltipStyle"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "shapes-axis--interactive-axis": {
+          "id": "shapes-axis--interactive-axis",
+          "name": "Interactive Axis",
+          "snippet": "const InteractiveAxis = () => (\n  <Axis\n    x={50}\n    y={150}\n    tickSize={10}\n    axisAnchor=\"start\"\n    tickValues={[0, 60, 120, 180, 240, 300]}\n    orientation=\"horizontal\"\n    tickAnchor=\"start\"\n    showTicks\n    strokeColor=\"#1f2937\"\n    strokeWidth={2}\n    className=\"interactive-axis\"\n    onClick={() => console.log('Axis clicked')}\n    onMouseEnter={() => console.log('Mouse entered axis')}\n    onMouseLeave={() => console.log('Mouse left axis')}\n  />\n);",
+          "template": [
+            "const InteractiveAxis = () => (\n  <Axis",
+            {
+              "kind": "attr",
+              "arg": "x",
+              "text": "\n    x={50}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "y",
+              "text": "\n    y={150}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tickSize",
+              "text": "\n    tickSize={10}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "axisAnchor",
+              "text": "\n    axisAnchor=\"start\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tickValues",
+              "text": "\n    tickValues={[0, 60, 120, 180, 240, 300]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "orientation",
+              "text": "\n    orientation=\"horizontal\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tickAnchor",
+              "text": "\n    tickAnchor=\"start\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showTicks",
+              "text": "\n    showTicks",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeColor",
+              "text": "\n    strokeColor=\"#1f2937\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeWidth",
+              "text": "\n    strokeWidth={2}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": "\n    className=\"interactive-axis\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClick",
+              "text": "\n    onClick={() => console.log('Axis clicked')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onMouseEnter",
+              "text": "\n    onMouseEnter={() => console.log('Mouse entered axis')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onMouseLeave",
+              "text": "\n    onMouseLeave={() => console.log('Mouse left axis')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "x",
+                "y",
+                "tickSize",
+                "axisAnchor",
+                "tickValues",
+                "orientation",
+                "tickAnchor",
+                "showTicks",
+                "strokeColor",
+                "strokeWidth",
+                "className",
+                "onClick",
+                "onMouseEnter",
+                "onMouseLeave"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "shapes-axis--fixed-length-horizontal": {
+          "id": "shapes-axis--fixed-length-horizontal",
+          "name": "Fixed Length Horizontal",
+          "snippet": "const FixedLengthHorizontal = () => (\n  <Axis\n    x={50}\n    y={150}\n    length={250}\n    tickSize={10}\n    axisAnchor=\"start\"\n    tickValues={[0, 50, 100, 150, 200]}\n    orientation=\"horizontal\"\n    tickAnchor=\"start\"\n    showTicks\n    strokeColor=\"#8b5a00\"\n    strokeWidth={2}\n  />\n);",
+          "template": [
+            "const FixedLengthHorizontal = () => (\n  <Axis",
+            {
+              "kind": "attr",
+              "arg": "x",
+              "text": "\n    x={50}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "y",
+              "text": "\n    y={150}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "length",
+              "text": "\n    length={250}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tickSize",
+              "text": "\n    tickSize={10}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "axisAnchor",
+              "text": "\n    axisAnchor=\"start\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tickValues",
+              "text": "\n    tickValues={[0, 50, 100, 150, 200]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "orientation",
+              "text": "\n    orientation=\"horizontal\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tickAnchor",
+              "text": "\n    tickAnchor=\"start\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showTicks",
+              "text": "\n    showTicks",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeColor",
+              "text": "\n    strokeColor=\"#8b5a00\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeWidth",
+              "text": "\n    strokeWidth={2}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "x",
+                "y",
+                "length",
+                "tickSize",
+                "axisAnchor",
+                "tickValues",
+                "orientation",
+                "tickAnchor",
+                "showTicks",
+                "strokeColor",
+                "strokeWidth"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "shapes-axis--fixed-length-vertical": {
+          "id": "shapes-axis--fixed-length-vertical",
+          "name": "Fixed Length Vertical",
+          "snippet": "const FixedLengthVertical = () => (\n  <Axis\n    x={200}\n    y={50}\n    length={180}\n    tickSize={10}\n    axisAnchor=\"start\"\n    tickValues={[0, 30, 60, 90, 120, 150]}\n    orientation=\"vertical\"\n    tickAnchor=\"start\"\n    showTicks\n    strokeColor=\"#701a75\"\n    strokeWidth={2}\n  />\n);",
+          "template": [
+            "const FixedLengthVertical = () => (\n  <Axis",
+            {
+              "kind": "attr",
+              "arg": "x",
+              "text": "\n    x={200}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "y",
+              "text": "\n    y={50}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "length",
+              "text": "\n    length={180}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tickSize",
+              "text": "\n    tickSize={10}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "axisAnchor",
+              "text": "\n    axisAnchor=\"start\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tickValues",
+              "text": "\n    tickValues={[0, 30, 60, 90, 120, 150]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "orientation",
+              "text": "\n    orientation=\"vertical\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tickAnchor",
+              "text": "\n    tickAnchor=\"start\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showTicks",
+              "text": "\n    showTicks",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeColor",
+              "text": "\n    strokeColor=\"#701a75\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeWidth",
+              "text": "\n    strokeWidth={2}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "x",
+                "y",
+                "length",
+                "tickSize",
+                "axisAnchor",
+                "tickValues",
+                "orientation",
+                "tickAnchor",
+                "showTicks",
+                "strokeColor",
+                "strokeWidth"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "shapes-axis--cross-axes": {
+          "id": "shapes-axis--cross-axes",
+          "name": "Cross Axes",
+          "snippet": "const CrossAxes = () => <CrossAxesExample />;",
+          "template": [
+            "const CrossAxes = () => <CrossAxesExample />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

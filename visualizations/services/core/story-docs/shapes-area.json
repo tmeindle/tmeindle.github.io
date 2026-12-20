@@ -1,0 +1,430 @@
+{
+  "components": {
+    "shapes-area": {
+      "id": "shapes-area",
+      "name": "Area",
+      "path": "./src/shapes/Area/Area.stories.tsx",
+      "import": "import { Area } from 'react-visualizations';\nimport { curveBasis, curveStepAfter, curveCardinal } from 'd3-shape';\nimport styles from './stories/styles.module.scss';",
+      "stories": {
+        "shapes-area--basic": {
+          "id": "shapes-area--basic",
+          "name": "Basic",
+          "snippet": "const Basic = () => (\n  <Area\n    fillColor=\"#4cc9f0\"\n    fillOpacity={0.7}\n    strokeColor=\"#4361ee\"\n    strokeWidth={1}\n    opacity={1}\n  />\n);",
+          "template": [
+            "const Basic = () => (\n  <Area",
+            {
+              "kind": "attr",
+              "arg": "fillColor",
+              "text": "\n    fillColor=\"#4cc9f0\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fillOpacity",
+              "text": "\n    fillOpacity={0.7}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeColor",
+              "text": "\n    strokeColor=\"#4361ee\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeWidth",
+              "text": "\n    strokeWidth={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "opacity",
+              "text": "\n    opacity={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "fillColor",
+                "fillOpacity",
+                "strokeColor",
+                "strokeWidth",
+                "opacity"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "shapes-area--with-curved-line": {
+          "id": "shapes-area--with-curved-line",
+          "name": "With Curved Line",
+          "snippet": "const WithCurvedLine = () => (\n  <Area\n    fillColor=\"#f72585\"\n    fillOpacity={0.5}\n    strokeColor=\"#b5179e\"\n    strokeWidth={2}\n    curve={curveBasis}\n  />\n);",
+          "template": [
+            "const WithCurvedLine = () => (\n  <Area",
+            {
+              "kind": "attr",
+              "arg": "fillColor",
+              "text": "\n    fillColor=\"#f72585\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fillOpacity",
+              "text": "\n    fillOpacity={0.5}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeColor",
+              "text": "\n    strokeColor=\"#b5179e\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeWidth",
+              "text": "\n    strokeWidth={2}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "curve",
+              "text": "\n    curve={curveBasis}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "fillColor",
+                "fillOpacity",
+                "strokeColor",
+                "strokeWidth",
+                "curve"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "shapes-area--stepped-area": {
+          "id": "shapes-area--stepped-area",
+          "name": "Stepped Area",
+          "snippet": "const SteppedArea = () => (\n  <Area\n    fillColor=\"#b9fbc0\"\n    fillOpacity={0.6}\n    strokeColor=\"#2d6a4f\"\n    strokeWidth={1}\n    curve={curveStepAfter}\n  />\n);",
+          "template": [
+            "const SteppedArea = () => (\n  <Area",
+            {
+              "kind": "attr",
+              "arg": "fillColor",
+              "text": "\n    fillColor=\"#b9fbc0\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fillOpacity",
+              "text": "\n    fillOpacity={0.6}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeColor",
+              "text": "\n    strokeColor=\"#2d6a4f\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeWidth",
+              "text": "\n    strokeWidth={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "curve",
+              "text": "\n    curve={curveStepAfter}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "fillColor",
+                "fillOpacity",
+                "strokeColor",
+                "strokeWidth",
+                "curve"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "shapes-area--cardinal-curve": {
+          "id": "shapes-area--cardinal-curve",
+          "name": "Cardinal Curve",
+          "snippet": "const CardinalCurve = () => (\n  <Area\n    fillColor=\"#ffd60a\"\n    fillOpacity={0.8}\n    strokeColor=\"#ff6f00\"\n    strokeWidth={2}\n    curve={curveCardinal}\n  />\n);",
+          "template": [
+            "const CardinalCurve = () => (\n  <Area",
+            {
+              "kind": "attr",
+              "arg": "fillColor",
+              "text": "\n    fillColor=\"#ffd60a\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fillOpacity",
+              "text": "\n    fillOpacity={0.8}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeColor",
+              "text": "\n    strokeColor=\"#ff6f00\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeWidth",
+              "text": "\n    strokeWidth={2}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "curve",
+              "text": "\n    curve={curveCardinal}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "fillColor",
+                "fillOpacity",
+                "strokeColor",
+                "strokeWidth",
+                "curve"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "shapes-area--custom-css": {
+          "id": "shapes-area--custom-css",
+          "name": "Custom CSS",
+          "snippet": "const CustomCSS = () => (\n  <Area\n    fillColor=\"#00b4d8\"\n    fillOpacity={0.6}\n    strokeColor=\"#03045e\"\n    strokeWidth={1}\n    className={styles.customShadow}\n  />\n);",
+          "template": [
+            "const CustomCSS = () => (\n  <Area",
+            {
+              "kind": "attr",
+              "arg": "fillColor",
+              "text": "\n    fillColor=\"#00b4d8\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fillOpacity",
+              "text": "\n    fillOpacity={0.6}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeColor",
+              "text": "\n    strokeColor=\"#03045e\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeWidth",
+              "text": "\n    strokeWidth={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": "\n    className={styles.customShadow}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "fillColor",
+                "fillOpacity",
+                "strokeColor",
+                "strokeWidth",
+                "className"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "shapes-area--interactive": {
+          "id": "shapes-area--interactive",
+          "name": "Interactive",
+          "snippet": "const Interactive = () => (\n  <Area\n    fillColor=\"#8338ec\"\n    fillOpacity={0.7}\n    onClick={() => alert(\"Area clicked!\")}\n  />\n);",
+          "template": [
+            "const Interactive = () => (\n  <Area",
+            {
+              "kind": "attr",
+              "arg": "fillColor",
+              "text": "\n    fillColor=\"#8338ec\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fillOpacity",
+              "text": "\n    fillOpacity={0.7}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClick",
+              "text": "\n    onClick={() => alert(\"Area clicked!\")}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "fillColor",
+                "fillOpacity",
+                "onClick"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "shapes-area--with-tooltip": {
+          "id": "shapes-area--with-tooltip",
+          "name": "With Tooltip",
+          "snippet": "const WithTooltip = () => (\n  <Area\n    fillColor=\"#8338ec\"\n    fillOpacity={0.7}\n    tooltipContent=\"This is an area chart\"\n    isTooltipActive\n  />\n);",
+          "template": [
+            "const WithTooltip = () => (\n  <Area",
+            {
+              "kind": "attr",
+              "arg": "fillColor",
+              "text": "\n    fillColor=\"#8338ec\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fillOpacity",
+              "text": "\n    fillOpacity={0.7}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tooltipContent",
+              "text": "\n    tooltipContent=\"This is an area chart\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isTooltipActive",
+              "text": "\n    isTooltipActive",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "fillColor",
+                "fillOpacity",
+                "tooltipContent",
+                "isTooltipActive"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "shapes-area--with-custom-tooltip": {
+          "id": "shapes-area--with-custom-tooltip",
+          "name": "With Custom Tooltip",
+          "snippet": "const WithCustomTooltip = () => (\n  <Area\n    fillColor=\"#f15bb5\"\n    fillOpacity={0.6}\n    strokeColor=\"#9b5de5\"\n    strokeWidth={2}\n    tooltipContent={<div style={{ textAlign: 'left', padding: '2px' }}>\n      <h4 style={{ margin: '0 0 5px 0' }}>Area Chart</h4>\n      <ul style={{ margin: 0, paddingLeft: 15 }}>\n        <li>Type: Area</li>\n        <li>Fill: #f15bb5 (60% opacity)</li>\n        <li>Points: Sample data</li>\n      </ul>\n    </div>}\n    isTooltipActive\n    tooltipStyle={{\n      placement: 'top',\n      backgroundColor: 'rgba(0, 0, 0, 0.85)',\n      padding: '10px 14px',\n      borderRadius: '6px',\n    }}\n  />\n);",
+          "template": [
+            "const WithCustomTooltip = () => (\n  <Area",
+            {
+              "kind": "attr",
+              "arg": "fillColor",
+              "text": "\n    fillColor=\"#f15bb5\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fillOpacity",
+              "text": "\n    fillOpacity={0.6}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeColor",
+              "text": "\n    strokeColor=\"#9b5de5\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeWidth",
+              "text": "\n    strokeWidth={2}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tooltipContent",
+              "text": "\n    tooltipContent={<div style={{ textAlign: 'left', padding: '2px' }}>\n      <h4 style={{ margin: '0 0 5px 0' }}>Area Chart</h4>\n      <ul style={{ margin: 0, paddingLeft: 15 }}>\n        <li>Type: Area</li>\n        <li>Fill: #f15bb5 (60% opacity)</li>\n        <li>Points: Sample data</li>\n      </ul>\n    </div>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isTooltipActive",
+              "text": "\n    isTooltipActive",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tooltipStyle",
+              "text": "\n    tooltipStyle={{\n      placement: 'top',\n      backgroundColor: 'rgba(0, 0, 0, 0.85)',\n      padding: '10px 14px',\n      borderRadius: '6px',\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "fillColor",
+                "fillOpacity",
+                "strokeColor",
+                "strokeWidth",
+                "tooltipContent",
+                "isTooltipActive",
+                "tooltipStyle"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

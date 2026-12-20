@@ -1,0 +1,526 @@
+{
+  "components": {
+    "plots-treemap": {
+      "id": "plots-treemap",
+      "path": "./src/plots/TreeMap/TreeMap.stories.tsx",
+      "name": "TreeMap",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "TreeMap",
+        "exportName": "default",
+        "filePath": "src/plots/TreeMap/index.ts",
+        "props": {
+          "data": {
+            "name": "data",
+            "required": true,
+            "type": {
+              "name": "TreeMapNode[]",
+              "element": {
+                "name": "TreeMapNode"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TreeMapProps",
+              "fileName": "src/plots/TreeMap/TreeMap.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TreeMapProps",
+                "fileName": "src/plots/TreeMap/TreeMap.tsx"
+              }
+            ]
+          },
+          "config": {
+            "name": "config",
+            "required": false,
+            "type": {
+              "name": "TreeMapConfig"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TreeMapProps",
+              "fileName": "src/plots/TreeMap/TreeMap.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TreeMapProps",
+                "fileName": "src/plots/TreeMap/TreeMap.tsx"
+              }
+            ]
+          },
+          "top": {
+            "name": "top",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/plots/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/plots/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "left": {
+            "name": "left",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/plots/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/plots/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "width": {
+            "name": "width",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "400"
+            },
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/plots/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/plots/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "height": {
+            "name": "height",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "300"
+            },
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/plots/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/plots/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "padding": {
+            "name": "padding",
+            "required": false,
+            "type": {
+              "name": "number | number[] | undefined"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "[0, 0, 0, 0]"
+            },
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/plots/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/plots/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/plots/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/plots/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "xScale": {
+            "name": "xScale",
+            "required": false,
+            "type": {
+              "name": "ContinuousScale | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CartesianScaleProps",
+              "fileName": "src/plots/CartesianPlot/CartesianPlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CartesianScaleProps",
+                "fileName": "src/plots/CartesianPlot/CartesianPlot.tsx"
+              }
+            ]
+          },
+          "yScale": {
+            "name": "yScale",
+            "required": false,
+            "type": {
+              "name": "ContinuousScale | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CartesianScaleProps",
+              "fileName": "src/plots/CartesianPlot/CartesianPlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CartesianScaleProps",
+                "fileName": "src/plots/CartesianPlot/CartesianPlot.tsx"
+              }
+            ]
+          },
+          "xMin": {
+            "name": "xMin",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CartesianScaleProps",
+              "fileName": "src/plots/CartesianPlot/CartesianPlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CartesianScaleProps",
+                "fileName": "src/plots/CartesianPlot/CartesianPlot.tsx"
+              }
+            ]
+          },
+          "xMax": {
+            "name": "xMax",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CartesianScaleProps",
+              "fileName": "src/plots/CartesianPlot/CartesianPlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CartesianScaleProps",
+                "fileName": "src/plots/CartesianPlot/CartesianPlot.tsx"
+              }
+            ]
+          },
+          "yMin": {
+            "name": "yMin",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CartesianScaleProps",
+              "fileName": "src/plots/CartesianPlot/CartesianPlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CartesianScaleProps",
+                "fileName": "src/plots/CartesianPlot/CartesianPlot.tsx"
+              }
+            ]
+          },
+          "yMax": {
+            "name": "yMax",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CartesianScaleProps",
+              "fileName": "src/plots/CartesianPlot/CartesianPlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CartesianScaleProps",
+                "fileName": "src/plots/CartesianPlot/CartesianPlot.tsx"
+              }
+            ]
+          },
+          "invertYAxis": {
+            "name": "invertYAxis",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CartesianScaleProps",
+              "fileName": "src/plots/CartesianPlot/CartesianPlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CartesianScaleProps",
+                "fileName": "src/plots/CartesianPlot/CartesianPlot.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "data": {
+          "name": "data",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "TreeMapNode[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "TreeMapNode"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "TreeMapNode[]"
+            }
+          }
+        },
+        "config": {
+          "name": "config",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "TreeMapConfig"
+          },
+          "table": {
+            "type": {
+              "summary": "TreeMapConfig"
+            }
+          }
+        },
+        "top": {
+          "name": "top",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "left": {
+          "name": "left",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "width": {
+          "name": "width",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "400"
+            }
+          }
+        },
+        "height": {
+          "name": "height",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "300"
+            }
+          }
+        },
+        "padding": {
+          "name": "padding",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "number | number[] | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "number | number[] | undefined"
+            },
+            "defaultValue": {
+              "summary": "[0, 0, 0, 0]"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "xScale": {
+          "name": "xScale",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ContinuousScale | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "ContinuousScale | undefined"
+            }
+          }
+        },
+        "yScale": {
+          "name": "yScale",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ContinuousScale | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "ContinuousScale | undefined"
+            }
+          }
+        },
+        "xMin": {
+          "name": "xMin",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "xMax": {
+          "name": "xMax",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "yMin": {
+          "name": "yMin",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "yMax": {
+          "name": "yMax",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "invertYAxis": {
+          "name": "invertYAxis",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,654 @@
+{
+  "components": {
+    "plots-treemap": {
+      "id": "plots-treemap",
+      "name": "TreeMap",
+      "path": "./src/plots/TreeMap/TreeMap.stories.tsx",
+      "import": "import { TreeMap } from 'react-visualizations';\nimport {\n  simpleData,\n  hierarchicalData,\n  stockMarketData,\n  irregularDepthData,\n  parentStyledData,\n} from './stories';",
+      "stories": {
+        "plots-treemap--simple-tree-map": {
+          "id": "plots-treemap--simple-tree-map",
+          "name": "Simple Tree Map",
+          "snippet": "const SimpleTreeMap = () => (\n  <TreeMap\n    width={500}\n    height={300}\n    padding={[20, 20, 20, 20]}\n    data={simpleData}\n    config={{\n      strokeColor: \"white\",\n      strokeWidth: 2,\n      padding: 2,\n    }}\n  />\n);",
+          "template": [
+            "const SimpleTreeMap = () => (\n  <TreeMap",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={[20, 20, 20, 20]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={simpleData}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{\n      strokeColor: \"white\",\n      strokeWidth: 2,\n      padding: 2,\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data",
+                "config"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-treemap--hierarchical-tree-map": {
+          "id": "plots-treemap--hierarchical-tree-map",
+          "name": "Hierarchical Tree Map",
+          "snippet": "const HierarchicalTreeMap = () => (\n  <TreeMap\n    width={600}\n    height={400}\n    padding={[20, 20, 20, 20]}\n    data={hierarchicalData}\n    config={{\n      strokeColor: \"white\",\n      strokeWidth: 3,\n      padding: 1,\n      paddingInner: 5,\n      paddingOuter: 2,\n    }}\n  />\n);",
+          "template": [
+            "const HierarchicalTreeMap = () => (\n  <TreeMap",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={600}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={400}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={[20, 20, 20, 20]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={hierarchicalData}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{\n      strokeColor: \"white\",\n      strokeWidth: 3,\n      padding: 1,\n      paddingInner: 5,\n      paddingOuter: 2,\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data",
+                "config"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-treemap--stock-portfolio-tree-map": {
+          "id": "plots-treemap--stock-portfolio-tree-map",
+          "name": "Stock Portfolio Tree Map",
+          "snippet": "const StockPortfolioTreeMap = () => (\n  <TreeMap\n    width={700}\n    height={500}\n    padding={[30, 30, 30, 30]}\n    data={stockMarketData}\n    config={{\n      strokeColor: \"white\",\n      strokeWidth: 2,\n      padding: 1,\n      paddingInner: 3,\n      paddingOuter: 1,\n      borderRadius: 4,\n    }}\n  />\n);",
+          "template": [
+            "const StockPortfolioTreeMap = () => (\n  <TreeMap",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={700}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={[30, 30, 30, 30]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={stockMarketData}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{\n      strokeColor: \"white\",\n      strokeWidth: 2,\n      padding: 1,\n      paddingInner: 3,\n      paddingOuter: 1,\n      borderRadius: 4,\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data",
+                "config"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-treemap--interactive-tree-map": {
+          "id": "plots-treemap--interactive-tree-map",
+          "name": "Interactive Tree Map",
+          "snippet": "const InteractiveTreeMap = () => (\n  <TreeMap\n    width={500}\n    height={300}\n    padding={[20, 20, 20, 20]}\n    data={simpleData}\n    config={{\n      strokeColor: \"white\",\n      strokeWidth: 2,\n      padding: 2,\n      borderRadius: 6,\n      onClick: ({ datum }) => {\n        alert(`Clicked on ${datum.name} with value ${datum.value}`);\n      },\n    }}\n  />\n);",
+          "template": [
+            "const InteractiveTreeMap = () => (\n  <TreeMap",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={[20, 20, 20, 20]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={simpleData}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{\n      strokeColor: \"white\",\n      strokeWidth: 2,\n      padding: 2,\n      borderRadius: 6,\n      onClick: ({ datum }) => {\n        alert(`Clicked on ${datum.name} with value ${datum.value}`);\n      },\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data",
+                "config"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-treemap--different-tiling-methods": {
+          "id": "plots-treemap--different-tiling-methods",
+          "name": "Different Tiling Methods",
+          "snippet": "const DifferentTilingMethods = (args) => <div style={{ display: 'grid', gridTemplateColumns: 'repeat(2, 1fr)', gap: '20px' }}>\n  <div>\n    <h3 style={{ margin: '0 0 10px 0', fontSize: '14px' }}>Squarify (Default)</h3>\n    <svg width={300} height={200}>\n      <TreeMap\n        width={280}\n        height={180}\n        padding={[10, 10, 10, 10]}\n        data={simpleData}\n        config={{ ...args.config, tile: treemapSquarify }}\n      />\n    </svg>\n  </div>\n  <div>\n    <h3 style={{ margin: '0 0 10px 0', fontSize: '14px' }}>Binary</h3>\n    <svg width={300} height={200}>\n      <TreeMap\n        width={280}\n        height={180}\n        padding={[10, 10, 10, 10]}\n        data={simpleData}\n        config={{ ...args.config, tile: treemapBinary }}\n      />\n    </svg>\n  </div>\n  <div>\n    <h3 style={{ margin: '0 0 10px 0', fontSize: '14px' }}>Slice</h3>\n    <svg width={300} height={200}>\n      <TreeMap\n        width={280}\n        height={180}\n        padding={[10, 10, 10, 10]}\n        data={simpleData}\n        config={{ ...args.config, tile: treemapSlice }}\n      />\n    </svg>\n  </div>\n  <div>\n    <h3 style={{ margin: '0 0 10px 0', fontSize: '14px' }}>Dice</h3>\n    <svg width={300} height={200}>\n      <TreeMap\n        width={280}\n        height={180}\n        padding={[10, 10, 10, 10]}\n        data={simpleData}\n        config={{ ...args.config, tile: treemapDice }}\n      />\n    </svg>\n  </div>\n</div>;",
+          "template": [
+            "const DifferentTilingMethods = (args) => <div style={{ display: 'grid', gridTemplateColumns: 'repeat(2, 1fr)', gap: '20px' }}>\n  <div>\n    <h3 style={{ margin: '0 0 10px 0', fontSize: '14px' }}>Squarify (Default)</h3>\n    <svg width={300} height={200}>\n      <TreeMap",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n        width={280}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n        height={180}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n        padding={[10, 10, 10, 10]}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n        data={simpleData}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "config",
+                "width",
+                "height",
+                "padding",
+                "data"
+              ],
+              "separator": "\n        ",
+              "text": "",
+              "space": "\n        "
+            },
+            "\n        config={{ ...args.config, tile: treemapSquarify }}\n      />\n    </svg>\n  </div>\n  <div>\n    <h3 style={{ margin: '0 0 10px 0', fontSize: '14px' }}>Binary</h3>\n    <svg width={300} height={200}>\n      <TreeMap",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n        width={280}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n        height={180}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n        padding={[10, 10, 10, 10]}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n        data={simpleData}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "config",
+                "width",
+                "height",
+                "padding",
+                "data"
+              ],
+              "separator": "\n        ",
+              "text": "",
+              "space": "\n        "
+            },
+            "\n        config={{ ...args.config, tile: treemapBinary }}\n      />\n    </svg>\n  </div>\n  <div>\n    <h3 style={{ margin: '0 0 10px 0', fontSize: '14px' }}>Slice</h3>\n    <svg width={300} height={200}>\n      <TreeMap",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n        width={280}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n        height={180}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n        padding={[10, 10, 10, 10]}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n        data={simpleData}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "config",
+                "width",
+                "height",
+                "padding",
+                "data"
+              ],
+              "separator": "\n        ",
+              "text": "",
+              "space": "\n        "
+            },
+            "\n        config={{ ...args.config, tile: treemapSlice }}\n      />\n    </svg>\n  </div>\n  <div>\n    <h3 style={{ margin: '0 0 10px 0', fontSize: '14px' }}>Dice</h3>\n    <svg width={300} height={200}>\n      <TreeMap",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n        width={280}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n        height={180}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n        padding={[10, 10, 10, 10]}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n        data={simpleData}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "config",
+                "width",
+                "height",
+                "padding",
+                "data"
+              ],
+              "separator": "\n        ",
+              "text": "",
+              "space": "\n        "
+            },
+            "\n        config={{ ...args.config, tile: treemapDice }}\n      />\n    </svg>\n  </div>\n</div>;"
+          ]
+        },
+        "plots-treemap--custom-padding-tree-map": {
+          "id": "plots-treemap--custom-padding-tree-map",
+          "name": "Custom Padding Tree Map",
+          "snippet": "const CustomPaddingTreeMap = () => (\n  <TreeMap\n    width={500}\n    height={300}\n    padding={[20, 20, 20, 20]}\n    data={hierarchicalData}\n    config={{\n      strokeColor: \"white\",\n      strokeWidth: 2,\n      paddingTop: 20,\n      paddingRight: 5,\n      paddingBottom: 5,\n      paddingLeft: 5,\n      paddingInner: 8,\n    }}\n  />\n);",
+          "template": [
+            "const CustomPaddingTreeMap = () => (\n  <TreeMap",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={[20, 20, 20, 20]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={hierarchicalData}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{\n      strokeColor: \"white\",\n      strokeWidth: 2,\n      paddingTop: 20,\n      paddingRight: 5,\n      paddingBottom: 5,\n      paddingLeft: 5,\n      paddingInner: 8,\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data",
+                "config"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-treemap--large-dataset-tree-map": {
+          "id": "plots-treemap--large-dataset-tree-map",
+          "name": "Large Dataset Tree Map",
+          "snippet": "const LargeDatasetTreeMap = () => (\n  <TreeMap\n    width={800}\n    height={600}\n    padding={[30, 30, 30, 30]}\n    data={[\n      {\n        name: \"Asia\",\n        children: [\n          { name: \"China\", value: 1440, style: { fillColor: \"#dc2626\" } },\n          { name: \"India\", value: 1380, style: { fillColor: \"#f97316\" } },\n          { name: \"Indonesia\", value: 273, style: { fillColor: \"#eab308\" } },\n          { name: \"Pakistan\", value: 220, style: { fillColor: \"#84cc16\" } },\n          { name: \"Bangladesh\", value: 164, style: { fillColor: \"#22c55e\" } },\n          { name: \"Japan\", value: 125, style: { fillColor: \"#06b6d4\" } },\n        ]\n      },\n      {\n        name: \"Africa\",\n        children: [\n          { name: \"Nigeria\", value: 206, style: { fillColor: \"#8b5cf6\" } },\n          { name: \"Ethiopia\", value: 115, style: { fillColor: \"#a855f7\" } },\n          { name: \"Egypt\", value: 102, style: { fillColor: \"#c084fc\" } },\n          { name: \"South Africa\", value: 59, style: { fillColor: \"#d8b4fe\" } },\n        ]\n      },\n      {\n        name: \"Europe\",\n        children: [\n          { name: \"Russia\", value: 146, style: { fillColor: \"#3b82f6\" } },\n          { name: \"Germany\", value: 83, style: { fillColor: \"#60a5fa\" } },\n          { name: \"UK\", value: 67, style: { fillColor: \"#93c5fd\" } },\n          { name: \"France\", value: 65, style: { fillColor: \"#bfdbfe\" } },\n        ]\n      },\n      {\n        name: \"Americas\",\n        children: [\n          { name: \"USA\", value: 331, style: { fillColor: \"#ef4444\" } },\n          { name: \"Brazil\", value: 212, style: { fillColor: \"#f87171\" } },\n          { name: \"Mexico\", value: 128, style: { fillColor: \"#fca5a5\" } },\n          { name: \"Canada\", value: 38, style: { fillColor: \"#fecaca\" } },\n        ]\n      }\n    ]}\n    config={{\n      strokeColor: \"white\",\n      strokeWidth: 2,\n      padding: 1,\n      paddingInner: 4,\n      paddingOuter: 2,\n      borderRadius: 3,\n    }}\n  />\n);",
+          "template": [
+            "const LargeDatasetTreeMap = () => (\n  <TreeMap",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={800}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={600}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={[30, 30, 30, 30]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[\n      {\n        name: \"Asia\",\n        children: [\n          { name: \"China\", value: 1440, style: { fillColor: \"#dc2626\" } },\n          { name: \"India\", value: 1380, style: { fillColor: \"#f97316\" } },\n          { name: \"Indonesia\", value: 273, style: { fillColor: \"#eab308\" } },\n          { name: \"Pakistan\", value: 220, style: { fillColor: \"#84cc16\" } },\n          { name: \"Bangladesh\", value: 164, style: { fillColor: \"#22c55e\" } },\n          { name: \"Japan\", value: 125, style: { fillColor: \"#06b6d4\" } },\n        ]\n      },\n      {\n        name: \"Africa\",\n        children: [\n          { name: \"Nigeria\", value: 206, style: { fillColor: \"#8b5cf6\" } },\n          { name: \"Ethiopia\", value: 115, style: { fillColor: \"#a855f7\" } },\n          { name: \"Egypt\", value: 102, style: { fillColor: \"#c084fc\" } },\n          { name: \"South Africa\", value: 59, style: { fillColor: \"#d8b4fe\" } },\n        ]\n      },\n      {\n        name: \"Europe\",\n        children: [\n          { name: \"Russia\", value: 146, style: { fillColor: \"#3b82f6\" } },\n          { name: \"Germany\", value: 83, style: { fillColor: \"#60a5fa\" } },\n          { name: \"UK\", value: 67, style: { fillColor: \"#93c5fd\" } },\n          { name: \"France\", value: 65, style: { fillColor: \"#bfdbfe\" } },\n        ]\n      },\n      {\n        name: \"Americas\",\n        children: [\n          { name: \"USA\", value: 331, style: { fillColor: \"#ef4444\" } },\n          { name: \"Brazil\", value: 212, style: { fillColor: \"#f87171\" } },\n          { name: \"Mexico\", value: 128, style: { fillColor: \"#fca5a5\" } },\n          { name: \"Canada\", value: 38, style: { fillColor: \"#fecaca\" } },\n        ]\n      }\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{\n      strokeColor: \"white\",\n      strokeWidth: 2,\n      padding: 1,\n      paddingInner: 4,\n      paddingOuter: 2,\n      borderRadius: 3,\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data",
+                "config"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-treemap--irregular-depth-hierarchy": {
+          "id": "plots-treemap--irregular-depth-hierarchy",
+          "name": "Irregular Depth Hierarchy",
+          "snippet": "const IrregularDepthHierarchy = () => (\n  <TreeMap\n    width={800}\n    height={600}\n    padding={[30, 30, 30, 30]}\n    data={irregularDepthData}\n    config={{\n      strokeColor: \"white\",\n      strokeWidth: 2,\n      padding: 1,\n      paddingInner: 3,\n      paddingOuter: 1,\n      borderRadius: 2,\n    }}\n  />\n);",
+          "template": [
+            "const IrregularDepthHierarchy = () => (\n  <TreeMap",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={800}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={600}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={[30, 30, 30, 30]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={irregularDepthData}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{\n      strokeColor: \"white\",\n      strokeWidth: 2,\n      padding: 1,\n      paddingInner: 3,\n      paddingOuter: 1,\n      borderRadius: 2,\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data",
+                "config"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-treemap--parent-node-styling": {
+          "id": "plots-treemap--parent-node-styling",
+          "name": "Parent Node Styling",
+          "snippet": "const ParentNodeStyling = () => (\n  <TreeMap\n    width={700}\n    height={500}\n    padding={[30, 30, 30, 30]}\n    data={parentStyledData}\n    config={{\n      strokeColor: \"white\",\n      strokeWidth: 2,\n      padding: 1,\n      paddingInner: 4,\n      paddingOuter: 2,\n      borderRadius: 3,\n    }}\n  />\n);",
+          "template": [
+            "const ParentNodeStyling = () => (\n  <TreeMap",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={700}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={[30, 30, 30, 30]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={parentStyledData}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{\n      strokeColor: \"white\",\n      strokeWidth: 2,\n      padding: 1,\n      paddingInner: 4,\n      paddingOuter: 2,\n      borderRadius: 3,\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data",
+                "config"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-treemap--parent-leaf-styling": {
+          "id": "plots-treemap--parent-leaf-styling",
+          "name": "Parent Leaf Styling",
+          "snippet": "const ParentLeafStyling = () => (\n  <TreeMap\n    width={700}\n    height={500}\n    padding={[30, 30, 30, 30]}\n    data={[\n      {\n        name: \"Engineering\",\n        children: [\n          {\n            name: \"Frontend\",\n            children: [\n              { name: \"React\", value: 20 },\n              { name: \"Vue\", value: 15 },\n              { name: \"Angular\", value: 10 },\n            ]\n          },\n          {\n            name: \"Backend\", \n            children: [\n              { name: \"Node.js\", value: 18 },\n              { name: \"Python\", value: 16 },\n              { name: \"Java\", value: 12 },\n            ]\n          },\n          { name: \"DevOps\", value: 25 },\n        ]\n      },\n      {\n        name: \"Sales\",\n        children: [\n          {\n            name: \"Enterprise\",\n            children: [\n              { name: \"Fortune 500\", value: 22 },\n              { name: \"Mid-Market\", value: 18 },\n            ]\n          },\n          { name: \"SMB\", value: 20 },\n          { name: \"Support\", value: 15 },\n        ]\n      },\n      {\n        name: \"Marketing\",\n        children: [\n          { name: \"Digital\", value: 25 },\n          { name: \"Content\", value: 15 },\n          { name: \"Events\", value: 12 },\n        ]\n      }\n    ]}\n    config={{\n      strokeColor: \"#374151\",\n      strokeWidth: 1,\n      fillColor: \"#6b7280\",\n      padding: 2,\n      paddingInner: 4,\n      paddingOuter: 2,\n      parentNodeStyle: {\n        fillColor: \"#3b82f6\",\n        fillOpacity: 0.2,\n        strokeColor: \"#1d4ed8\",\n        strokeWidth: 3,\n        borderRadius: 8,\n      },\n      leafNodeStyle: {\n        fillColor: \"#10b981\",\n        fillOpacity: 0.9,\n        strokeColor: \"#047857\",\n        strokeWidth: 1,\n        borderRadius: 4,\n      },\n    }}\n  />\n);",
+          "template": [
+            "const ParentLeafStyling = () => (\n  <TreeMap",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={700}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={[30, 30, 30, 30]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[\n      {\n        name: \"Engineering\",\n        children: [\n          {\n            name: \"Frontend\",\n            children: [\n              { name: \"React\", value: 20 },\n              { name: \"Vue\", value: 15 },\n              { name: \"Angular\", value: 10 },\n            ]\n          },\n          {\n            name: \"Backend\", \n            children: [\n              { name: \"Node.js\", value: 18 },\n              { name: \"Python\", value: 16 },\n              { name: \"Java\", value: 12 },\n            ]\n          },\n          { name: \"DevOps\", value: 25 },\n        ]\n      },\n      {\n        name: \"Sales\",\n        children: [\n          {\n            name: \"Enterprise\",\n            children: [\n              { name: \"Fortune 500\", value: 22 },\n              { name: \"Mid-Market\", value: 18 },\n            ]\n          },\n          { name: \"SMB\", value: 20 },\n          { name: \"Support\", value: 15 },\n        ]\n      },\n      {\n        name: \"Marketing\",\n        children: [\n          { name: \"Digital\", value: 25 },\n          { name: \"Content\", value: 15 },\n          { name: \"Events\", value: 12 },\n        ]\n      }\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{\n      strokeColor: \"#374151\",\n      strokeWidth: 1,\n      fillColor: \"#6b7280\",\n      padding: 2,\n      paddingInner: 4,\n      paddingOuter: 2,\n      parentNodeStyle: {\n        fillColor: \"#3b82f6\",\n        fillOpacity: 0.2,\n        strokeColor: \"#1d4ed8\",\n        strokeWidth: 3,\n        borderRadius: 8,\n      },\n      leafNodeStyle: {\n        fillColor: \"#10b981\",\n        fillOpacity: 0.9,\n        strokeColor: \"#047857\",\n        strokeWidth: 1,\n        borderRadius: 4,\n      },\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data",
+                "config"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

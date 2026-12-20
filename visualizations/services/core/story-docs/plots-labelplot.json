@@ -1,0 +1,577 @@
+{
+  "components": {
+    "plots-labelplot": {
+      "id": "plots-labelplot",
+      "name": "LabelPlot",
+      "path": "./src/plots/LabelPlot/LabelPlot.stories.tsx",
+      "import": "import { LabelPlot, StoryActions } from 'react-visualizations';\nimport { scaleLinear, scaleTime } from 'd3-scale';\nimport styles from './stories/styles.module.scss';",
+      "stories": {
+        "plots-labelplot--basic-labels": {
+          "id": "plots-labelplot--basic-labels",
+          "name": "Basic Labels",
+          "snippet": "const BasicLabels = () => (\n  <LabelPlot\n    width={500}\n    height={300}\n    padding={20}\n    data={[\n      {\n        x: 50,\n        y: 50,\n        label: \"Hello World\",\n        style: {\n          fillColor: \"#3a86ff\",\n          fontSize: 16,\n          width: 100,\n          height: 30,\n          backgroundColor: \"#e9ecef\",\n          borderColor: \"#ced4da\",\n          borderWidth: 1,\n          borderRadius: 4,\n        },\n      },\n      {\n        x: 200,\n        y: 100,\n        label: \"Positioned Label\",\n        style: {\n          fillColor: \"#ff006e\",\n          fontSize: 14,\n          width: 120,\n          height: 40,\n          backgroundColor: \"#f8f9fa\",\n          borderColor: \"#dee2e6\",\n          borderWidth: 1,\n          borderRadius: 4,\n        },\n      },\n      {\n        x: 350,\n        y: 200,\n        label: \"Another Label\",\n        style: {\n          fillColor: \"#80b918\",\n          fontSize: 18,\n          fontWeight: \"bold\",\n          width: 130,\n          height: 50,\n          backgroundColor: \"#e9ecef\",\n          borderColor: \"#adb5bd\",\n          borderWidth: 2,\n          borderRadius: 8,\n        },\n      },\n    ]}\n  />\n);",
+          "template": [
+            "const BasicLabels = () => (\n  <LabelPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[\n      {\n        x: 50,\n        y: 50,\n        label: \"Hello World\",\n        style: {\n          fillColor: \"#3a86ff\",\n          fontSize: 16,\n          width: 100,\n          height: 30,\n          backgroundColor: \"#e9ecef\",\n          borderColor: \"#ced4da\",\n          borderWidth: 1,\n          borderRadius: 4,\n        },\n      },\n      {\n        x: 200,\n        y: 100,\n        label: \"Positioned Label\",\n        style: {\n          fillColor: \"#ff006e\",\n          fontSize: 14,\n          width: 120,\n          height: 40,\n          backgroundColor: \"#f8f9fa\",\n          borderColor: \"#dee2e6\",\n          borderWidth: 1,\n          borderRadius: 4,\n        },\n      },\n      {\n        x: 350,\n        y: 200,\n        label: \"Another Label\",\n        style: {\n          fillColor: \"#80b918\",\n          fontSize: 18,\n          fontWeight: \"bold\",\n          width: 130,\n          height: 50,\n          backgroundColor: \"#e9ecef\",\n          borderColor: \"#adb5bd\",\n          borderWidth: 2,\n          borderRadius: 8,\n        },\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-labelplot--grid-of-labels": {
+          "id": "plots-labelplot--grid-of-labels",
+          "name": "Grid Of Labels",
+          "snippet": "const GridOfLabels = () => (\n  <LabelPlot\n    width={500}\n    height={300}\n    padding={20}\n    data={Array.from({ length: 12 }, (_, i) => {\n      const row = Math.floor(i / 4);\n      const col = i % 4;\n      return {\n        x: col * 120 + 60,\n        y: row * 90 + 45,\n        label: `Label ${i + 1}`,\n        style: {\n          fillColor: `hsl(${(i * 30) % 360}, 70%, 60%)`,\n          fontSize: 12,\n          width: 80,\n          height: 30,\n          backgroundColor: \"#f8f9fa\",\n          borderColor: \"#dee2e6\",\n          borderWidth: 1,\n          borderRadius: 4,\n        },\n      };\n    })}\n  />\n);",
+          "template": [
+            "const GridOfLabels = () => (\n  <LabelPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={Array.from({ length: 12 }, (_, i) => {\n      const row = Math.floor(i / 4);\n      const col = i % 4;\n      return {\n        x: col * 120 + 60,\n        y: row * 90 + 45,\n        label: `Label ${i + 1}`,\n        style: {\n          fillColor: `hsl(${(i * 30) % 360}, 70%, 60%)`,\n          fontSize: 12,\n          width: 80,\n          height: 30,\n          backgroundColor: \"#f8f9fa\",\n          borderColor: \"#dee2e6\",\n          borderWidth: 1,\n          borderRadius: 4,\n        },\n      };\n    })}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-labelplot--with-different-anchors": {
+          "id": "plots-labelplot--with-different-anchors",
+          "name": "With Different Anchors",
+          "snippet": "const WithDifferentAnchors = () => (\n  <LabelPlot\n    width={500}\n    height={300}\n    padding={20}\n    config={{ width: 100, height: 20 }}\n    data={[\n      {\n        x: 100,\n        y: 50,\n        label: \"Top Left\",\n        style: {\n          anchor: \"topLeft\",\n          fillColor: \"#3a86ff\",\n          backgroundColor: \"#e9ecef\",\n          borderColor: \"#ced4da\",\n          borderWidth: 1,\n        },\n      },\n      {\n        x: 250,\n        y: 50,\n        label: \"Top Center\",\n        style: {\n          anchor: \"topCenter\",\n          fillColor: \"#ff006e\",\n          backgroundColor: \"#e9ecef\",\n          borderColor: \"#ced4da\",\n          borderWidth: 1,\n        },\n      },\n      {\n        x: 400,\n        y: 50,\n        label: \"Top Right\",\n        style: {\n          anchor: \"topRight\",\n          fillColor: \"#fb5607\",\n          backgroundColor: \"#e9ecef\",\n          borderColor: \"#ced4da\",\n          borderWidth: 1,\n        },\n      },\n      {\n        x: 100,\n        y: 150,\n        label: \"Center Left\",\n        style: {\n          anchor: \"centerLeft\",\n          fillColor: \"#3a86ff\",\n          backgroundColor: \"#e9ecef\",\n          borderColor: \"#ced4da\",\n          borderWidth: 1,\n        },\n      },\n      {\n        x: 250,\n        y: 150,\n        label: \"Center\",\n        style: {\n          anchor: \"center\",\n          fillColor: \"#ff006e\",\n          backgroundColor: \"#e9ecef\",\n          borderColor: \"#ced4da\",\n          borderWidth: 1,\n        },\n      },\n      {\n        x: 400,\n        y: 150,\n        label: \"Center Right\",\n        style: {\n          anchor: \"centerRight\",\n          fillColor: \"#fb5607\",\n          backgroundColor: \"#e9ecef\",\n          borderColor: \"#ced4da\",\n          borderWidth: 1,\n        },\n      },\n      {\n        x: 100,\n        y: 250,\n        label: \"Bottom Left\",\n        style: {\n          anchor: \"bottomLeft\",\n          fillColor: \"#3a86ff\",\n          backgroundColor: \"#e9ecef\",\n          borderColor: \"#ced4da\",\n          borderWidth: 1,\n        },\n      },\n      {\n        x: 250,\n        y: 250,\n        label: \"Bottom Center\",\n        style: {\n          anchor: \"bottomCenter\",\n          fillColor: \"#ff006e\",\n          backgroundColor: \"#e9ecef\",\n          borderColor: \"#ced4da\",\n          borderWidth: 1,\n        },\n      },\n      {\n        x: 400,\n        y: 250,\n        label: \"Bottom Right\",\n        style: {\n          anchor: \"bottomRight\",\n          fillColor: \"#fb5607\",\n          backgroundColor: \"#e9ecef\",\n          borderColor: \"#ced4da\",\n          borderWidth: 1,\n        },\n      },\n    ]}\n  />\n);",
+          "template": [
+            "const WithDifferentAnchors = () => (\n  <LabelPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{ width: 100, height: 20 }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[\n      {\n        x: 100,\n        y: 50,\n        label: \"Top Left\",\n        style: {\n          anchor: \"topLeft\",\n          fillColor: \"#3a86ff\",\n          backgroundColor: \"#e9ecef\",\n          borderColor: \"#ced4da\",\n          borderWidth: 1,\n        },\n      },\n      {\n        x: 250,\n        y: 50,\n        label: \"Top Center\",\n        style: {\n          anchor: \"topCenter\",\n          fillColor: \"#ff006e\",\n          backgroundColor: \"#e9ecef\",\n          borderColor: \"#ced4da\",\n          borderWidth: 1,\n        },\n      },\n      {\n        x: 400,\n        y: 50,\n        label: \"Top Right\",\n        style: {\n          anchor: \"topRight\",\n          fillColor: \"#fb5607\",\n          backgroundColor: \"#e9ecef\",\n          borderColor: \"#ced4da\",\n          borderWidth: 1,\n        },\n      },\n      {\n        x: 100,\n        y: 150,\n        label: \"Center Left\",\n        style: {\n          anchor: \"centerLeft\",\n          fillColor: \"#3a86ff\",\n          backgroundColor: \"#e9ecef\",\n          borderColor: \"#ced4da\",\n          borderWidth: 1,\n        },\n      },\n      {\n        x: 250,\n        y: 150,\n        label: \"Center\",\n        style: {\n          anchor: \"center\",\n          fillColor: \"#ff006e\",\n          backgroundColor: \"#e9ecef\",\n          borderColor: \"#ced4da\",\n          borderWidth: 1,\n        },\n      },\n      {\n        x: 400,\n        y: 150,\n        label: \"Center Right\",\n        style: {\n          anchor: \"centerRight\",\n          fillColor: \"#fb5607\",\n          backgroundColor: \"#e9ecef\",\n          borderColor: \"#ced4da\",\n          borderWidth: 1,\n        },\n      },\n      {\n        x: 100,\n        y: 250,\n        label: \"Bottom Left\",\n        style: {\n          anchor: \"bottomLeft\",\n          fillColor: \"#3a86ff\",\n          backgroundColor: \"#e9ecef\",\n          borderColor: \"#ced4da\",\n          borderWidth: 1,\n        },\n      },\n      {\n        x: 250,\n        y: 250,\n        label: \"Bottom Center\",\n        style: {\n          anchor: \"bottomCenter\",\n          fillColor: \"#ff006e\",\n          backgroundColor: \"#e9ecef\",\n          borderColor: \"#ced4da\",\n          borderWidth: 1,\n        },\n      },\n      {\n        x: 400,\n        y: 250,\n        label: \"Bottom Right\",\n        style: {\n          anchor: \"bottomRight\",\n          fillColor: \"#fb5607\",\n          backgroundColor: \"#e9ecef\",\n          borderColor: \"#ced4da\",\n          borderWidth: 1,\n        },\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "config",
+                "data"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-labelplot--multi-line-labels": {
+          "id": "plots-labelplot--multi-line-labels",
+          "name": "Multi Line Labels",
+          "snippet": "const MultiLineLabels = () => (\n  <LabelPlot\n    width={500}\n    height={300}\n    padding={20}\n    data={[\n      {\n        x: 120,\n        y: 80,\n        label: \"This is a multiline label that will wrap to fit the given width\",\n        style: {\n          fillColor: \"#3a86ff\",\n          width: 150,\n          height: 80,\n          backgroundColor: \"#e9ecef\",\n          borderColor: \"#ced4da\",\n          borderWidth: 1,\n          borderRadius: 4,\n        },\n      },\n      {\n        x: 350,\n        y: 80,\n        label: \"This label has a line height setting to adjust spacing between lines\",\n        style: {\n          fillColor: \"#ff006e\",\n          width: 130,\n          height: 80,\n          lineHeight: 1.5,\n          backgroundColor: \"#f8f9fa\",\n          borderColor: \"#dee2e6\",\n          borderWidth: 1,\n          borderRadius: 4,\n        },\n      },\n      {\n        x: 120,\n        y: 200,\n        label: \"This label will be truncated if it doesn't fit the allocated space\",\n        style: {\n          fillColor: \"#80b918\",\n          width: 150,\n          height: 40,\n          truncate: true,\n          backgroundColor: \"#e9ecef\",\n          borderColor: \"#adb5bd\",\n          borderWidth: 1,\n          borderRadius: 4,\n        },\n      },\n      {\n        x: 350,\n        y: 200,\n        label: \"This is a shorter label\",\n        style: {\n          fillColor: \"#8338ec\",\n          width: 130,\n          height: 40,\n          backgroundColor: \"#f8f9fa\",\n          borderColor: \"#dee2e6\",\n          borderWidth: 1,\n          borderRadius: 4,\n        },\n      },\n    ]}\n  />\n);",
+          "template": [
+            "const MultiLineLabels = () => (\n  <LabelPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[\n      {\n        x: 120,\n        y: 80,\n        label: \"This is a multiline label that will wrap to fit the given width\",\n        style: {\n          fillColor: \"#3a86ff\",\n          width: 150,\n          height: 80,\n          backgroundColor: \"#e9ecef\",\n          borderColor: \"#ced4da\",\n          borderWidth: 1,\n          borderRadius: 4,\n        },\n      },\n      {\n        x: 350,\n        y: 80,\n        label: \"This label has a line height setting to adjust spacing between lines\",\n        style: {\n          fillColor: \"#ff006e\",\n          width: 130,\n          height: 80,\n          lineHeight: 1.5,\n          backgroundColor: \"#f8f9fa\",\n          borderColor: \"#dee2e6\",\n          borderWidth: 1,\n          borderRadius: 4,\n        },\n      },\n      {\n        x: 120,\n        y: 200,\n        label: \"This label will be truncated if it doesn't fit the allocated space\",\n        style: {\n          fillColor: \"#80b918\",\n          width: 150,\n          height: 40,\n          truncate: true,\n          backgroundColor: \"#e9ecef\",\n          borderColor: \"#adb5bd\",\n          borderWidth: 1,\n          borderRadius: 4,\n        },\n      },\n      {\n        x: 350,\n        y: 200,\n        label: \"This is a shorter label\",\n        style: {\n          fillColor: \"#8338ec\",\n          width: 130,\n          height: 40,\n          backgroundColor: \"#f8f9fa\",\n          borderColor: \"#dee2e6\",\n          borderWidth: 1,\n          borderRadius: 4,\n        },\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-labelplot--with-rotation": {
+          "id": "plots-labelplot--with-rotation",
+          "name": "With Rotation",
+          "snippet": "const WithRotation = () => (\n  <LabelPlot\n    width={500}\n    height={300}\n    padding={20}\n    data={[\n      {\n        x: 100,\n        y: 150,\n        label: \"Rotated 45°\",\n        style: {\n          fillColor: \"#3a86ff\",\n          anchor: \"center\",\n          rotation: 45,\n          width: 120,\n          height: 40,\n          backgroundColor: \"#e9ecef\",\n          borderColor: \"#ced4da\",\n          borderWidth: 1,\n          borderRadius: 4,\n        },\n      },\n      {\n        x: 250,\n        y: 150,\n        label: \"Rotated 90°\",\n        style: {\n          fillColor: \"#ff006e\",\n          anchor: \"center\",\n          rotation: 90,\n          width: 120,\n          height: 40,\n          backgroundColor: \"#e9ecef\",\n          borderColor: \"#ced4da\",\n          borderWidth: 1,\n          borderRadius: 4,\n        },\n      },\n      {\n        x: 400,\n        y: 150,\n        label: \"Rotated -30°\",\n        style: {\n          fillColor: \"#fb5607\",\n          anchor: \"center\",\n          rotation: -30,\n          width: 120,\n          height: 40,\n          backgroundColor: \"#e9ecef\",\n          borderColor: \"#ced4da\",\n          borderWidth: 1,\n          borderRadius: 4,\n        },\n      },\n    ]}\n  />\n);",
+          "template": [
+            "const WithRotation = () => (\n  <LabelPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[\n      {\n        x: 100,\n        y: 150,\n        label: \"Rotated 45°\",\n        style: {\n          fillColor: \"#3a86ff\",\n          anchor: \"center\",\n          rotation: 45,\n          width: 120,\n          height: 40,\n          backgroundColor: \"#e9ecef\",\n          borderColor: \"#ced4da\",\n          borderWidth: 1,\n          borderRadius: 4,\n        },\n      },\n      {\n        x: 250,\n        y: 150,\n        label: \"Rotated 90°\",\n        style: {\n          fillColor: \"#ff006e\",\n          anchor: \"center\",\n          rotation: 90,\n          width: 120,\n          height: 40,\n          backgroundColor: \"#e9ecef\",\n          borderColor: \"#ced4da\",\n          borderWidth: 1,\n          borderRadius: 4,\n        },\n      },\n      {\n        x: 400,\n        y: 150,\n        label: \"Rotated -30°\",\n        style: {\n          fillColor: \"#fb5607\",\n          anchor: \"center\",\n          rotation: -30,\n          width: 120,\n          height: 40,\n          backgroundColor: \"#e9ecef\",\n          borderColor: \"#ced4da\",\n          borderWidth: 1,\n          borderRadius: 4,\n        },\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-labelplot--with-scales": {
+          "id": "plots-labelplot--with-scales",
+          "name": "With Scales",
+          "snippet": "const WithScales = () => (\n  <LabelPlot\n    width={500}\n    height={300}\n    padding={[30, 20, 20, 40]}\n    data={Array.from({ length: 10 }, (_, i) => ({\n      x: i,\n      y: Math.random() * 100,\n      label: `Point ${i + 1}`,\n      style: {\n        fillColor: `hsl(${(i * 36) % 360}, 70%, 60%)`,\n        anchor: \"centerLeft\", \n        width: 80,\n        height: 30,\n        backgroundColor: \"white\",\n        borderColor: \"#dee2e6\",\n        borderWidth: 1,\n        borderRadius: 4,\n      },\n    }))}\n    xScale={scaleLinear().domain([0, 9])}\n    yScale={scaleLinear().domain([0, 100])}\n  />\n);",
+          "template": [
+            "const WithScales = () => (\n  <LabelPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={[30, 20, 20, 40]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={Array.from({ length: 10 }, (_, i) => ({\n      x: i,\n      y: Math.random() * 100,\n      label: `Point ${i + 1}`,\n      style: {\n        fillColor: `hsl(${(i * 36) % 360}, 70%, 60%)`,\n        anchor: \"centerLeft\", \n        width: 80,\n        height: 30,\n        backgroundColor: \"white\",\n        borderColor: \"#dee2e6\",\n        borderWidth: 1,\n        borderRadius: 4,\n      },\n    }))}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xScale",
+              "text": "\n    xScale={scaleLinear().domain([0, 9])}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yScale",
+              "text": "\n    yScale={scaleLinear().domain([0, 100])}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data",
+                "xScale",
+                "yScale"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-labelplot--data-labels": {
+          "id": "plots-labelplot--data-labels",
+          "name": "Data Labels",
+          "snippet": "const DataLabels = () => (\n  <LabelPlot\n    width={500}\n    height={300}\n    padding={[30, 20, 20, 40]}\n    data={[\n      { x: 0, y: 65, label: \"65\", style: { anchor: \"bottomCenter\", fillColor: \"#3a86ff\" } },\n      { x: 1, y: 42, label: \"42\", style: { anchor: \"bottomCenter\", fillColor: \"#ff006e\" } },\n      { x: 2, y: 78, label: \"78\", style: { anchor: \"bottomCenter\", fillColor: \"#fb5607\" } },\n      { x: 3, y: 34, label: \"34\", style: { anchor: \"bottomCenter\", fillColor: \"#80b918\" } },\n      { x: 4, y: 56, label: \"56\", style: { anchor: \"bottomCenter\", fillColor: \"#8338ec\" } },\n      { x: 5, y: 89, label: \"89\", style: { anchor: \"bottomCenter\", fillColor: \"#ffbe0b\" } },\n    ]}\n    xScale={scaleLinear().domain([0, 6])}\n    yScale={scaleLinear().domain([0, 100])}\n    invertYAxis\n  />\n);",
+          "template": [
+            "const DataLabels = () => (\n  <LabelPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={[30, 20, 20, 40]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[\n      { x: 0, y: 65, label: \"65\", style: { anchor: \"bottomCenter\", fillColor: \"#3a86ff\" } },\n      { x: 1, y: 42, label: \"42\", style: { anchor: \"bottomCenter\", fillColor: \"#ff006e\" } },\n      { x: 2, y: 78, label: \"78\", style: { anchor: \"bottomCenter\", fillColor: \"#fb5607\" } },\n      { x: 3, y: 34, label: \"34\", style: { anchor: \"bottomCenter\", fillColor: \"#80b918\" } },\n      { x: 4, y: 56, label: \"56\", style: { anchor: \"bottomCenter\", fillColor: \"#8338ec\" } },\n      { x: 5, y: 89, label: \"89\", style: { anchor: \"bottomCenter\", fillColor: \"#ffbe0b\" } },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xScale",
+              "text": "\n    xScale={scaleLinear().domain([0, 6])}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yScale",
+              "text": "\n    yScale={scaleLinear().domain([0, 100])}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "invertYAxis",
+              "text": "\n    invertYAxis",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data",
+                "xScale",
+                "yScale",
+                "invertYAxis"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-labelplot--time-series-labels": {
+          "id": "plots-labelplot--time-series-labels",
+          "name": "Time Series Labels",
+          "snippet": "const TimeSeriesLabels = () => (\n  <LabelPlot\n    width={500}\n    height={300}\n    padding={[30, 20, 20, 40]}\n    data={Array.from({ length: 12 }, (_, i) => {\n      const date = new Date(2023, i, 1);\n      const value = 50 + Math.random() * 50;\n      return {\n        x: date.getTime(),\n        y: value,\n        label: `${date.toLocaleString('default', { month: 'short' })}: ${value.toFixed(1)}`,\n        style: {\n          anchor: \"bottomCenter\",\n          fontSize: 10,\n          width: 60,\n          height: 20,\n        },\n      };\n    })}\n    xScale={scaleTime().domain([new Date(2023, 0, 1), new Date(2023, 11, 31)])}\n    yScale={scaleLinear().domain([0, 100])}\n    invertYAxis\n  />\n);",
+          "template": [
+            "const TimeSeriesLabels = () => (\n  <LabelPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={[30, 20, 20, 40]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={Array.from({ length: 12 }, (_, i) => {\n      const date = new Date(2023, i, 1);\n      const value = 50 + Math.random() * 50;\n      return {\n        x: date.getTime(),\n        y: value,\n        label: `${date.toLocaleString('default', { month: 'short' })}: ${value.toFixed(1)}`,\n        style: {\n          anchor: \"bottomCenter\",\n          fontSize: 10,\n          width: 60,\n          height: 20,\n        },\n      };\n    })}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xScale",
+              "text": "\n    xScale={scaleTime().domain([new Date(2023, 0, 1), new Date(2023, 11, 31)])}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yScale",
+              "text": "\n    yScale={scaleLinear().domain([0, 100])}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "invertYAxis",
+              "text": "\n    invertYAxis",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data",
+                "xScale",
+                "yScale",
+                "invertYAxis"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-labelplot--interactive-labels": {
+          "id": "plots-labelplot--interactive-labels",
+          "name": "Interactive Labels",
+          "snippet": "const InteractiveLabels = (args) => <div>\n  <svg width={500} height={300} role=\"img\" aria-label=\"Nine colored labels. Use the label actions to activate each label.\">\n    <LabelPlot\n      width={500}\n      height={300}\n      padding={20}\n      data={Array.from({ length: 9 }, (_, i) => {\n        const row = Math.floor(i / 3);\n        const col = i % 3;\n        return {\n          x: col * 150 + 75,\n          y: row * 80 + 50,\n          label: `Click me ${i + 1}`,\n          style: {\n            fillColor: \"#333\",\n            backgroundColor: [\"#3a86ff\", \"#ff006e\", \"#fb5607\", \"#80b918\", \"#8338ec\", \"#ffbe0b\", \"#3a0ca3\", \"#f72585\", \"#4cc9f0\"][i],\n            width: 100,\n            height: 40,\n            borderRadius: 8,\n            className: styles.interactive,\n          },\n        };\n      })}\n      config={{\n        onMouseEnter: ({ event }) => {\n          const target = event.target as SVGGElement;\n          target.style.transform = \"scale(1.05)\";\n          target.style.filter = \"brightness(1.1)\";\n        },\n        onMouseLeave: ({ event }) => {\n          const target = event.target as SVGGElement;\n          target.style.transform = \"scale(1)\";\n          target.style.filter = \"none\";\n        },\n        onClick: ({ index }) => {\n          alert(`Label ${index + 1} clicked!`);\n        },\n      }}\n    />\n  </svg>\n  <StoryActions label=\"Label actions\" items={args.data.map(item => item.label)}\n    onSelect={(index, event) => args.config?.onClick?.({ index, event })} />\n</div>;",
+          "template": [
+            "const InteractiveLabels = (args) => <div>\n  <svg",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": " width={500}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": " height={300}",
+              "space": " "
+            },
+            " role=\"img\" aria-label=\"Nine colored labels. Use the label actions to activate each label.\">\n    <LabelPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n      width={500}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n      height={300}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n      padding={20}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n      data={Array.from({ length: 9 }, (_, i) => {\n        const row = Math.floor(i / 3);\n        const col = i % 3;\n        return {\n          x: col * 150 + 75,\n          y: row * 80 + 50,\n          label: `Click me ${i + 1}`,\n          style: {\n            fillColor: \"#333\",\n            backgroundColor: [\"#3a86ff\", \"#ff006e\", \"#fb5607\", \"#80b918\", \"#8338ec\", \"#ffbe0b\", \"#3a0ca3\", \"#f72585\", \"#4cc9f0\"][i],\n            width: 100,\n            height: 40,\n            borderRadius: 8,\n            className: styles.interactive,\n          },\n        };\n      })}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n      config={{\n        onMouseEnter: ({ event }) => {\n          const target = event.target as SVGGElement;\n          target.style.transform = \"scale(1.05)\";\n          target.style.filter = \"brightness(1.1)\";\n        },\n        onMouseLeave: ({ event }) => {\n          const target = event.target as SVGGElement;\n          target.style.transform = \"scale(1)\";\n          target.style.filter = \"none\";\n        },\n        onClick: ({ index }) => {\n          alert(`Label ${index + 1} clicked!`);\n        },\n      }}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data",
+                "config"
+              ],
+              "separator": "\n      ",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n    />\n  </svg>\n  <StoryActions label=\"Label actions\" items={args.data.map(item => item.label)}\n    onSelect={(index, event) => args.config?.onClick?.({ index, event })} />\n</div>;"
+          ]
+        },
+        "plots-labelplot--labeled-scatter-plot": {
+          "id": "plots-labelplot--labeled-scatter-plot",
+          "name": "Labeled Scatter Plot",
+          "snippet": "const LabeledScatterPlot = () => (\n  <LabelPlot\n    width={500}\n    height={300}\n    padding={[30, 20, 20, 40]}\n    data={Array.from({ length: 15 }, (_, i) => {\n      const x = Math.random() * 100;\n      const y = Math.random() * 100;\n      return {\n        x,\n        y,\n        label: `(${x.toFixed(1)}, ${y.toFixed(1)})`,\n        style: {\n          fontSize: 10,\n          anchor: \"topLeft\",\n          fillColor: \"#333\",\n          backgroundColor: \"rgba(255, 255, 255, 0.8)\",\n          borderColor: \"#dee2e6\",\n          borderWidth: 1,\n          borderRadius: 2,\n          width: 70,\n          height: 20,\n        },\n      };\n    })}\n    xScale={scaleLinear().domain([0, 100])}\n    yScale={scaleLinear().domain([0, 100])}\n    invertYAxis\n  />\n);",
+          "template": [
+            "const LabeledScatterPlot = () => (\n  <LabelPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={[30, 20, 20, 40]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={Array.from({ length: 15 }, (_, i) => {\n      const x = Math.random() * 100;\n      const y = Math.random() * 100;\n      return {\n        x,\n        y,\n        label: `(${x.toFixed(1)}, ${y.toFixed(1)})`,\n        style: {\n          fontSize: 10,\n          anchor: \"topLeft\",\n          fillColor: \"#333\",\n          backgroundColor: \"rgba(255, 255, 255, 0.8)\",\n          borderColor: \"#dee2e6\",\n          borderWidth: 1,\n          borderRadius: 2,\n          width: 70,\n          height: 20,\n        },\n      };\n    })}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xScale",
+              "text": "\n    xScale={scaleLinear().domain([0, 100])}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yScale",
+              "text": "\n    yScale={scaleLinear().domain([0, 100])}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "invertYAxis",
+              "text": "\n    invertYAxis",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data",
+                "xScale",
+                "yScale",
+                "invertYAxis"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

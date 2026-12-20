@@ -1,0 +1,1433 @@
+{
+  "components": {
+    "shapes-label": {
+      "id": "shapes-label",
+      "name": "Label",
+      "path": "./src/shapes/Label/Label.stories.tsx",
+      "import": "import { Label, Rect } from 'react-visualizations';",
+      "stories": {
+        "shapes-label--default": {
+          "id": "shapes-label--default",
+          "name": "Default",
+          "snippet": "const Default = () => <svg width=\"300\" height=\"150\">\n  <Label\n    text=\"Hello World\"\n    x={50}\n    y={50}\n    width={200}\n    height={50}\n    fontSize={16}\n    fillColor=\"#000000\"\n    anchor=\"topLeft\"\n  />\n</svg>;",
+          "template": [
+            "const Default = () => <svg width=\"300\" height=\"150\">\n  <Label",
+            {
+              "kind": "attr",
+              "arg": "text",
+              "text": "\n    text=\"Hello World\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "x",
+              "text": "\n    x={50}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "y",
+              "text": "\n    y={50}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={200}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={50}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fontSize",
+              "text": "\n    fontSize={16}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fillColor",
+              "text": "\n    fillColor=\"#000000\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "anchor",
+              "text": "\n    anchor=\"topLeft\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "text",
+                "x",
+                "y",
+                "width",
+                "height",
+                "fontSize",
+                "fillColor",
+                "anchor"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</svg>;"
+          ]
+        },
+        "shapes-label--alignment-example": {
+          "id": "shapes-label--alignment-example",
+          "name": "Alignment Example",
+          "snippet": "const AlignmentExample = () => <svg width=\"300\" height=\"150\">\n  <rect \n    x={50} \n    y={50} \n    width={200} \n    height={50} \n    className={styles.boundingBox}\n  />\n  <Label\n    text=\"Centered Text\"\n    x={50}\n    y={50}\n    width={200}\n    height={50}\n    fontSize={16}\n    anchor=\"center\"\n    fillColor=\"#000000\"\n  />\n</svg>;",
+          "template": [
+            "const AlignmentExample = () => <svg width=\"300\" height=\"150\">\n  <rect",
+            {
+              "kind": "attr",
+              "arg": "x",
+              "text": " \n    x={50}",
+              "space": " \n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "y",
+              "text": " \n    y={50}",
+              "space": " \n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": " \n    width={200}",
+              "space": " \n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": " \n    height={50}",
+              "space": " \n    "
+            },
+            " \n    className={styles.boundingBox}\n  />\n  <Label",
+            {
+              "kind": "attr",
+              "arg": "text",
+              "text": "\n    text=\"Centered Text\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "x",
+              "text": "\n    x={50}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "y",
+              "text": "\n    y={50}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={200}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={50}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fontSize",
+              "text": "\n    fontSize={16}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "anchor",
+              "text": "\n    anchor=\"center\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fillColor",
+              "text": "\n    fillColor=\"#000000\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "text",
+                "x",
+                "y",
+                "width",
+                "height",
+                "fontSize",
+                "anchor",
+                "fillColor"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</svg>;"
+          ]
+        },
+        "shapes-label--styled": {
+          "id": "shapes-label--styled",
+          "name": "Styled",
+          "snippet": "const Styled = () => <svg width=\"300\" height=\"150\">\n  <Label\n    text=\"Styled Text\"\n    x={50}\n    y={50}\n    width={200}\n    height={50}\n    fontSize={20}\n    fontWeight=\"bold\"\n    fillColor=\"#3366CC\"\n    strokeColor=\"#000000\"\n    strokeWidth={0.5}\n  />\n</svg>;",
+          "template": [
+            "const Styled = () => <svg width=\"300\" height=\"150\">\n  <Label",
+            {
+              "kind": "attr",
+              "arg": "text",
+              "text": "\n    text=\"Styled Text\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "x",
+              "text": "\n    x={50}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "y",
+              "text": "\n    y={50}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={200}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={50}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fontSize",
+              "text": "\n    fontSize={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fontWeight",
+              "text": "\n    fontWeight=\"bold\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fillColor",
+              "text": "\n    fillColor=\"#3366CC\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeColor",
+              "text": "\n    strokeColor=\"#000000\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeWidth",
+              "text": "\n    strokeWidth={0.5}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "text",
+                "x",
+                "y",
+                "width",
+                "height",
+                "fontSize",
+                "fontWeight",
+                "fillColor",
+                "strokeColor",
+                "strokeWidth"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</svg>;"
+          ]
+        },
+        "shapes-label--with-background": {
+          "id": "shapes-label--with-background",
+          "name": "With Background",
+          "snippet": "const WithBackground = (args) => {\n  const { fillColor, ...labelProps } = args;\n  \n  return (\n    <svg width=\"300\" height=\"150\">\n      <Label {...labelProps} fillColor={fillColor} />\n    </svg>\n  );\n};",
+          "template": [
+            "const WithBackground = (args) => {\n  const { fillColor, ...labelProps } = args;\n  \n  return (\n    <svg width=\"300\" height=\"150\">\n      <Label {...labelProps} fillColor={fillColor} />\n    </svg>\n  );\n};"
+          ]
+        },
+        "shapes-label--wrapping-text": {
+          "id": "shapes-label--wrapping-text",
+          "name": "Wrapping Text",
+          "snippet": "const WrappingText = () => <svg width=\"300\" height=\"150\">\n  <Rect \n    x={20} \n    y={20} \n    width={150} \n    height={100} \n    fillColor=\"none\" \n    strokeColor=\"#cccccc\" \n    strokeWidth={1}\n    strokeDasharray=\"4 2\"\n  />\n  <Label\n    text=\"This is a long text that should wrap to multiple lines when it exceeds the width of its container\"\n    x={20}\n    y={20}\n    width={150}\n    height={100}\n    fontSize={14}\n    lineHeight={1.3}\n    fillColor=\"#333\"\n  />\n</svg>;",
+          "template": [
+            "const WrappingText = () => <svg width=\"300\" height=\"150\">\n  <Rect",
+            {
+              "kind": "attr",
+              "arg": "x",
+              "text": " \n    x={20}",
+              "space": " \n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "y",
+              "text": " \n    y={20}",
+              "space": " \n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": " \n    width={150}",
+              "space": " \n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": " \n    height={100}",
+              "space": " \n    "
+            },
+            " \n    fillColor=\"none\" \n    strokeColor=\"#cccccc\" \n    strokeWidth={1}\n    strokeDasharray=\"4 2\"\n  />\n  <Label",
+            {
+              "kind": "attr",
+              "arg": "text",
+              "text": "\n    text=\"This is a long text that should wrap to multiple lines when it exceeds the width of its container\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "x",
+              "text": "\n    x={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "y",
+              "text": "\n    y={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={150}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={100}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fontSize",
+              "text": "\n    fontSize={14}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "lineHeight",
+              "text": "\n    lineHeight={1.3}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fillColor",
+              "text": "\n    fillColor=\"#333\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "text",
+                "x",
+                "y",
+                "width",
+                "height",
+                "fontSize",
+                "lineHeight",
+                "fillColor"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</svg>;"
+          ]
+        },
+        "shapes-label--truncated-text": {
+          "id": "shapes-label--truncated-text",
+          "name": "Truncated Text",
+          "snippet": "const TruncatedText = () => <svg width=\"300\" height=\"150\">\n  <rect \n    x={20} \n    y={20} \n    width={150} \n    height={30} \n    className={styles.boundingBox}\n  />\n  <Label\n    text=\"This is a long text that will be truncated with an ellipsis\"\n    x={20}\n    y={20}\n    width={150}\n    height={30}\n    fontSize={14}\n    ellipsis\n    fillColor=\"#333\"\n  />\n</svg>;",
+          "template": [
+            "const TruncatedText = () => <svg width=\"300\" height=\"150\">\n  <rect",
+            {
+              "kind": "attr",
+              "arg": "x",
+              "text": " \n    x={20}",
+              "space": " \n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "y",
+              "text": " \n    y={20}",
+              "space": " \n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": " \n    width={150}",
+              "space": " \n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": " \n    height={30}",
+              "space": " \n    "
+            },
+            " \n    className={styles.boundingBox}\n  />\n  <Label",
+            {
+              "kind": "attr",
+              "arg": "text",
+              "text": "\n    text=\"This is a long text that will be truncated with an ellipsis\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "x",
+              "text": "\n    x={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "y",
+              "text": "\n    y={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={150}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={30}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fontSize",
+              "text": "\n    fontSize={14}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "ellipsis",
+              "text": "\n    ellipsis",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fillColor",
+              "text": "\n    fillColor=\"#333\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "text",
+                "x",
+                "y",
+                "width",
+                "height",
+                "fontSize",
+                "ellipsis",
+                "fillColor"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</svg>;"
+          ]
+        },
+        "shapes-label--multi-line-truncation": {
+          "id": "shapes-label--multi-line-truncation",
+          "name": "Multi Line Truncation",
+          "snippet": "const MultiLineTruncation = () => <svg width=\"300\" height=\"150\">\n  <Rect \n    x={20} \n    y={20} \n    width={150} \n    height={80} \n    fillColor=\"none\" \n    strokeColor=\"#cccccc\" \n    strokeWidth={1}\n    strokeDasharray=\"4 2\"\n  />\n  <Label\n    text=\"This is a really long text that will be truncated after a certain number of lines. We want to show how the truncation works based on the available height.\"\n    x={20}\n    y={20}\n    width={150}\n    height={80}\n    fontSize={14}\n    lineHeight={1.3}\n    ellipsis\n    fillColor=\"#333\"\n  />\n</svg>;",
+          "template": [
+            "const MultiLineTruncation = () => <svg width=\"300\" height=\"150\">\n  <Rect",
+            {
+              "kind": "attr",
+              "arg": "x",
+              "text": " \n    x={20}",
+              "space": " \n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "y",
+              "text": " \n    y={20}",
+              "space": " \n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": " \n    width={150}",
+              "space": " \n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": " \n    height={80}",
+              "space": " \n    "
+            },
+            " \n    fillColor=\"none\" \n    strokeColor=\"#cccccc\" \n    strokeWidth={1}\n    strokeDasharray=\"4 2\"\n  />\n  <Label",
+            {
+              "kind": "attr",
+              "arg": "text",
+              "text": "\n    text=\"This is a really long text that will be truncated after a certain number of lines. We want to show how the truncation works based on the available height.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "x",
+              "text": "\n    x={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "y",
+              "text": "\n    y={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={150}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={80}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fontSize",
+              "text": "\n    fontSize={14}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "lineHeight",
+              "text": "\n    lineHeight={1.3}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "ellipsis",
+              "text": "\n    ellipsis",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fillColor",
+              "text": "\n    fillColor=\"#333\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "text",
+                "x",
+                "y",
+                "width",
+                "height",
+                "fontSize",
+                "lineHeight",
+                "ellipsis",
+                "fillColor"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</svg>;"
+          ]
+        },
+        "shapes-label--height-constrained-text": {
+          "id": "shapes-label--height-constrained-text",
+          "name": "Height Constrained Text",
+          "snippet": "const HeightConstrainedText = () => <svg width=\"300\" height=\"150\">\n  <rect \n    x={20} \n    y={20} \n    width={150} \n    height={40} \n    className={styles.errorBoundingBox}\n  />\n  <Label\n    text=\"This text will be truncated based on the available height, which is very small in this example.\"\n    x={20}\n    y={20}\n    width={150}\n    height={40}\n    fontSize={14}\n    lineHeight={1.3}\n    ellipsis\n    fillColor=\"#333\"\n  />\n</svg>;",
+          "template": [
+            "const HeightConstrainedText = () => <svg width=\"300\" height=\"150\">\n  <rect",
+            {
+              "kind": "attr",
+              "arg": "x",
+              "text": " \n    x={20}",
+              "space": " \n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "y",
+              "text": " \n    y={20}",
+              "space": " \n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": " \n    width={150}",
+              "space": " \n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": " \n    height={40}",
+              "space": " \n    "
+            },
+            " \n    className={styles.errorBoundingBox}\n  />\n  <Label",
+            {
+              "kind": "attr",
+              "arg": "text",
+              "text": "\n    text=\"This text will be truncated based on the available height, which is very small in this example.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "x",
+              "text": "\n    x={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "y",
+              "text": "\n    y={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={150}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={40}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fontSize",
+              "text": "\n    fontSize={14}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "lineHeight",
+              "text": "\n    lineHeight={1.3}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "ellipsis",
+              "text": "\n    ellipsis",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fillColor",
+              "text": "\n    fillColor=\"#333\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "text",
+                "x",
+                "y",
+                "width",
+                "height",
+                "fontSize",
+                "lineHeight",
+                "ellipsis",
+                "fillColor"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</svg>;"
+          ]
+        },
+        "shapes-label--extreme-height-constraint": {
+          "id": "shapes-label--extreme-height-constraint",
+          "name": "Extreme Height Constraint",
+          "snippet": "const ExtremeHeightConstraint = () => <svg width=\"300\" height=\"150\">\n  <rect \n    x={20} \n    y={20} \n    width={200} \n    height={20} \n    className={styles.errorBoundingBox}\n  />\n  <Label\n    text=\"This text has a very small height constraint that should only allow a single line of text with truncation.\"\n    x={20}\n    y={20}\n    width={200}\n    height={20}\n    fontSize={14}\n    lineHeight={1.3}\n    ellipsis\n    fillColor=\"#333\"\n  />\n</svg>;",
+          "template": [
+            "const ExtremeHeightConstraint = () => <svg width=\"300\" height=\"150\">\n  <rect",
+            {
+              "kind": "attr",
+              "arg": "x",
+              "text": " \n    x={20}",
+              "space": " \n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "y",
+              "text": " \n    y={20}",
+              "space": " \n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": " \n    width={200}",
+              "space": " \n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": " \n    height={20}",
+              "space": " \n    "
+            },
+            " \n    className={styles.errorBoundingBox}\n  />\n  <Label",
+            {
+              "kind": "attr",
+              "arg": "text",
+              "text": "\n    text=\"This text has a very small height constraint that should only allow a single line of text with truncation.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "x",
+              "text": "\n    x={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "y",
+              "text": "\n    y={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={200}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fontSize",
+              "text": "\n    fontSize={14}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "lineHeight",
+              "text": "\n    lineHeight={1.3}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "ellipsis",
+              "text": "\n    ellipsis",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fillColor",
+              "text": "\n    fillColor=\"#333\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "text",
+                "x",
+                "y",
+                "width",
+                "height",
+                "fontSize",
+                "lineHeight",
+                "ellipsis",
+                "fillColor"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</svg>;"
+          ]
+        },
+        "shapes-label--anchors": {
+          "id": "shapes-label--anchors",
+          "name": "Anchors",
+          "snippet": "const Anchors = () => (\n  <svg width=\"480\" height=\"600\">\n    {/* Grid for reference */}\n    <g className={styles.gridLine}>\n      {Array.from({ length: 16 }).map((_, i) => (\n        <line key={`h${i}`} x1={0} y1={i * 40} x2={480} y2={i * 40} />\n      ))}\n      {Array.from({ length: 13 }).map((_, i) => (\n        <line key={`v${i}`} x1={i * 40} y1={0} x2={i * 40} y2={600} />\n      ))}\n    </g>\n    \n    {/* Legend */}\n    <g transform=\"translate(160, 480)\">\n      <rect \n        x={0} \n        y={0} \n        width={160} \n        height={80} \n        fill=\"white\" \n        stroke=\"#cccccc\" \n        strokeWidth={1}\n      />\n      <circle cx={15} cy={25} r={3} fill=\"red\" />\n      <text x={25} y={29} fontSize=\"12\" fill=\"#333\">Anchor point</text>\n      <rect x={10} y={50} width={10} height={10} fill=\"none\" stroke=\"#cccccc\" strokeWidth={1} />\n      <text x={25} y={59} fontSize=\"12\" fill=\"#333\">Text bounding box</text>\n    </g>\n    \n    {/* 3x3 Grid of rotation anchors */}\n    {[\n      // Row 1 (Top row)\n      { row: 0, col: 0, anchor: 'topLeft', label: 'Top-Left' },\n      { row: 0, col: 1, anchor: 'topCenter', label: 'Top-Center' },\n      { row: 0, col: 2, anchor: 'topRight', label: 'Top-Right' },\n      \n      // Row 2 (Middle row)\n      { row: 1, col: 0, anchor: 'centerLeft', label: 'Center-Left' },\n      { row: 1, col: 1, anchor: 'center', label: 'Center' },\n      { row: 1, col: 2, anchor: 'centerRight', label: 'Center-Right' },\n      \n      // Row 3 (Bottom row)\n      { row: 2, col: 0, anchor: 'bottomLeft', label: 'Bottom-Left' },\n      { row: 2, col: 1, anchor: 'bottomCenter', label: 'Bottom-Center' },\n      { row: 2, col: 2, anchor: 'bottomRight', label: 'Bottom-Right' },\n    ].map((config, index) => {\n      // Calculate position in grid to align with the 40px background grid\n      const x = 40 + config.col * 160;\n      const y = 40 + config.row * 160;\n      \n      // Calculate anchor point coordinates for red dot\n      let anchorX = x;\n      let anchorY = y;\n      \n      // Horizontal anchor point\n      if (config.anchor.includes('Center') || config.anchor === 'center') anchorX += 40;\n      else if (config.anchor.includes('Right')) anchorX += 80;\n      \n      // Vertical anchor point\n      if (config.anchor.startsWith('center')) anchorY += 40;\n      else if (config.anchor.startsWith('bottom')) anchorY += 80;\n      \n      return (\n        <g key={index}>\n          <rect \n            x={x} \n            y={y} \n            width={80} \n            height={80} \n            fill=\"none\" \n            stroke=\"#cccccc\" \n            strokeWidth={1}\n          />\n          <circle cx={anchorX} cy={anchorY} r={3} fill=\"red\" />\n          <Label \n            text={config.label}\n            x={x} \n            y={y} \n            width={80} \n            height={80}\n            fontSize={12}\n            anchor={config.anchor as any}\n            fillColor=\"#333\"\n          />\n        </g>\n      );\n    })}\n  </svg>\n);",
+          "template": [
+            "const Anchors = () => (\n  <svg width=\"480\" height=\"600\">\n    {/* Grid for reference */}\n    <g className={styles.gridLine}>\n      {Array.from({ length: 16 }).map((_, i) => (\n        <line key={`h${i}`} x1={0} y1={i * 40} x2={480} y2={i * 40} />\n      ))}\n      {Array.from({ length: 13 }).map((_, i) => (\n        <line key={`v${i}`} x1={i * 40} y1={0} x2={i * 40} y2={600} />\n      ))}\n    </g>\n    \n    {/* Legend */}\n    <g transform=\"translate(160, 480)\">\n      <rect \n        x={0} \n        y={0} \n        width={160} \n        height={80} \n        fill=\"white\" \n        stroke=\"#cccccc\" \n        strokeWidth={1}\n      />\n      <circle cx={15} cy={25} r={3} fill=\"red\" />\n      <text x={25} y={29} fontSize=\"12\" fill=\"#333\">Anchor point</text>\n      <rect x={10} y={50} width={10} height={10} fill=\"none\" stroke=\"#cccccc\" strokeWidth={1} />\n      <text x={25} y={59} fontSize=\"12\" fill=\"#333\">Text bounding box</text>\n    </g>\n    \n    {/* 3x3 Grid of rotation anchors */}\n    {[\n      // Row 1 (Top row)\n      { row: 0, col: 0, anchor: 'topLeft', label: 'Top-Left' },\n      { row: 0, col: 1, anchor: 'topCenter', label: 'Top-Center' },\n      { row: 0, col: 2, anchor: 'topRight', label: 'Top-Right' },\n      \n      // Row 2 (Middle row)\n      { row: 1, col: 0, anchor: 'centerLeft', label: 'Center-Left' },\n      { row: 1, col: 1, anchor: 'center', label: 'Center' },\n      { row: 1, col: 2, anchor: 'centerRight', label: 'Center-Right' },\n      \n      // Row 3 (Bottom row)\n      { row: 2, col: 0, anchor: 'bottomLeft', label: 'Bottom-Left' },\n      { row: 2, col: 1, anchor: 'bottomCenter', label: 'Bottom-Center' },\n      { row: 2, col: 2, anchor: 'bottomRight', label: 'Bottom-Right' },\n    ].map((config, index) => {\n      // Calculate position in grid to align with the 40px background grid\n      const x = 40 + config.col * 160;\n      const y = 40 + config.row * 160;\n      \n      // Calculate anchor point coordinates for red dot\n      let anchorX = x;\n      let anchorY = y;\n      \n      // Horizontal anchor point\n      if (config.anchor.includes('Center') || config.anchor === 'center') anchorX += 40;\n      else if (config.anchor.includes('Right')) anchorX += 80;\n      \n      // Vertical anchor point\n      if (config.anchor.startsWith('center')) anchorY += 40;\n      else if (config.anchor.startsWith('bottom')) anchorY += 80;\n      \n      return (\n        <g key={index}>\n          <rect \n            x={x} \n            y={y} \n            width={80} \n            height={80} \n            fill=\"none\" \n            stroke=\"#cccccc\" \n            strokeWidth={1}\n          />\n          <circle cx={anchorX} cy={anchorY} r={3} fill=\"red\" />\n          <Label \n            text={config.label}\n            x={x} \n            y={y} \n            width={80} \n            height={80}\n            fontSize={12}\n            anchor={config.anchor as any}\n            fillColor=\"#333\"\n          />\n        </g>\n      );\n    })}\n  </svg>\n);"
+          ]
+        },
+        "shapes-label--rotation": {
+          "id": "shapes-label--rotation",
+          "name": "Rotation",
+          "snippet": "const Rotation = () => (\n  <svg width=\"480\" height=\"600\">\n    {/* Grid for reference */}\n    <g stroke=\"#eee\" strokeWidth={1}>\n      {Array.from({ length: 16 }).map((_, i) => (\n        <line key={`h${i}`} x1={0} y1={i * 40} x2={480} y2={i * 40} />\n      ))}\n      {Array.from({ length: 13 }).map((_, i) => (\n        <line key={`v${i}`} x1={i * 40} y1={0} x2={i * 40} y2={600} />\n      ))}\n    </g>\n    \n    {/* Legend */}\n    <g transform=\"translate(160, 480)\">\n      <rect \n        x={0} \n        y={0} \n        width={160} \n        height={80} \n        fill=\"white\" \n        stroke=\"#cccccc\" \n        strokeWidth={1}\n      />\n      <circle cx={15} cy={25} r={3} fill=\"red\" />\n      <text x={25} y={29} fontSize=\"12\" fill=\"#333\">Anchor point</text>\n      <rect x={10} y={50} width={10} height={10} fill=\"none\" stroke=\"#cccccc\" strokeWidth={1} />\n      <text x={25} y={59} fontSize=\"12\" fill=\"#333\">Text bounding box</text>\n    </g>\n    \n    {/* 3x3 Grid of rotation anchors */}\n    {[\n      // Row 1 (Top row)\n      { row: 0, col: 0, anchor: 'topLeft', label: 'Top-Left' },\n      { row: 0, col: 1, anchor: 'topCenter', label: 'Top-Center' },\n      { row: 0, col: 2, anchor: 'topRight', label: 'Top-Right' },\n      \n      // Row 2 (Middle row)\n      { row: 1, col: 0, anchor: 'centerLeft', label: 'Center-Left' },\n      { row: 1, col: 1, anchor: 'center', label: 'Center' },\n      { row: 1, col: 2, anchor: 'centerRight', label: 'Center-Right' },\n      \n      // Row 3 (Bottom row)\n      { row: 2, col: 0, anchor: 'bottomLeft', label: 'Bottom-Left' },\n      { row: 2, col: 1, anchor: 'bottomCenter', label: 'Bottom-Center' },\n      { row: 2, col: 2, anchor: 'bottomRight', label: 'Bottom-Right' },\n    ].map((config, index) => {\n      // Calculate position in grid to align with the 40px background grid\n      const x = 40 + config.col * 160;\n      const y = 40 + config.row * 160;\n      \n      // Calculate anchor point coordinates for red dot\n      let anchorX = x;\n      let anchorY = y;\n      \n      // Horizontal anchor point\n      if (config.anchor.includes('Center') || config.anchor === 'center') anchorX += 40;\n      else if (config.anchor.includes('Right')) anchorX += 80;\n      \n      // Vertical anchor point\n      if (config.anchor.startsWith('center')) anchorY += 40;\n      else if (config.anchor.startsWith('bottom')) anchorY += 80;\n      \n      return (\n        <g key={index}>\n          <rect \n            x={x} \n            y={y} \n            width={80} \n            height={80} \n            fill=\"none\" \n            stroke=\"#cccccc\" \n            strokeWidth={1}\n          />\n          <circle cx={anchorX} cy={anchorY} r={3} fill=\"red\" />\n          <Label \n            text={config.label}\n            x={x} \n            y={y} \n            width={80} \n            height={80}\n            fontSize={12}\n            anchor={config.anchor as any}\n            fillColor=\"#333\"\n            rotation={45}\n          />\n        </g>\n      );\n    })}\n  </svg>\n);",
+          "template": [
+            "const Rotation = () => (\n  <svg width=\"480\" height=\"600\">\n    {/* Grid for reference */}\n    <g stroke=\"#eee\" strokeWidth={1}>\n      {Array.from({ length: 16 }).map((_, i) => (\n        <line key={`h${i}`} x1={0} y1={i * 40} x2={480} y2={i * 40} />\n      ))}\n      {Array.from({ length: 13 }).map((_, i) => (\n        <line key={`v${i}`} x1={i * 40} y1={0} x2={i * 40} y2={600} />\n      ))}\n    </g>\n    \n    {/* Legend */}\n    <g transform=\"translate(160, 480)\">\n      <rect \n        x={0} \n        y={0} \n        width={160} \n        height={80} \n        fill=\"white\" \n        stroke=\"#cccccc\" \n        strokeWidth={1}\n      />\n      <circle cx={15} cy={25} r={3} fill=\"red\" />\n      <text x={25} y={29} fontSize=\"12\" fill=\"#333\">Anchor point</text>\n      <rect x={10} y={50} width={10} height={10} fill=\"none\" stroke=\"#cccccc\" strokeWidth={1} />\n      <text x={25} y={59} fontSize=\"12\" fill=\"#333\">Text bounding box</text>\n    </g>\n    \n    {/* 3x3 Grid of rotation anchors */}\n    {[\n      // Row 1 (Top row)\n      { row: 0, col: 0, anchor: 'topLeft', label: 'Top-Left' },\n      { row: 0, col: 1, anchor: 'topCenter', label: 'Top-Center' },\n      { row: 0, col: 2, anchor: 'topRight', label: 'Top-Right' },\n      \n      // Row 2 (Middle row)\n      { row: 1, col: 0, anchor: 'centerLeft', label: 'Center-Left' },\n      { row: 1, col: 1, anchor: 'center', label: 'Center' },\n      { row: 1, col: 2, anchor: 'centerRight', label: 'Center-Right' },\n      \n      // Row 3 (Bottom row)\n      { row: 2, col: 0, anchor: 'bottomLeft', label: 'Bottom-Left' },\n      { row: 2, col: 1, anchor: 'bottomCenter', label: 'Bottom-Center' },\n      { row: 2, col: 2, anchor: 'bottomRight', label: 'Bottom-Right' },\n    ].map((config, index) => {\n      // Calculate position in grid to align with the 40px background grid\n      const x = 40 + config.col * 160;\n      const y = 40 + config.row * 160;\n      \n      // Calculate anchor point coordinates for red dot\n      let anchorX = x;\n      let anchorY = y;\n      \n      // Horizontal anchor point\n      if (config.anchor.includes('Center') || config.anchor === 'center') anchorX += 40;\n      else if (config.anchor.includes('Right')) anchorX += 80;\n      \n      // Vertical anchor point\n      if (config.anchor.startsWith('center')) anchorY += 40;\n      else if (config.anchor.startsWith('bottom')) anchorY += 80;\n      \n      return (\n        <g key={index}>\n          <rect \n            x={x} \n            y={y} \n            width={80} \n            height={80} \n            fill=\"none\" \n            stroke=\"#cccccc\" \n            strokeWidth={1}\n          />\n          <circle cx={anchorX} cy={anchorY} r={3} fill=\"red\" />\n          <Label \n            text={config.label}\n            x={x} \n            y={y} \n            width={80} \n            height={80}\n            fontSize={12}\n            anchor={config.anchor as any}\n            fillColor=\"#333\"\n            rotation={45}\n          />\n        </g>\n      );\n    })}\n  </svg>\n);"
+          ]
+        },
+        "shapes-label--truncated-rotation": {
+          "id": "shapes-label--truncated-rotation",
+          "name": "Truncated Rotation",
+          "snippet": "const TruncatedRotation = () => (\n  <svg width=\"480\" height=\"600\">\n    {/* Grid for reference */}\n    <g stroke=\"#eee\" strokeWidth={1}>\n      {Array.from({ length: 16 }).map((_, i) => (\n        <line key={`h${i}`} x1={0} y1={i * 40} x2={480} y2={i * 40} />\n      ))}\n      {Array.from({ length: 13 }).map((_, i) => (\n        <line key={`v${i}`} x1={i * 40} y1={0} x2={i * 40} y2={600} />\n      ))}\n    </g>\n    \n    {/* Legend */}\n    <g transform=\"translate(160, 480)\">\n      <rect \n        x={0} \n        y={0} \n        width={160} \n        height={80} \n        fill=\"white\" \n        stroke=\"#cccccc\" \n        strokeWidth={1}\n      />\n      <circle cx={15} cy={25} r={3} fill=\"red\" />\n      <text x={25} y={29} fontSize=\"12\" fill=\"#333\">Anchor point</text>\n      <rect x={10} y={50} width={10} height={10} fill=\"none\" stroke=\"#cccccc\" strokeWidth={1} />\n      <text x={25} y={59} fontSize=\"12\" fill=\"#333\">Text bounding box</text>\n    </g>\n    \n    {/* 3x3 Grid of rotation anchors */}\n    {[\n      // Row 1 (Top row)\n      { row: 0, col: 0, anchor: 'topLeft', label: 'Top-Left' },\n      { row: 0, col: 1, anchor: 'topCenter', label: 'Top-Center' },\n      { row: 0, col: 2, anchor: 'topRight', label: 'Top-Right' },\n      \n      // Row 2 (Middle row)\n      { row: 1, col: 0, anchor: 'centerLeft', label: 'Center-Left' },\n      { row: 1, col: 1, anchor: 'center', label: 'Center' },\n      { row: 1, col: 2, anchor: 'centerRight', label: 'Center-Right' },\n      \n      // Row 3 (Bottom row)\n      { row: 2, col: 0, anchor: 'bottomLeft', label: 'Bottom-Left' },\n      { row: 2, col: 1, anchor: 'bottomCenter', label: 'Bottom-Center' },\n      { row: 2, col: 2, anchor: 'bottomRight', label: 'Bottom-Right' },\n    ].map((config, index) => {\n      // Calculate position in grid to align with the 40px background grid\n      const x = 40 + config.col * 160;\n      const y = 40 + config.row * 160;\n      \n      // Calculate anchor point coordinates for red dot\n      let anchorX = x;\n      let anchorY = y;\n      \n      // Horizontal anchor point\n      if (config.anchor.includes('Center') || config.anchor === 'center') anchorX += 40;\n      else if (config.anchor.includes('Right')) anchorX += 80;\n      \n      // Vertical anchor point\n      if (config.anchor.startsWith('center')) anchorY += 40;\n      else if (config.anchor.startsWith('bottom')) anchorY += 80;\n      \n      return (\n        <g key={index}>\n          <rect \n            x={x} \n            y={y} \n            width={80} \n            height={80} \n            fill=\"none\" \n            stroke=\"#cccccc\" \n            strokeWidth={1}\n          />\n          <circle cx={anchorX} cy={anchorY} r={3} fill=\"red\" />\n          <Label \n            text=\"This is a long text that will be truncated with rotation applied to demonstrate both features working together\"\n            x={x} \n            y={y} \n            width={80} \n            height={80}\n            fontSize={12}\n            lineHeight={1.3}\n            anchor={config.anchor as any}\n            fillColor=\"#333\"\n            rotation={25}\n            ellipsis={true}\n          />\n        </g>\n      );\n    })}\n  </svg>\n);",
+          "template": [
+            "const TruncatedRotation = () => (\n  <svg width=\"480\" height=\"600\">\n    {/* Grid for reference */}\n    <g stroke=\"#eee\" strokeWidth={1}>\n      {Array.from({ length: 16 }).map((_, i) => (\n        <line key={`h${i}`} x1={0} y1={i * 40} x2={480} y2={i * 40} />\n      ))}\n      {Array.from({ length: 13 }).map((_, i) => (\n        <line key={`v${i}`} x1={i * 40} y1={0} x2={i * 40} y2={600} />\n      ))}\n    </g>\n    \n    {/* Legend */}\n    <g transform=\"translate(160, 480)\">\n      <rect \n        x={0} \n        y={0} \n        width={160} \n        height={80} \n        fill=\"white\" \n        stroke=\"#cccccc\" \n        strokeWidth={1}\n      />\n      <circle cx={15} cy={25} r={3} fill=\"red\" />\n      <text x={25} y={29} fontSize=\"12\" fill=\"#333\">Anchor point</text>\n      <rect x={10} y={50} width={10} height={10} fill=\"none\" stroke=\"#cccccc\" strokeWidth={1} />\n      <text x={25} y={59} fontSize=\"12\" fill=\"#333\">Text bounding box</text>\n    </g>\n    \n    {/* 3x3 Grid of rotation anchors */}\n    {[\n      // Row 1 (Top row)\n      { row: 0, col: 0, anchor: 'topLeft', label: 'Top-Left' },\n      { row: 0, col: 1, anchor: 'topCenter', label: 'Top-Center' },\n      { row: 0, col: 2, anchor: 'topRight', label: 'Top-Right' },\n      \n      // Row 2 (Middle row)\n      { row: 1, col: 0, anchor: 'centerLeft', label: 'Center-Left' },\n      { row: 1, col: 1, anchor: 'center', label: 'Center' },\n      { row: 1, col: 2, anchor: 'centerRight', label: 'Center-Right' },\n      \n      // Row 3 (Bottom row)\n      { row: 2, col: 0, anchor: 'bottomLeft', label: 'Bottom-Left' },\n      { row: 2, col: 1, anchor: 'bottomCenter', label: 'Bottom-Center' },\n      { row: 2, col: 2, anchor: 'bottomRight', label: 'Bottom-Right' },\n    ].map((config, index) => {\n      // Calculate position in grid to align with the 40px background grid\n      const x = 40 + config.col * 160;\n      const y = 40 + config.row * 160;\n      \n      // Calculate anchor point coordinates for red dot\n      let anchorX = x;\n      let anchorY = y;\n      \n      // Horizontal anchor point\n      if (config.anchor.includes('Center') || config.anchor === 'center') anchorX += 40;\n      else if (config.anchor.includes('Right')) anchorX += 80;\n      \n      // Vertical anchor point\n      if (config.anchor.startsWith('center')) anchorY += 40;\n      else if (config.anchor.startsWith('bottom')) anchorY += 80;\n      \n      return (\n        <g key={index}>\n          <rect \n            x={x} \n            y={y} \n            width={80} \n            height={80} \n            fill=\"none\" \n            stroke=\"#cccccc\" \n            strokeWidth={1}\n          />\n          <circle cx={anchorX} cy={anchorY} r={3} fill=\"red\" />\n          <Label \n            text=\"This is a long text that will be truncated with rotation applied to demonstrate both features working together\"\n            x={x} \n            y={y} \n            width={80} \n            height={80}\n            fontSize={12}\n            lineHeight={1.3}\n            anchor={config.anchor as any}\n            fillColor=\"#333\"\n            rotation={25}\n            ellipsis={true}\n          />\n        </g>\n      );\n    })}\n  </svg>\n);"
+          ]
+        },
+        "shapes-label--vertical-centering-test": {
+          "id": "shapes-label--vertical-centering-test",
+          "name": "Vertical Centering Test",
+          "snippet": "const VerticalCenteringTest = () => (\n  <svg width=\"500\" height=\"300\">\n    {/* Background grid */}\n    <g stroke=\"#eee\" strokeWidth={1}>\n      {Array.from({ length: 8 }).map((_, i) => (\n        <line key={`h${i}`} x1={0} y1={i * 40} x2={500} y2={i * 40} />\n      ))}\n      {Array.from({ length: 13 }).map((_, i) => (\n        <line key={`v${i}`} x1={i * 40} y1={0} x2={i * 40} y2={300} />\n      ))}\n    </g>\n    \n    {/* Test with rectangular box */}\n    <g transform=\"translate(50, 50)\">\n      <rect \n        x={0} \n        y={0} \n        width={180} \n        height={50} \n        fill=\"none\" \n        stroke=\"#cccccc\" \n        strokeWidth={1}\n      />\n      {/* Horizontal center line */}\n      <line \n        x1={0} \n        y1={25} \n        x2={180} \n        y2={25} \n        stroke=\"red\" \n        strokeWidth={0.5} \n        strokeDasharray=\"2 2\"\n      />\n      {/* Vertical center line */}\n      <line \n        x1={90} \n        y1={0} \n        x2={90} \n        y2={50} \n        stroke=\"red\" \n        strokeWidth={0.5} \n        strokeDasharray=\"2 2\"\n      />\n      <Label \n        text=\"Centered Text\" \n        x={0} \n        y={0} \n        width={180} \n        height={50}\n        fontSize={16}\n        anchor=\"center\"\n        fillColor=\"#333\"\n      />\n    </g>\n    \n    {/* Test with square box */}\n    <g transform=\"translate(300, 50)\">\n      <rect \n        x={0} \n        y={0} \n        width={100} \n        height={100} \n        fill=\"none\" \n        stroke=\"#cccccc\" \n        strokeWidth={1}\n      />\n      {/* Horizontal center line */}\n      <line \n        x1={0} \n        y1={50} \n        x2={100} \n        y2={50} \n        stroke=\"red\" \n        strokeWidth={0.5} \n        strokeDasharray=\"2 2\"\n      />\n      {/* Vertical center line */}\n      <line \n        x1={50} \n        y1={0} \n        x2={50} \n        y2={100} \n        stroke=\"red\" \n        strokeWidth={0.5} \n        strokeDasharray=\"2 2\"\n      />\n      <Label \n        text=\"Square\" \n        x={0} \n        y={0} \n        width={100} \n        height={100}\n        fontSize={16}\n        anchor=\"center\"\n        fillColor=\"#333\"\n      />\n    </g>\n    \n    {/* Test with rotation */}\n    <g transform=\"translate(125, 180)\">\n      <rect \n        x={0} \n        y={0} \n        width={150} \n        height={80} \n        fill=\"none\" \n        stroke=\"#cccccc\" \n        strokeWidth={1}\n      />\n      {/* Horizontal center line */}\n      <line \n        x1={0} \n        y1={40} \n        x2={150} \n        y2={40} \n        stroke=\"red\" \n        strokeWidth={0.5} \n        strokeDasharray=\"2 2\"\n      />\n      {/* Vertical center line */}\n      <line \n        x1={75} \n        y1={0} \n        x2={75} \n        y2={80} \n        stroke=\"red\" \n        strokeWidth={0.5} \n        strokeDasharray=\"2 2\"\n      />\n      {/* Center point */}\n      <circle cx={75} cy={40} r={3} fill=\"red\" />\n      <Label \n        text=\"Rotated Center\" \n        x={0} \n        y={0} \n        width={150} \n        height={80}\n        fontSize={16}\n        anchor=\"center\"\n        rotation={15}\n        fillColor=\"#333\"\n      />\n    </g>\n  </svg>\n);",
+          "template": [
+            "const VerticalCenteringTest = () => (\n  <svg width=\"500\" height=\"300\">\n    {/* Background grid */}\n    <g stroke=\"#eee\" strokeWidth={1}>\n      {Array.from({ length: 8 }).map((_, i) => (\n        <line key={`h${i}`} x1={0} y1={i * 40} x2={500} y2={i * 40} />\n      ))}\n      {Array.from({ length: 13 }).map((_, i) => (\n        <line key={`v${i}`} x1={i * 40} y1={0} x2={i * 40} y2={300} />\n      ))}\n    </g>\n    \n    {/* Test with rectangular box */}\n    <g transform=\"translate(50, 50)\">\n      <rect \n        x={0} \n        y={0} \n        width={180} \n        height={50} \n        fill=\"none\" \n        stroke=\"#cccccc\" \n        strokeWidth={1}\n      />\n      {/* Horizontal center line */}\n      <line \n        x1={0} \n        y1={25} \n        x2={180} \n        y2={25} \n        stroke=\"red\" \n        strokeWidth={0.5} \n        strokeDasharray=\"2 2\"\n      />\n      {/* Vertical center line */}\n      <line \n        x1={90} \n        y1={0} \n        x2={90} \n        y2={50} \n        stroke=\"red\" \n        strokeWidth={0.5} \n        strokeDasharray=\"2 2\"\n      />\n      <Label \n        text=\"Centered Text\" \n        x={0} \n        y={0} \n        width={180} \n        height={50}\n        fontSize={16}\n        anchor=\"center\"\n        fillColor=\"#333\"\n      />\n    </g>\n    \n    {/* Test with square box */}\n    <g transform=\"translate(300, 50)\">\n      <rect \n        x={0} \n        y={0} \n        width={100} \n        height={100} \n        fill=\"none\" \n        stroke=\"#cccccc\" \n        strokeWidth={1}\n      />\n      {/* Horizontal center line */}\n      <line \n        x1={0} \n        y1={50} \n        x2={100} \n        y2={50} \n        stroke=\"red\" \n        strokeWidth={0.5} \n        strokeDasharray=\"2 2\"\n      />\n      {/* Vertical center line */}\n      <line \n        x1={50} \n        y1={0} \n        x2={50} \n        y2={100} \n        stroke=\"red\" \n        strokeWidth={0.5} \n        strokeDasharray=\"2 2\"\n      />\n      <Label \n        text=\"Square\" \n        x={0} \n        y={0} \n        width={100} \n        height={100}\n        fontSize={16}\n        anchor=\"center\"\n        fillColor=\"#333\"\n      />\n    </g>\n    \n    {/* Test with rotation */}\n    <g transform=\"translate(125, 180)\">\n      <rect \n        x={0} \n        y={0} \n        width={150} \n        height={80} \n        fill=\"none\" \n        stroke=\"#cccccc\" \n        strokeWidth={1}\n      />\n      {/* Horizontal center line */}\n      <line \n        x1={0} \n        y1={40} \n        x2={150} \n        y2={40} \n        stroke=\"red\" \n        strokeWidth={0.5} \n        strokeDasharray=\"2 2\"\n      />\n      {/* Vertical center line */}\n      <line \n        x1={75} \n        y1={0} \n        x2={75} \n        y2={80} \n        stroke=\"red\" \n        strokeWidth={0.5} \n        strokeDasharray=\"2 2\"\n      />\n      {/* Center point */}\n      <circle cx={75} cy={40} r={3} fill=\"red\" />\n      <Label \n        text=\"Rotated Center\" \n        x={0} \n        y={0} \n        width={150} \n        height={80}\n        fontSize={16}\n        anchor=\"center\"\n        rotation={15}\n        fillColor=\"#333\"\n      />\n    </g>\n  </svg>\n);"
+          ]
+        },
+        "shapes-label--anchor-position-demo": {
+          "id": "shapes-label--anchor-position-demo",
+          "name": "Anchor Position Demo",
+          "snippet": "const AnchorPositionDemo = () => (\n  <svg width=\"600\" height=\"400\">\n    <g stroke=\"#eee\" strokeWidth={1}>\n      {Array.from({ length: 10 }).map((_, i) => (\n        <line key={`h${i}`} x1={0} y1={i * 40} x2={600} y2={i * 40} />\n      ))}\n      {Array.from({ length: 15 }).map((_, i) => (\n        <line key={`v${i}`} x1={i * 40} y1={0} x2={i * 40} y2={400} />\n      ))}\n    </g>\n    \n    <text x={20} y={30} fontSize={16} fontWeight=\"bold\">Anchor Position Examples</text>\n    <text x={20} y={50} fontSize={12}>Each label shows its anchor name and uses that same anchor position</text>\n    \n    <g transform=\"translate(100, 100)\">\n      <rect \n        x={0} \n        y={0} \n        width={400} \n        height={200} \n        fill=\"none\" \n        stroke=\"#aaaaaa\" \n        strokeWidth={1}\n      />\n      \n      {[\n        'topLeft', 'topCenter', 'topRight', \n        'centerLeft', 'center', 'centerRight', \n        'bottomLeft', 'bottomCenter', 'bottomRight'\n      ].map((anchorPos, i) => {\n        // Calculate position coordinates\n        const col = i % 3;\n        const row = Math.floor(i / 3);\n        const x = col * 200;\n        const y = row * 100;\n        \n        return (\n          <g key={anchorPos}>\n            <circle cx={x} cy={y} r={3} fill=\"red\" />\n            <Label \n              text={anchorPos}\n              x={x} \n              y={y}\n              width={100}\n              height={40}\n              anchor={anchorPos as any}\n              fontSize={12}\n              fillColor=\"#333\"\n            />\n          </g>\n        );\n      })}\n    </g>\n  </svg>\n);",
+          "template": [
+            "const AnchorPositionDemo = () => (\n  <svg width=\"600\" height=\"400\">\n    <g stroke=\"#eee\" strokeWidth={1}>\n      {Array.from({ length: 10 }).map((_, i) => (\n        <line key={`h${i}`} x1={0} y1={i * 40} x2={600} y2={i * 40} />\n      ))}\n      {Array.from({ length: 15 }).map((_, i) => (\n        <line key={`v${i}`} x1={i * 40} y1={0} x2={i * 40} y2={400} />\n      ))}\n    </g>\n    \n    <text x={20} y={30} fontSize={16} fontWeight=\"bold\">Anchor Position Examples</text>\n    <text x={20} y={50} fontSize={12}>Each label shows its anchor name and uses that same anchor position</text>\n    \n    <g transform=\"translate(100, 100)\">\n      <rect \n        x={0} \n        y={0} \n        width={400} \n        height={200} \n        fill=\"none\" \n        stroke=\"#aaaaaa\" \n        strokeWidth={1}\n      />\n      \n      {[\n        'topLeft', 'topCenter', 'topRight', \n        'centerLeft', 'center', 'centerRight', \n        'bottomLeft', 'bottomCenter', 'bottomRight'\n      ].map((anchorPos, i) => {\n        // Calculate position coordinates\n        const col = i % 3;\n        const row = Math.floor(i / 3);\n        const x = col * 200;\n        const y = row * 100;\n        \n        return (\n          <g key={anchorPos}>\n            <circle cx={x} cy={y} r={3} fill=\"red\" />\n            <Label \n              text={anchorPos}\n              x={x} \n              y={y}\n              width={100}\n              height={40}\n              anchor={anchorPos as any}\n              fontSize={12}\n              fillColor=\"#333\"\n            />\n          </g>\n        );\n      })}\n    </g>\n  </svg>\n);"
+          ]
+        },
+        "shapes-label--with-tooltip": {
+          "id": "shapes-label--with-tooltip",
+          "name": "With Tooltip",
+          "snippet": "const WithTooltip = () => <svg width=\"300\" height=\"150\">\n  <Label\n    text=\"Label with tooltip\"\n    x={50}\n    y={50}\n    width={200}\n    height={50}\n    fontSize={16}\n    fillColor=\"#000000\"\n    anchor=\"center\"\n    tooltipContent=\"This is a text label with a tooltip\"\n    isTooltipActive\n  />\n</svg>;",
+          "template": [
+            "const WithTooltip = () => <svg width=\"300\" height=\"150\">\n  <Label",
+            {
+              "kind": "attr",
+              "arg": "text",
+              "text": "\n    text=\"Label with tooltip\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "x",
+              "text": "\n    x={50}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "y",
+              "text": "\n    y={50}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={200}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={50}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fontSize",
+              "text": "\n    fontSize={16}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fillColor",
+              "text": "\n    fillColor=\"#000000\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "anchor",
+              "text": "\n    anchor=\"center\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tooltipContent",
+              "text": "\n    tooltipContent=\"This is a text label with a tooltip\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isTooltipActive",
+              "text": "\n    isTooltipActive",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "text",
+                "x",
+                "y",
+                "width",
+                "height",
+                "fontSize",
+                "fillColor",
+                "anchor",
+                "tooltipContent",
+                "isTooltipActive"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</svg>;"
+          ]
+        },
+        "shapes-label--with-custom-tooltip": {
+          "id": "shapes-label--with-custom-tooltip",
+          "name": "With Custom Tooltip",
+          "snippet": "const WithCustomTooltip = () => <svg width=\"300\" height=\"150\">\n  <Label\n    text=\"Hover for info\"\n    x={50}\n    y={50}\n    width={200}\n    height={50}\n    fontSize={16}\n    fontWeight=\"bold\"\n    fillColor=\"#3366CC\"\n    anchor=\"center\"\n    tooltipContent={<div style={{ textAlign: 'left', padding: '2px' }}>\n      <h4 style={{ margin: '0 0 5px 0' }}>Label Info</h4>\n      <ul style={{ margin: 0, paddingLeft: 15 }}>\n        <li>Font Size: 16px</li>\n        <li>Font Weight: Bold</li>\n        <li>Color: #3366CC</li>\n      </ul>\n    </div>}\n    isTooltipActive\n    tooltipStyle={{\n      placement: 'top',\n      backgroundColor: 'rgba(0, 0, 0, 0.85)',\n      padding: '10px 14px',\n      borderRadius: '6px',\n    }}\n  />\n</svg>;",
+          "template": [
+            "const WithCustomTooltip = () => <svg width=\"300\" height=\"150\">\n  <Label",
+            {
+              "kind": "attr",
+              "arg": "text",
+              "text": "\n    text=\"Hover for info\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "x",
+              "text": "\n    x={50}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "y",
+              "text": "\n    y={50}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={200}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={50}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fontSize",
+              "text": "\n    fontSize={16}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fontWeight",
+              "text": "\n    fontWeight=\"bold\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fillColor",
+              "text": "\n    fillColor=\"#3366CC\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "anchor",
+              "text": "\n    anchor=\"center\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tooltipContent",
+              "text": "\n    tooltipContent={<div style={{ textAlign: 'left', padding: '2px' }}>\n      <h4 style={{ margin: '0 0 5px 0' }}>Label Info</h4>\n      <ul style={{ margin: 0, paddingLeft: 15 }}>\n        <li>Font Size: 16px</li>\n        <li>Font Weight: Bold</li>\n        <li>Color: #3366CC</li>\n      </ul>\n    </div>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isTooltipActive",
+              "text": "\n    isTooltipActive",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tooltipStyle",
+              "text": "\n    tooltipStyle={{\n      placement: 'top',\n      backgroundColor: 'rgba(0, 0, 0, 0.85)',\n      padding: '10px 14px',\n      borderRadius: '6px',\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "text",
+                "x",
+                "y",
+                "width",
+                "height",
+                "fontSize",
+                "fontWeight",
+                "fillColor",
+                "anchor",
+                "tooltipContent",
+                "isTooltipActive",
+                "tooltipStyle"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</svg>;"
+          ]
+        },
+        "shapes-label--auto-sizing": {
+          "id": "shapes-label--auto-sizing",
+          "name": "Auto Sizing",
+          "snippet": "const AutoSizing = () => <svg width=\"400\" height=\"200\">\n  <Label\n    text=\"This text will size automatically\"\n    x={50}\n    y={50}\n    fontSize={16}\n    fillColor=\"#000000\"\n    anchor=\"topLeft\"\n    backgroundColor=\"#f0f0f0\"\n    borderWidth={2}\n    borderColor=\"#3366CC\"\n  />\n  <text x={10} y={180} fontSize=\"12\" fill=\"#666\">\n    No width/height specified - auto-sizing based on text content\n  </text>\n</svg>;",
+          "template": [
+            "const AutoSizing = () => <svg width=\"400\" height=\"200\">\n  <Label",
+            {
+              "kind": "attr",
+              "arg": "text",
+              "text": "\n    text=\"This text will size automatically\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "x",
+              "text": "\n    x={50}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "y",
+              "text": "\n    y={50}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fontSize",
+              "text": "\n    fontSize={16}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fillColor",
+              "text": "\n    fillColor=\"#000000\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "anchor",
+              "text": "\n    anchor=\"topLeft\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "backgroundColor",
+              "text": "\n    backgroundColor=\"#f0f0f0\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "borderWidth",
+              "text": "\n    borderWidth={2}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "borderColor",
+              "text": "\n    borderColor=\"#3366CC\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "text",
+                "x",
+                "y",
+                "fontSize",
+                "fillColor",
+                "anchor",
+                "backgroundColor",
+                "borderWidth",
+                "borderColor"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n  <text x={10} y={180} fontSize=\"12\" fill=\"#666\">\n    No width/height specified - auto-sizing based on text content\n  </text>\n</svg>;"
+          ]
+        },
+        "shapes-label--with-min-max-constraints": {
+          "id": "shapes-label--with-min-max-constraints",
+          "name": "With Min Max Constraints",
+          "snippet": "const WithMinMaxConstraints = () => (\n  <svg width=\"600\" height=\"400\">\n    <text x={20} y={30} fontSize={16} fontWeight=\"bold\">Min/Max Width and Height Constraints</text>\n    \n    {/* Short text with minWidth */}\n    <g transform=\"translate(50, 60)\">\n      <text x={0} y={-10} fontSize={12} fill=\"#666\">Short text with minWidth=150</text>\n      <Label \n        text=\"Short\"\n        minWidth={150}\n        fontSize={14}\n        backgroundColor=\"#e6f3ff\"\n        borderWidth={1}\n        borderColor=\"#3366CC\"\n      />\n    </g>\n    \n    {/* Long text with maxWidth */}\n    <g transform=\"translate(50, 140)\">\n      <text x={0} y={-10} fontSize={12} fill=\"#666\">Long text with maxWidth=200</text>\n      <Label \n        text=\"This is a very long text that would normally be wider but is constrained by maxWidth\"\n        maxWidth={200}\n        fontSize={14}\n        backgroundColor=\"#fff0e6\"\n        borderWidth={1}\n        borderColor=\"#ff6600\"\n        ellipsis={true}\n      />\n    </g>\n    \n    {/* Single line with minHeight */}\n    <g transform=\"translate(50, 220)\">\n      <text x={0} y={-10} fontSize={12} fill=\"#666\">Single line with minHeight=60</text>\n      <Label \n        text=\"Single line\"\n        minHeight={60}\n        fontSize={14}\n        anchor=\"center\"\n        backgroundColor=\"#f0fff0\"\n        borderWidth={1}\n        borderColor=\"#00cc00\"\n      />\n    </g>\n    \n    {/* Multiple constraints combined */}\n    <g transform=\"translate(350, 60)\">\n      <text x={0} y={-10} fontSize={12} fill=\"#666\">Combined: minWidth=120, maxWidth=180, minHeight=40</text>\n      <Label \n        text=\"Constrained text with multiple limits applied\"\n        minWidth={120}\n        maxWidth={180}\n        minHeight={40}\n        fontSize={14}\n        anchor=\"center\"\n        backgroundColor=\"#ffe6f0\"\n        borderWidth={1}\n        borderColor=\"#cc0066\"\n      />\n    </g>\n  </svg>\n);",
+          "template": [
+            "const WithMinMaxConstraints = () => (\n  <svg width=\"600\" height=\"400\">\n    <text x={20} y={30} fontSize={16} fontWeight=\"bold\">Min/Max Width and Height Constraints</text>\n    \n    {/* Short text with minWidth */}\n    <g transform=\"translate(50, 60)\">\n      <text x={0} y={-10} fontSize={12} fill=\"#666\">Short text with minWidth=150</text>\n      <Label \n        text=\"Short\"\n        minWidth={150}\n        fontSize={14}\n        backgroundColor=\"#e6f3ff\"\n        borderWidth={1}\n        borderColor=\"#3366CC\"\n      />\n    </g>\n    \n    {/* Long text with maxWidth */}\n    <g transform=\"translate(50, 140)\">\n      <text x={0} y={-10} fontSize={12} fill=\"#666\">Long text with maxWidth=200</text>\n      <Label \n        text=\"This is a very long text that would normally be wider but is constrained by maxWidth\"\n        maxWidth={200}\n        fontSize={14}\n        backgroundColor=\"#fff0e6\"\n        borderWidth={1}\n        borderColor=\"#ff6600\"\n        ellipsis={true}\n      />\n    </g>\n    \n    {/* Single line with minHeight */}\n    <g transform=\"translate(50, 220)\">\n      <text x={0} y={-10} fontSize={12} fill=\"#666\">Single line with minHeight=60</text>\n      <Label \n        text=\"Single line\"\n        minHeight={60}\n        fontSize={14}\n        anchor=\"center\"\n        backgroundColor=\"#f0fff0\"\n        borderWidth={1}\n        borderColor=\"#00cc00\"\n      />\n    </g>\n    \n    {/* Multiple constraints combined */}\n    <g transform=\"translate(350, 60)\">\n      <text x={0} y={-10} fontSize={12} fill=\"#666\">Combined: minWidth=120, maxWidth=180, minHeight=40</text>\n      <Label \n        text=\"Constrained text with multiple limits applied\"\n        minWidth={120}\n        maxWidth={180}\n        minHeight={40}\n        fontSize={14}\n        anchor=\"center\"\n        backgroundColor=\"#ffe6f0\"\n        borderWidth={1}\n        borderColor=\"#cc0066\"\n      />\n    </g>\n  </svg>\n);"
+          ]
+        },
+        "shapes-label--responsive-text": {
+          "id": "shapes-label--responsive-text",
+          "name": "Responsive Text",
+          "snippet": "const ResponsiveText = () => (\n  <svg width=\"500\" height=\"300\">\n    <text x={20} y={30} fontSize={16} fontWeight=\"bold\">Responsive Text Sizing</text>\n    \n    {/* Demonstrate different text lengths with same constraints */}\n    {[\n      'Short',\n      'Medium length text',\n      'This is a much longer text that will test the responsive behavior'\n    ].map((text, index) => (\n      <g key={index} transform={`translate(50, ${70 + index * 70})`}>\n        <text x={0} y={-10} fontSize={12} fill=\"#666\">\n          Text: \"{text.length > 30 ? text.substring(0, 30) + '...' : text}\"\n        </text>\n        <Label \n          text={text}\n          minWidth={100}\n          maxWidth={300}\n          minHeight={30}\n          fontSize={14}\n          anchor=\"centerLeft\"\n          backgroundColor=\"#f5f5f5\"\n          borderWidth={1}\n          borderColor=\"#999999\"\n        />\n      </g>\n    ))}\n  </svg>\n);",
+          "template": [
+            "const ResponsiveText = () => (\n  <svg width=\"500\" height=\"300\">\n    <text x={20} y={30} fontSize={16} fontWeight=\"bold\">Responsive Text Sizing</text>\n    \n    {/* Demonstrate different text lengths with same constraints */}\n    {[\n      'Short',\n      'Medium length text',\n      'This is a much longer text that will test the responsive behavior'\n    ].map((text, index) => (\n      <g key={index} transform={`translate(50, ${70 + index * 70})`}>\n        <text x={0} y={-10} fontSize={12} fill=\"#666\">\n          Text: \"{text.length > 30 ? text.substring(0, 30) + '...' : text}\"\n        </text>\n        <Label \n          text={text}\n          minWidth={100}\n          maxWidth={300}\n          minHeight={30}\n          fontSize={14}\n          anchor=\"centerLeft\"\n          backgroundColor=\"#f5f5f5\"\n          borderWidth={1}\n          borderColor=\"#999999\"\n        />\n      </g>\n    ))}\n  </svg>\n);"
+          ]
+        },
+        "shapes-label--with-line-breaks": {
+          "id": "shapes-label--with-line-breaks",
+          "name": "With Line Breaks",
+          "snippet": "const WithLineBreaks = () => <svg width=\"300\" height=\"200\">\n  <Label\n    text={'First line\\nSecond line\\nThird line with more text'}\n    x={50}\n    y={50}\n    width={200}\n    height={100}\n    fontSize={14}\n    lineHeight={1.4}\n    fillColor=\"#333\"\n    backgroundColor=\"#f9f9f9\"\n    borderWidth={1}\n    borderColor=\"#cccccc\"\n  />\n  <text x={20} y={180} fontSize={12} fill=\"#666\">\n    Text with explicit line breaks using actual line feeds\n  </text>\n</svg>;",
+          "template": [
+            "const WithLineBreaks = () => <svg width=\"300\" height=\"200\">\n  <Label",
+            {
+              "kind": "attr",
+              "arg": "text",
+              "text": "\n    text={'First line\\nSecond line\\nThird line with more text'}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "x",
+              "text": "\n    x={50}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "y",
+              "text": "\n    y={50}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={200}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={100}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fontSize",
+              "text": "\n    fontSize={14}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "lineHeight",
+              "text": "\n    lineHeight={1.4}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fillColor",
+              "text": "\n    fillColor=\"#333\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "backgroundColor",
+              "text": "\n    backgroundColor=\"#f9f9f9\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "borderWidth",
+              "text": "\n    borderWidth={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "borderColor",
+              "text": "\n    borderColor=\"#cccccc\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "text",
+                "x",
+                "y",
+                "width",
+                "height",
+                "fontSize",
+                "lineHeight",
+                "fillColor",
+                "backgroundColor",
+                "borderWidth",
+                "borderColor"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n  <text x={20} y={180} fontSize={12} fill=\"#666\">\n    Text with explicit line breaks using actual line feeds\n  </text>\n</svg>;"
+          ]
+        },
+        "shapes-label--line-breaks-with-constraints": {
+          "id": "shapes-label--line-breaks-with-constraints",
+          "name": "Line Breaks With Constraints",
+          "snippet": "const LineBreaksWithConstraints = () => (\n  <svg width=\"600\" height=\"400\">\n    <text x={20} y={30} fontSize={16} fontWeight=\"bold\">Line Breaks with Height Constraints</text>\n    \n    {/* Line breaks with sufficient height */}\n    <g transform=\"translate(50, 60)\">\n      <text x={0} y={-10} fontSize={12} fill=\"#666\">Sufficient height for all lines</text>\n      <rect x={0} y={0} width={200} height={80} className={styles.boundingBox} />\n      <Label \n        text=\"Line 1\\nLine 2\\nLine 3\\nLine 4\"\n        width={200}\n        height={80}\n        fontSize={14}\n        lineHeight={1.3}\n        fillColor=\"#333\"\n      />\n    </g>\n    \n    {/* Line breaks with insufficient height */}\n    <g transform=\"translate(50, 180)\">\n      <text x={0} y={-10} fontSize={12} fill=\"#666\">Insufficient height - truncated</text>\n      <rect x={0} y={0} width={200} height={40} className={styles.errorBoundingBox} />\n      <Label \n        text={text}\n        width={200}\n        height={40}\n        fontSize={14}\n        lineHeight={1.3}\n        ellipsis={true}\n        fillColor=\"#333\"\n      />\n    </g>\n    \n    {/* Mixed line breaks and word wrapping */}\n    <g transform=\"translate(350, 60)\">\n      <text x={0} y={-10} fontSize={12} fill=\"#666\">Line breaks + word wrapping</text>\n      <rect x={0} y={0} width={150} height={100} className={styles.boundingBox} />\n      <Label \n        text=\"Short line\\nThis is a much longer line that will wrap to multiple lines\\nFinal line\"\n        width={150}\n        height={100}\n        fontSize={12}\n        lineHeight={1.4}\n        fillColor=\"#333\"\n      />\n    </g>\n\n    {/* String literal \\n handling */}\n    <g transform=\"translate(50, 300)\">\n      <text x={0} y={-10} fontSize={12} fill=\"#666\">String literal \\n with truncation</text>\n      <rect x={0} y={0} width={200} height={40} className={styles.errorBoundingBox} />\n      <Label \n        text=\"Line 1\\nLine 2\\nLine 3\\nLine 4\"\n        width={200}\n        height={40}\n        fontSize={14}\n        lineHeight={1.3}\n        ellipsis={true}\n        fillColor=\"#333\"\n      />\n    </g>\n\n    {/* Mixed literal and string \\n */}\n    <g transform=\"translate(350, 300)\">\n      <text x={0} y={-10} fontSize={12} fill=\"#666\">Mixed literal and \\\\n string</text>\n      <rect x={0} y={0} width={150} height={60} className={styles.boundingBox} />\n      <Label \n        text={\"Real line break\\nString literal \\\\n break\\nAnother real break\"}\n        width={150}\n        height={60}\n        fontSize={12}\n        lineHeight={1.4}\n        ellipsis={true}\n        fillColor=\"#333\"\n      />\n    </g>\n  </svg>\n);",
+          "template": [
+            "const LineBreaksWithConstraints = () => (\n  <svg width=\"600\" height=\"400\">\n    <text x={20} y={30} fontSize={16} fontWeight=\"bold\">Line Breaks with Height Constraints</text>\n    \n    {/* Line breaks with sufficient height */}\n    <g transform=\"translate(50, 60)\">\n      <text x={0} y={-10} fontSize={12} fill=\"#666\">Sufficient height for all lines</text>\n      <rect x={0} y={0} width={200} height={80} className={styles.boundingBox} />\n      <Label \n        text=\"Line 1\\nLine 2\\nLine 3\\nLine 4\"\n        width={200}\n        height={80}\n        fontSize={14}\n        lineHeight={1.3}\n        fillColor=\"#333\"\n      />\n    </g>\n    \n    {/* Line breaks with insufficient height */}\n    <g transform=\"translate(50, 180)\">\n      <text x={0} y={-10} fontSize={12} fill=\"#666\">Insufficient height - truncated</text>\n      <rect x={0} y={0} width={200} height={40} className={styles.errorBoundingBox} />\n      <Label \n        text={text}\n        width={200}\n        height={40}\n        fontSize={14}\n        lineHeight={1.3}\n        ellipsis={true}\n        fillColor=\"#333\"\n      />\n    </g>\n    \n    {/* Mixed line breaks and word wrapping */}\n    <g transform=\"translate(350, 60)\">\n      <text x={0} y={-10} fontSize={12} fill=\"#666\">Line breaks + word wrapping</text>\n      <rect x={0} y={0} width={150} height={100} className={styles.boundingBox} />\n      <Label \n        text=\"Short line\\nThis is a much longer line that will wrap to multiple lines\\nFinal line\"\n        width={150}\n        height={100}\n        fontSize={12}\n        lineHeight={1.4}\n        fillColor=\"#333\"\n      />\n    </g>\n\n    {/* String literal \\n handling */}\n    <g transform=\"translate(50, 300)\">\n      <text x={0} y={-10} fontSize={12} fill=\"#666\">String literal \\n with truncation</text>\n      <rect x={0} y={0} width={200} height={40} className={styles.errorBoundingBox} />\n      <Label \n        text=\"Line 1\\nLine 2\\nLine 3\\nLine 4\"\n        width={200}\n        height={40}\n        fontSize={14}\n        lineHeight={1.3}\n        ellipsis={true}\n        fillColor=\"#333\"\n      />\n    </g>\n\n    {/* Mixed literal and string \\n */}\n    <g transform=\"translate(350, 300)\">\n      <text x={0} y={-10} fontSize={12} fill=\"#666\">Mixed literal and \\\\n string</text>\n      <rect x={0} y={0} width={150} height={60} className={styles.boundingBox} />\n      <Label \n        text={\"Real line break\\nString literal \\\\n break\\nAnother real break\"}\n        width={150}\n        height={60}\n        fontSize={12}\n        lineHeight={1.4}\n        ellipsis={true}\n        fillColor=\"#333\"\n      />\n    </g>\n  </svg>\n);"
+          ]
+        },
+        "shapes-label--with-padding": {
+          "id": "shapes-label--with-padding",
+          "name": "With Padding",
+          "snippet": "const WithPadding = () => <svg width=\"300\" height=\"150\">\n  <Label\n    text=\"Text with padding\"\n    x={50}\n    y={50}\n    width={200}\n    height={80}\n    fontSize={16}\n    fillColor=\"#333\"\n    backgroundColor=\"#f0f0f0\"\n    borderWidth={1}\n    borderColor=\"#999\"\n    padding={10}\n  />\n  <text x={10} y={150} fontSize=\"12\" fill=\"#666\">\n    Uniform padding of 10px on all sides\n  </text>\n</svg>;",
+          "template": [
+            "const WithPadding = () => <svg width=\"300\" height=\"150\">\n  <Label",
+            {
+              "kind": "attr",
+              "arg": "text",
+              "text": "\n    text=\"Text with padding\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "x",
+              "text": "\n    x={50}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "y",
+              "text": "\n    y={50}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={200}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={80}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fontSize",
+              "text": "\n    fontSize={16}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fillColor",
+              "text": "\n    fillColor=\"#333\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "backgroundColor",
+              "text": "\n    backgroundColor=\"#f0f0f0\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "borderWidth",
+              "text": "\n    borderWidth={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "borderColor",
+              "text": "\n    borderColor=\"#999\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={10}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "text",
+                "x",
+                "y",
+                "width",
+                "height",
+                "fontSize",
+                "fillColor",
+                "backgroundColor",
+                "borderWidth",
+                "borderColor",
+                "padding"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n  <text x={10} y={150} fontSize=\"12\" fill=\"#666\">\n    Uniform padding of 10px on all sides\n  </text>\n</svg>;"
+          ]
+        },
+        "shapes-label--different-padding": {
+          "id": "shapes-label--different-padding",
+          "name": "Different Padding",
+          "snippet": "const DifferentPadding = () => <svg width=\"300\" height=\"200\">\n  <Label\n    text=\"Text with different padding on each side\"\n    x={50}\n    y={50}\n    width={200}\n    height={80}\n    fontSize={14}\n    fillColor=\"#333\"\n    backgroundColor=\"#e6f3ff\"\n    borderWidth={1}\n    borderColor=\"#3366cc\"\n    padding={[20, 10, 5, 15]}\n    anchor=\"topLeft\"\n  />\n  <text x={10} y={150} fontSize=\"12\" fill=\"#666\">\n    Padding: [20, 10, 5, 15] - [top, right, bottom, left]\n  </text>\n</svg>;",
+          "template": [
+            "const DifferentPadding = () => <svg width=\"300\" height=\"200\">\n  <Label",
+            {
+              "kind": "attr",
+              "arg": "text",
+              "text": "\n    text=\"Text with different padding on each side\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "x",
+              "text": "\n    x={50}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "y",
+              "text": "\n    y={50}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={200}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={80}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fontSize",
+              "text": "\n    fontSize={14}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fillColor",
+              "text": "\n    fillColor=\"#333\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "backgroundColor",
+              "text": "\n    backgroundColor=\"#e6f3ff\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "borderWidth",
+              "text": "\n    borderWidth={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "borderColor",
+              "text": "\n    borderColor=\"#3366cc\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={[20, 10, 5, 15]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "anchor",
+              "text": "\n    anchor=\"topLeft\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "text",
+                "x",
+                "y",
+                "width",
+                "height",
+                "fontSize",
+                "fillColor",
+                "backgroundColor",
+                "borderWidth",
+                "borderColor",
+                "padding",
+                "anchor"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n  <text x={10} y={150} fontSize=\"12\" fill=\"#666\">\n    Padding: [20, 10, 5, 15] - [top, right, bottom, left]\n  </text>\n</svg>;"
+          ]
+        },
+        "shapes-label--padding-with-anchors": {
+          "id": "shapes-label--padding-with-anchors",
+          "name": "Padding With Anchors",
+          "snippet": "const PaddingWithAnchors = () => (\n  <svg width=\"600\" height=\"400\">\n    <text x={20} y={30} fontSize={16} fontWeight=\"bold\">Padding with Different Anchors</text>\n    \n    {['topLeft', 'center', 'bottomRight'].map((anchorPos, index) => (\n      <g key={anchorPos} transform={`translate(${50 + index * 180}, 80)`}>\n        <rect \n          x={0} \n          y={0} \n          width={150} \n          height={100} \n          fill=\"none\" \n          stroke=\"#cccccc\" \n          strokeWidth={1}\n          strokeDasharray=\"4 2\"\n        />\n        <Label \n          text={`${anchorPos} anchor with 10px padding`}\n          x={0} \n          y={0}\n          width={150}\n          height={100}\n          fontSize={12}\n          anchor={anchorPos as AnchorPosition}\n          fillColor=\"#333\"\n          backgroundColor=\"#f5f5f5\"\n          borderWidth={1}\n          borderColor=\"#999\"\n          padding={10}\n        />\n        <text x={0} y={120} fontSize=\"12\" fill=\"#666\">\n          Anchor: {anchorPos}\n        </text>\n      </g>\n    ))}\n    \n    {/* Different padding values */}\n    <text x={20} y={230} fontSize={14} fontWeight=\"bold\">Different Padding Values</text>\n    {[\n      { padding: [5, 5, 5, 5], label: \"Uniform: 5px\" },\n      { padding: [15, 5, 5, 5], label: \"Top: 15px\" },\n      { padding: [5, 0, 5, 20], label: \"Left: 20px\" }\n    ].map((config, index) => (\n      <g key={index} transform={`translate(${50 + index * 180}, 250)`}>\n        <rect \n          x={0} \n          y={0} \n          width={150} \n          height={100} \n          fill=\"none\" \n          stroke=\"#999\"\n          strokeWidth={1}\n        />\n        <Label \n          text=\"The quick brown fox jumps over the lazy dog\"\n          x={0} \n          y={0}\n          width={150}\n          height={30}\n          fontSize={12}\n          lineHeight={1.4}\n          anchor=\"topLeft\"\n          fillColor=\"#333\"\n          backgroundColor=\"#f9f9f9\"\n          borderWidth={1}\n          borderColor=\"#cc6600\"\n          padding={config.padding}\n          ellipsis={true}\n        />\n        <text x={0} y={120} fontSize=\"12\" fill=\"#666\">\n          {config.label}\n        </text>\n      </g>\n    ))}\n  </svg>\n);",
+          "template": [
+            "const PaddingWithAnchors = () => (\n  <svg width=\"600\" height=\"400\">\n    <text x={20} y={30} fontSize={16} fontWeight=\"bold\">Padding with Different Anchors</text>\n    \n    {['topLeft', 'center', 'bottomRight'].map((anchorPos, index) => (\n      <g key={anchorPos} transform={`translate(${50 + index * 180}, 80)`}>\n        <rect \n          x={0} \n          y={0} \n          width={150} \n          height={100} \n          fill=\"none\" \n          stroke=\"#cccccc\" \n          strokeWidth={1}\n          strokeDasharray=\"4 2\"\n        />\n        <Label \n          text={`${anchorPos} anchor with 10px padding`}\n          x={0} \n          y={0}\n          width={150}\n          height={100}\n          fontSize={12}\n          anchor={anchorPos as AnchorPosition}\n          fillColor=\"#333\"\n          backgroundColor=\"#f5f5f5\"\n          borderWidth={1}\n          borderColor=\"#999\"\n          padding={10}\n        />\n        <text x={0} y={120} fontSize=\"12\" fill=\"#666\">\n          Anchor: {anchorPos}\n        </text>\n      </g>\n    ))}\n    \n    {/* Different padding values */}\n    <text x={20} y={230} fontSize={14} fontWeight=\"bold\">Different Padding Values</text>\n    {[\n      { padding: [5, 5, 5, 5], label: \"Uniform: 5px\" },\n      { padding: [15, 5, 5, 5], label: \"Top: 15px\" },\n      { padding: [5, 0, 5, 20], label: \"Left: 20px\" }\n    ].map((config, index) => (\n      <g key={index} transform={`translate(${50 + index * 180}, 250)`}>\n        <rect \n          x={0} \n          y={0} \n          width={150} \n          height={100} \n          fill=\"none\" \n          stroke=\"#999\"\n          strokeWidth={1}\n        />\n        <Label \n          text=\"The quick brown fox jumps over the lazy dog\"\n          x={0} \n          y={0}\n          width={150}\n          height={30}\n          fontSize={12}\n          lineHeight={1.4}\n          anchor=\"topLeft\"\n          fillColor=\"#333\"\n          backgroundColor=\"#f9f9f9\"\n          borderWidth={1}\n          borderColor=\"#cc6600\"\n          padding={config.padding}\n          ellipsis={true}\n        />\n        <text x={0} y={120} fontSize=\"12\" fill=\"#666\">\n          {config.label}\n        </text>\n      </g>\n    ))}\n  </svg>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

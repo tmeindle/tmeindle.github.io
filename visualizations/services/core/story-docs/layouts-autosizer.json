@@ -1,0 +1,346 @@
+{
+  "components": {
+    "layouts-autosizer": {
+      "id": "layouts-autosizer",
+      "name": "AutoSizer",
+      "path": "./src/layouts/AutoSizer/AutoSizer.stories.tsx",
+      "import": "import { AutoSizer, Container, ResizableContainer, SizeDisplay } from 'react-visualizations';\nimport { action } from 'storybook/actions';",
+      "stories": {
+        "layouts-autosizer--default": {
+          "id": "layouts-autosizer--default",
+          "name": "Default",
+          "snippet": "const Default = () => <Container>\n  <AutoSizer onResize={action('onResize')}>\n    {({ height, width }: Size) => (\n      <SizeDisplay height={height} width={width} />\n    )}\n  </AutoSizer>\n</Container>;",
+          "template": [
+            "const Default = () => <Container>\n  <AutoSizer",
+            {
+              "kind": "attr",
+              "arg": "onResize",
+              "text": " onResize={action('onResize')}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onResize",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">\n    {({ height, width }: Size) => (\n      <SizeDisplay height={height} width={width} />\n    )}\n  </AutoSizer>\n</Container>;"
+          ]
+        },
+        "layouts-autosizer--with-defaults": {
+          "id": "layouts-autosizer--with-defaults",
+          "name": "With Defaults",
+          "snippet": "const WithDefaults = () => <Container>\n  <AutoSizer\n    defaultHeight={200}\n    defaultWidth={300}\n    onResize={action('onResize')}\n  >\n    {({ height, width }: Size) => {\n      console.log('AutoSizer dimensions:', { height, width }) \n      return <SizeDisplay height={height} width={width} title=\"With Default Dimensions\" />\n    }}\n  </AutoSizer>\n</Container>;",
+          "template": [
+            "const WithDefaults = () => <Container>\n  <AutoSizer",
+            {
+              "kind": "attr",
+              "arg": "defaultHeight",
+              "text": "\n    defaultHeight={200}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultWidth",
+              "text": "\n    defaultWidth={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onResize",
+              "text": "\n    onResize={action('onResize')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "defaultHeight",
+                "defaultWidth",
+                "onResize",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >\n    {({ height, width }: Size) => {\n      console.log('AutoSizer dimensions:', { height, width }) \n      return <SizeDisplay height={height} width={width} title=\"With Default Dimensions\" />\n    }}\n  </AutoSizer>\n</Container>;"
+          ]
+        },
+        "layouts-autosizer--height-only": {
+          "id": "layouts-autosizer--height-only",
+          "name": "Height Only",
+          "snippet": "const HeightOnly = () => <Container>\n  <AutoSizer disableWidth onResize={action('onResize')}>\n    {({ height }: Size) => (\n      <SizeDisplay height={height} title=\"Height Only\" />\n    )}\n  </AutoSizer>\n</Container>;",
+          "template": [
+            "const HeightOnly = () => <Container>\n  <AutoSizer",
+            {
+              "kind": "attr",
+              "arg": "disableWidth",
+              "text": " disableWidth",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onResize",
+              "text": " onResize={action('onResize')}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "disableWidth",
+                "onResize",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">\n    {({ height }: Size) => (\n      <SizeDisplay height={height} title=\"Height Only\" />\n    )}\n  </AutoSizer>\n</Container>;"
+          ]
+        },
+        "layouts-autosizer--width-only": {
+          "id": "layouts-autosizer--width-only",
+          "name": "Width Only",
+          "snippet": "const WidthOnly = () => <Container>\n  <AutoSizer disableHeight onResize={action('onResize')}>\n    {({ width }: Size) => (\n      <SizeDisplay width={width} title=\"Width Only\" />\n    )}\n  </AutoSizer>\n</Container>;",
+          "template": [
+            "const WidthOnly = () => <Container>\n  <AutoSizer",
+            {
+              "kind": "attr",
+              "arg": "disableHeight",
+              "text": " disableHeight",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onResize",
+              "text": " onResize={action('onResize')}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "disableHeight",
+                "onResize",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">\n    {({ width }: Size) => (\n      <SizeDisplay width={width} title=\"Width Only\" />\n    )}\n  </AutoSizer>\n</Container>;"
+          ]
+        },
+        "layouts-autosizer--with-padding": {
+          "id": "layouts-autosizer--with-padding",
+          "name": "With Padding",
+          "snippet": "const WithPadding = () => <Container padding={40} backgroundColor=\"#fff3e0\" border=\"2px solid #ff9800\">\n  <AutoSizer onResize={action('onResize')}>\n    {({ height, width }: Size) => (\n      <SizeDisplay \n        height={height} \n        width={width} \n        title=\"Container with Padding\"\n      />\n    )}\n  </AutoSizer>\n</Container>;",
+          "template": [
+            "const WithPadding = () => <Container padding={40} backgroundColor=\"#fff3e0\" border=\"2px solid #ff9800\">\n  <AutoSizer",
+            {
+              "kind": "attr",
+              "arg": "onResize",
+              "text": " onResize={action('onResize')}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onResize",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">\n    {({ height, width }: Size) => (\n      <SizeDisplay \n        height={height} \n        width={width} \n        title=\"Container with Padding\"\n      />\n    )}\n  </AutoSizer>\n</Container>;"
+          ]
+        },
+        "layouts-autosizer--custom-tag-name": {
+          "id": "layouts-autosizer--custom-tag-name",
+          "name": "Custom Tag Name",
+          "snippet": "const CustomTagName = () => <Container>\n  <AutoSizer tagName=\"section\" onResize={action('onResize')}>\n    {({ height, width }: Size) => (\n      <SizeDisplay \n        height={height} \n        width={width} \n        title=\"Custom Tag (section)\"\n      />\n    )}\n  </AutoSizer>\n</Container>;",
+          "template": [
+            "const CustomTagName = () => <Container>\n  <AutoSizer",
+            {
+              "kind": "attr",
+              "arg": "tagName",
+              "text": " tagName=\"section\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onResize",
+              "text": " onResize={action('onResize')}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tagName",
+                "onResize",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">\n    {({ height, width }: Size) => (\n      <SizeDisplay \n        height={height} \n        width={width} \n        title=\"Custom Tag (section)\"\n      />\n    )}\n  </AutoSizer>\n</Container>;"
+          ]
+        },
+        "layouts-autosizer--do-not-bail-out": {
+          "id": "layouts-autosizer--do-not-bail-out",
+          "name": "Do Not Bail Out",
+          "snippet": "const DoNotBailOut = () => <Container height={0} width={0}>\n  <AutoSizer doNotBailOutOnEmptyChildren onResize={action('onResize')}>\n    {({ height, width }: Size) => (\n      <SizeDisplay \n        height={height} \n        width={width} \n        title=\"Zero Dimensions\"\n      />\n    )}\n  </AutoSizer>\n</Container>;",
+          "template": [
+            "const DoNotBailOut = () => <Container height={0} width={0}>\n  <AutoSizer",
+            {
+              "kind": "attr",
+              "arg": "doNotBailOutOnEmptyChildren",
+              "text": " doNotBailOutOnEmptyChildren",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onResize",
+              "text": " onResize={action('onResize')}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "doNotBailOutOnEmptyChildren",
+                "onResize",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">\n    {({ height, width }: Size) => (\n      <SizeDisplay \n        height={height} \n        width={width} \n        title=\"Zero Dimensions\"\n      />\n    )}\n  </AutoSizer>\n</Container>;"
+          ]
+        },
+        "layouts-autosizer--resizable-demo": {
+          "id": "layouts-autosizer--resizable-demo",
+          "name": "Resizable Demo",
+          "snippet": "const ResizableDemo = () => <ResizableContainer onResize={action('onResize')} />;",
+          "template": [
+            "const ResizableDemo = () => <ResizableContainer",
+            {
+              "kind": "attr",
+              "arg": "onResize",
+              "text": " onResize={action('onResize')}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onResize"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "layouts-autosizer--with-custom-styles": {
+          "id": "layouts-autosizer--with-custom-styles",
+          "name": "With Custom Styles",
+          "snippet": "const WithCustomStyles = () => <Container>\n  <AutoSizer\n    className=\"custom-autosizer\"\n    style={{ border: '3px solid #333' }}\n    onResize={action('onResize')}\n  >\n    {({ height, width }: Size) => (\n      <div\n        style={{\n          height: '100%',\n          width: '100%',\n          background: 'linear-gradient(45deg, #ff6b6b, #4ecdc4)',\n          borderRadius: 12,\n          display: 'flex',\n          alignItems: 'center',\n          justifyContent: 'center',\n          color: 'white',\n          fontSize: 18,\n          fontWeight: 'bold',\n          textShadow: '0 2px 4px rgba(0,0,0,0.3)',\n        }}\n      >\n        <div style={{ textAlign: 'center' }}>\n          <div>Custom Styled Content</div>\n          <div style={{ fontSize: 14, marginTop: 8 }}>\n            {width} × {height}\n          </div>\n        </div>\n      </div>\n    )}\n  </AutoSizer>\n</Container>;",
+          "template": [
+            "const WithCustomStyles = () => <Container>\n  <AutoSizer",
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": "\n    className=\"custom-autosizer\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "style",
+              "text": "\n    style={{ border: '3px solid #333' }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onResize",
+              "text": "\n    onResize={action('onResize')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "className",
+                "style",
+                "onResize",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >\n    {({ height, width }: Size) => (\n      <div\n        style={{\n          height: '100%',\n          width: '100%',\n          background: 'linear-gradient(45deg, #ff6b6b, #4ecdc4)',\n          borderRadius: 12,\n          display: 'flex',\n          alignItems: 'center',\n          justifyContent: 'center',\n          color: 'white',\n          fontSize: 18,\n          fontWeight: 'bold',\n          textShadow: '0 2px 4px rgba(0,0,0,0.3)',\n        }}\n      >\n        <div style={{ textAlign: 'center' }}>\n          <div>Custom Styled Content</div>\n          <div style={{ fontSize: 14, marginTop: 8 }}>\n            {width} × {height}\n          </div>\n        </div>\n      </div>\n    )}\n  </AutoSizer>\n</Container>;"
+          ]
+        },
+        "layouts-autosizer--multiple-instances": {
+          "id": "layouts-autosizer--multiple-instances",
+          "name": "Multiple Instances",
+          "snippet": "const MultipleInstances = () => <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 20, padding: 20 }}>\n  <Container height={300} width={400} backgroundColor=\"#ffebee\" border=\"2px solid #f44336\">\n    <AutoSizer onResize={action('onResize')}>\n      {({ height, width }: Size) => (\n        <SizeDisplay \n          height={height} \n          width={width} \n          title=\"Instance 1\"\n        />\n      )}\n    </AutoSizer>\n  </Container>\n  <Container height={300} width={400} backgroundColor=\"#e3f2fd\" border=\"2px solid #2196f3\">\n    <AutoSizer onResize={action('onResize')}>\n      {({ height, width }: Size) => (\n        <SizeDisplay \n          height={height} \n          width={width} \n          title=\"Instance 2\"\n        />\n      )}\n    </AutoSizer>\n  </Container>\n</div>;",
+          "template": [
+            "const MultipleInstances = () => <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 20, padding: 20 }}>\n  <Container height={300} width={400} backgroundColor=\"#ffebee\" border=\"2px solid #f44336\">\n    <AutoSizer",
+            {
+              "kind": "attr",
+              "arg": "onResize",
+              "text": " onResize={action('onResize')}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onResize",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">\n      {({ height, width }: Size) => (\n        <SizeDisplay \n          height={height} \n          width={width} \n          title=\"Instance 1\"\n        />\n      )}\n    </AutoSizer>\n  </Container>\n  <Container height={300} width={400} backgroundColor=\"#e3f2fd\" border=\"2px solid #2196f3\">\n    <AutoSizer",
+            {
+              "kind": "attr",
+              "arg": "onResize",
+              "text": " onResize={action('onResize')}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onResize",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">\n      {({ height, width }: Size) => (\n        <SizeDisplay \n          height={height} \n          width={width} \n          title=\"Instance 2\"\n        />\n      )}\n    </AutoSizer>\n  </Container>\n</div>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

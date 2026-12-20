@@ -1,0 +1,827 @@
+{
+  "components": {
+    "plots-stackedbargraph": {
+      "id": "plots-stackedbargraph",
+      "name": "StackedBarGraph",
+      "path": "./src/plots/StackedBarGraph/StackedBarGraph.stories.tsx",
+      "import": "import { StackedBarGraph } from 'react-visualizations';\nimport { scaleLinear } from 'd3-scale';",
+      "stories": {
+        "plots-stackedbargraph--simple-vertical-stacked-bar-graph": {
+          "id": "plots-stackedbargraph--simple-vertical-stacked-bar-graph",
+          "name": "Simple Vertical Stacked Bar Graph",
+          "snippet": "const SimpleVerticalStackedBarGraph = () => (\n  <StackedBarGraph\n    width={500}\n    height={300}\n    padding={[30, 20, 20, 40]}\n    data={[\n      { x: 0, y: [30, 50, 40] },\n      { x: 1, y: [25, 45, 30] },\n      { x: 2, y: [40, 60, 50] },\n      { x: 3, y: [20, 40, 25] },\n      { x: 4, y: [35, 55, 35] },\n    ]}\n    xScale={scaleLinear().domain([-0.5, 4.5])}\n    yScale={scaleLinear().domain([0, 200])}\n    config={{\n      strokeColor: \"#333\",\n      strokeWidth: 1,\n      defaultBarWidth: 0.8,\n      colorScale: ['#3a86ff', '#ff006e', '#fb5607', '#80b918', '#8338ec']\n    }}\n    vertical\n  />\n);",
+          "template": [
+            "const SimpleVerticalStackedBarGraph = () => (\n  <StackedBarGraph",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={[30, 20, 20, 40]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[\n      { x: 0, y: [30, 50, 40] },\n      { x: 1, y: [25, 45, 30] },\n      { x: 2, y: [40, 60, 50] },\n      { x: 3, y: [20, 40, 25] },\n      { x: 4, y: [35, 55, 35] },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xScale",
+              "text": "\n    xScale={scaleLinear().domain([-0.5, 4.5])}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yScale",
+              "text": "\n    yScale={scaleLinear().domain([0, 200])}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{\n      strokeColor: \"#333\",\n      strokeWidth: 1,\n      defaultBarWidth: 0.8,\n      colorScale: ['#3a86ff', '#ff006e', '#fb5607', '#80b918', '#8338ec']\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "vertical",
+              "text": "\n    vertical",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data",
+                "xScale",
+                "yScale",
+                "config",
+                "vertical"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-stackedbargraph--simple-horizontal-stacked-bar-graph": {
+          "id": "plots-stackedbargraph--simple-horizontal-stacked-bar-graph",
+          "name": "Simple Horizontal Stacked Bar Graph",
+          "snippet": "const SimpleHorizontalStackedBarGraph = () => (\n  <StackedBarGraph\n    width={500}\n    height={300}\n    padding={[20, 20, 20, 100]}\n    data={[\n      { x: [30, 50, 40], y: 0 },\n      { x: [25, 45, 30], y: 1 },\n      { x: [40, 60, 50], y: 2 },\n      { x: [20, 40, 25], y: 3 },\n      { x: [35, 55, 35], y: 4 },\n    ]}\n    xScale={scaleLinear().domain([0, 200])}\n    yScale={scaleLinear().domain([-0.5, 4.5])}\n    config={{\n      strokeColor: \"#333\",\n      strokeWidth: 1,\n      defaultBarWidth: 0.8,\n      colorScale: ['#3a86ff', '#ff006e', '#fb5607', '#80b918', '#8338ec']\n    }}\n    vertical={false}\n  />\n);",
+          "template": [
+            "const SimpleHorizontalStackedBarGraph = () => (\n  <StackedBarGraph",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={[20, 20, 20, 100]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[\n      { x: [30, 50, 40], y: 0 },\n      { x: [25, 45, 30], y: 1 },\n      { x: [40, 60, 50], y: 2 },\n      { x: [20, 40, 25], y: 3 },\n      { x: [35, 55, 35], y: 4 },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xScale",
+              "text": "\n    xScale={scaleLinear().domain([0, 200])}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yScale",
+              "text": "\n    yScale={scaleLinear().domain([-0.5, 4.5])}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{\n      strokeColor: \"#333\",\n      strokeWidth: 1,\n      defaultBarWidth: 0.8,\n      colorScale: ['#3a86ff', '#ff006e', '#fb5607', '#80b918', '#8338ec']\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "vertical",
+              "text": "\n    vertical={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data",
+                "xScale",
+                "yScale",
+                "config",
+                "vertical"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-stackedbargraph--stacked-bar-graph-with-border-radius": {
+          "id": "plots-stackedbargraph--stacked-bar-graph-with-border-radius",
+          "name": "Stacked Bar Graph With Border Radius",
+          "snippet": "const StackedBarGraphWithBorderRadius = () => (\n  <StackedBarGraph\n    width={500}\n    height={300}\n    padding={[30, 20, 20, 40]}\n    data={[\n      { x: 0, y: [30, 50, 40] },\n      { x: 1, y: [25, 45, 30] },\n      { x: 2, y: [40, 60, 50] },\n      { x: 3, y: [20, 40, 25] },\n      { x: 4, y: [35, 55, 35] },\n    ]}\n    xScale={scaleLinear().domain([-0.5, 4.5])}\n    yScale={scaleLinear().domain([0, 200])}\n    config={{\n      strokeColor: \"#333\",\n      strokeWidth: 1,\n      borderRadius: [5, 5, 0, 0],\n      defaultBarWidth: 0.8,\n      colorScale: ['#3a86ff', '#ff006e', '#fb5607', '#80b918', '#8338ec']\n    }}\n    vertical\n  />\n);",
+          "template": [
+            "const StackedBarGraphWithBorderRadius = () => (\n  <StackedBarGraph",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={[30, 20, 20, 40]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[\n      { x: 0, y: [30, 50, 40] },\n      { x: 1, y: [25, 45, 30] },\n      { x: 2, y: [40, 60, 50] },\n      { x: 3, y: [20, 40, 25] },\n      { x: 4, y: [35, 55, 35] },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xScale",
+              "text": "\n    xScale={scaleLinear().domain([-0.5, 4.5])}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yScale",
+              "text": "\n    yScale={scaleLinear().domain([0, 200])}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{\n      strokeColor: \"#333\",\n      strokeWidth: 1,\n      borderRadius: [5, 5, 0, 0],\n      defaultBarWidth: 0.8,\n      colorScale: ['#3a86ff', '#ff006e', '#fb5607', '#80b918', '#8338ec']\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "vertical",
+              "text": "\n    vertical",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data",
+                "xScale",
+                "yScale",
+                "config",
+                "vertical"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-stackedbargraph--stacked-bar-graph-with-custom-widths": {
+          "id": "plots-stackedbargraph--stacked-bar-graph-with-custom-widths",
+          "name": "Stacked Bar Graph With Custom Widths",
+          "snippet": "const StackedBarGraphWithCustomWidths = () => (\n  <StackedBarGraph\n    width={500}\n    height={300}\n    padding={[30, 20, 20, 40]}\n    data={[\n      { x: 0, y: [30, 50, 40], barWidth: 0.5 },\n      { x: 1, y: [25, 45, 30], barWidth: 0.7 },\n      { x: 2, y: [40, 60, 50], barWidth: 0.9 },\n      { x: 3, y: [20, 40, 25], barWidth: 0.6 },\n      { x: 4, y: [35, 55, 35], barWidth: 0.8 },\n    ]}\n    xScale={scaleLinear().domain([-0.5, 4.5])}\n    yScale={scaleLinear().domain([0, 200])}\n    config={{\n      strokeColor: \"#333\",\n      strokeWidth: 1,\n      colorScale: ['#e63946', '#f77f00', '#fcbf49', '#06d6a0', '#118ab2']\n    }}\n    vertical\n  />\n);",
+          "template": [
+            "const StackedBarGraphWithCustomWidths = () => (\n  <StackedBarGraph",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={[30, 20, 20, 40]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[\n      { x: 0, y: [30, 50, 40], barWidth: 0.5 },\n      { x: 1, y: [25, 45, 30], barWidth: 0.7 },\n      { x: 2, y: [40, 60, 50], barWidth: 0.9 },\n      { x: 3, y: [20, 40, 25], barWidth: 0.6 },\n      { x: 4, y: [35, 55, 35], barWidth: 0.8 },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xScale",
+              "text": "\n    xScale={scaleLinear().domain([-0.5, 4.5])}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yScale",
+              "text": "\n    yScale={scaleLinear().domain([0, 200])}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{\n      strokeColor: \"#333\",\n      strokeWidth: 1,\n      colorScale: ['#e63946', '#f77f00', '#fcbf49', '#06d6a0', '#118ab2']\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "vertical",
+              "text": "\n    vertical",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data",
+                "xScale",
+                "yScale",
+                "config",
+                "vertical"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-stackedbargraph--stacked-bar-graph-with-negative-values": {
+          "id": "plots-stackedbargraph--stacked-bar-graph-with-negative-values",
+          "name": "Stacked Bar Graph With Negative Values",
+          "snippet": "const StackedBarGraphWithNegativeValues = () => (\n  <StackedBarGraph\n    width={500}\n    height={400}\n    padding={[30, 20, 20, 40]}\n    data={[\n      { x: 0, y: [-30, -20, -40] },\n      { x: 1, y: [-25, -45, -15] },\n      { x: 2, y: [-10, -60, -30] },\n      { x: 3, y: [-20, -25, -35] },\n      { x: 4, y: [-15, -55, -25] },\n    ]}\n    xScale={scaleLinear().domain([-0.5, 4.5])}\n    yScale={scaleLinear().domain([-150, 50])}\n    config={{\n      strokeColor: \"#333\",\n      strokeWidth: 1,\n      borderRadius: [5, 5, 0, 0],\n      defaultBarWidth: 0.8,\n      colorScale: ['#264653', '#2a9d8f', '#e9c46a', '#f4a261', '#e76f51']\n    }}\n    vertical\n  />\n);",
+          "template": [
+            "const StackedBarGraphWithNegativeValues = () => (\n  <StackedBarGraph",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={400}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={[30, 20, 20, 40]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[\n      { x: 0, y: [-30, -20, -40] },\n      { x: 1, y: [-25, -45, -15] },\n      { x: 2, y: [-10, -60, -30] },\n      { x: 3, y: [-20, -25, -35] },\n      { x: 4, y: [-15, -55, -25] },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xScale",
+              "text": "\n    xScale={scaleLinear().domain([-0.5, 4.5])}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yScale",
+              "text": "\n    yScale={scaleLinear().domain([-150, 50])}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{\n      strokeColor: \"#333\",\n      strokeWidth: 1,\n      borderRadius: [5, 5, 0, 0],\n      defaultBarWidth: 0.8,\n      colorScale: ['#264653', '#2a9d8f', '#e9c46a', '#f4a261', '#e76f51']\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "vertical",
+              "text": "\n    vertical",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data",
+                "xScale",
+                "yScale",
+                "config",
+                "vertical"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-stackedbargraph--horizontal-stacked-bar-graph-with-negative-values": {
+          "id": "plots-stackedbargraph--horizontal-stacked-bar-graph-with-negative-values",
+          "name": "Horizontal Stacked Bar Graph With Negative Values",
+          "snippet": "const HorizontalStackedBarGraphWithNegativeValues = () => (\n  <StackedBarGraph\n    width={500}\n    height={300}\n    padding={[20, 20, 20, 100]}\n    data={[\n      { x: [-30, -20, -40], y: 0 },\n      { x: [-25, -45, -15], y: 1 },\n      { x: [-10, -60, -30], y: 2 },\n      { x: [-20, -25, -35], y: 3 },\n      { x: [-15, -55, -25], y: 4 },\n    ]}\n    xScale={scaleLinear().domain([-150, 50])}\n    yScale={scaleLinear().domain([-0.5, 4.5])}\n    config={{\n      strokeColor: \"#333\",\n      strokeWidth: 1,\n      borderRadius: [0, 5, 5, 0],\n      defaultBarWidth: 0.8,\n      colorScale: ['#390099', '#9e0059', '#ff0054', '#ff5400', '#ffbd00']\n    }}\n    vertical={false}\n  />\n);",
+          "template": [
+            "const HorizontalStackedBarGraphWithNegativeValues = () => (\n  <StackedBarGraph",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={[20, 20, 20, 100]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[\n      { x: [-30, -20, -40], y: 0 },\n      { x: [-25, -45, -15], y: 1 },\n      { x: [-10, -60, -30], y: 2 },\n      { x: [-20, -25, -35], y: 3 },\n      { x: [-15, -55, -25], y: 4 },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xScale",
+              "text": "\n    xScale={scaleLinear().domain([-150, 50])}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yScale",
+              "text": "\n    yScale={scaleLinear().domain([-0.5, 4.5])}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{\n      strokeColor: \"#333\",\n      strokeWidth: 1,\n      borderRadius: [0, 5, 5, 0],\n      defaultBarWidth: 0.8,\n      colorScale: ['#390099', '#9e0059', '#ff0054', '#ff5400', '#ffbd00']\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "vertical",
+              "text": "\n    vertical={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data",
+                "xScale",
+                "yScale",
+                "config",
+                "vertical"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-stackedbargraph--interactive-stacked-bar-graph": {
+          "id": "plots-stackedbargraph--interactive-stacked-bar-graph",
+          "name": "Interactive Stacked Bar Graph",
+          "snippet": "const InteractiveStackedBarGraph = () => (\n  <StackedBarGraph\n    width={500}\n    height={300}\n    padding={[30, 20, 20, 40]}\n    data={[\n      { x: 0, y: [30, 50, 40] },\n      { x: 1, y: [25, 45, 30] },\n      { x: 2, y: [40, 60, 50] },\n      { x: 3, y: [20, 40, 25] },\n      { x: 4, y: [35, 55, 35] },\n    ]}\n    xScale={scaleLinear().domain([-0.5, 4.5])}\n    yScale={scaleLinear().domain([0, 200])}\n    config={{\n      strokeColor: \"#333\",\n      strokeWidth: 1,\n      borderRadius: 5,\n      defaultBarWidth: 0.8,\n      colorScale: ['#3a86ff', '#ff006e', '#fb5607', '#80b918', '#8338ec'],\n      onMouseEnter: ({ event, index }) => {\n        const target = event.target as SVGPathElement;\n        target.style.filter = \"brightness(1.2)\";\n        target.style.cursor = \"pointer\";\n      },\n      onMouseLeave: ({ event }) => {\n        const target = event.target as SVGPathElement;\n        target.style.filter = \"none\";\n      },\n      onClick: ({ index }) => {\n        alert(`Stacked bar segment ${index} clicked!`);\n      },\n    }}\n    vertical\n  />\n);",
+          "template": [
+            "const InteractiveStackedBarGraph = () => (\n  <StackedBarGraph",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={[30, 20, 20, 40]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[\n      { x: 0, y: [30, 50, 40] },\n      { x: 1, y: [25, 45, 30] },\n      { x: 2, y: [40, 60, 50] },\n      { x: 3, y: [20, 40, 25] },\n      { x: 4, y: [35, 55, 35] },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xScale",
+              "text": "\n    xScale={scaleLinear().domain([-0.5, 4.5])}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yScale",
+              "text": "\n    yScale={scaleLinear().domain([0, 200])}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{\n      strokeColor: \"#333\",\n      strokeWidth: 1,\n      borderRadius: 5,\n      defaultBarWidth: 0.8,\n      colorScale: ['#3a86ff', '#ff006e', '#fb5607', '#80b918', '#8338ec'],\n      onMouseEnter: ({ event, index }) => {\n        const target = event.target as SVGPathElement;\n        target.style.filter = \"brightness(1.2)\";\n        target.style.cursor = \"pointer\";\n      },\n      onMouseLeave: ({ event }) => {\n        const target = event.target as SVGPathElement;\n        target.style.filter = \"none\";\n      },\n      onClick: ({ index }) => {\n        alert(`Stacked bar segment ${index} clicked!`);\n      },\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "vertical",
+              "text": "\n    vertical",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data",
+                "xScale",
+                "yScale",
+                "config",
+                "vertical"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-stackedbargraph--many-segments-stacked-bar-graph": {
+          "id": "plots-stackedbargraph--many-segments-stacked-bar-graph",
+          "name": "Many Segments Stacked Bar Graph",
+          "snippet": "const ManySegmentsStackedBarGraph = () => (\n  <StackedBarGraph\n    width={500}\n    height={300}\n    padding={[30, 20, 20, 40]}\n    data={[\n      { x: 0, y: [10, 15, 20, 12, 8, 25, 18] },\n      { x: 1, y: [12, 18, 15, 20, 10, 20, 15] },\n      { x: 2, y: [8, 25, 18, 15, 12, 22, 20] },\n    ]}\n    xScale={scaleLinear().domain([-0.5, 2.5])}\n    yScale={scaleLinear().domain([0, 150])}\n    config={{\n      strokeColor: \"#333\",\n      strokeWidth: 0.5,\n      borderRadius: [3, 3, 0, 0],\n      defaultBarWidth: 0.6,\n      colorScale: [\n        '#ff6b6b', '#4ecdc4', '#45b7d1', '#f9ca24',\n        '#f0932b', '#eb4d4b', '#6c5ce7', '#a29bfe'\n      ]\n    }}\n    vertical\n  />\n);",
+          "template": [
+            "const ManySegmentsStackedBarGraph = () => (\n  <StackedBarGraph",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={[30, 20, 20, 40]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[\n      { x: 0, y: [10, 15, 20, 12, 8, 25, 18] },\n      { x: 1, y: [12, 18, 15, 20, 10, 20, 15] },\n      { x: 2, y: [8, 25, 18, 15, 12, 22, 20] },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xScale",
+              "text": "\n    xScale={scaleLinear().domain([-0.5, 2.5])}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yScale",
+              "text": "\n    yScale={scaleLinear().domain([0, 150])}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{\n      strokeColor: \"#333\",\n      strokeWidth: 0.5,\n      borderRadius: [3, 3, 0, 0],\n      defaultBarWidth: 0.6,\n      colorScale: [\n        '#ff6b6b', '#4ecdc4', '#45b7d1', '#f9ca24',\n        '#f0932b', '#eb4d4b', '#6c5ce7', '#a29bfe'\n      ]\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "vertical",
+              "text": "\n    vertical",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data",
+                "xScale",
+                "yScale",
+                "config",
+                "vertical"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-stackedbargraph--stacked-bar-graph-with-gap": {
+          "id": "plots-stackedbargraph--stacked-bar-graph-with-gap",
+          "name": "Stacked Bar Graph With Gap",
+          "snippet": "const StackedBarGraphWithGap = () => (\n  <StackedBarGraph\n    width={500}\n    height={300}\n    padding={[30, 20, 20, 40]}\n    data={[\n      { x: 0, y: [30, 50, 40] },\n      { x: 1, y: [25, 45, 30] },\n      { x: 2, y: [40, 60, 50] },\n      { x: 3, y: [20, 40, 25] },\n      { x: 4, y: [35, 55, 35] },\n    ]}\n    xScale={scaleLinear().domain([-0.5, 4.5])}\n    yScale={scaleLinear().domain([0, 220])}\n    config={{\n      strokeColor: \"#333\",\n      strokeWidth: 1,\n      borderRadius: [5, 5, 0, 0],\n      defaultBarWidth: 0.8,\n      gap: 5,\n      colorScale: ['#3a86ff', '#ff006e', '#fb5607', '#80b918', '#8338ec']\n    }}\n    vertical\n  />\n);",
+          "template": [
+            "const StackedBarGraphWithGap = () => (\n  <StackedBarGraph",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={[30, 20, 20, 40]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[\n      { x: 0, y: [30, 50, 40] },\n      { x: 1, y: [25, 45, 30] },\n      { x: 2, y: [40, 60, 50] },\n      { x: 3, y: [20, 40, 25] },\n      { x: 4, y: [35, 55, 35] },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xScale",
+              "text": "\n    xScale={scaleLinear().domain([-0.5, 4.5])}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yScale",
+              "text": "\n    yScale={scaleLinear().domain([0, 220])}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{\n      strokeColor: \"#333\",\n      strokeWidth: 1,\n      borderRadius: [5, 5, 0, 0],\n      defaultBarWidth: 0.8,\n      gap: 5,\n      colorScale: ['#3a86ff', '#ff006e', '#fb5607', '#80b918', '#8338ec']\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "vertical",
+              "text": "\n    vertical",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data",
+                "xScale",
+                "yScale",
+                "config",
+                "vertical"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-stackedbargraph--horizontal-stacked-bar-graph-with-gap": {
+          "id": "plots-stackedbargraph--horizontal-stacked-bar-graph-with-gap",
+          "name": "Horizontal Stacked Bar Graph With Gap",
+          "snippet": "const HorizontalStackedBarGraphWithGap = () => (\n  <StackedBarGraph\n    width={500}\n    height={300}\n    padding={[20, 20, 20, 100]}\n    data={[\n      { x: [30, 50, 40], y: 0 },\n      { x: [25, 45, 30], y: 1 },\n      { x: [40, 60, 50], y: 2 },\n      { x: [20, 40, 25], y: 3 },\n      { x: [35, 55, 35], y: 4 },\n    ]}\n    xScale={scaleLinear().domain([0, 220])}\n    yScale={scaleLinear().domain([-0.5, 4.5])}\n    config={{\n      strokeColor: \"#333\",\n      strokeWidth: 1,\n      borderRadius: [0, 5, 5, 0],\n      defaultBarWidth: 0.8,\n      gap: 3,\n      colorScale: ['#3a86ff', '#ff006e', '#fb5607', '#80b918', '#8338ec']\n    }}\n    vertical={false}\n  />\n);",
+          "template": [
+            "const HorizontalStackedBarGraphWithGap = () => (\n  <StackedBarGraph",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={[20, 20, 20, 100]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[\n      { x: [30, 50, 40], y: 0 },\n      { x: [25, 45, 30], y: 1 },\n      { x: [40, 60, 50], y: 2 },\n      { x: [20, 40, 25], y: 3 },\n      { x: [35, 55, 35], y: 4 },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xScale",
+              "text": "\n    xScale={scaleLinear().domain([0, 220])}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yScale",
+              "text": "\n    yScale={scaleLinear().domain([-0.5, 4.5])}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{\n      strokeColor: \"#333\",\n      strokeWidth: 1,\n      borderRadius: [0, 5, 5, 0],\n      defaultBarWidth: 0.8,\n      gap: 3,\n      colorScale: ['#3a86ff', '#ff006e', '#fb5607', '#80b918', '#8338ec']\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "vertical",
+              "text": "\n    vertical={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data",
+                "xScale",
+                "yScale",
+                "config",
+                "vertical"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-stackedbargraph--stacked-bar-graph-with-large-gap": {
+          "id": "plots-stackedbargraph--stacked-bar-graph-with-large-gap",
+          "name": "Stacked Bar Graph With Large Gap",
+          "snippet": "const StackedBarGraphWithLargeGap = () => (\n  <StackedBarGraph\n    width={500}\n    height={300}\n    padding={[30, 20, 20, 40]}\n    data={[\n      { x: 0, y: [20, 30, 25] },\n      { x: 1, y: [15, 35, 20] },\n      { x: 2, y: [25, 40, 30] },\n    ]}\n    xScale={scaleLinear().domain([-0.5, 2.5])}\n    yScale={scaleLinear().domain([0, 140])}\n    config={{\n      strokeColor: \"#333\",\n      strokeWidth: 1,\n      borderRadius: 8,\n      defaultBarWidth: 0.6,\n      gap: 10,\n      colorScale: ['#e63946', '#f77f00', '#fcbf49']\n    }}\n    vertical\n  />\n);",
+          "template": [
+            "const StackedBarGraphWithLargeGap = () => (\n  <StackedBarGraph",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={[30, 20, 20, 40]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[\n      { x: 0, y: [20, 30, 25] },\n      { x: 1, y: [15, 35, 20] },\n      { x: 2, y: [25, 40, 30] },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xScale",
+              "text": "\n    xScale={scaleLinear().domain([-0.5, 2.5])}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yScale",
+              "text": "\n    yScale={scaleLinear().domain([0, 140])}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{\n      strokeColor: \"#333\",\n      strokeWidth: 1,\n      borderRadius: 8,\n      defaultBarWidth: 0.6,\n      gap: 10,\n      colorScale: ['#e63946', '#f77f00', '#fcbf49']\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "vertical",
+              "text": "\n    vertical",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data",
+                "xScale",
+                "yScale",
+                "config",
+                "vertical"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

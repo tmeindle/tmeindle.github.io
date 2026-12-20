@@ -1,0 +1,1426 @@
+{
+  "components": {
+    "plots-rectplot": {
+      "id": "plots-rectplot",
+      "name": "RectPlot",
+      "path": "./src/plots/RectPlot/RectPlot.stories.tsx",
+      "import": "import { RectPlot } from 'react-visualizations';\nimport { scaleLinear, scaleLog, scalePow, scaleTime } from 'd3-scale';\nimport styles from './stories/styles.module.scss';",
+      "stories": {
+        "plots-rectplot--basic-rectangles": {
+          "id": "plots-rectplot--basic-rectangles",
+          "name": "Basic Rectangles",
+          "snippet": "const BasicRectangles = () => (\n  <RectPlot\n    width={500}\n    height={300}\n    padding={20}\n    data={[\n      {\n        top: 20,\n        left: 40,\n        width: 80,\n        height: 60,\n        style: {\n          fillColor: \"#3a86ff\",\n          strokeColor: \"#0d47a1\",\n          strokeWidth: 2,\n          borderRadius: 8,\n        },\n      },\n      {\n        top: 100,\n        left: 150,\n        width: 120,\n        height: 80,\n        style: {\n          fillColor: \"#ff006e\",\n          strokeColor: \"#d00000\",\n          strokeWidth: 2,\n          borderRadius: [15, 5, 10, 0], // top-left, top-right, bottom-right, bottom-left\n        },\n      },\n      {\n        top: 200,\n        left: 300,\n        width: 100,\n        height: 70,\n        style: {\n          fillColor: \"#80b918\",\n          strokeColor: \"#55a630\",\n          strokeWidth: 2,\n          opacity: 0.8,\n        },\n      },\n    ]}\n  />\n);",
+          "template": [
+            "const BasicRectangles = () => (\n  <RectPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[\n      {\n        top: 20,\n        left: 40,\n        width: 80,\n        height: 60,\n        style: {\n          fillColor: \"#3a86ff\",\n          strokeColor: \"#0d47a1\",\n          strokeWidth: 2,\n          borderRadius: 8,\n        },\n      },\n      {\n        top: 100,\n        left: 150,\n        width: 120,\n        height: 80,\n        style: {\n          fillColor: \"#ff006e\",\n          strokeColor: \"#d00000\",\n          strokeWidth: 2,\n          borderRadius: [15, 5, 10, 0], // top-left, top-right, bottom-right, bottom-left\n        },\n      },\n      {\n        top: 200,\n        left: 300,\n        width: 100,\n        height: 70,\n        style: {\n          fillColor: \"#80b918\",\n          strokeColor: \"#55a630\",\n          strokeWidth: 2,\n          opacity: 0.8,\n        },\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-rectplot--grid-of-rectangles": {
+          "id": "plots-rectplot--grid-of-rectangles",
+          "name": "Grid Of Rectangles",
+          "snippet": "const GridOfRectangles = () => (\n  <RectPlot\n    width={500}\n    height={300}\n    padding={20}\n    data={Array.from({ length: 20 }, (_, i) => {\n      const row = Math.floor(i / 5);\n      const col = i % 5;\n      return {\n        top: row * 60 + 10,\n        left: col * 100 + 10,\n        width: 80,\n        height: 40,\n        style: {\n          fillColor: `hsl(${(i * 20) % 360}, 70%, 60%)`,\n          strokeColor: \"white\",\n          strokeWidth: 2,\n          borderRadius: 5,\n        },\n      };\n    })}\n  />\n);",
+          "template": [
+            "const GridOfRectangles = () => (\n  <RectPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={Array.from({ length: 20 }, (_, i) => {\n      const row = Math.floor(i / 5);\n      const col = i % 5;\n      return {\n        top: row * 60 + 10,\n        left: col * 100 + 10,\n        width: 80,\n        height: 40,\n        style: {\n          fillColor: `hsl(${(i * 20) % 360}, 70%, 60%)`,\n          strokeColor: \"white\",\n          strokeWidth: 2,\n          borderRadius: 5,\n        },\n      };\n    })}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-rectplot--with-border-radius": {
+          "id": "plots-rectplot--with-border-radius",
+          "name": "With Border Radius",
+          "snippet": "const WithBorderRadius = () => (\n  <RectPlot\n    width={500}\n    height={300}\n    padding={20}\n    data={[\n      {\n        top: 20,\n        left: 40,\n        width: 120,\n        height: 80,\n        style: {\n          fillColor: \"#3a86ff\",\n          strokeColor: \"#0d47a1\",\n          strokeWidth: 2,\n          borderRadius: 20, // Same radius for all corners\n        },\n      },\n      {\n        top: 120,\n        left: 40,\n        width: 120,\n        height: 80,\n        style: {\n          fillColor: \"#ff006e\",\n          strokeColor: \"#d00000\",\n          strokeWidth: 2,\n          borderRadius: [20, 10, 5, 0], // top-left, top-right, bottom-right, bottom-left\n        },\n      },\n      {\n        top: 220,\n        left: 40,\n        width: 120,\n        height: 60,\n        style: {\n          fillColor: \"#80b918\",\n          strokeColor: \"#55a630\",\n          strokeWidth: 2,\n          borderRadius: [0, 30, 0, 30], // Alternating corners\n        },\n      },\n      {\n        top: 20,\n        left: 200,\n        width: 120,\n        height: 80,\n        style: {\n          fillColor: \"#8338ec\",\n          strokeColor: \"#3a0ca3\",\n          strokeWidth: 2,\n          borderRadius: [40, 40, 0, 0], // Pill-shaped top\n        },\n      },\n      {\n        top: 120,\n        left: 200,\n        width: 120,\n        height: 80,\n        style: {\n          fillColor: \"#fb5607\",\n          strokeColor: \"#d00000\",\n          strokeWidth: 2,\n          borderRadius: [0, 0, 40, 40], // Pill-shaped bottom\n        },\n      },\n      {\n        top: 220,\n        left: 200,\n        width: 120,\n        height: 60,\n        style: {\n          fillColor: \"#ffbe0b\",\n          strokeColor: \"#e85d04\",\n          strokeWidth: 2,\n          borderRadius: [0, 40, 40, 0], // Pill-shaped right\n        },\n      },\n    ]}\n  />\n);",
+          "template": [
+            "const WithBorderRadius = () => (\n  <RectPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[\n      {\n        top: 20,\n        left: 40,\n        width: 120,\n        height: 80,\n        style: {\n          fillColor: \"#3a86ff\",\n          strokeColor: \"#0d47a1\",\n          strokeWidth: 2,\n          borderRadius: 20, // Same radius for all corners\n        },\n      },\n      {\n        top: 120,\n        left: 40,\n        width: 120,\n        height: 80,\n        style: {\n          fillColor: \"#ff006e\",\n          strokeColor: \"#d00000\",\n          strokeWidth: 2,\n          borderRadius: [20, 10, 5, 0], // top-left, top-right, bottom-right, bottom-left\n        },\n      },\n      {\n        top: 220,\n        left: 40,\n        width: 120,\n        height: 60,\n        style: {\n          fillColor: \"#80b918\",\n          strokeColor: \"#55a630\",\n          strokeWidth: 2,\n          borderRadius: [0, 30, 0, 30], // Alternating corners\n        },\n      },\n      {\n        top: 20,\n        left: 200,\n        width: 120,\n        height: 80,\n        style: {\n          fillColor: \"#8338ec\",\n          strokeColor: \"#3a0ca3\",\n          strokeWidth: 2,\n          borderRadius: [40, 40, 0, 0], // Pill-shaped top\n        },\n      },\n      {\n        top: 120,\n        left: 200,\n        width: 120,\n        height: 80,\n        style: {\n          fillColor: \"#fb5607\",\n          strokeColor: \"#d00000\",\n          strokeWidth: 2,\n          borderRadius: [0, 0, 40, 40], // Pill-shaped bottom\n        },\n      },\n      {\n        top: 220,\n        left: 200,\n        width: 120,\n        height: 60,\n        style: {\n          fillColor: \"#ffbe0b\",\n          strokeColor: \"#e85d04\",\n          strokeWidth: 2,\n          borderRadius: [0, 40, 40, 0], // Pill-shaped right\n        },\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-rectplot--vertical-bar-chart": {
+          "id": "plots-rectplot--vertical-bar-chart",
+          "name": "Vertical Bar Chart",
+          "snippet": "const VerticalBarChart = () => (\n  <RectPlot\n    width={500}\n    height={300}\n    padding={[30, 20, 20, 40]}\n    data={[\n      { left: 0, top: 0, width: 0.7, height: 120, style: { fillColor: \"#3a86ff\" } },\n      { left: 1, top: 0, width: 0.7, height: 85, style: { fillColor: \"#ff006e\" } },\n      { left: 2, top: 0, width: 0.7, height: 150, style: { fillColor: \"#fb5607\" } },\n      { left: 3, top: 0, width: 0.7, height: 65, style: { fillColor: \"#80b918\" } },\n      { left: 4, top: 0, width: 0.7, height: 110, style: { fillColor: \"#8338ec\" } },\n      { left: 5, top: 0, width: 0.7, height: 95, style: { fillColor: \"#ffbe0b\" } },\n    ]}\n    xScale={scaleLinear().domain([0, 6])}\n    yScale={scaleLinear().domain([0, 200])}\n    config={{\n      strokeColor: \"#333\",\n      strokeWidth: 1,\n    }}\n  />\n);",
+          "template": [
+            "const VerticalBarChart = () => (\n  <RectPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={[30, 20, 20, 40]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[\n      { left: 0, top: 0, width: 0.7, height: 120, style: { fillColor: \"#3a86ff\" } },\n      { left: 1, top: 0, width: 0.7, height: 85, style: { fillColor: \"#ff006e\" } },\n      { left: 2, top: 0, width: 0.7, height: 150, style: { fillColor: \"#fb5607\" } },\n      { left: 3, top: 0, width: 0.7, height: 65, style: { fillColor: \"#80b918\" } },\n      { left: 4, top: 0, width: 0.7, height: 110, style: { fillColor: \"#8338ec\" } },\n      { left: 5, top: 0, width: 0.7, height: 95, style: { fillColor: \"#ffbe0b\" } },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xScale",
+              "text": "\n    xScale={scaleLinear().domain([0, 6])}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yScale",
+              "text": "\n    yScale={scaleLinear().domain([0, 200])}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{\n      strokeColor: \"#333\",\n      strokeWidth: 1,\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data",
+                "xScale",
+                "yScale",
+                "config"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-rectplot--vertical-bar-chart-with-inverted-y-axis": {
+          "id": "plots-rectplot--vertical-bar-chart-with-inverted-y-axis",
+          "name": "Vertical Bar Chart With Inverted Y Axis",
+          "snippet": "const VerticalBarChartWithInvertedYAxis = () => (\n  <RectPlot\n    width={500}\n    height={300}\n    padding={[30, 20, 20, 40]}\n    data={[\n      { left: 0, top: 0, width: 0.7, height: 120, style: { fillColor: \"#3a86ff\" } },\n      { left: 1, top: 0, width: 0.7, height: 85, style: { fillColor: \"#ff006e\" } },\n      { left: 2, top: 0, width: 0.7, height: 150, style: { fillColor: \"#fb5607\" } },\n      { left: 3, top: 0, width: 0.7, height: 65, style: { fillColor: \"#80b918\" } },\n      { left: 4, top: 0, width: 0.7, height: 110, style: { fillColor: \"#8338ec\" } },\n      { left: 5, top: 0, width: 0.7, height: 95, style: { fillColor: \"#ffbe0b\" } },\n    ]}\n    xScale={scaleLinear().domain([0, 6])}\n    yScale={scaleLinear().domain([0, 200])}\n    invertYAxis\n    config={{\n      strokeColor: \"#333\",\n      strokeWidth: 1,\n    }}\n  />\n);",
+          "template": [
+            "const VerticalBarChartWithInvertedYAxis = () => (\n  <RectPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={[30, 20, 20, 40]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[\n      { left: 0, top: 0, width: 0.7, height: 120, style: { fillColor: \"#3a86ff\" } },\n      { left: 1, top: 0, width: 0.7, height: 85, style: { fillColor: \"#ff006e\" } },\n      { left: 2, top: 0, width: 0.7, height: 150, style: { fillColor: \"#fb5607\" } },\n      { left: 3, top: 0, width: 0.7, height: 65, style: { fillColor: \"#80b918\" } },\n      { left: 4, top: 0, width: 0.7, height: 110, style: { fillColor: \"#8338ec\" } },\n      { left: 5, top: 0, width: 0.7, height: 95, style: { fillColor: \"#ffbe0b\" } },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xScale",
+              "text": "\n    xScale={scaleLinear().domain([0, 6])}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yScale",
+              "text": "\n    yScale={scaleLinear().domain([0, 200])}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "invertYAxis",
+              "text": "\n    invertYAxis",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{\n      strokeColor: \"#333\",\n      strokeWidth: 1,\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data",
+                "xScale",
+                "yScale",
+                "invertYAxis",
+                "config"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-rectplot--vertical-bar-chart-with-no-domain-in-scales": {
+          "id": "plots-rectplot--vertical-bar-chart-with-no-domain-in-scales",
+          "name": "Vertical Bar Chart With No Domain In Scales",
+          "snippet": "const VerticalBarChartWithNoDomainInScales = () => (\n  <RectPlot\n    width={500}\n    height={300}\n    padding={[30, 20, 20, 40]}\n    data={[\n      { left: 0, top: 0, width: 0.7, height: 120, style: { fillColor: \"#3a86ff\" } },\n      { left: 1, top: 0, width: 0.7, height: 85, style: { fillColor: \"#ff006e\" } },\n      { left: 2, top: 0, width: 0.7, height: 150, style: { fillColor: \"#fb5607\" } },\n      { left: 3, top: 0, width: 0.7, height: 65, style: { fillColor: \"#80b918\" } },\n      { left: 4, top: 0, width: 0.7, height: 110, style: { fillColor: \"#8338ec\" } },\n      { left: 5, top: 0, width: 0.7, height: 95, style: { fillColor: \"#ffbe0b\" } },\n    ]}\n    xScale={scaleLinear()}\n    yScale={scaleLinear()}\n    config={{\n      strokeColor: \"#333\",\n      strokeWidth: 1,\n    }}\n  />\n);",
+          "template": [
+            "const VerticalBarChartWithNoDomainInScales = () => (\n  <RectPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={[30, 20, 20, 40]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[\n      { left: 0, top: 0, width: 0.7, height: 120, style: { fillColor: \"#3a86ff\" } },\n      { left: 1, top: 0, width: 0.7, height: 85, style: { fillColor: \"#ff006e\" } },\n      { left: 2, top: 0, width: 0.7, height: 150, style: { fillColor: \"#fb5607\" } },\n      { left: 3, top: 0, width: 0.7, height: 65, style: { fillColor: \"#80b918\" } },\n      { left: 4, top: 0, width: 0.7, height: 110, style: { fillColor: \"#8338ec\" } },\n      { left: 5, top: 0, width: 0.7, height: 95, style: { fillColor: \"#ffbe0b\" } },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xScale",
+              "text": "\n    xScale={scaleLinear()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yScale",
+              "text": "\n    yScale={scaleLinear()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{\n      strokeColor: \"#333\",\n      strokeWidth: 1,\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data",
+                "xScale",
+                "yScale",
+                "config"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-rectplot--horizontal-bar-chart": {
+          "id": "plots-rectplot--horizontal-bar-chart",
+          "name": "Horizontal Bar Chart",
+          "snippet": "const HorizontalBarChart = () => (\n  <RectPlot\n    width={500}\n    height={300}\n    padding={[20, 20, 20, 100]}\n    data={[\n      { left: 0, top: 0, width: 120, height: 0.8, style: { fillColor: \"#3a86ff\" } },\n      { left: 0, top: 1, width: 85, height: 0.8, style: { fillColor: \"#ff006e\" } },\n      { left: 0, top: 2, width: 150, height: 0.8, style: { fillColor: \"#fb5607\" } },\n      { left: 0, top: 3, width: 65, height: 0.8, style: { fillColor: \"#80b918\" } },\n      { left: 0, top: 4, width: 110, height: 0.8, style: { fillColor: \"#8338ec\" } },\n    ]}\n    xScale={scaleLinear().domain([0, 200])}\n    yScale={scaleLinear().domain([0, 5])}\n    config={{\n      strokeColor: \"#333\",\n      strokeWidth: 1,\n    }}\n  />\n);",
+          "template": [
+            "const HorizontalBarChart = () => (\n  <RectPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={[20, 20, 20, 100]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[\n      { left: 0, top: 0, width: 120, height: 0.8, style: { fillColor: \"#3a86ff\" } },\n      { left: 0, top: 1, width: 85, height: 0.8, style: { fillColor: \"#ff006e\" } },\n      { left: 0, top: 2, width: 150, height: 0.8, style: { fillColor: \"#fb5607\" } },\n      { left: 0, top: 3, width: 65, height: 0.8, style: { fillColor: \"#80b918\" } },\n      { left: 0, top: 4, width: 110, height: 0.8, style: { fillColor: \"#8338ec\" } },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xScale",
+              "text": "\n    xScale={scaleLinear().domain([0, 200])}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yScale",
+              "text": "\n    yScale={scaleLinear().domain([0, 5])}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{\n      strokeColor: \"#333\",\n      strokeWidth: 1,\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data",
+                "xScale",
+                "yScale",
+                "config"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-rectplot--comparison-with-and-without-inversion": {
+          "id": "plots-rectplot--comparison-with-and-without-inversion",
+          "name": "Comparison With And Without Inversion",
+          "snippet": "const ComparisonWithAndWithoutInversion = (args) => <div>\n  <h3>Normal scaled Y (increases bottom to top)</h3>\n  <svg width={(args.width ?? 500) + 20} height={(args.height ?? 300) + 20}>\n    <RectPlot\n      width={500}\n      height={300}\n      padding={[30, 20, 20, 40]}\n      data={[\n        { left: 0, top: 0, width: 0.7, height: 120, style: { fillColor: \"#3a86ff\" } },\n        { left: 1, top: 0, width: 0.7, height: 85, style: { fillColor: \"#ff006e\" } },\n        { left: 2, top: 0, width: 0.7, height: 150, style: { fillColor: \"#fb5607\" } },\n        { left: 3, top: 0, width: 0.7, height: 65, style: { fillColor: \"#80b918\" } },\n        { left: 4, top: 0, width: 0.7, height: 110, style: { fillColor: \"#8338ec\" } },\n        { left: 5, top: 0, width: 0.7, height: 95, style: { fillColor: \"#ffbe0b\" } },\n      ]}\n      xScale={scaleLinear().domain([0, 6])}\n      yScale={scaleLinear().domain([0, 200])}\n      config={{\n        strokeColor: \"#333\",\n        strokeWidth: 1,\n      }}\n      invertYAxis={false}\n    />\n  </svg>\n  \n  <h3>Inverted scaled Y (increases top to bottom)</h3>\n  <svg width={(args.width ?? 500) + 20} height={(args.height ?? 300) + 20}>\n    <RectPlot\n      width={500}\n      height={300}\n      padding={[30, 20, 20, 40]}\n      data={[\n        { left: 0, top: 0, width: 0.7, height: 120, style: { fillColor: \"#3a86ff\" } },\n        { left: 1, top: 0, width: 0.7, height: 85, style: { fillColor: \"#ff006e\" } },\n        { left: 2, top: 0, width: 0.7, height: 150, style: { fillColor: \"#fb5607\" } },\n        { left: 3, top: 0, width: 0.7, height: 65, style: { fillColor: \"#80b918\" } },\n        { left: 4, top: 0, width: 0.7, height: 110, style: { fillColor: \"#8338ec\" } },\n        { left: 5, top: 0, width: 0.7, height: 95, style: { fillColor: \"#ffbe0b\" } },\n      ]}\n      xScale={scaleLinear().domain([0, 6])}\n      yScale={scaleLinear().domain([0, 200])}\n      config={{\n        strokeColor: \"#333\",\n        strokeWidth: 1,\n      }}\n      invertYAxis={true}\n    />\n  </svg>\n</div>;",
+          "template": [
+            "const ComparisonWithAndWithoutInversion = (args) => <div>\n  <h3>Normal scaled Y (increases bottom to top)</h3>\n  <svg width={(args.width ?? 500) + 20} height={(args.height ?? 300) + 20}>\n    <RectPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n      width={500}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n      height={300}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n      padding={[30, 20, 20, 40]}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n      data={[\n        { left: 0, top: 0, width: 0.7, height: 120, style: { fillColor: \"#3a86ff\" } },\n        { left: 1, top: 0, width: 0.7, height: 85, style: { fillColor: \"#ff006e\" } },\n        { left: 2, top: 0, width: 0.7, height: 150, style: { fillColor: \"#fb5607\" } },\n        { left: 3, top: 0, width: 0.7, height: 65, style: { fillColor: \"#80b918\" } },\n        { left: 4, top: 0, width: 0.7, height: 110, style: { fillColor: \"#8338ec\" } },\n        { left: 5, top: 0, width: 0.7, height: 95, style: { fillColor: \"#ffbe0b\" } },\n      ]}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "xScale",
+              "text": "\n      xScale={scaleLinear().domain([0, 6])}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "yScale",
+              "text": "\n      yScale={scaleLinear().domain([0, 200])}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n      config={{\n        strokeColor: \"#333\",\n        strokeWidth: 1,\n      }}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "invertYAxis",
+                "width",
+                "height",
+                "padding",
+                "data",
+                "xScale",
+                "yScale",
+                "config"
+              ],
+              "separator": "\n      ",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      invertYAxis={false}\n    />\n  </svg>\n  \n  <h3>Inverted scaled Y (increases top to bottom)</h3>\n  <svg width={(args.width ?? 500) + 20} height={(args.height ?? 300) + 20}>\n    <RectPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n      width={500}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n      height={300}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n      padding={[30, 20, 20, 40]}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n      data={[\n        { left: 0, top: 0, width: 0.7, height: 120, style: { fillColor: \"#3a86ff\" } },\n        { left: 1, top: 0, width: 0.7, height: 85, style: { fillColor: \"#ff006e\" } },\n        { left: 2, top: 0, width: 0.7, height: 150, style: { fillColor: \"#fb5607\" } },\n        { left: 3, top: 0, width: 0.7, height: 65, style: { fillColor: \"#80b918\" } },\n        { left: 4, top: 0, width: 0.7, height: 110, style: { fillColor: \"#8338ec\" } },\n        { left: 5, top: 0, width: 0.7, height: 95, style: { fillColor: \"#ffbe0b\" } },\n      ]}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "xScale",
+              "text": "\n      xScale={scaleLinear().domain([0, 6])}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "yScale",
+              "text": "\n      yScale={scaleLinear().domain([0, 200])}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n      config={{\n        strokeColor: \"#333\",\n        strokeWidth: 1,\n      }}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "invertYAxis",
+                "width",
+                "height",
+                "padding",
+                "data",
+                "xScale",
+                "yScale",
+                "config"
+              ],
+              "separator": "\n      ",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      invertYAxis={true}\n    />\n  </svg>\n</div>;"
+          ]
+        },
+        "plots-rectplot--with-inverted-y-axis-no-scale": {
+          "id": "plots-rectplot--with-inverted-y-axis-no-scale",
+          "name": "With Inverted Y Axis No Scale",
+          "snippet": "const WithInvertedYAxisNoScale = () => (\n  <RectPlot\n    width={500}\n    height={300}\n    padding={20}\n    data={[\n      {\n        top: 20,\n        left: 40,\n        width: 80,\n        height: 60,\n        style: { fillColor: \"#3a86ff\" },\n      },\n      {\n        top: 100,\n        left: 150,\n        width: 120,\n        height: 80,\n        style: { fillColor: \"#ff006e\" },\n      },\n      {\n        top: 200,\n        left: 300,\n        width: 100,\n        height: 70,\n        style: { fillColor: \"#80b918\" },\n      },\n    ]}\n    invertYAxis\n  />\n);",
+          "template": [
+            "const WithInvertedYAxisNoScale = () => (\n  <RectPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[\n      {\n        top: 20,\n        left: 40,\n        width: 80,\n        height: 60,\n        style: { fillColor: \"#3a86ff\" },\n      },\n      {\n        top: 100,\n        left: 150,\n        width: 120,\n        height: 80,\n        style: { fillColor: \"#ff006e\" },\n      },\n      {\n        top: 200,\n        left: 300,\n        width: 100,\n        height: 70,\n        style: { fillColor: \"#80b918\" },\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "invertYAxis",
+              "text": "\n    invertYAxis",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data",
+                "invertYAxis"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-rectplot--heatmap": {
+          "id": "plots-rectplot--heatmap",
+          "name": "Heatmap",
+          "snippet": "const Heatmap = () => (\n  <RectPlot\n    width={500}\n    height={300}\n    padding={20}\n    data={Array.from({ length: 35 }, (_, i) => {\n      const row = Math.floor(i / 7);\n      const col = i % 7;\n      const value = Math.random();\n      return {\n        top: row,\n        left: col,\n        width: 0.9,\n        height: 0.9,\n        style: {\n          fillColor: `rgba(62, 142, 222, ${value.toFixed(2)})`,\n          strokeColor: \"white\",\n          strokeWidth: 1,\n        },\n      };\n    })}\n    xScale={scaleLinear().domain([0, 7])}\n    yScale={scaleLinear().domain([0, 5])}\n  />\n);",
+          "template": [
+            "const Heatmap = () => (\n  <RectPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={Array.from({ length: 35 }, (_, i) => {\n      const row = Math.floor(i / 7);\n      const col = i % 7;\n      const value = Math.random();\n      return {\n        top: row,\n        left: col,\n        width: 0.9,\n        height: 0.9,\n        style: {\n          fillColor: `rgba(62, 142, 222, ${value.toFixed(2)})`,\n          strokeColor: \"white\",\n          strokeWidth: 1,\n        },\n      };\n    })}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xScale",
+              "text": "\n    xScale={scaleLinear().domain([0, 7])}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yScale",
+              "text": "\n    yScale={scaleLinear().domain([0, 5])}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data",
+                "xScale",
+                "yScale"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-rectplot--advanced-heatmap": {
+          "id": "plots-rectplot--advanced-heatmap",
+          "name": "Advanced Heatmap",
+          "snippet": "const AdvancedHeatmap = () => (\n  <RectPlot\n    width={500}\n    height={300}\n    padding={20}\n    data={Array.from({ length: 35 }, (_, i) => {\n      const row = Math.floor(i / 7);\n      const col = i % 7;\n      const value = Math.random();\n      // Create a color gradient from blue (cold) to red (hot)\n      const hue = Math.max(0, Math.min(240 - value * 240, 240));\n      return {\n        top: row,\n        left: col,\n        width: 0.9,\n        height: 0.9,\n        style: {\n          fillColor: `hsl(${hue}, 100%, 50%)`,\n          strokeColor: \"white\",\n          strokeWidth: 1,\n        },\n      };\n    })}\n    xScale={scaleLinear().domain([0, 7])}\n    yScale={scaleLinear().domain([0, 5])}\n  />\n);",
+          "template": [
+            "const AdvancedHeatmap = () => (\n  <RectPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={Array.from({ length: 35 }, (_, i) => {\n      const row = Math.floor(i / 7);\n      const col = i % 7;\n      const value = Math.random();\n      // Create a color gradient from blue (cold) to red (hot)\n      const hue = Math.max(0, Math.min(240 - value * 240, 240));\n      return {\n        top: row,\n        left: col,\n        width: 0.9,\n        height: 0.9,\n        style: {\n          fillColor: `hsl(${hue}, 100%, 50%)`,\n          strokeColor: \"white\",\n          strokeWidth: 1,\n        },\n      };\n    })}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xScale",
+              "text": "\n    xScale={scaleLinear().domain([0, 7])}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yScale",
+              "text": "\n    yScale={scaleLinear().domain([0, 5])}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data",
+                "xScale",
+                "yScale"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-rectplot--time-series-heatmap": {
+          "id": "plots-rectplot--time-series-heatmap",
+          "name": "Time Series Heatmap",
+          "snippet": "const TimeSeriesHeatmap = () => (\n  <RectPlot\n    width={500}\n    height={300}\n    padding={[40, 20, 20, 60]}\n    data={Array.from({ length: 84 }, (_, i) => {\n      const day = Math.floor(i / 12);\n      const hour = i % 12;\n      const value = 0.1 + Math.random() * 0.8; // Random value between 0.1 and 0.9\n      return {\n        top: hour,\n        left: day,\n        width: 0.9,\n        height: 0.9,\n        style: {\n          fillColor: `rgba(62, 142, 222, ${value.toFixed(2)})`,\n          strokeColor: \"white\",\n          strokeWidth: 0.5,\n        },\n      };\n    })}\n    xScale={scaleLinear().domain([0, 7])}\n    yScale={scaleLinear().domain([0, 12])}\n  />\n);",
+          "template": [
+            "const TimeSeriesHeatmap = () => (\n  <RectPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={[40, 20, 20, 60]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={Array.from({ length: 84 }, (_, i) => {\n      const day = Math.floor(i / 12);\n      const hour = i % 12;\n      const value = 0.1 + Math.random() * 0.8; // Random value between 0.1 and 0.9\n      return {\n        top: hour,\n        left: day,\n        width: 0.9,\n        height: 0.9,\n        style: {\n          fillColor: `rgba(62, 142, 222, ${value.toFixed(2)})`,\n          strokeColor: \"white\",\n          strokeWidth: 0.5,\n        },\n      };\n    })}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xScale",
+              "text": "\n    xScale={scaleLinear().domain([0, 7])}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yScale",
+              "text": "\n    yScale={scaleLinear().domain([0, 12])}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data",
+                "xScale",
+                "yScale"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-rectplot--with-padding": {
+          "id": "plots-rectplot--with-padding",
+          "name": "With Padding",
+          "snippet": "const WithPadding = () => (\n  <RectPlot\n    width={500}\n    height={300}\n    padding={[40, 30, 20, 50]}\n    data={[\n      {\n        top: 20,\n        left: 20,\n        width: 140,\n        height: 100,\n        style: {\n          fillColor: \"#3a86ff\",\n          strokeColor: \"#0d47a1\",\n          strokeWidth: 2,\n        },\n      },\n      {\n        top: 140,\n        left: 200,\n        width: 140,\n        height: 100,\n        style: {\n          fillColor: \"#ff006e\",\n          strokeColor: \"#d00000\",\n          strokeWidth: 2,\n        },\n      },\n    ]}\n  />\n);",
+          "template": [
+            "const WithPadding = () => (\n  <RectPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={[40, 30, 20, 50]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[\n      {\n        top: 20,\n        left: 20,\n        width: 140,\n        height: 100,\n        style: {\n          fillColor: \"#3a86ff\",\n          strokeColor: \"#0d47a1\",\n          strokeWidth: 2,\n        },\n      },\n      {\n        top: 140,\n        left: 200,\n        width: 140,\n        height: 100,\n        style: {\n          fillColor: \"#ff006e\",\n          strokeColor: \"#d00000\",\n          strokeWidth: 2,\n        },\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-rectplot--with-scale-overrides": {
+          "id": "plots-rectplot--with-scale-overrides",
+          "name": "With Scale Overrides",
+          "snippet": "const WithScaleOverrides = () => (\n  <RectPlot\n    width={500}\n    height={300}\n    padding={20}\n    data={[\n      { left: 10, top: 10, width: 40, height: 40, style: { fillColor: \"#3a86ff\" } },\n      { left: 60, top: 60, width: 40, height: 40, style: { fillColor: \"#ff006e\" } },\n      { left: 110, top: 110, width: 40, height: 40, style: { fillColor: \"#fb5607\" } },\n      { left: 160, top: 160, width: 40, height: 40, style: { fillColor: \"#80b918\" } },\n    ]}\n    xScale={scaleLinear().domain([0, 200])}\n    yScale={scaleLinear().domain([0, 200])}\n    xMin={0}\n    xMax={250}\n    yMin={0}\n    yMax={250}\n  />\n);",
+          "template": [
+            "const WithScaleOverrides = () => (\n  <RectPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[\n      { left: 10, top: 10, width: 40, height: 40, style: { fillColor: \"#3a86ff\" } },\n      { left: 60, top: 60, width: 40, height: 40, style: { fillColor: \"#ff006e\" } },\n      { left: 110, top: 110, width: 40, height: 40, style: { fillColor: \"#fb5607\" } },\n      { left: 160, top: 160, width: 40, height: 40, style: { fillColor: \"#80b918\" } },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xScale",
+              "text": "\n    xScale={scaleLinear().domain([0, 200])}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yScale",
+              "text": "\n    yScale={scaleLinear().domain([0, 200])}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xMin",
+              "text": "\n    xMin={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xMax",
+              "text": "\n    xMax={250}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yMin",
+              "text": "\n    yMin={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yMax",
+              "text": "\n    yMax={250}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data",
+                "xScale",
+                "yScale",
+                "xMin",
+                "xMax",
+                "yMin",
+                "yMax"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-rectplot--logarithmic-scale": {
+          "id": "plots-rectplot--logarithmic-scale",
+          "name": "Logarithmic Scale",
+          "snippet": "const LogarithmicScale = () => (\n  <RectPlot\n    width={500}\n    height={300}\n    padding={20}\n    data={[\n      { left: 1, top: 1, width: 9, height: 9, style: { fillColor: \"#3a86ff\" } },\n      { left: 10, top: 10, width: 90, height: 90, style: { fillColor: \"#ff006e\" } },\n      { left: 100, top: 100, width: 900, height: 900, style: { fillColor: \"#fb5607\" } },\n    ]}\n    xScale={scaleLog().domain([1, 1000])}\n    yScale={scaleLog().domain([1, 1000])}\n    config={{\n      strokeColor: \"#333\",\n      strokeWidth: 1,\n    }}\n  />\n);",
+          "template": [
+            "const LogarithmicScale = () => (\n  <RectPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[\n      { left: 1, top: 1, width: 9, height: 9, style: { fillColor: \"#3a86ff\" } },\n      { left: 10, top: 10, width: 90, height: 90, style: { fillColor: \"#ff006e\" } },\n      { left: 100, top: 100, width: 900, height: 900, style: { fillColor: \"#fb5607\" } },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xScale",
+              "text": "\n    xScale={scaleLog().domain([1, 1000])}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yScale",
+              "text": "\n    yScale={scaleLog().domain([1, 1000])}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{\n      strokeColor: \"#333\",\n      strokeWidth: 1,\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data",
+                "xScale",
+                "yScale",
+                "config"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-rectplot--power-scale": {
+          "id": "plots-rectplot--power-scale",
+          "name": "Power Scale",
+          "snippet": "const PowerScale = () => (\n  <RectPlot\n    width={500}\n    height={300}\n    padding={20}\n    data={Array.from({ length: 10 }, (_, i) => ({\n      left: i,\n      top: 0,\n      width: 0.7,\n      height: Math.pow(i, 2) * 2,\n      style: {\n        fillColor: `hsl(${(i * 36) % 360}, 70%, 60%)`,\n      },\n    }))}\n    xScale={scaleLinear().domain([0, 10])}\n    yScale={scalePow().exponent(2)}\n    config={{\n      strokeColor: \"#333\",\n      strokeWidth: 1,\n    }}\n  />\n);",
+          "template": [
+            "const PowerScale = () => (\n  <RectPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={Array.from({ length: 10 }, (_, i) => ({\n      left: i,\n      top: 0,\n      width: 0.7,\n      height: Math.pow(i, 2) * 2,\n      style: {\n        fillColor: `hsl(${(i * 36) % 360}, 70%, 60%)`,\n      },\n    }))}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xScale",
+              "text": "\n    xScale={scaleLinear().domain([0, 10])}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yScale",
+              "text": "\n    yScale={scalePow().exponent(2)}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{\n      strokeColor: \"#333\",\n      strokeWidth: 1,\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data",
+                "xScale",
+                "yScale",
+                "config"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-rectplot--time-scale": {
+          "id": "plots-rectplot--time-scale",
+          "name": "Time Scale",
+          "snippet": "const TimeScale = () => (\n  <RectPlot\n    width={500}\n    height={300}\n    padding={[20, 20, 20, 60]}\n    data={Array.from({ length: 12 }, (_, i) => ({\n      left: new Date(2023, i, 1).getTime(),\n      top: 0,\n      width: 28 * 24 * 60 * 60 * 1000, // Roughly a month width in milliseconds\n      height: 50 + Math.random() * 150,\n      style: {\n        fillColor: `hsl(${(i * 30) % 360}, 70%, 60%)`,\n        strokeColor: \"#333\",\n        strokeWidth: 1,\n      },\n    }))}\n    xScale={scaleTime()\n      .domain([new Date(2023, 0, 1), new Date(2023, 11, 31)])}\n    yScale={scaleLinear().domain([0, 250])}\n  />\n);",
+          "template": [
+            "const TimeScale = () => (\n  <RectPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={[20, 20, 20, 60]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={Array.from({ length: 12 }, (_, i) => ({\n      left: new Date(2023, i, 1).getTime(),\n      top: 0,\n      width: 28 * 24 * 60 * 60 * 1000, // Roughly a month width in milliseconds\n      height: 50 + Math.random() * 150,\n      style: {\n        fillColor: `hsl(${(i * 30) % 360}, 70%, 60%)`,\n        strokeColor: \"#333\",\n        strokeWidth: 1,\n      },\n    }))}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xScale",
+              "text": "\n    xScale={scaleTime()\n      .domain([new Date(2023, 0, 1), new Date(2023, 11, 31)])}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yScale",
+              "text": "\n    yScale={scaleLinear().domain([0, 250])}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data",
+                "xScale",
+                "yScale"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-rectplot--with-opacity": {
+          "id": "plots-rectplot--with-opacity",
+          "name": "With Opacity",
+          "snippet": "const WithOpacity = () => (\n  <RectPlot\n    width={500}\n    height={300}\n    padding={20}\n    data={[\n      {\n        top: 50,\n        left: 50,\n        width: 150,\n        height: 100,\n        style: {\n          fillColor: \"#3a86ff\",\n          strokeColor: \"#0d47a1\",\n          strokeWidth: 2,\n          opacity: 0.8, // Overall opacity\n        },\n      },\n      {\n        top: 100,\n        left: 100,\n        width: 150,\n        height: 100,\n        style: {\n          fillColor: \"#ff006e\",\n          strokeColor: \"#d00000\",\n          strokeWidth: 2,\n          fillOpacity: 0.5, // Fill-specific opacity\n          strokeOpacity: 1, // Stroke-specific opacity\n        },\n      },\n      {\n        top: 150,\n        left: 150,\n        width: 150,\n        height: 100,\n        style: {\n          fillColor: \"#fb5607\",\n          strokeColor: \"#d00000\",\n          strokeWidth: 2,\n          fillOpacity: 0.3,\n          strokeOpacity: 0.7,\n        },\n      },\n    ]}\n  />\n);",
+          "template": [
+            "const WithOpacity = () => (\n  <RectPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[\n      {\n        top: 50,\n        left: 50,\n        width: 150,\n        height: 100,\n        style: {\n          fillColor: \"#3a86ff\",\n          strokeColor: \"#0d47a1\",\n          strokeWidth: 2,\n          opacity: 0.8, // Overall opacity\n        },\n      },\n      {\n        top: 100,\n        left: 100,\n        width: 150,\n        height: 100,\n        style: {\n          fillColor: \"#ff006e\",\n          strokeColor: \"#d00000\",\n          strokeWidth: 2,\n          fillOpacity: 0.5, // Fill-specific opacity\n          strokeOpacity: 1, // Stroke-specific opacity\n        },\n      },\n      {\n        top: 150,\n        left: 150,\n        width: 150,\n        height: 100,\n        style: {\n          fillColor: \"#fb5607\",\n          strokeColor: \"#d00000\",\n          strokeWidth: 2,\n          fillOpacity: 0.3,\n          strokeOpacity: 0.7,\n        },\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-rectplot--interactive-rectangles": {
+          "id": "plots-rectplot--interactive-rectangles",
+          "name": "Interactive Rectangles",
+          "snippet": "const InteractiveRectangles = () => (\n  <RectPlot\n    width={500}\n    height={300}\n    padding={20}\n    data={Array.from({ length: 9 }, (_, i) => {\n      const row = Math.floor(i / 3);\n      const col = i % 3;\n      return {\n        top: row * 90 + 15,\n        left: col * 160 + 15,\n        width: 130,\n        height: 60,\n        style: {\n          fillColor: [\"#3a86ff\", \"#ff006e\", \"#fb5607\", \"#80b918\", \"#8338ec\", \"#ffbe0b\", \"#3a0ca3\", \"#f72585\", \"#4cc9f0\"][i],\n          strokeColor: \"#333\",\n          strokeWidth: 2,\n          borderRadius: 8,\n          className: styles.interactive,\n        },\n      };\n    })}\n    config={{\n      onMouseEnter: ({ event }) => {\n        const target = event.target as SVGPathElement;\n        target.style.transform = \"scale(1.05)\";\n        target.style.filter = \"brightness(1.1)\";\n      },\n      onMouseLeave: ({ event }) => {\n        const target = event.target as SVGPathElement;\n        target.style.transform = \"scale(1)\";\n        target.style.filter = \"none\";\n      },\n      onClick: ({ index }) => {\n        alert(`Rectangle ${index + 1} clicked!`);\n      },\n    }}\n  />\n);",
+          "template": [
+            "const InteractiveRectangles = () => (\n  <RectPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={Array.from({ length: 9 }, (_, i) => {\n      const row = Math.floor(i / 3);\n      const col = i % 3;\n      return {\n        top: row * 90 + 15,\n        left: col * 160 + 15,\n        width: 130,\n        height: 60,\n        style: {\n          fillColor: [\"#3a86ff\", \"#ff006e\", \"#fb5607\", \"#80b918\", \"#8338ec\", \"#ffbe0b\", \"#3a0ca3\", \"#f72585\", \"#4cc9f0\"][i],\n          strokeColor: \"#333\",\n          strokeWidth: 2,\n          borderRadius: 8,\n          className: styles.interactive,\n        },\n      };\n    })}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{\n      onMouseEnter: ({ event }) => {\n        const target = event.target as SVGPathElement;\n        target.style.transform = \"scale(1.05)\";\n        target.style.filter = \"brightness(1.1)\";\n      },\n      onMouseLeave: ({ event }) => {\n        const target = event.target as SVGPathElement;\n        target.style.transform = \"scale(1)\";\n        target.style.filter = \"none\";\n      },\n      onClick: ({ index }) => {\n        alert(`Rectangle ${index + 1} clicked!`);\n      },\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data",
+                "config"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-rectplot--all-event-handlers": {
+          "id": "plots-rectplot--all-event-handlers",
+          "name": "All Event Handlers",
+          "snippet": "const AllEventHandlers = () => (\n  <RectPlot\n    width={500}\n    height={300}\n    padding={20}\n    data={[\n      {\n        top: 40,\n        left: 40,\n        width: 180,\n        height: 100,\n        style: {\n          fillColor: \"#3a86ff\",\n          strokeColor: \"#0d47a1\",\n          strokeWidth: 2,\n          borderRadius: 8,\n        },\n      },\n      {\n        top: 160,\n        left: 280,\n        width: 180,\n        height: 100,\n        style: {\n          fillColor: \"#ff006e\",\n          strokeColor: \"#d00000\",\n          strokeWidth: 2,\n          borderRadius: 8,\n        },\n      },\n    ]}\n    config={{\n      onClick: ({ index }) => alert(`Clicked rectangle ${index}`),\n      onContextMenu: (e) => {\n        e.event.preventDefault();\n        alert(\"Context menu (right-click) opened!\");\n      },\n      onDoubleClick: () => alert(\"Double clicked!\"),\n      onMouseDown: ({ event }) => {\n        const target = event.target as SVGPathElement;\n        target.style.transform = \"scale(0.95)\";\n      },\n      onMouseUp: ({ event }) => {\n        const target = event.target as SVGPathElement;\n        target.style.transform = \"scale(1)\";\n      },\n      onMouseEnter: ({ event }) => {\n        const target = event.target as SVGPathElement;\n        target.style.filter = \"brightness(1.2)\";\n      },\n      onMouseLeave: ({ event }) => {\n        const target = event.target as SVGPathElement;\n        target.style.filter = \"none\";\n        target.style.transform = \"scale(1)\";\n      },\n      onMouseMove: ({ event }) => {\n        const target = event.target as SVGPathElement;\n        target.style.cursor = \"pointer\";\n      },\n      onFocus: ({ event }) => {\n        const target = event.target as SVGPathElement;\n        target.style.strokeWidth = \"4\";\n      },\n      onBlur: ({ event }) => {\n        const target = event.target as SVGPathElement;\n        target.style.strokeWidth = \"\";\n      }\n    }}\n  />\n);",
+          "template": [
+            "const AllEventHandlers = () => (\n  <RectPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[\n      {\n        top: 40,\n        left: 40,\n        width: 180,\n        height: 100,\n        style: {\n          fillColor: \"#3a86ff\",\n          strokeColor: \"#0d47a1\",\n          strokeWidth: 2,\n          borderRadius: 8,\n        },\n      },\n      {\n        top: 160,\n        left: 280,\n        width: 180,\n        height: 100,\n        style: {\n          fillColor: \"#ff006e\",\n          strokeColor: \"#d00000\",\n          strokeWidth: 2,\n          borderRadius: 8,\n        },\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{\n      onClick: ({ index }) => alert(`Clicked rectangle ${index}`),\n      onContextMenu: (e) => {\n        e.event.preventDefault();\n        alert(\"Context menu (right-click) opened!\");\n      },\n      onDoubleClick: () => alert(\"Double clicked!\"),\n      onMouseDown: ({ event }) => {\n        const target = event.target as SVGPathElement;\n        target.style.transform = \"scale(0.95)\";\n      },\n      onMouseUp: ({ event }) => {\n        const target = event.target as SVGPathElement;\n        target.style.transform = \"scale(1)\";\n      },\n      onMouseEnter: ({ event }) => {\n        const target = event.target as SVGPathElement;\n        target.style.filter = \"brightness(1.2)\";\n      },\n      onMouseLeave: ({ event }) => {\n        const target = event.target as SVGPathElement;\n        target.style.filter = \"none\";\n        target.style.transform = \"scale(1)\";\n      },\n      onMouseMove: ({ event }) => {\n        const target = event.target as SVGPathElement;\n        target.style.cursor = \"pointer\";\n      },\n      onFocus: ({ event }) => {\n        const target = event.target as SVGPathElement;\n        target.style.strokeWidth = \"4\";\n      },\n      onBlur: ({ event }) => {\n        const target = event.target as SVGPathElement;\n        target.style.strokeWidth = \"\";\n      }\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data",
+                "config"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-rectplot--custom-styling": {
+          "id": "plots-rectplot--custom-styling",
+          "name": "Custom Styling",
+          "snippet": "const CustomStyling = () => (\n  <RectPlot\n    width={500}\n    height={300}\n    padding={20}\n    data={[\n      {\n        top: 40,\n        left: 40,\n        width: 180,\n        height: 100,\n        style: {\n          fillColor: \"#3a86ff\",\n          strokeColor: \"#0d47a1\",\n          strokeWidth: 3,\n          borderRadius: 15,\n          className: styles.dropShadow,\n        },\n      },\n      {\n        top: 160,\n        left: 280,\n        width: 180,\n        height: 100,\n        style: {\n          fillColor: \"#ff006e\",\n          strokeColor: \"#d00000\",\n          strokeWidth: 3,\n          borderRadius: 15,\n          className: styles.dropShadow,\n          strokeDasharray: \"5 2\",\n        },\n      },\n    ]}\n  />\n);",
+          "template": [
+            "const CustomStyling = () => (\n  <RectPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[\n      {\n        top: 40,\n        left: 40,\n        width: 180,\n        height: 100,\n        style: {\n          fillColor: \"#3a86ff\",\n          strokeColor: \"#0d47a1\",\n          strokeWidth: 3,\n          borderRadius: 15,\n          className: styles.dropShadow,\n        },\n      },\n      {\n        top: 160,\n        left: 280,\n        width: 180,\n        height: 100,\n        style: {\n          fillColor: \"#ff006e\",\n          strokeColor: \"#d00000\",\n          strokeWidth: 3,\n          borderRadius: 15,\n          className: styles.dropShadow,\n          strokeDasharray: \"5 2\",\n        },\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-rectplot--config-vs-individual-styling": {
+          "id": "plots-rectplot--config-vs-individual-styling",
+          "name": "Config Vs Individual Styling",
+          "snippet": "const ConfigVsIndividualStyling = () => (\n  <RectPlot\n    width={500}\n    height={300}\n    padding={20}\n    data={[\n      {\n        // This rectangle uses the default config styling\n        top: 40,\n        left: 40,\n        width: 120,\n        height: 80,\n      },\n      {\n        // This rectangle overrides some config properties\n        top: 40,\n        left: 200,\n        width: 120,\n        height: 80,\n        style: {\n          fillColor: \"#ff006e\",\n          borderRadius: 15,\n        },\n      },\n      {\n        // This rectangle completely overrides the config styling\n        top: 140,\n        left: 40,\n        width: 120,\n        height: 80,\n        style: {\n          fillColor: \"#80b918\",\n          strokeColor: \"#55a630\",\n          strokeWidth: 3,\n          borderRadius: [20, 5, 5, 20],\n          opacity: 0.8,\n        },\n      },\n      {\n        // This rectangle uses different overrides\n        top: 140,\n        left: 200,\n        width: 120,\n        height: 80,\n        style: {\n          fillColor: \"#8338ec\",\n          strokeColor: \"#3a0ca3\",\n          strokeWidth: 2,\n          fillOpacity: 0.5,\n          strokeOpacity: 1,\n        },\n      },\n    ]}\n    config={{\n      fillColor: \"#3a86ff\",\n      strokeColor: \"#0d47a1\",\n      strokeWidth: 2,\n      borderRadius: 5,\n    }}\n  />\n);",
+          "template": [
+            "const ConfigVsIndividualStyling = () => (\n  <RectPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[\n      {\n        // This rectangle uses the default config styling\n        top: 40,\n        left: 40,\n        width: 120,\n        height: 80,\n      },\n      {\n        // This rectangle overrides some config properties\n        top: 40,\n        left: 200,\n        width: 120,\n        height: 80,\n        style: {\n          fillColor: \"#ff006e\",\n          borderRadius: 15,\n        },\n      },\n      {\n        // This rectangle completely overrides the config styling\n        top: 140,\n        left: 40,\n        width: 120,\n        height: 80,\n        style: {\n          fillColor: \"#80b918\",\n          strokeColor: \"#55a630\",\n          strokeWidth: 3,\n          borderRadius: [20, 5, 5, 20],\n          opacity: 0.8,\n        },\n      },\n      {\n        // This rectangle uses different overrides\n        top: 140,\n        left: 200,\n        width: 120,\n        height: 80,\n        style: {\n          fillColor: \"#8338ec\",\n          strokeColor: \"#3a0ca3\",\n          strokeWidth: 2,\n          fillOpacity: 0.5,\n          strokeOpacity: 1,\n        },\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{\n      fillColor: \"#3a86ff\",\n      strokeColor: \"#0d47a1\",\n      strokeWidth: 2,\n      borderRadius: 5,\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data",
+                "config"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-rectplot--radial-scale": {
+          "id": "plots-rectplot--radial-scale",
+          "name": "Radial Scale",
+          "snippet": "const RadialScale = (args) => <svg width={500} height={500} role=\"img\" aria-label=\"Twelve colored bars arranged radially, with varying lengths\">\n  <RectPlot\n    width={500} height={500} padding={50} config={{\n      onMouseEnter: ({ event, index }) => {\n        const target = event.target as SVGPathElement;\n        target.style.filter = \"brightness(1.2)\";\n      },\n      onMouseLeave: ({ event }) => {\n        const target = event.target as SVGPathElement;\n        target.style.filter = \"none\";\n      },\n    }}\n    data={args.data.map((item, index) => ({\n      ...item,\n      style: {\n        ...item.style,\n        className: clsx(item.style?.className ?? args.config?.className, styles.radial, styles[`radial${index % 12}`]),\n      },\n    }))}\n  />\n</svg>;",
+          "template": [
+            "const RadialScale = (args) => <svg",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": " width={500}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": " height={500}",
+              "space": " "
+            },
+            " role=\"img\" aria-label=\"Twelve colored bars arranged radially, with varying lengths\">\n  <RectPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": " height={500}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": " padding={50}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": " config={{\n      onMouseEnter: ({ event, index }) => {\n        const target = event.target as SVGPathElement;\n        target.style.filter = \"brightness(1.2)\";\n      },\n      onMouseLeave: ({ event }) => {\n        const target = event.target as SVGPathElement;\n        target.style.filter = \"none\";\n      },\n    }}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data",
+                "width",
+                "height",
+                "padding",
+                "config"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n    data={args.data.map((item, index) => ({\n      ...item,\n      style: {\n        ...item.style,\n        className: clsx(item.style?.className ?? args.config?.className, styles.radial, styles[`radial${index % 12}`]),\n      },\n    }))}\n  />\n</svg>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

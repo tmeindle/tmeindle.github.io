@@ -1,0 +1,141 @@
+{
+  "components": {
+    "layouts-flexlayout": {
+      "id": "layouts-flexlayout",
+      "name": "FlexLayout",
+      "path": "./src/layouts/FlexLayout/FlexLayout.stories.tsx",
+      "import": "import { Child, FlexLayout } from 'react-visualizations';",
+      "stories": {
+        "layouts-flexlayout--positioned-children": {
+          "id": "layouts-flexlayout--positioned-children",
+          "name": "Positioned Children",
+          "snippet": "const PositionedChildren = () => (\n  <FlexLayout width={160} height={60} padding={10} gap={20} flexDirection=\"row\">\n    <Child width={60} height={40} color=\"#185b73\" label=\"First\" />\n    <Child width={60} height={40} color=\"#ca7438\" label=\"Second\" />\n  </FlexLayout>\n);",
+          "template": [
+            "const PositionedChildren = () => (\n  <FlexLayout width={160} height={60} padding={10} gap={20} flexDirection=\"row\">\n    <Child width={60} height={40} color=\"#185b73\" label=\"First\" />\n    <Child width={60} height={40} color=\"#ca7438\" label=\"Second\" />\n  </FlexLayout>\n);"
+          ]
+        },
+        "layouts-flexlayout--basic": {
+          "id": "layouts-flexlayout--basic",
+          "name": "Basic",
+          "snippet": "const Basic = () => <FlexLayout\n  width={300}\n  height={120}\n  flexDirection=\"row\"\n  justifyContent=\"space-between\"\n  alignItems=\"center\"\n  fillColor=\"#f1faee\"\n  strokeColor=\"#457b9d\"\n  strokeWidth={2}\n  opacity={1}\n  padding={16}\n  flexWrap=\"wrap\"\n>\n  <FlexLayout width={60} height={60} fillColor=\"#8ecae6\" />\n  <FlexLayout width={60} height={60} fillColor=\"#219ebc\" />\n  <FlexLayout width={60} height={60} fillColor=\"#023047\" />\n  <FlexLayout width={60} height={60} fillColor=\"#023047\" />\n  <FlexLayout width={60} height={60} fillColor=\"#023047\" />\n  <FlexLayout width={60} height={60} fillColor=\"#023047\" />\n</FlexLayout>;",
+          "template": [
+            "const Basic = () => <FlexLayout",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n  width={300}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n  height={120}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "flexDirection",
+              "text": "\n  flexDirection=\"row\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "justifyContent",
+              "text": "\n  justifyContent=\"space-between\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "alignItems",
+              "text": "\n  alignItems=\"center\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "fillColor",
+              "text": "\n  fillColor=\"#f1faee\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeColor",
+              "text": "\n  strokeColor=\"#457b9d\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeWidth",
+              "text": "\n  strokeWidth={2}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "opacity",
+              "text": "\n  opacity={1}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n  padding={16}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "flexWrap",
+              "text": "\n  flexWrap=\"wrap\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "flexDirection",
+                "justifyContent",
+                "alignItems",
+                "fillColor",
+                "strokeColor",
+                "strokeWidth",
+                "opacity",
+                "padding",
+                "flexWrap",
+                "children"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n>\n  <FlexLayout width={60} height={60} fillColor=\"#8ecae6\" />\n  <FlexLayout width={60} height={60} fillColor=\"#219ebc\" />\n  <FlexLayout width={60} height={60} fillColor=\"#023047\" />\n  <FlexLayout width={60} height={60} fillColor=\"#023047\" />\n  <FlexLayout width={60} height={60} fillColor=\"#023047\" />\n  <FlexLayout width={60} height={60} fillColor=\"#023047\" />\n</FlexLayout>;"
+          ]
+        },
+        "layouts-flexlayout--column": {
+          "id": "layouts-flexlayout--column",
+          "name": "Column",
+          "snippet": "const Column = () => (\n  <FlexLayout\n    width={120}\n    height={220}\n    flexDirection=\"column\"\n    justifyContent=\"space-around\"\n    alignItems=\"center\"\n    fillColor=\"#fefae0\"\n    strokeColor=\"#bc6c25\"\n    strokeWidth={2}\n    padding={10}\n  >\n    <FlexLayout width={60} height={40} fillColor=\"#d4a373\" />\n    <FlexLayout width={60} height={40} fillColor=\"#faedcd\" />\n    <FlexLayout width={60} height={40} fillColor=\"#b7b7a4\" />\n  </FlexLayout>\n);",
+          "template": [
+            "const Column = () => (\n  <FlexLayout\n    width={120}\n    height={220}\n    flexDirection=\"column\"\n    justifyContent=\"space-around\"\n    alignItems=\"center\"\n    fillColor=\"#fefae0\"\n    strokeColor=\"#bc6c25\"\n    strokeWidth={2}\n    padding={10}\n  >\n    <FlexLayout width={60} height={40} fillColor=\"#d4a373\" />\n    <FlexLayout width={60} height={40} fillColor=\"#faedcd\" />\n    <FlexLayout width={60} height={40} fillColor=\"#b7b7a4\" />\n  </FlexLayout>\n);"
+          ]
+        },
+        "layouts-flexlayout--nested": {
+          "id": "layouts-flexlayout--nested",
+          "name": "Nested",
+          "snippet": "const Nested = () => (\n  <FlexLayout\n    width={320}\n    height={180}\n    flexDirection=\"row\"\n    justifyContent=\"space-between\"\n    alignItems=\"stretch\"\n    fillColor=\"#f8f9fa\"\n    strokeColor=\"#adb5bd\"\n    strokeWidth={2}\n    padding={10}\n  >\n    <FlexLayout\n      width={90}\n      height={160}\n      flexDirection=\"column\"\n      justifyContent=\"space-between\"\n      fillColor=\"#e9ecef\"\n      strokeColor=\"#dee2e6\"\n      strokeWidth={1}\n      padding={6}\n    >\n      <FlexLayout width={60} height={40} fillColor=\"#a3cef1\" />\n      <FlexLayout width={60} height={40} fillColor=\"#5390d9\" />\n    </FlexLayout>\n    <FlexLayout\n      width={90}\n      height={160}\n      flexDirection=\"column\"\n      justifyContent=\"space-between\"\n      fillColor=\"#e9ecef\"\n      strokeColor=\"#dee2e6\"\n      strokeWidth={1}\n      padding={6}\n    >\n      <FlexLayout width={60} height={40} fillColor=\"#ffb4a2\" />\n      <FlexLayout width={60} height={40} fillColor=\"#e5989b\" />\n    </FlexLayout>\n    <FlexLayout\n      width={90}\n      height={160}\n      flexDirection=\"column\"\n      justifyContent=\"space-between\"\n      fillColor=\"#e9ecef\"\n      strokeColor=\"#dee2e6\"\n      strokeWidth={1}\n      padding={6}\n    >\n      <FlexLayout width={60} height={40} fillColor=\"#b5ead7\" />\n      <FlexLayout width={60} height={40} fillColor=\"#ffdac1\" />\n    </FlexLayout>\n  </FlexLayout>\n);",
+          "template": [
+            "const Nested = () => (\n  <FlexLayout\n    width={320}\n    height={180}\n    flexDirection=\"row\"\n    justifyContent=\"space-between\"\n    alignItems=\"stretch\"\n    fillColor=\"#f8f9fa\"\n    strokeColor=\"#adb5bd\"\n    strokeWidth={2}\n    padding={10}\n  >\n    <FlexLayout\n      width={90}\n      height={160}\n      flexDirection=\"column\"\n      justifyContent=\"space-between\"\n      fillColor=\"#e9ecef\"\n      strokeColor=\"#dee2e6\"\n      strokeWidth={1}\n      padding={6}\n    >\n      <FlexLayout width={60} height={40} fillColor=\"#a3cef1\" />\n      <FlexLayout width={60} height={40} fillColor=\"#5390d9\" />\n    </FlexLayout>\n    <FlexLayout\n      width={90}\n      height={160}\n      flexDirection=\"column\"\n      justifyContent=\"space-between\"\n      fillColor=\"#e9ecef\"\n      strokeColor=\"#dee2e6\"\n      strokeWidth={1}\n      padding={6}\n    >\n      <FlexLayout width={60} height={40} fillColor=\"#ffb4a2\" />\n      <FlexLayout width={60} height={40} fillColor=\"#e5989b\" />\n    </FlexLayout>\n    <FlexLayout\n      width={90}\n      height={160}\n      flexDirection=\"column\"\n      justifyContent=\"space-between\"\n      fillColor=\"#e9ecef\"\n      strokeColor=\"#dee2e6\"\n      strokeWidth={1}\n      padding={6}\n    >\n      <FlexLayout width={60} height={40} fillColor=\"#b5ead7\" />\n      <FlexLayout width={60} height={40} fillColor=\"#ffdac1\" />\n    </FlexLayout>\n  </FlexLayout>\n);"
+          ]
+        },
+        "layouts-flexlayout--with-overflow": {
+          "id": "layouts-flexlayout--with-overflow",
+          "name": "With Overflow",
+          "snippet": "const WithOverflow = () => (\n  <FlexLayout\n    width={180}\n    height={80}\n    flexDirection=\"row\"\n    justifyContent=\"flex-start\"\n    alignItems=\"center\"\n    fillColor=\"#fff3b0\"\n    strokeColor=\"#f7b801\"\n    strokeWidth={2}\n    allowOverflow={true}\n    padding={8}\n  >\n    <FlexLayout width={100} height={60} fillColor=\"#f95738\" left={-30} />\n    <FlexLayout width={100} height={60} fillColor=\"#ee964b\" left={30} />\n  </FlexLayout>\n);",
+          "template": [
+            "const WithOverflow = () => (\n  <FlexLayout\n    width={180}\n    height={80}\n    flexDirection=\"row\"\n    justifyContent=\"flex-start\"\n    alignItems=\"center\"\n    fillColor=\"#fff3b0\"\n    strokeColor=\"#f7b801\"\n    strokeWidth={2}\n    allowOverflow={true}\n    padding={8}\n  >\n    <FlexLayout width={100} height={60} fillColor=\"#f95738\" left={-30} />\n    <FlexLayout width={100} height={60} fillColor=\"#ee964b\" left={30} />\n  </FlexLayout>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

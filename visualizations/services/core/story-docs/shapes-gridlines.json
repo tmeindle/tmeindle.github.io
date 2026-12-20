@@ -1,0 +1,779 @@
+{
+  "components": {
+    "shapes-gridlines": {
+      "id": "shapes-gridlines",
+      "name": "GridLines",
+      "path": "./src/shapes/GridLines/GridLines.stories.tsx",
+      "import": "import { GridLines, GridWithDataExample, LayeredGridExample } from 'react-visualizations';",
+      "stories": {
+        "shapes-gridlines--basic-grid": {
+          "id": "shapes-gridlines--basic-grid",
+          "name": "Basic Grid",
+          "snippet": "const BasicGrid = () => (\n  <GridLines\n    x={20}\n    y={20}\n    width={360}\n    height={260}\n    xTickValues={[0, 60, 120, 180, 240, 300, 360]}\n    yTickValues={[0, 52, 104, 156, 208, 260]}\n    strokeColor=\"#e5e7eb\"\n    strokeWidth={1}\n  />\n);",
+          "template": [
+            "const BasicGrid = () => (\n  <GridLines",
+            {
+              "kind": "attr",
+              "arg": "x",
+              "text": "\n    x={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "y",
+              "text": "\n    y={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={360}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={260}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xTickValues",
+              "text": "\n    xTickValues={[0, 60, 120, 180, 240, 300, 360]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yTickValues",
+              "text": "\n    yTickValues={[0, 52, 104, 156, 208, 260]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeColor",
+              "text": "\n    strokeColor=\"#e5e7eb\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeWidth",
+              "text": "\n    strokeWidth={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "x",
+                "y",
+                "width",
+                "height",
+                "xTickValues",
+                "yTickValues",
+                "strokeColor",
+                "strokeWidth"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "shapes-gridlines--dashed-grid": {
+          "id": "shapes-gridlines--dashed-grid",
+          "name": "Dashed Grid",
+          "snippet": "const DashedGrid = () => (\n  <GridLines\n    x={20}\n    y={20}\n    width={360}\n    height={260}\n    xTickValues={[0, 72, 144, 216, 288, 360]}\n    yTickValues={[0, 65, 130, 195, 260]}\n    strokeColor=\"#9ca3af\"\n    strokeWidth={1}\n    strokeDasharray=\"5,5\"\n    strokeOpacity={0.7}\n  />\n);",
+          "template": [
+            "const DashedGrid = () => (\n  <GridLines",
+            {
+              "kind": "attr",
+              "arg": "x",
+              "text": "\n    x={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "y",
+              "text": "\n    y={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={360}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={260}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xTickValues",
+              "text": "\n    xTickValues={[0, 72, 144, 216, 288, 360]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yTickValues",
+              "text": "\n    yTickValues={[0, 65, 130, 195, 260]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeColor",
+              "text": "\n    strokeColor=\"#9ca3af\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeWidth",
+              "text": "\n    strokeWidth={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeDasharray",
+              "text": "\n    strokeDasharray=\"5,5\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeOpacity",
+              "text": "\n    strokeOpacity={0.7}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "x",
+                "y",
+                "width",
+                "height",
+                "xTickValues",
+                "yTickValues",
+                "strokeColor",
+                "strokeWidth",
+                "strokeDasharray",
+                "strokeOpacity"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "shapes-gridlines--colored-grid": {
+          "id": "shapes-gridlines--colored-grid",
+          "name": "Colored Grid",
+          "snippet": "const ColoredGrid = () => (\n  <GridLines\n    x={20}\n    y={20}\n    width={360}\n    height={260}\n    xTickValues={[0, 90, 180, 270, 360]}\n    yTickValues={[0, 86.67, 173.33, 260]}\n    strokeColor=\"#3b82f6\"\n    strokeWidth={2}\n    strokeOpacity={0.4}\n  />\n);",
+          "template": [
+            "const ColoredGrid = () => (\n  <GridLines",
+            {
+              "kind": "attr",
+              "arg": "x",
+              "text": "\n    x={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "y",
+              "text": "\n    y={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={360}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={260}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xTickValues",
+              "text": "\n    xTickValues={[0, 90, 180, 270, 360]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yTickValues",
+              "text": "\n    yTickValues={[0, 86.67, 173.33, 260]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeColor",
+              "text": "\n    strokeColor=\"#3b82f6\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeWidth",
+              "text": "\n    strokeWidth={2}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeOpacity",
+              "text": "\n    strokeOpacity={0.4}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "x",
+                "y",
+                "width",
+                "height",
+                "xTickValues",
+                "yTickValues",
+                "strokeColor",
+                "strokeWidth",
+                "strokeOpacity"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "shapes-gridlines--fine-grid": {
+          "id": "shapes-gridlines--fine-grid",
+          "name": "Fine Grid",
+          "snippet": "const FineGrid = () => (\n  <GridLines\n    x={20}\n    y={20}\n    width={360}\n    height={260}\n    xTickValues={[0, 30, 60, 90, 120, 150, 180, 210, 240, 270, 300, 330, 360]}\n    yTickValues={[0, 26, 52, 78, 104, 130, 156, 182, 208, 234, 260]}\n    strokeColor=\"#d1d5db\"\n    strokeWidth={0.5}\n    strokeOpacity={0.8}\n  />\n);",
+          "template": [
+            "const FineGrid = () => (\n  <GridLines",
+            {
+              "kind": "attr",
+              "arg": "x",
+              "text": "\n    x={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "y",
+              "text": "\n    y={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={360}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={260}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xTickValues",
+              "text": "\n    xTickValues={[0, 30, 60, 90, 120, 150, 180, 210, 240, 270, 300, 330, 360]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yTickValues",
+              "text": "\n    yTickValues={[0, 26, 52, 78, 104, 130, 156, 182, 208, 234, 260]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeColor",
+              "text": "\n    strokeColor=\"#d1d5db\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeWidth",
+              "text": "\n    strokeWidth={0.5}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeOpacity",
+              "text": "\n    strokeOpacity={0.8}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "x",
+                "y",
+                "width",
+                "height",
+                "xTickValues",
+                "yTickValues",
+                "strokeColor",
+                "strokeWidth",
+                "strokeOpacity"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "shapes-gridlines--asymmetric-grid": {
+          "id": "shapes-gridlines--asymmetric-grid",
+          "name": "Asymmetric Grid",
+          "snippet": "const AsymmetricGrid = () => (\n  <GridLines\n    x={20}\n    y={20}\n    width={360}\n    height={260}\n    xTickValues={[0, 40, 100, 180, 280, 360]}\n    yTickValues={[0, 30, 80, 140, 200, 260]}\n    strokeColor=\"#10b981\"\n    strokeWidth={1.5}\n    strokeOpacity={0.6}\n  />\n);",
+          "template": [
+            "const AsymmetricGrid = () => (\n  <GridLines",
+            {
+              "kind": "attr",
+              "arg": "x",
+              "text": "\n    x={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "y",
+              "text": "\n    y={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={360}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={260}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xTickValues",
+              "text": "\n    xTickValues={[0, 40, 100, 180, 280, 360]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yTickValues",
+              "text": "\n    yTickValues={[0, 30, 80, 140, 200, 260]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeColor",
+              "text": "\n    strokeColor=\"#10b981\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeWidth",
+              "text": "\n    strokeWidth={1.5}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeOpacity",
+              "text": "\n    strokeOpacity={0.6}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "x",
+                "y",
+                "width",
+                "height",
+                "xTickValues",
+                "yTickValues",
+                "strokeColor",
+                "strokeWidth",
+                "strokeOpacity"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "shapes-gridlines--vertical-only-grid": {
+          "id": "shapes-gridlines--vertical-only-grid",
+          "name": "Vertical Only Grid",
+          "snippet": "const VerticalOnlyGrid = () => (\n  <GridLines\n    x={20}\n    y={20}\n    width={360}\n    height={260}\n    xTickValues={[0, 60, 120, 180, 240, 300, 360]}\n    yTickValues={[]}\n    strokeColor=\"#ef4444\"\n    strokeWidth={2}\n  />\n);",
+          "template": [
+            "const VerticalOnlyGrid = () => (\n  <GridLines",
+            {
+              "kind": "attr",
+              "arg": "x",
+              "text": "\n    x={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "y",
+              "text": "\n    y={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={360}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={260}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xTickValues",
+              "text": "\n    xTickValues={[0, 60, 120, 180, 240, 300, 360]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yTickValues",
+              "text": "\n    yTickValues={[]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeColor",
+              "text": "\n    strokeColor=\"#ef4444\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeWidth",
+              "text": "\n    strokeWidth={2}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "x",
+                "y",
+                "width",
+                "height",
+                "xTickValues",
+                "yTickValues",
+                "strokeColor",
+                "strokeWidth"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "shapes-gridlines--horizontal-only-grid": {
+          "id": "shapes-gridlines--horizontal-only-grid",
+          "name": "Horizontal Only Grid",
+          "snippet": "const HorizontalOnlyGrid = () => (\n  <GridLines\n    x={20}\n    y={20}\n    width={360}\n    height={260}\n    xTickValues={[]}\n    yTickValues={[0, 52, 104, 156, 208, 260]}\n    strokeColor=\"#8b5cf6\"\n    strokeWidth={2}\n  />\n);",
+          "template": [
+            "const HorizontalOnlyGrid = () => (\n  <GridLines",
+            {
+              "kind": "attr",
+              "arg": "x",
+              "text": "\n    x={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "y",
+              "text": "\n    y={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={360}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={260}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xTickValues",
+              "text": "\n    xTickValues={[]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yTickValues",
+              "text": "\n    yTickValues={[0, 52, 104, 156, 208, 260]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeColor",
+              "text": "\n    strokeColor=\"#8b5cf6\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeWidth",
+              "text": "\n    strokeWidth={2}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "x",
+                "y",
+                "width",
+                "height",
+                "xTickValues",
+                "yTickValues",
+                "strokeColor",
+                "strokeWidth"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "shapes-gridlines--with-tooltip": {
+          "id": "shapes-gridlines--with-tooltip",
+          "name": "With Tooltip",
+          "snippet": "const WithTooltip = () => (\n  <GridLines\n    x={20}\n    y={20}\n    width={360}\n    height={260}\n    xTickValues={[0, 72, 144, 216, 288, 360]}\n    yTickValues={[0, 65, 130, 195, 260]}\n    strokeColor=\"#6b7280\"\n    strokeWidth={1}\n    isTooltipActive\n    tooltipContent={<span style={{ color: 'white', fontSize: '12px' }}>\n      Grid lines for data visualization\n    </span>}\n    tooltipStyle={{\n      backgroundColor: '#374151',\n      padding: '8px',\n      borderRadius: '4px',\n    }}\n  />\n);",
+          "template": [
+            "const WithTooltip = () => (\n  <GridLines",
+            {
+              "kind": "attr",
+              "arg": "x",
+              "text": "\n    x={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "y",
+              "text": "\n    y={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={360}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={260}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xTickValues",
+              "text": "\n    xTickValues={[0, 72, 144, 216, 288, 360]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yTickValues",
+              "text": "\n    yTickValues={[0, 65, 130, 195, 260]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeColor",
+              "text": "\n    strokeColor=\"#6b7280\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeWidth",
+              "text": "\n    strokeWidth={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isTooltipActive",
+              "text": "\n    isTooltipActive",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tooltipContent",
+              "text": "\n    tooltipContent={<span style={{ color: 'white', fontSize: '12px' }}>\n      Grid lines for data visualization\n    </span>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tooltipStyle",
+              "text": "\n    tooltipStyle={{\n      backgroundColor: '#374151',\n      padding: '8px',\n      borderRadius: '4px',\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "x",
+                "y",
+                "width",
+                "height",
+                "xTickValues",
+                "yTickValues",
+                "strokeColor",
+                "strokeWidth",
+                "isTooltipActive",
+                "tooltipContent",
+                "tooltipStyle"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "shapes-gridlines--interactive-grid": {
+          "id": "shapes-gridlines--interactive-grid",
+          "name": "Interactive Grid",
+          "snippet": "const InteractiveGrid = () => (\n  <GridLines\n    x={20}\n    y={20}\n    width={360}\n    height={260}\n    xTickValues={[0, 60, 120, 180, 240, 300, 360]}\n    yTickValues={[0, 52, 104, 156, 208, 260]}\n    strokeColor=\"#1f2937\"\n    strokeWidth={1}\n    className=\"interactive-grid\"\n    onClick={() => console.log('Grid clicked')}\n    onMouseEnter={() => console.log('Mouse entered grid')}\n    onMouseLeave={() => console.log('Mouse left grid')}\n  />\n);",
+          "template": [
+            "const InteractiveGrid = () => (\n  <GridLines",
+            {
+              "kind": "attr",
+              "arg": "x",
+              "text": "\n    x={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "y",
+              "text": "\n    y={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={360}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={260}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xTickValues",
+              "text": "\n    xTickValues={[0, 60, 120, 180, 240, 300, 360]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yTickValues",
+              "text": "\n    yTickValues={[0, 52, 104, 156, 208, 260]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeColor",
+              "text": "\n    strokeColor=\"#1f2937\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeWidth",
+              "text": "\n    strokeWidth={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": "\n    className=\"interactive-grid\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClick",
+              "text": "\n    onClick={() => console.log('Grid clicked')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onMouseEnter",
+              "text": "\n    onMouseEnter={() => console.log('Mouse entered grid')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onMouseLeave",
+              "text": "\n    onMouseLeave={() => console.log('Mouse left grid')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "x",
+                "y",
+                "width",
+                "height",
+                "xTickValues",
+                "yTickValues",
+                "strokeColor",
+                "strokeWidth",
+                "className",
+                "onClick",
+                "onMouseEnter",
+                "onMouseLeave"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "shapes-gridlines--grid-with-data": {
+          "id": "shapes-gridlines--grid-with-data",
+          "name": "Grid With Data",
+          "snippet": "const GridWithData = () => <GridWithDataExample />;",
+          "template": [
+            "const GridWithData = () => <GridWithDataExample />;"
+          ]
+        },
+        "shapes-gridlines--layered-grid": {
+          "id": "shapes-gridlines--layered-grid",
+          "name": "Layered Grid",
+          "snippet": "const LayeredGrid = () => <LayeredGridExample />;",
+          "template": [
+            "const LayeredGrid = () => <LayeredGridExample />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

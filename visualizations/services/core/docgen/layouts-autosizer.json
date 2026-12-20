@@ -1,0 +1,277 @@
+{
+  "components": {
+    "layouts-autosizer": {
+      "id": "layouts-autosizer",
+      "path": "./src/layouts/AutoSizer/AutoSizer.stories.tsx",
+      "name": "AutoSizer",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "AutoSizer",
+        "exportName": "default",
+        "filePath": "src/layouts/AutoSizer/index.ts",
+        "props": {
+          "doNotBailOutOnEmptyChildren": {
+            "name": "doNotBailOutOnEmptyChildren",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseProps",
+              "fileName": "src/layouts/AutoSizer/types/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/layouts/AutoSizer/types/types.ts"
+              }
+            ]
+          },
+          "tagName": {
+            "name": "tagName",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseProps",
+              "fileName": "src/layouts/AutoSizer/types/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/layouts/AutoSizer/types/types.ts"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": true,
+            "type": {
+              "name": "((size: VerticalSize) => ReactNode) | ((size: HorizontalSize) => ReactNode) | ((size: Size) => ReactNode)"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeightOnlyProps",
+              "fileName": "src/layouts/AutoSizer/types/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/layouts/AutoSizer/types/types.ts"
+              }
+            ]
+          },
+          "defaultHeight": {
+            "name": "defaultHeight",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeightOnlyProps",
+              "fileName": "src/layouts/AutoSizer/types/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/layouts/AutoSizer/types/types.ts"
+              }
+            ]
+          },
+          "disableHeight": {
+            "name": "disableHeight",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeightOnlyProps",
+              "fileName": "src/layouts/AutoSizer/types/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/layouts/AutoSizer/types/types.ts"
+              }
+            ]
+          },
+          "disableWidth": {
+            "name": "disableWidth",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeightOnlyProps",
+              "fileName": "src/layouts/AutoSizer/types/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/layouts/AutoSizer/types/types.ts"
+              }
+            ]
+          },
+          "onResize": {
+            "name": "onResize",
+            "required": false,
+            "type": {
+              "name": "((size: VerticalSize) => void) | ((size: HorizontalSize) => void) | ((size: Size) => void) | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeightOnlyProps",
+              "fileName": "src/layouts/AutoSizer/types/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/layouts/AutoSizer/types/types.ts"
+              }
+            ]
+          },
+          "defaultWidth": {
+            "name": "defaultWidth",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "WidthOnlyProps",
+              "fileName": "src/layouts/AutoSizer/types/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/layouts/AutoSizer/types/types.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "doNotBailOutOnEmptyChildren": {
+          "name": "doNotBailOutOnEmptyChildren",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "tagName": {
+          "name": "tagName",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "((size: VerticalSize) => ReactNode) | ((size: HorizontalSize) => ReactNode) | ((size: Size) => ReactNode)"
+          },
+          "table": {
+            "type": {
+              "summary": "((size: VerticalSize) => ReactNode) | ((size: HorizontalSize) => ReactNode) | ((size: Size) => ReactNode)"
+            }
+          }
+        },
+        "defaultHeight": {
+          "name": "defaultHeight",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "disableHeight": {
+          "name": "disableHeight",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "disableWidth": {
+          "name": "disableWidth",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "onResize": {
+          "name": "onResize",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "((size: VerticalSize) => void) | ((size: HorizontalSize) => void) | ((size: Size) => void) | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "((size: VerticalSize) => void) | ((size: HorizontalSize) => void) | ((size: Size) => void) | undefined"
+            }
+          }
+        },
+        "defaultWidth": {
+          "name": "defaultWidth",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        }
+      }
+    }
+  }
+}

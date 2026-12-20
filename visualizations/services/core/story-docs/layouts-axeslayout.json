@@ -1,0 +1,270 @@
+{
+  "components": {
+    "layouts-axeslayout": {
+      "id": "layouts-axeslayout",
+      "name": "AxesLayout",
+      "path": "./src/layouts/AxesLayout/AxesLayout.stories.tsx",
+      "import": "import { AxesLayout, ContentViewport, WithScatterPlotAndScalesExample } from 'react-visualizations';",
+      "stories": {
+        "layouts-axeslayout--all-axes": {
+          "id": "layouts-axeslayout--all-axes",
+          "name": "All Axes",
+          "snippet": "const AllAxes = () => <div style={{ padding: '20px', backgroundColor: '#f5f5f5' }}>\n  <AxesLayout\n    width={400}\n    height={300}\n    padding={20}\n    leftAxisTicks={[0, 25, 50, 75, 100]}\n    rightAxisTicks={[0, 25, 50, 75, 100]}\n    topAxisTicks={[0, 25, 50, 75, 100]}\n    bottomAxisTicks={[0, 25, 50, 75, 100]}\n    config={{\n      leftAxisStyle: { strokeColor: '#333', tickStrokeColor: '#666' },\n      rightAxisStyle: { strokeColor: '#333', tickStrokeColor: '#666' },\n      topAxisStyle: { strokeColor: '#333', tickStrokeColor: '#666' },\n      bottomAxisStyle: { strokeColor: '#333', tickStrokeColor: '#666' }\n    }}\n  >\n    <ContentViewport>\n      <rect\n        x={0}\n        y={0}\n        width=\"100%\"\n        height=\"100%\"\n        fill=\"rgba(100, 150, 200, 0.2)\"\n        stroke=\"rgba(100, 150, 200, 0.5)\"\n        strokeWidth={1}\n      />\n      <text\n        x=\"50%\"\n        y=\"50%\"\n        textAnchor=\"middle\"\n        dominantBaseline=\"middle\"\n        fill=\"#333\"\n        fontSize=\"14\"\n      >\n        Content Area\n      </text>\n    </ContentViewport>\n  </AxesLayout>\n</div>;",
+          "template": [
+            "const AllAxes = () => <div style={{ padding: '20px', backgroundColor: '#f5f5f5' }}>\n  <AxesLayout",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={400}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "leftAxisTicks",
+              "text": "\n    leftAxisTicks={[0, 25, 50, 75, 100]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "rightAxisTicks",
+              "text": "\n    rightAxisTicks={[0, 25, 50, 75, 100]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "topAxisTicks",
+              "text": "\n    topAxisTicks={[0, 25, 50, 75, 100]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "bottomAxisTicks",
+              "text": "\n    bottomAxisTicks={[0, 25, 50, 75, 100]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{\n      leftAxisStyle: { strokeColor: '#333', tickStrokeColor: '#666' },\n      rightAxisStyle: { strokeColor: '#333', tickStrokeColor: '#666' },\n      topAxisStyle: { strokeColor: '#333', tickStrokeColor: '#666' },\n      bottomAxisStyle: { strokeColor: '#333', tickStrokeColor: '#666' }\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "leftAxisTicks",
+                "rightAxisTicks",
+                "topAxisTicks",
+                "bottomAxisTicks",
+                "config",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >\n    <ContentViewport>\n      <rect\n        x={0}\n        y={0}\n        width=\"100%\"\n        height=\"100%\"\n        fill=\"rgba(100, 150, 200, 0.2)\"\n        stroke=\"rgba(100, 150, 200, 0.5)\"\n        strokeWidth={1}\n      />\n      <text\n        x=\"50%\"\n        y=\"50%\"\n        textAnchor=\"middle\"\n        dominantBaseline=\"middle\"\n        fill=\"#333\"\n        fontSize=\"14\"\n      >\n        Content Area\n      </text>\n    </ContentViewport>\n  </AxesLayout>\n</div>;"
+          ]
+        },
+        "layouts-axeslayout--with-scatter-plot-and-scales": {
+          "id": "layouts-axeslayout--with-scatter-plot-and-scales",
+          "name": "With Scatter Plot And Scales",
+          "snippet": "const WithScatterPlotAndScales = () => <WithScatterPlotAndScalesExample\n  width={600}\n  height={400}\n  padding={[0, 0, 20, 20]}\n  config={{\n    renderGridLines: { left: true, bottom: true },\n    leftAxisStyle: { tickSize: 8, strokeColor: '#333', tickStrokeColor: '#666' },\n    bottomAxisStyle: { tickSize: 8, strokeColor: '#333', tickStrokeColor: '#666' },\n    leftGridLinesStyle: { strokeColor: '#e0e0e0', strokeWidth: 1, strokeOpacity: 0.7 },\n    bottomGridLinesStyle: { strokeColor: '#e0e0e0', strokeWidth: 1, strokeOpacity: 0.7 }\n  }}\n/>;",
+          "template": [
+            "const WithScatterPlotAndScales = () => <WithScatterPlotAndScalesExample",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n  width={600}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n  height={400}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n  padding={[0, 0, 20, 20]}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n  config={{\n    renderGridLines: { left: true, bottom: true },\n    leftAxisStyle: { tickSize: 8, strokeColor: '#333', tickStrokeColor: '#666' },\n    bottomAxisStyle: { tickSize: 8, strokeColor: '#333', tickStrokeColor: '#666' },\n    leftGridLinesStyle: { strokeColor: '#e0e0e0', strokeWidth: 1, strokeOpacity: 0.7 },\n    bottomGridLinesStyle: { strokeColor: '#e0e0e0', strokeWidth: 1, strokeOpacity: 0.7 }\n  }}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "config"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "layouts-axeslayout--selective-rendering": {
+          "id": "layouts-axeslayout--selective-rendering",
+          "name": "Selective Rendering",
+          "snippet": "const SelectiveRendering = () => <div style={{ padding: '20px', backgroundColor: '#f8f9fa' }}>\n  <h3 style={{ marginBottom: '10px', color: '#333' }}>Selective Axes and Grid Lines</h3>\n  <AxesLayout\n    width={500}\n    height={350}\n    padding={30}\n    leftAxisTicks={[0, 25, 50, 75, 100]}\n    rightAxisTicks={[0, 25, 50, 75, 100]}\n    topAxisTicks={[0, 25, 50, 75, 100]}\n    bottomAxisTicks={[0, 25, 50, 75, 100]}\n    config={{\n      renderAxes: { left: true, bottom: true, right: false, top: false },\n      renderGridLines: { left: true, bottom: true, right: false, top: false },\n      leftAxisStyle: { strokeColor: '#333', tickStrokeColor: '#666', tickSize: 8 },\n      bottomAxisStyle: { strokeColor: '#333', tickStrokeColor: '#666', tickSize: 8 },\n      leftGridLinesStyle: { strokeColor: '#ddd', strokeWidth: 1 },\n      bottomGridLinesStyle: { strokeColor: '#ddd', strokeWidth: 1 }\n    }}\n  >\n    <ContentViewport>\n      <rect\n        x={0}\n        y={0}\n        width=\"100%\"\n        height=\"100%\"\n        fill=\"rgba(100, 150, 200, 0.1)\"\n        stroke=\"rgba(100, 150, 200, 0.3)\"\n        strokeWidth={1}\n      />\n      <text\n        x=\"50%\"\n        y=\"50%\"\n        textAnchor=\"middle\"\n        dominantBaseline=\"middle\"\n        fill=\"#333\"\n        fontSize=\"14\"\n      >\n        Only Left & Bottom Axes/Grid\n      </text>\n    </ContentViewport>\n  </AxesLayout>\n  <div style={{ marginTop: '15px', fontSize: '12px', color: '#666' }}>\n    <p>This example shows only the left and bottom axes with their corresponding grid lines.</p>\n    <p>The right and top axes are hidden using the renderAxes configuration.</p>\n  </div>\n</div>;",
+          "template": [
+            "const SelectiveRendering = () => <div style={{ padding: '20px', backgroundColor: '#f8f9fa' }}>\n  <h3 style={{ marginBottom: '10px', color: '#333' }}>Selective Axes and Grid Lines</h3>\n  <AxesLayout",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={350}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={30}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "leftAxisTicks",
+              "text": "\n    leftAxisTicks={[0, 25, 50, 75, 100]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "rightAxisTicks",
+              "text": "\n    rightAxisTicks={[0, 25, 50, 75, 100]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "topAxisTicks",
+              "text": "\n    topAxisTicks={[0, 25, 50, 75, 100]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "bottomAxisTicks",
+              "text": "\n    bottomAxisTicks={[0, 25, 50, 75, 100]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{\n      renderAxes: { left: true, bottom: true, right: false, top: false },\n      renderGridLines: { left: true, bottom: true, right: false, top: false },\n      leftAxisStyle: { strokeColor: '#333', tickStrokeColor: '#666', tickSize: 8 },\n      bottomAxisStyle: { strokeColor: '#333', tickStrokeColor: '#666', tickSize: 8 },\n      leftGridLinesStyle: { strokeColor: '#ddd', strokeWidth: 1 },\n      bottomGridLinesStyle: { strokeColor: '#ddd', strokeWidth: 1 }\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "leftAxisTicks",
+                "rightAxisTicks",
+                "topAxisTicks",
+                "bottomAxisTicks",
+                "config",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >\n    <ContentViewport>\n      <rect\n        x={0}\n        y={0}\n        width=\"100%\"\n        height=\"100%\"\n        fill=\"rgba(100, 150, 200, 0.1)\"\n        stroke=\"rgba(100, 150, 200, 0.3)\"\n        strokeWidth={1}\n      />\n      <text\n        x=\"50%\"\n        y=\"50%\"\n        textAnchor=\"middle\"\n        dominantBaseline=\"middle\"\n        fill=\"#333\"\n        fontSize=\"14\"\n      >\n        Only Left & Bottom Axes/Grid\n      </text>\n    </ContentViewport>\n  </AxesLayout>\n  <div style={{ marginTop: '15px', fontSize: '12px', color: '#666' }}>\n    <p>This example shows only the left and bottom axes with their corresponding grid lines.</p>\n    <p>The right and top axes are hidden using the renderAxes configuration.</p>\n  </div>\n</div>;"
+          ]
+        },
+        "layouts-axeslayout--with-grid-lines": {
+          "id": "layouts-axeslayout--with-grid-lines",
+          "name": "With Grid Lines",
+          "snippet": "const WithGridLines = () => <div style={{ padding: '20px', backgroundColor: '#f8f9fa' }}>\n  <h3 style={{ marginBottom: '10px', color: '#333' }}>Grid Lines Enabled</h3>\n  <AxesLayout\n    width={500}\n    height={350}\n    padding={30}\n    leftAxisTicks={[0, 20, 40, 60, 80, 100]}\n    bottomAxisTicks={[0, 20, 40, 60, 80, 100]}\n    config={{\n      renderAxes: { left: true, bottom: true, right: false, top: false },\n      renderGridLines: true,\n      leftAxisStyle: { strokeColor: '#333', tickStrokeColor: '#666', tickSize: 8 },\n      bottomAxisStyle: { strokeColor: '#333', tickStrokeColor: '#666', tickSize: 8 },\n      leftGridLinesStyle: { strokeColor: '#e0e0e0', strokeWidth: 1 },\n      bottomGridLinesStyle: { strokeColor: '#e0e0e0', strokeWidth: 1 }\n    }}\n  >\n    <ContentViewport>\n      <circle cx=\"25%\" cy=\"25%\" r=\"15\" fill=\"rgba(255, 100, 100, 0.7)\" />\n      <circle cx=\"75%\" cy=\"25%\" r=\"15\" fill=\"rgba(100, 255, 100, 0.7)\" />\n      <circle cx=\"25%\" cy=\"75%\" r=\"15\" fill=\"rgba(100, 100, 255, 0.7)\" />\n      <circle cx=\"75%\" cy=\"75%\" r=\"15\" fill=\"rgba(255, 255, 100, 0.7)\" />\n    </ContentViewport>\n  </AxesLayout>\n  <div style={{ marginTop: '15px', fontSize: '12px', color: '#666' }}>\n    <p>Grid lines are enabled globally (renderGridLines: true) to help visualize the coordinate system.</p>\n  </div>\n</div>;",
+          "template": [
+            "const WithGridLines = () => <div style={{ padding: '20px', backgroundColor: '#f8f9fa' }}>\n  <h3 style={{ marginBottom: '10px', color: '#333' }}>Grid Lines Enabled</h3>\n  <AxesLayout",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={350}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={30}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "leftAxisTicks",
+              "text": "\n    leftAxisTicks={[0, 20, 40, 60, 80, 100]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "bottomAxisTicks",
+              "text": "\n    bottomAxisTicks={[0, 20, 40, 60, 80, 100]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{\n      renderAxes: { left: true, bottom: true, right: false, top: false },\n      renderGridLines: true,\n      leftAxisStyle: { strokeColor: '#333', tickStrokeColor: '#666', tickSize: 8 },\n      bottomAxisStyle: { strokeColor: '#333', tickStrokeColor: '#666', tickSize: 8 },\n      leftGridLinesStyle: { strokeColor: '#e0e0e0', strokeWidth: 1 },\n      bottomGridLinesStyle: { strokeColor: '#e0e0e0', strokeWidth: 1 }\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "leftAxisTicks",
+                "bottomAxisTicks",
+                "config",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >\n    <ContentViewport>\n      <circle cx=\"25%\" cy=\"25%\" r=\"15\" fill=\"rgba(255, 100, 100, 0.7)\" />\n      <circle cx=\"75%\" cy=\"25%\" r=\"15\" fill=\"rgba(100, 255, 100, 0.7)\" />\n      <circle cx=\"25%\" cy=\"75%\" r=\"15\" fill=\"rgba(100, 100, 255, 0.7)\" />\n      <circle cx=\"75%\" cy=\"75%\" r=\"15\" fill=\"rgba(255, 255, 100, 0.7)\" />\n    </ContentViewport>\n  </AxesLayout>\n  <div style={{ marginTop: '15px', fontSize: '12px', color: '#666' }}>\n    <p>Grid lines are enabled globally (renderGridLines: true) to help visualize the coordinate system.</p>\n  </div>\n</div>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

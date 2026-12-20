@@ -1,0 +1,93 @@
+{
+  "components": {
+    "plots-geoprojection": {
+      "id": "plots-geoprojection",
+      "name": "GeoProjection",
+      "path": "./src/plots/GeoProjection/GeoProjection.stories.tsx",
+      "import": "import {\n  BasicMap,\n  GeoProjection,\n  MercatorProjectionMap,\n  StateSelectorMap,\n  USCountiesMap,\n  USStatesMap,\n} from 'react-visualizations';",
+      "stories": {
+        "plots-geoprojection--basic": {
+          "id": "plots-geoprojection--basic",
+          "name": "Basic",
+          "snippet": "const Basic = () => <BasicMap />;",
+          "template": [
+            "const Basic = () => <BasicMap",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "plots-geoprojection--us-states": {
+          "id": "plots-geoprojection--us-states",
+          "name": "US States",
+          "snippet": "const USStates = () => <USStatesMap />;",
+          "template": [
+            "const USStates = () => <USStatesMap />;"
+          ]
+        },
+        "plots-geoprojection--us-counties": {
+          "id": "plots-geoprojection--us-counties",
+          "name": "US Counties",
+          "snippet": "const USCounties = () => <USCountiesMap />;",
+          "template": [
+            "const USCounties = () => <USCountiesMap />;"
+          ]
+        },
+        "plots-geoprojection--mercator-projection": {
+          "id": "plots-geoprojection--mercator-projection",
+          "name": "Mercator Projection",
+          "snippet": "const MercatorProjection = () => <MercatorProjectionMap />;",
+          "template": [
+            "const MercatorProjection = () => <MercatorProjectionMap />;"
+          ]
+        },
+        "plots-geoprojection--state-selector": {
+          "id": "plots-geoprojection--state-selector",
+          "name": "State Selector",
+          "snippet": "const StateSelector = () => <StateSelectorMap\n  stateFilter=\"contiguous\"\n  projectionType=\"albers\"\n  dataSet=\"states\"\n/>;",
+          "template": [
+            "const StateSelector = () => <StateSelectorMap",
+            {
+              "kind": "attr",
+              "arg": "stateFilter",
+              "text": "\n  stateFilter=\"contiguous\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "projectionType",
+              "text": "\n  projectionType=\"albers\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "dataSet",
+              "text": "\n  dataSet=\"states\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "stateFilter",
+                "projectionType",
+                "dataSet"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

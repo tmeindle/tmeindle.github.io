@@ -1,0 +1,863 @@
+{
+  "components": {
+    "shapes-line": {
+      "id": "shapes-line",
+      "path": "./src/shapes/Line/Line.stories.tsx",
+      "name": "Line",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Line",
+        "exportName": "default",
+        "filePath": "src/shapes/Line/index.ts",
+        "props": {
+          "id": {
+            "name": "id",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "LineProps",
+              "fileName": "src/shapes/Line/Line.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LineProps",
+                "fileName": "src/shapes/Line/Line.tsx"
+              }
+            ]
+          },
+          "points": {
+            "name": "points",
+            "required": true,
+            "type": {
+              "name": "{ x: number; y: number; }[]",
+              "element": {
+                "name": "{ x: number; y: number; }"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "LineProps",
+              "fileName": "src/shapes/Line/Line.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LineProps",
+                "fileName": "src/shapes/Line/Line.tsx"
+              }
+            ]
+          },
+          "strokeColor": {
+            "name": "strokeColor",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "\"black\""
+            },
+            "parent": {
+              "name": "LineProps",
+              "fileName": "src/shapes/Line/Line.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LineProps",
+                "fileName": "src/shapes/Line/Line.tsx"
+              }
+            ]
+          },
+          "strokeWidth": {
+            "name": "strokeWidth",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "1"
+            },
+            "parent": {
+              "name": "LineProps",
+              "fileName": "src/shapes/Line/Line.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LineProps",
+                "fileName": "src/shapes/Line/Line.tsx"
+              }
+            ]
+          },
+          "strokeOpacity": {
+            "name": "strokeOpacity",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "LineProps",
+              "fileName": "src/shapes/Line/Line.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LineProps",
+                "fileName": "src/shapes/Line/Line.tsx"
+              }
+            ]
+          },
+          "opacity": {
+            "name": "opacity",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "LineProps",
+              "fileName": "src/shapes/Line/Line.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LineProps",
+                "fileName": "src/shapes/Line/Line.tsx"
+              }
+            ]
+          },
+          "css": {
+            "name": "css",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "LineProps",
+              "fileName": "src/shapes/Line/Line.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LineProps",
+                "fileName": "src/shapes/Line/Line.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "LineProps",
+              "fileName": "src/shapes/Line/Line.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LineProps",
+                "fileName": "src/shapes/Line/Line.tsx"
+              }
+            ]
+          },
+          "curveType": {
+            "name": "curveType",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"linear\" | \"basis\" | \"step\" | \"cardinal\" | \"catmullRom\" | \"monotoneX\" | \"natural\"",
+              "value": [
+                {
+                  "value": "\"linear\""
+                },
+                {
+                  "value": "\"basis\""
+                },
+                {
+                  "value": "\"step\""
+                },
+                {
+                  "value": "\"cardinal\""
+                },
+                {
+                  "value": "\"catmullRom\""
+                },
+                {
+                  "value": "\"monotoneX\""
+                },
+                {
+                  "value": "\"natural\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "\"linear\""
+            },
+            "parent": {
+              "name": "LineProps",
+              "fileName": "src/shapes/Line/Line.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LineProps",
+                "fileName": "src/shapes/Line/Line.tsx"
+              }
+            ]
+          },
+          "isTooltipActive": {
+            "name": "isTooltipActive",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "LineProps",
+              "fileName": "src/shapes/Line/Line.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LineProps",
+                "fileName": "src/shapes/Line/Line.tsx"
+              }
+            ]
+          },
+          "tooltipContent": {
+            "name": "tooltipContent",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "LineProps",
+              "fileName": "src/shapes/Line/Line.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LineProps",
+                "fileName": "src/shapes/Line/Line.tsx"
+              }
+            ]
+          },
+          "tooltipStyle": {
+            "name": "tooltipStyle",
+            "required": false,
+            "type": {
+              "name": "TooltipStyle"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "{}"
+            },
+            "parent": {
+              "name": "LineProps",
+              "fileName": "src/shapes/Line/Line.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LineProps",
+                "fileName": "src/shapes/Line/Line.tsx"
+              }
+            ]
+          },
+          "onClick": {
+            "name": "onClick",
+            "required": false,
+            "type": {
+              "name": "MouseEventHandler"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "LineProps",
+              "fileName": "src/shapes/Line/Line.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LineProps",
+                "fileName": "src/shapes/Line/Line.tsx"
+              }
+            ]
+          },
+          "onContextMenu": {
+            "name": "onContextMenu",
+            "required": false,
+            "type": {
+              "name": "MouseEventHandler"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "LineProps",
+              "fileName": "src/shapes/Line/Line.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LineProps",
+                "fileName": "src/shapes/Line/Line.tsx"
+              }
+            ]
+          },
+          "onDoubleClick": {
+            "name": "onDoubleClick",
+            "required": false,
+            "type": {
+              "name": "MouseEventHandler"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "LineProps",
+              "fileName": "src/shapes/Line/Line.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LineProps",
+                "fileName": "src/shapes/Line/Line.tsx"
+              }
+            ]
+          },
+          "onMouseDown": {
+            "name": "onMouseDown",
+            "required": false,
+            "type": {
+              "name": "MouseEventHandler"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "LineProps",
+              "fileName": "src/shapes/Line/Line.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LineProps",
+                "fileName": "src/shapes/Line/Line.tsx"
+              }
+            ]
+          },
+          "onMouseUp": {
+            "name": "onMouseUp",
+            "required": false,
+            "type": {
+              "name": "MouseEventHandler"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "LineProps",
+              "fileName": "src/shapes/Line/Line.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LineProps",
+                "fileName": "src/shapes/Line/Line.tsx"
+              }
+            ]
+          },
+          "onMouseEnter": {
+            "name": "onMouseEnter",
+            "required": false,
+            "type": {
+              "name": "MouseEventHandler"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "LineProps",
+              "fileName": "src/shapes/Line/Line.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LineProps",
+                "fileName": "src/shapes/Line/Line.tsx"
+              }
+            ]
+          },
+          "onMouseLeave": {
+            "name": "onMouseLeave",
+            "required": false,
+            "type": {
+              "name": "MouseEventHandler"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "LineProps",
+              "fileName": "src/shapes/Line/Line.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LineProps",
+                "fileName": "src/shapes/Line/Line.tsx"
+              }
+            ]
+          },
+          "onMouseMove": {
+            "name": "onMouseMove",
+            "required": false,
+            "type": {
+              "name": "MouseEventHandler"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "LineProps",
+              "fileName": "src/shapes/Line/Line.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LineProps",
+                "fileName": "src/shapes/Line/Line.tsx"
+              }
+            ]
+          },
+          "onMouseOver": {
+            "name": "onMouseOver",
+            "required": false,
+            "type": {
+              "name": "MouseEventHandler"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "LineProps",
+              "fileName": "src/shapes/Line/Line.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LineProps",
+                "fileName": "src/shapes/Line/Line.tsx"
+              }
+            ]
+          },
+          "onMouseOut": {
+            "name": "onMouseOut",
+            "required": false,
+            "type": {
+              "name": "MouseEventHandler"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "LineProps",
+              "fileName": "src/shapes/Line/Line.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LineProps",
+                "fileName": "src/shapes/Line/Line.tsx"
+              }
+            ]
+          },
+          "onFocus": {
+            "name": "onFocus",
+            "required": false,
+            "type": {
+              "name": "FocusEventHandler"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "LineProps",
+              "fileName": "src/shapes/Line/Line.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LineProps",
+                "fileName": "src/shapes/Line/Line.tsx"
+              }
+            ]
+          },
+          "onBlur": {
+            "name": "onBlur",
+            "required": false,
+            "type": {
+              "name": "FocusEventHandler"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "LineProps",
+              "fileName": "src/shapes/Line/Line.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LineProps",
+                "fileName": "src/shapes/Line/Line.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "id": {
+          "name": "id",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "points": {
+          "name": "points",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "{ x: number; y: number; }[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "{ x: number; y: number; }"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "{ x: number; y: number; }[]"
+            }
+          }
+        },
+        "strokeColor": {
+          "name": "strokeColor",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "\"black\""
+            }
+          }
+        },
+        "strokeWidth": {
+          "name": "strokeWidth",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "1"
+            }
+          }
+        },
+        "strokeOpacity": {
+          "name": "strokeOpacity",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "opacity": {
+          "name": "opacity",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "css": {
+          "name": "css",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "curveType": {
+          "name": "curveType",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"linear\" | \"basis\" | \"step\" | \"cardinal\" | \"catmullRom\" | \"monotoneX\" | \"natural\"",
+            "name": "enum",
+            "value": [
+              "linear",
+              "basis",
+              "step",
+              "cardinal",
+              "catmullRom",
+              "monotoneX",
+              "natural"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"linear\" | \"basis\" | \"step\" | \"cardinal\" | \"catmullRom\" | \"monotoneX\" | \"natural\""
+            },
+            "defaultValue": {
+              "summary": "\"linear\""
+            }
+          }
+        },
+        "isTooltipActive": {
+          "name": "isTooltipActive",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "tooltipContent": {
+          "name": "tooltipContent",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "tooltipStyle": {
+          "name": "tooltipStyle",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "TooltipStyle"
+          },
+          "table": {
+            "type": {
+              "summary": "TooltipStyle"
+            },
+            "defaultValue": {
+              "summary": "{  }"
+            }
+          }
+        },
+        "onClick": {
+          "name": "onClick",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "MouseEventHandler"
+          },
+          "table": {
+            "type": {
+              "summary": "MouseEventHandler"
+            }
+          }
+        },
+        "onContextMenu": {
+          "name": "onContextMenu",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "MouseEventHandler"
+          },
+          "table": {
+            "type": {
+              "summary": "MouseEventHandler"
+            }
+          }
+        },
+        "onDoubleClick": {
+          "name": "onDoubleClick",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "MouseEventHandler"
+          },
+          "table": {
+            "type": {
+              "summary": "MouseEventHandler"
+            }
+          }
+        },
+        "onMouseDown": {
+          "name": "onMouseDown",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "MouseEventHandler"
+          },
+          "table": {
+            "type": {
+              "summary": "MouseEventHandler"
+            }
+          }
+        },
+        "onMouseUp": {
+          "name": "onMouseUp",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "MouseEventHandler"
+          },
+          "table": {
+            "type": {
+              "summary": "MouseEventHandler"
+            }
+          }
+        },
+        "onMouseEnter": {
+          "name": "onMouseEnter",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "MouseEventHandler"
+          },
+          "table": {
+            "type": {
+              "summary": "MouseEventHandler"
+            }
+          }
+        },
+        "onMouseLeave": {
+          "name": "onMouseLeave",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "MouseEventHandler"
+          },
+          "table": {
+            "type": {
+              "summary": "MouseEventHandler"
+            }
+          }
+        },
+        "onMouseMove": {
+          "name": "onMouseMove",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "MouseEventHandler"
+          },
+          "table": {
+            "type": {
+              "summary": "MouseEventHandler"
+            }
+          }
+        },
+        "onMouseOver": {
+          "name": "onMouseOver",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "MouseEventHandler"
+          },
+          "table": {
+            "type": {
+              "summary": "MouseEventHandler"
+            }
+          }
+        },
+        "onMouseOut": {
+          "name": "onMouseOut",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "MouseEventHandler"
+          },
+          "table": {
+            "type": {
+              "summary": "MouseEventHandler"
+            }
+          }
+        },
+        "onFocus": {
+          "name": "onFocus",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "FocusEventHandler"
+          },
+          "table": {
+            "type": {
+              "summary": "FocusEventHandler"
+            }
+          }
+        },
+        "onBlur": {
+          "name": "onBlur",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "FocusEventHandler"
+          },
+          "table": {
+            "type": {
+              "summary": "FocusEventHandler"
+            }
+          }
+        }
+      }
+    }
+  }
+}

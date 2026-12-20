@@ -1,0 +1,360 @@
+{
+  "components": {
+    "components-popup": {
+      "id": "components-popup",
+      "name": "Popup",
+      "path": "./src/components/Popup/Popup.stories.tsx",
+      "import": "import { ClickableDemo, Popup, PopupDemo } from 'react-visualizations';\nimport styles from './stories/styles.module.scss';",
+      "stories": {
+        "components-popup--basic": {
+          "id": "components-popup--basic",
+          "name": "Basic",
+          "snippet": "const Basic = () => <PopupDemo />;",
+          "template": [
+            "const Basic = () => <PopupDemo",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-popup--top-placement": {
+          "id": "components-popup--top-placement",
+          "name": "Top Placement",
+          "snippet": "const TopPlacement = () => <PopupDemo\n  popupStyle={{\n    placement: 'top',\n    padding: '8px',\n  }}\n/>;",
+          "template": [
+            "const TopPlacement = () => <PopupDemo",
+            {
+              "kind": "attr",
+              "arg": "popupStyle",
+              "text": "\n  popupStyle={{\n    placement: 'top',\n    padding: '8px',\n  }}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "popupStyle"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "components-popup--right-placement": {
+          "id": "components-popup--right-placement",
+          "name": "Right Placement",
+          "snippet": "const RightPlacement = () => <PopupDemo\n  popupStyle={{\n    placement: 'right',\n    padding: '8px',\n  }}\n/>;",
+          "template": [
+            "const RightPlacement = () => <PopupDemo",
+            {
+              "kind": "attr",
+              "arg": "popupStyle",
+              "text": "\n  popupStyle={{\n    placement: 'right',\n    padding: '8px',\n  }}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "popupStyle"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "components-popup--bottom-placement": {
+          "id": "components-popup--bottom-placement",
+          "name": "Bottom Placement",
+          "snippet": "const BottomPlacement = () => <PopupDemo\n  popupStyle={{\n    placement: 'bottom',\n    padding: '8px',\n  }}\n/>;",
+          "template": [
+            "const BottomPlacement = () => <PopupDemo",
+            {
+              "kind": "attr",
+              "arg": "popupStyle",
+              "text": "\n  popupStyle={{\n    placement: 'bottom',\n    padding: '8px',\n  }}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "popupStyle"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "components-popup--left-placement": {
+          "id": "components-popup--left-placement",
+          "name": "Left Placement",
+          "snippet": "const LeftPlacement = () => <PopupDemo\n  popupStyle={{\n    placement: 'left',\n    padding: '8px',\n  }}\n/>;",
+          "template": [
+            "const LeftPlacement = () => <PopupDemo",
+            {
+              "kind": "attr",
+              "arg": "popupStyle",
+              "text": "\n  popupStyle={{\n    placement: 'left',\n    padding: '8px',\n  }}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "popupStyle"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "components-popup--custom-style": {
+          "id": "components-popup--custom-style",
+          "name": "Custom Style",
+          "snippet": "const CustomStyle = () => <PopupDemo\n  popupStyle={{\n    backgroundColor: '#f0f8ff',\n    borderRadius: '16px',\n    borderColor: '#4682b4',\n    borderWidth: '2px',\n    boxShadow: '0 4px 12px rgba(0, 0, 0, 0.2)',\n    padding: '16px',\n    opacity: 1,\n  }}\n/>;",
+          "template": [
+            "const CustomStyle = () => <PopupDemo",
+            {
+              "kind": "attr",
+              "arg": "popupStyle",
+              "text": "\n  popupStyle={{\n    backgroundColor: '#f0f8ff',\n    borderRadius: '16px',\n    borderColor: '#4682b4',\n    borderWidth: '2px',\n    boxShadow: '0 4px 12px rgba(0, 0, 0, 0.2)',\n    padding: '16px',\n    opacity: 1,\n  }}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "popupStyle"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "components-popup--with-arrow": {
+          "id": "components-popup--with-arrow",
+          "name": "With Arrow",
+          "snippet": "const WithArrow = () => <PopupDemo\n  popupStyle={{\n    arrowSize: 8,\n    padding: '12px',\n  }}\n/>;",
+          "template": [
+            "const WithArrow = () => <PopupDemo",
+            {
+              "kind": "attr",
+              "arg": "popupStyle",
+              "text": "\n  popupStyle={{\n    arrowSize: 8,\n    padding: '12px',\n  }}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "popupStyle"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "components-popup--large-arrow": {
+          "id": "components-popup--large-arrow",
+          "name": "Large Arrow",
+          "snippet": "const LargeArrow = () => <PopupDemo\n  popupStyle={{\n    arrowSize: 12,\n    padding: '12px',\n    backgroundColor: '#f8f9fa',\n    borderColor: '#dee2e6',\n  }}\n/>;",
+          "template": [
+            "const LargeArrow = () => <PopupDemo",
+            {
+              "kind": "attr",
+              "arg": "popupStyle",
+              "text": "\n  popupStyle={{\n    arrowSize: 12,\n    padding: '12px',\n    backgroundColor: '#f8f9fa',\n    borderColor: '#dee2e6',\n  }}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "popupStyle"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "components-popup--slow-fade": {
+          "id": "components-popup--slow-fade",
+          "name": "Slow Fade",
+          "snippet": "const SlowFade = () => <PopupDemo\n  popupStyle={{\n    fadeTime: 1000,\n    padding: '8px',\n  }}\n/>;",
+          "template": [
+            "const SlowFade = () => <PopupDemo",
+            {
+              "kind": "attr",
+              "arg": "popupStyle",
+              "text": "\n  popupStyle={{\n    fadeTime: 1000,\n    padding: '8px',\n  }}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "popupStyle"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "components-popup--no-fade": {
+          "id": "components-popup--no-fade",
+          "name": "No Fade",
+          "snippet": "const NoFade = () => <PopupDemo\n  popupStyle={{\n    fadeIn: false,\n    fadeOut: false,\n    padding: '8px',\n  }}\n/>;",
+          "template": [
+            "const NoFade = () => <PopupDemo",
+            {
+              "kind": "attr",
+              "arg": "popupStyle",
+              "text": "\n  popupStyle={{\n    fadeIn: false,\n    fadeOut: false,\n    padding: '8px',\n  }}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "popupStyle"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "components-popup--with-size-constraints": {
+          "id": "components-popup--with-size-constraints",
+          "name": "With Size Constraints",
+          "snippet": "const WithSizeConstraints = () => <PopupDemo\n  popupStyle={{\n    maxWidth: '200px',\n    maxHeight: '150px',\n    padding: '8px',\n  }}\n>\n  <div>\n    This popup has size constraints and will not expand beyond the specified dimensions.\n    You can add a lot of content and it will respect the max width and height values.\n  </div>\n</PopupDemo>;",
+          "template": [
+            "const WithSizeConstraints = () => <PopupDemo",
+            {
+              "kind": "attr",
+              "arg": "popupStyle",
+              "text": "\n  popupStyle={{\n    maxWidth: '200px',\n    maxHeight: '150px',\n    padding: '8px',\n  }}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "popupStyle",
+                "children"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n>",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n  <div>\n    This popup has size constraints and will not expand beyond the specified dimensions.\n    You can add a lot of content and it will respect the max width and height values.\n  </div>",
+              "space": "\n  "
+            },
+            "\n</PopupDemo>;"
+          ]
+        },
+        "components-popup--click-interaction": {
+          "id": "components-popup--click-interaction",
+          "name": "Click Interaction",
+          "snippet": "const ClickInteraction = () => <ClickableDemo\n  popupStyle={{\n    arrowSize: 8,\n    padding: '16px',\n    fadeIn: true,\n    fadeOut: true,\n  }}\n/>;",
+          "template": [
+            "const ClickInteraction = () => <ClickableDemo",
+            {
+              "kind": "attr",
+              "arg": "popupStyle",
+              "text": "\n  popupStyle={{\n    arrowSize: 8,\n    padding: '16px',\n    fadeIn: true,\n    fadeOut: true,\n  }}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "popupStyle"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "components-popup--list-popup": {
+          "id": "components-popup--list-popup",
+          "name": "List Popup",
+          "snippet": "const ListPopup = () => <PopupDemo\n  container=\"ul\"\n  role=\"menu\"\n  popupStyle={{\n    padding: '8px',\n    backgroundColor: '#ffffff',\n    borderRadius: '4px',\n    boxShadow: '0 2px 10px rgba(0, 0, 0, 0.1)',\n  }}\n>\n  <>\n    <li className={styles.menuItem}>Menu Item 1</li>\n    <li className={styles.menuItem}>Menu Item 2</li>\n    <li className={styles.menuItem}>Menu Item 3</li>\n  </>\n</PopupDemo>;",
+          "template": [
+            "const ListPopup = () => <PopupDemo",
+            {
+              "kind": "attr",
+              "arg": "container",
+              "text": "\n  container=\"ul\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "role",
+              "text": "\n  role=\"menu\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "popupStyle",
+              "text": "\n  popupStyle={{\n    padding: '8px',\n    backgroundColor: '#ffffff',\n    borderRadius: '4px',\n    boxShadow: '0 2px 10px rgba(0, 0, 0, 0.1)',\n  }}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "container",
+                "role",
+                "popupStyle",
+                "children"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n>",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n  <>\n    <li className={styles.menuItem}>Menu Item 1</li>\n    <li className={styles.menuItem}>Menu Item 2</li>\n    <li className={styles.menuItem}>Menu Item 3</li>\n  </>",
+              "space": "\n  "
+            },
+            "\n</PopupDemo>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

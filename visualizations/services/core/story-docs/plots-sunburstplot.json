@@ -1,0 +1,408 @@
+{
+  "components": {
+    "plots-sunburstplot": {
+      "id": "plots-sunburstplot",
+      "name": "SunburstPlot",
+      "path": "./src/plots/SunburstPlot/SunburstPlot.stories.tsx",
+      "import": "import { SunburstPlot } from 'react-visualizations';\nimport { basicData, complexData } from './stories';\nimport styles from './stories/styles.module.scss';",
+      "stories": {
+        "plots-sunburstplot--basic": {
+          "id": "plots-sunburstplot--basic",
+          "name": "Basic",
+          "snippet": "const Basic = () => (\n  <SunburstPlot\n    width={400}\n    height={400}\n    radius={180}\n    depthRadii={[0, 0.5, 0.5]}\n    data={basicData}\n    config={{\n      strokeWidth: 2,\n      strokeColor: \"#ffffff\",\n    }}\n  />\n);",
+          "template": [
+            "const Basic = () => (\n  <SunburstPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={400}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={400}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "radius",
+              "text": "\n    radius={180}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "depthRadii",
+              "text": "\n    depthRadii={[0, 0.5, 0.5]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={basicData}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{\n      strokeWidth: 2,\n      strokeColor: \"#ffffff\",\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "radius",
+                "depthRadii",
+                "data",
+                "config"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-sunburstplot--color-by-depth": {
+          "id": "plots-sunburstplot--color-by-depth",
+          "name": "Color By Depth",
+          "snippet": "const ColorByDepth = () => (\n  <SunburstPlot\n    width={500}\n    height={500}\n    radius={230}\n    depthRadii={[0, 0.3, 0.3, 0.4]}\n    data={complexData}\n    config={{\n      strokeWidth: 2,\n      strokeColor: \"#ffffff\",\n      nodeDepthStyles: {\n        1: { fillColor: \"#3a86ff\" },  // Level 1 nodes\n        2: { fillColor: \"#ff006e\" },  // Level 2 nodes\n        3: { fillColor: \"#ffbe0b\" },  // Level 3 nodes\n      }\n    }}\n  />\n);",
+          "template": [
+            "const ColorByDepth = () => (\n  <SunburstPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "radius",
+              "text": "\n    radius={230}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "depthRadii",
+              "text": "\n    depthRadii={[0, 0.3, 0.3, 0.4]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={complexData}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{\n      strokeWidth: 2,\n      strokeColor: \"#ffffff\",\n      nodeDepthStyles: {\n        1: { fillColor: \"#3a86ff\" },  // Level 1 nodes\n        2: { fillColor: \"#ff006e\" },  // Level 2 nodes\n        3: { fillColor: \"#ffbe0b\" },  // Level 3 nodes\n      }\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "radius",
+                "depthRadii",
+                "data",
+                "config"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-sunburstplot--with-padding": {
+          "id": "plots-sunburstplot--with-padding",
+          "name": "With Padding",
+          "snippet": "const WithPadding = () => (\n  <SunburstPlot\n    width={450}\n    height={450}\n    radius={200}\n    depthRadii={[0, 0.5, 0.5]}\n    data={basicData}\n    padAngle={2}\n    radiusPadding={5}\n    config={{\n      strokeWidth: 2,\n      strokeColor: \"#333\",\n      cornerRadius: 3,\n    }}\n  />\n);",
+          "template": [
+            "const WithPadding = () => (\n  <SunburstPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={450}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={450}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "radius",
+              "text": "\n    radius={200}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "depthRadii",
+              "text": "\n    depthRadii={[0, 0.5, 0.5]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={basicData}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padAngle",
+              "text": "\n    padAngle={2}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "radiusPadding",
+              "text": "\n    radiusPadding={5}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{\n      strokeWidth: 2,\n      strokeColor: \"#333\",\n      cornerRadius: 3,\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "radius",
+                "depthRadii",
+                "data",
+                "padAngle",
+                "radiusPadding",
+                "config"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-sunburstplot--interactive": {
+          "id": "plots-sunburstplot--interactive",
+          "name": "Interactive",
+          "snippet": "const Interactive = () => (\n  <SunburstPlot\n    width={450}\n    height={450}\n    radius={200}\n    depthRadii={[0, 0.5, 0.5]}\n    data={basicData}\n    config={{\n      strokeWidth: 2,\n      strokeColor: \"#ffffff\",\n      className: styles.interactive,\n      onClick: ({index}) => {\n        alert(`Arc ${index + 1} clicked!`);\n      },\n      onMouseEnter: ({event}) => {\n        const target = event.target as SVGPathElement;\n        target.style.transform = 'scale(1.05)';\n        target.style.transformOrigin = 'center';\n      },\n      onMouseLeave: ({event}) => {\n        const target = event.target as SVGPathElement;\n        target.style.transform = 'scale(1)';\n      }\n    }}\n  />\n);",
+          "template": [
+            "const Interactive = () => (\n  <SunburstPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={450}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={450}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "radius",
+              "text": "\n    radius={200}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "depthRadii",
+              "text": "\n    depthRadii={[0, 0.5, 0.5]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={basicData}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{\n      strokeWidth: 2,\n      strokeColor: \"#ffffff\",\n      className: styles.interactive,\n      onClick: ({index}) => {\n        alert(`Arc ${index + 1} clicked!`);\n      },\n      onMouseEnter: ({event}) => {\n        const target = event.target as SVGPathElement;\n        target.style.transform = 'scale(1.05)';\n        target.style.transformOrigin = 'center';\n      },\n      onMouseLeave: ({event}) => {\n        const target = event.target as SVGPathElement;\n        target.style.transform = 'scale(1)';\n      }\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "radius",
+                "depthRadii",
+                "data",
+                "config"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-sunburstplot--custom-angles": {
+          "id": "plots-sunburstplot--custom-angles",
+          "name": "Custom Angles",
+          "snippet": "const CustomAngles = () => (\n  <SunburstPlot\n    width={450}\n    height={450}\n    radius={200}\n    depthRadii={[0, 0.5, 0.5]}\n    startAngle={90}\n    angle={270}\n    data={basicData}\n    config={{\n      strokeWidth: 2,\n      strokeColor: \"#ffffff\",\n    }}\n  />\n);",
+          "template": [
+            "const CustomAngles = () => (\n  <SunburstPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={450}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={450}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "radius",
+              "text": "\n    radius={200}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "depthRadii",
+              "text": "\n    depthRadii={[0, 0.5, 0.5]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "startAngle",
+              "text": "\n    startAngle={90}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "angle",
+              "text": "\n    angle={270}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={basicData}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{\n      strokeWidth: 2,\n      strokeColor: \"#ffffff\",\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "radius",
+                "depthRadii",
+                "startAngle",
+                "angle",
+                "data",
+                "config"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-sunburstplot--custom-radii-distribution": {
+          "id": "plots-sunburstplot--custom-radii-distribution",
+          "name": "Custom Radii Distribution",
+          "snippet": "const CustomRadiiDistribution = () => (\n  <SunburstPlot\n    width={450}\n    height={450}\n    radius={200}\n    depthRadii={[0, 0.2, 0.3, 0.5]}\n    radiusPadding={2}\n    data={complexData}\n    config={{\n      strokeWidth: 1,\n      strokeColor: \"#333\",\n      nodeDepthStyles: {\n        1: { fillColor: \"#5a189a\", fillOpacity: 0.7 },\n        2: { fillColor: \"#7b2cbf\", fillOpacity: 0.8 },\n        3: { fillColor: \"#9d4edd\", fillOpacity: 0.9 },\n      }\n    }}\n  />\n);",
+          "template": [
+            "const CustomRadiiDistribution = () => (\n  <SunburstPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={450}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={450}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "radius",
+              "text": "\n    radius={200}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "depthRadii",
+              "text": "\n    depthRadii={[0, 0.2, 0.3, 0.5]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "radiusPadding",
+              "text": "\n    radiusPadding={2}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={complexData}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{\n      strokeWidth: 1,\n      strokeColor: \"#333\",\n      nodeDepthStyles: {\n        1: { fillColor: \"#5a189a\", fillOpacity: 0.7 },\n        2: { fillColor: \"#7b2cbf\", fillOpacity: 0.8 },\n        3: { fillColor: \"#9d4edd\", fillOpacity: 0.9 },\n      }\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "radius",
+                "depthRadii",
+                "radiusPadding",
+                "data",
+                "config"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

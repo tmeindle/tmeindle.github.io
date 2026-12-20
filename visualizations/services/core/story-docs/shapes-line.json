@@ -1,0 +1,755 @@
+{
+  "components": {
+    "shapes-line": {
+      "id": "shapes-line",
+      "name": "Line",
+      "path": "./src/shapes/Line/Line.stories.tsx",
+      "import": "import { Line } from 'react-visualizations';\nimport styles from './stories/styles.module.scss';\nimport { points } from './stories';",
+      "stories": {
+        "shapes-line--basic": {
+          "id": "shapes-line--basic",
+          "name": "Basic",
+          "snippet": "const Basic = () => (\n  <Line\n    points={[\n      { x: 10, y: 10 },\n      { x: 190, y: 10 },\n      { x: 190, y: 110 },\n      { x: 10, y: 110 },\n      { x: 10, y: 10 },\n    ]}\n    strokeColor=\"#4361ee\"\n    strokeWidth={3}\n    opacity={1}\n  />\n);",
+          "template": [
+            "const Basic = () => (\n  <Line",
+            {
+              "kind": "attr",
+              "arg": "points",
+              "text": "\n    points={[\n      { x: 10, y: 10 },\n      { x: 190, y: 10 },\n      { x: 190, y: 110 },\n      { x: 10, y: 110 },\n      { x: 10, y: 10 },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeColor",
+              "text": "\n    strokeColor=\"#4361ee\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeWidth",
+              "text": "\n    strokeWidth={3}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "opacity",
+              "text": "\n    opacity={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "points",
+                "strokeColor",
+                "strokeWidth",
+                "opacity"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "shapes-line--polyline": {
+          "id": "shapes-line--polyline",
+          "name": "Polyline",
+          "snippet": "const Polyline = () => (\n  <Line\n    points={[\n      { x: 20, y: 100 },\n      { x: 60, y: 20 },\n      { x: 100, y: 100 },\n      { x: 140, y: 20 },\n      { x: 180, y: 100 },\n    ]}\n    strokeColor=\"#f72585\"\n    strokeWidth={4}\n    opacity={0.8}\n  />\n);",
+          "template": [
+            "const Polyline = () => (\n  <Line",
+            {
+              "kind": "attr",
+              "arg": "points",
+              "text": "\n    points={[\n      { x: 20, y: 100 },\n      { x: 60, y: 20 },\n      { x: 100, y: 100 },\n      { x: 140, y: 20 },\n      { x: 180, y: 100 },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeColor",
+              "text": "\n    strokeColor=\"#f72585\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeWidth",
+              "text": "\n    strokeWidth={4}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "opacity",
+              "text": "\n    opacity={0.8}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "points",
+                "strokeColor",
+                "strokeWidth",
+                "opacity"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "shapes-line--dashed": {
+          "id": "shapes-line--dashed",
+          "name": "Dashed",
+          "snippet": "const Dashed = () => (\n  <Line\n    points={[\n      { x: 20, y: 60 },\n      { x: 180, y: 60 },\n    ]}\n    strokeColor=\"#00b4d8\"\n    strokeWidth={5}\n    className={styles.dashed}\n    opacity={1}\n  />\n);",
+          "template": [
+            "const Dashed = () => (\n  <Line",
+            {
+              "kind": "attr",
+              "arg": "points",
+              "text": "\n    points={[\n      { x: 20, y: 60 },\n      { x: 180, y: 60 },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeColor",
+              "text": "\n    strokeColor=\"#00b4d8\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeWidth",
+              "text": "\n    strokeWidth={5}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": "\n    className={styles.dashed}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "opacity",
+              "text": "\n    opacity={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "points",
+                "strokeColor",
+                "strokeWidth",
+                "className",
+                "opacity"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "shapes-line--custom-css": {
+          "id": "shapes-line--custom-css",
+          "name": "Custom CSS",
+          "snippet": "const CustomCSS = () => (\n  <Line\n    points={[\n      { x: 20, y: 20 },\n      { x: 180, y: 100 },\n    ]}\n    strokeColor=\"#ffd60a\"\n    strokeWidth={6}\n    className={styles.dropShadow}\n    opacity={0.9}\n  />\n);",
+          "template": [
+            "const CustomCSS = () => (\n  <Line",
+            {
+              "kind": "attr",
+              "arg": "points",
+              "text": "\n    points={[\n      { x: 20, y: 20 },\n      { x: 180, y: 100 },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeColor",
+              "text": "\n    strokeColor=\"#ffd60a\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeWidth",
+              "text": "\n    strokeWidth={6}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": "\n    className={styles.dropShadow}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "opacity",
+              "text": "\n    opacity={0.9}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "points",
+                "strokeColor",
+                "strokeWidth",
+                "className",
+                "opacity"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "shapes-line--interactive": {
+          "id": "shapes-line--interactive",
+          "name": "Interactive",
+          "snippet": "const Interactive = () => (\n  <Line\n    points={[\n      { x: 30, y: 30 },\n      { x: 170, y: 90 },\n    ]}\n    strokeColor=\"#b5179e\"\n    strokeWidth={4}\n    onClick={() => alert(\"Line clicked!\")}\n  />\n);",
+          "template": [
+            "const Interactive = () => (\n  <Line",
+            {
+              "kind": "attr",
+              "arg": "points",
+              "text": "\n    points={[\n      { x: 30, y: 30 },\n      { x: 170, y: 90 },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeColor",
+              "text": "\n    strokeColor=\"#b5179e\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeWidth",
+              "text": "\n    strokeWidth={4}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClick",
+              "text": "\n    onClick={() => alert(\"Line clicked!\")}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "points",
+                "strokeColor",
+                "strokeWidth",
+                "onClick"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "shapes-line--linear": {
+          "id": "shapes-line--linear",
+          "name": "Linear",
+          "snippet": "const Linear = () => (\n  <Line\n    points={points}\n    curveType=\"linear\"\n    strokeColor=\"#4361ee\"\n    strokeWidth={3}\n    opacity={1}\n  />\n);",
+          "template": [
+            "const Linear = () => (\n  <Line",
+            {
+              "kind": "attr",
+              "arg": "points",
+              "text": "\n    points={points}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "curveType",
+              "text": "\n    curveType=\"linear\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeColor",
+              "text": "\n    strokeColor=\"#4361ee\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeWidth",
+              "text": "\n    strokeWidth={3}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "opacity",
+              "text": "\n    opacity={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "points",
+                "curveType",
+                "strokeColor",
+                "strokeWidth",
+                "opacity"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "shapes-line--basis": {
+          "id": "shapes-line--basis",
+          "name": "Basis",
+          "snippet": "const Basis = () => (\n  <Line\n    points={points}\n    curveType=\"basis\"\n    strokeColor=\"#f72585\"\n    strokeWidth={4}\n    opacity={0.8}\n  />\n);",
+          "template": [
+            "const Basis = () => (\n  <Line",
+            {
+              "kind": "attr",
+              "arg": "points",
+              "text": "\n    points={points}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "curveType",
+              "text": "\n    curveType=\"basis\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeColor",
+              "text": "\n    strokeColor=\"#f72585\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeWidth",
+              "text": "\n    strokeWidth={4}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "opacity",
+              "text": "\n    opacity={0.8}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "points",
+                "curveType",
+                "strokeColor",
+                "strokeWidth",
+                "opacity"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "shapes-line--step": {
+          "id": "shapes-line--step",
+          "name": "Step",
+          "snippet": "const Step = () => (\n  <Line\n    points={points}\n    curveType=\"step\"\n    strokeColor=\"#00b4d8\"\n    strokeWidth={5}\n    opacity={1}\n  />\n);",
+          "template": [
+            "const Step = () => (\n  <Line",
+            {
+              "kind": "attr",
+              "arg": "points",
+              "text": "\n    points={points}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "curveType",
+              "text": "\n    curveType=\"step\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeColor",
+              "text": "\n    strokeColor=\"#00b4d8\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeWidth",
+              "text": "\n    strokeWidth={5}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "opacity",
+              "text": "\n    opacity={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "points",
+                "curveType",
+                "strokeColor",
+                "strokeWidth",
+                "opacity"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "shapes-line--cardinal": {
+          "id": "shapes-line--cardinal",
+          "name": "Cardinal",
+          "snippet": "const Cardinal = () => (\n  <Line\n    points={points}\n    curveType=\"cardinal\"\n    strokeColor=\"#ffd60a\"\n    strokeWidth={6}\n    opacity={0.9}\n  />\n);",
+          "template": [
+            "const Cardinal = () => (\n  <Line",
+            {
+              "kind": "attr",
+              "arg": "points",
+              "text": "\n    points={points}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "curveType",
+              "text": "\n    curveType=\"cardinal\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeColor",
+              "text": "\n    strokeColor=\"#ffd60a\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeWidth",
+              "text": "\n    strokeWidth={6}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "opacity",
+              "text": "\n    opacity={0.9}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "points",
+                "curveType",
+                "strokeColor",
+                "strokeWidth",
+                "opacity"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "shapes-line--catmull-rom": {
+          "id": "shapes-line--catmull-rom",
+          "name": "Catmull Rom",
+          "snippet": "const CatmullRom = () => (\n  <Line\n    points={points}\n    curveType=\"catmullRom\"\n    strokeColor=\"#b5179e\"\n    strokeWidth={4}\n    opacity={1}\n  />\n);",
+          "template": [
+            "const CatmullRom = () => (\n  <Line",
+            {
+              "kind": "attr",
+              "arg": "points",
+              "text": "\n    points={points}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "curveType",
+              "text": "\n    curveType=\"catmullRom\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeColor",
+              "text": "\n    strokeColor=\"#b5179e\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeWidth",
+              "text": "\n    strokeWidth={4}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "opacity",
+              "text": "\n    opacity={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "points",
+                "curveType",
+                "strokeColor",
+                "strokeWidth",
+                "opacity"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "shapes-line--monotone-x": {
+          "id": "shapes-line--monotone-x",
+          "name": "Monotone X",
+          "snippet": "const MonotoneX = () => (\n  <Line\n    points={points}\n    curveType=\"monotoneX\"\n    strokeColor=\"#2d6a4f\"\n    strokeWidth={4}\n    opacity={1}\n  />\n);",
+          "template": [
+            "const MonotoneX = () => (\n  <Line",
+            {
+              "kind": "attr",
+              "arg": "points",
+              "text": "\n    points={points}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "curveType",
+              "text": "\n    curveType=\"monotoneX\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeColor",
+              "text": "\n    strokeColor=\"#2d6a4f\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeWidth",
+              "text": "\n    strokeWidth={4}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "opacity",
+              "text": "\n    opacity={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "points",
+                "curveType",
+                "strokeColor",
+                "strokeWidth",
+                "opacity"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "shapes-line--natural": {
+          "id": "shapes-line--natural",
+          "name": "Natural",
+          "snippet": "const Natural = () => (\n  <Line\n    points={points}\n    curveType=\"natural\"\n    strokeColor=\"#ff6f00\"\n    strokeWidth={4}\n    opacity={1}\n  />\n);",
+          "template": [
+            "const Natural = () => (\n  <Line",
+            {
+              "kind": "attr",
+              "arg": "points",
+              "text": "\n    points={points}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "curveType",
+              "text": "\n    curveType=\"natural\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeColor",
+              "text": "\n    strokeColor=\"#ff6f00\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeWidth",
+              "text": "\n    strokeWidth={4}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "opacity",
+              "text": "\n    opacity={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "points",
+                "curveType",
+                "strokeColor",
+                "strokeWidth",
+                "opacity"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "shapes-line--with-tooltip": {
+          "id": "shapes-line--with-tooltip",
+          "name": "With Tooltip",
+          "snippet": "const WithTooltip = () => (\n  <Line\n    points={points}\n    curveType=\"linear\"\n    strokeColor=\"#8338ec\"\n    strokeWidth={3}\n    tooltipContent=\"This is a line chart\"\n    isTooltipActive\n  />\n);",
+          "template": [
+            "const WithTooltip = () => (\n  <Line",
+            {
+              "kind": "attr",
+              "arg": "points",
+              "text": "\n    points={points}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "curveType",
+              "text": "\n    curveType=\"linear\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeColor",
+              "text": "\n    strokeColor=\"#8338ec\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeWidth",
+              "text": "\n    strokeWidth={3}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tooltipContent",
+              "text": "\n    tooltipContent=\"This is a line chart\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isTooltipActive",
+              "text": "\n    isTooltipActive",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "points",
+                "curveType",
+                "strokeColor",
+                "strokeWidth",
+                "tooltipContent",
+                "isTooltipActive"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "shapes-line--with-custom-tooltip": {
+          "id": "shapes-line--with-custom-tooltip",
+          "name": "With Custom Tooltip",
+          "snippet": "const WithCustomTooltip = () => (\n  <Line\n    points={points}\n    curveType=\"cardinal\"\n    strokeColor=\"#f15bb5\"\n    strokeWidth={4}\n    tooltipContent={<div style={{ textAlign: 'left', padding: '2px' }}>\n      <h4 style={{ margin: '0 0 5px 0' }}>Line Info</h4>\n      <ul style={{ margin: 0, paddingLeft: 15 }}>\n        <li>Type: Cardinal curve</li>\n        <li>Points: 5</li>\n        <li>Stroke: #f15bb5 (4px)</li>\n      </ul>\n    </div>}\n    isTooltipActive\n    tooltipStyle={{\n      placement: 'bottom',\n      backgroundColor: 'rgba(0, 0, 0, 0.85)',\n      padding: '10px 14px',\n      borderRadius: '6px',\n    }}\n  />\n);",
+          "template": [
+            "const WithCustomTooltip = () => (\n  <Line",
+            {
+              "kind": "attr",
+              "arg": "points",
+              "text": "\n    points={points}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "curveType",
+              "text": "\n    curveType=\"cardinal\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeColor",
+              "text": "\n    strokeColor=\"#f15bb5\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeWidth",
+              "text": "\n    strokeWidth={4}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tooltipContent",
+              "text": "\n    tooltipContent={<div style={{ textAlign: 'left', padding: '2px' }}>\n      <h4 style={{ margin: '0 0 5px 0' }}>Line Info</h4>\n      <ul style={{ margin: 0, paddingLeft: 15 }}>\n        <li>Type: Cardinal curve</li>\n        <li>Points: 5</li>\n        <li>Stroke: #f15bb5 (4px)</li>\n      </ul>\n    </div>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isTooltipActive",
+              "text": "\n    isTooltipActive",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tooltipStyle",
+              "text": "\n    tooltipStyle={{\n      placement: 'bottom',\n      backgroundColor: 'rgba(0, 0, 0, 0.85)',\n      padding: '10px 14px',\n      borderRadius: '6px',\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "points",
+                "curveType",
+                "strokeColor",
+                "strokeWidth",
+                "tooltipContent",
+                "isTooltipActive",
+                "tooltipStyle"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,399 @@
+{
+  "components": {
+    "shapes-dumbbell": {
+      "id": "shapes-dumbbell",
+      "name": "Dumbbell",
+      "path": "./src/shapes/Dumbbell/Dumbbell.stories.tsx",
+      "import": "import { Dumbbell, PixelGrid } from 'react-visualizations';",
+      "stories": {
+        "shapes-dumbbell--default": {
+          "id": "shapes-dumbbell--default",
+          "name": "Default",
+          "snippet": "const Default = () => <svg width=\"300\" height=\"150\">\n  <PixelGrid width={300} height={150} />\n  <Dumbbell cx1={50} cy1={75} cx2={150} cy2={75} />\n</svg>;",
+          "template": [
+            "const Default = () => <svg width=\"300\" height=\"150\">\n  <PixelGrid width={300} height={150} />\n  <Dumbbell",
+            {
+              "kind": "attr",
+              "arg": "cx1",
+              "text": " cx1={50}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "cy1",
+              "text": " cy1={75}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "cx2",
+              "text": " cx2={150}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "cy2",
+              "text": " cy2={75}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "cx1",
+                "cy1",
+                "cx2",
+                "cy2"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n</svg>;"
+          ]
+        },
+        "shapes-dumbbell--styled-dumbbell": {
+          "id": "shapes-dumbbell--styled-dumbbell",
+          "name": "Styled Dumbbell",
+          "snippet": "const StyledDumbbell = () => <svg width=\"300\" height=\"150\">\n  <PixelGrid width={300} height={150} />\n  <Dumbbell\n    cx1={60}\n    cy1={75}\n    cx2={180}\n    cy2={75}\n    style={{\n      radius1: 15,\n      radius2: 20,\n      lineWidth: 8,\n      fillColor1: '#ff6b6b',\n      fillColor2: '#ff6b6b',\n      strokeColor: '#d63031',\n      strokeWidth: 2,\n    }}\n  />\n</svg>;",
+          "template": [
+            "const StyledDumbbell = () => <svg width=\"300\" height=\"150\">\n  <PixelGrid width={300} height={150} />\n  <Dumbbell",
+            {
+              "kind": "attr",
+              "arg": "cx1",
+              "text": "\n    cx1={60}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "cy1",
+              "text": "\n    cy1={75}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "cx2",
+              "text": "\n    cx2={180}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "cy2",
+              "text": "\n    cy2={75}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "style",
+              "text": "\n    style={{\n      radius1: 15,\n      radius2: 20,\n      lineWidth: 8,\n      fillColor1: '#ff6b6b',\n      fillColor2: '#ff6b6b',\n      strokeColor: '#d63031',\n      strokeWidth: 2,\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "cx1",
+                "cy1",
+                "cx2",
+                "cy2",
+                "style"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</svg>;"
+          ]
+        },
+        "shapes-dumbbell--dashed-connection": {
+          "id": "shapes-dumbbell--dashed-connection",
+          "name": "Dashed Connection",
+          "snippet": "const DashedConnection = () => <svg width=\"300\" height=\"150\">\n  <PixelGrid width={300} height={150} />\n  <Dumbbell\n    cx1={60}\n    cy1={75}\n    cx2={180}\n    cy2={75}\n    style={{\n      radius1: 12,\n      radius2: 12,\n      lineWidth: 6,\n      fillColor1: '#fd79a8',\n      fillColor2: '#fd79a8',\n      strokeColor: '#e84393',\n      strokeWidth: 2,\n      strokeDasharray: '8 4',\n    }}\n  />\n</svg>;",
+          "template": [
+            "const DashedConnection = () => <svg width=\"300\" height=\"150\">\n  <PixelGrid width={300} height={150} />\n  <Dumbbell",
+            {
+              "kind": "attr",
+              "arg": "cx1",
+              "text": "\n    cx1={60}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "cy1",
+              "text": "\n    cy1={75}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "cx2",
+              "text": "\n    cx2={180}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "cy2",
+              "text": "\n    cy2={75}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "style",
+              "text": "\n    style={{\n      radius1: 12,\n      radius2: 12,\n      lineWidth: 6,\n      fillColor1: '#fd79a8',\n      fillColor2: '#fd79a8',\n      strokeColor: '#e84393',\n      strokeWidth: 2,\n      strokeDasharray: '8 4',\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "cx1",
+                "cy1",
+                "cx2",
+                "cy2",
+                "style"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</svg>;"
+          ]
+        },
+        "shapes-dumbbell--vertical-dumbbell": {
+          "id": "shapes-dumbbell--vertical-dumbbell",
+          "name": "Vertical Dumbbell",
+          "snippet": "const VerticalDumbbell = () => <svg width=\"300\" height=\"150\">\n  <PixelGrid width={300} height={150} />\n  <Dumbbell\n    cx1={150}\n    cy1={40}\n    cx2={150}\n    cy2={110}\n    style={{\n      radius1: 18,\n      radius2: 12,\n      lineWidth: 10,\n      fillColor1: '#00b894',\n      fillColor2: '#00b894',\n      fillOpacity: 0.8,\n    }}\n  />\n</svg>;",
+          "template": [
+            "const VerticalDumbbell = () => <svg width=\"300\" height=\"150\">\n  <PixelGrid width={300} height={150} />\n  <Dumbbell",
+            {
+              "kind": "attr",
+              "arg": "cx1",
+              "text": "\n    cx1={150}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "cy1",
+              "text": "\n    cy1={40}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "cx2",
+              "text": "\n    cx2={150}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "cy2",
+              "text": "\n    cy2={110}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "style",
+              "text": "\n    style={{\n      radius1: 18,\n      radius2: 12,\n      lineWidth: 10,\n      fillColor1: '#00b894',\n      fillColor2: '#00b894',\n      fillOpacity: 0.8,\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "cx1",
+                "cy1",
+                "cx2",
+                "cy2",
+                "style"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</svg>;"
+          ]
+        },
+        "shapes-dumbbell--diagonal-dumbbell": {
+          "id": "shapes-dumbbell--diagonal-dumbbell",
+          "name": "Diagonal Dumbbell",
+          "snippet": "const DiagonalDumbbell = () => <svg width=\"300\" height=\"150\">\n  <PixelGrid width={300} height={150} />\n  <Dumbbell\n    cx1={50}\n    cy1={50}\n    cx2={200}\n    cy2={100}\n    style={{\n      radius1: 10,\n      radius2: 15,\n      lineWidth: 6,\n      fillColor1: '#fdcb6e',\n      fillColor2: '#fdcb6e',\n      strokeColor: '#e17055',\n      strokeWidth: 2,\n      strokeOpacity: 0.7,\n    }}\n  />\n</svg>;",
+          "template": [
+            "const DiagonalDumbbell = () => <svg width=\"300\" height=\"150\">\n  <PixelGrid width={300} height={150} />\n  <Dumbbell",
+            {
+              "kind": "attr",
+              "arg": "cx1",
+              "text": "\n    cx1={50}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "cy1",
+              "text": "\n    cy1={50}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "cx2",
+              "text": "\n    cx2={200}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "cy2",
+              "text": "\n    cy2={100}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "style",
+              "text": "\n    style={{\n      radius1: 10,\n      radius2: 15,\n      lineWidth: 6,\n      fillColor1: '#fdcb6e',\n      fillColor2: '#fdcb6e',\n      strokeColor: '#e17055',\n      strokeWidth: 2,\n      strokeOpacity: 0.7,\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "cx1",
+                "cy1",
+                "cx2",
+                "cy2",
+                "style"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</svg>;"
+          ]
+        },
+        "shapes-dumbbell--multiple-dumbbells": {
+          "id": "shapes-dumbbell--multiple-dumbbells",
+          "name": "Multiple Dumbbells",
+          "snippet": "const MultipleDumbbells = () => (\n  <svg width=\"400\" height=\"300\">\n    {/* 10px grid for reference */}\n    <PixelGrid width={400} height={300} />\n    \n    {/* Various dumbbells */}\n    <Dumbbell\n      cx1={50}\n      cy1={50}\n      cx2={150}\n      cy2={50}\n      style={{ radius1: 8, radius2: 12, lineWidth: 4, fillColor1: '#ff7675', fillColor2: '#ff7675' }}\n    />\n    \n    <Dumbbell\n      cx1={50}\n      cy1={100}\n      cx2={200}\n      cy2={100}\n      style={{ radius1: 10, radius2: 10, lineWidth: 6, fillColor1: '#74b9ff', fillColor2: '#74b9ff' }}\n    />\n    \n    <Dumbbell\n      cx1={300}\n      cy1={50}\n      cx2={300}\n      cy2={120}\n      style={{ radius1: 6, radius2: 14, lineWidth: 8, fillColor1: '#00b894', fillColor2: '#00b894' }}\n    />\n    \n    <Dumbbell\n      cx1={50}\n      cy1={180}\n      cx2={180}\n      cy2={220}\n      style={{ \n        radius1: 12, \n        radius2: 8, \n        lineWidth: 4, \n        fillColor1: '#fdcb6e', \n        fillColor2: '#fdcb6e', \n        strokeColor: '#e17055', \n        strokeWidth: 1,\n        strokeDasharray: '4 2'\n      }}\n    />\n  </svg>\n);",
+          "template": [
+            "const MultipleDumbbells = () => (\n  <svg width=\"400\" height=\"300\">\n    {/* 10px grid for reference */}\n    <PixelGrid width={400} height={300} />\n    \n    {/* Various dumbbells */}\n    <Dumbbell\n      cx1={50}\n      cy1={50}\n      cx2={150}\n      cy2={50}\n      style={{ radius1: 8, radius2: 12, lineWidth: 4, fillColor1: '#ff7675', fillColor2: '#ff7675' }}\n    />\n    \n    <Dumbbell\n      cx1={50}\n      cy1={100}\n      cx2={200}\n      cy2={100}\n      style={{ radius1: 10, radius2: 10, lineWidth: 6, fillColor1: '#74b9ff', fillColor2: '#74b9ff' }}\n    />\n    \n    <Dumbbell\n      cx1={300}\n      cy1={50}\n      cx2={300}\n      cy2={120}\n      style={{ radius1: 6, radius2: 14, lineWidth: 8, fillColor1: '#00b894', fillColor2: '#00b894' }}\n    />\n    \n    <Dumbbell\n      cx1={50}\n      cy1={180}\n      cx2={180}\n      cy2={220}\n      style={{ \n        radius1: 12, \n        radius2: 8, \n        lineWidth: 4, \n        fillColor1: '#fdcb6e', \n        fillColor2: '#fdcb6e', \n        strokeColor: '#e17055', \n        strokeWidth: 1,\n        strokeDasharray: '4 2'\n      }}\n    />\n  </svg>\n);"
+          ]
+        },
+        "shapes-dumbbell--with-tooltip": {
+          "id": "shapes-dumbbell--with-tooltip",
+          "name": "With Tooltip",
+          "snippet": "const WithTooltip = () => <svg width=\"300\" height=\"150\">\n  <PixelGrid width={300} height={150} />\n  <Dumbbell\n    cx1={60}\n    cy1={75}\n    cx2={180}\n    cy2={75}\n    style={{\n      radius1: 15,\n      radius2: 20,\n      lineWidth: 8,\n      fillColor1: '#ff6b6b',\n      fillColor2: '#ff6b6b',\n      strokeColor: '#d63031',\n      strokeWidth: 2,\n    }}\n    tooltipContent=\"This is a dumbbell connecting two points\"\n    isTooltipActive\n  />\n</svg>;",
+          "template": [
+            "const WithTooltip = () => <svg width=\"300\" height=\"150\">\n  <PixelGrid width={300} height={150} />\n  <Dumbbell",
+            {
+              "kind": "attr",
+              "arg": "cx1",
+              "text": "\n    cx1={60}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "cy1",
+              "text": "\n    cy1={75}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "cx2",
+              "text": "\n    cx2={180}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "cy2",
+              "text": "\n    cy2={75}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "style",
+              "text": "\n    style={{\n      radius1: 15,\n      radius2: 20,\n      lineWidth: 8,\n      fillColor1: '#ff6b6b',\n      fillColor2: '#ff6b6b',\n      strokeColor: '#d63031',\n      strokeWidth: 2,\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tooltipContent",
+              "text": "\n    tooltipContent=\"This is a dumbbell connecting two points\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isTooltipActive",
+              "text": "\n    isTooltipActive",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "cx1",
+                "cy1",
+                "cx2",
+                "cy2",
+                "style",
+                "tooltipContent",
+                "isTooltipActive"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</svg>;"
+          ]
+        },
+        "shapes-dumbbell--color-gradient": {
+          "id": "shapes-dumbbell--color-gradient",
+          "name": "Color Gradient",
+          "snippet": "const ColorGradient = () => <svg width=\"300\" height=\"150\">\n  <PixelGrid width={300} height={150} />\n  <Dumbbell\n    cx1={40}\n    cy1={40}\n    cx2={80}\n    cy2={40}\n    style={{\n      radius1: 10,\n      radius2: 10,\n      lineWidth: 4,\n      fillColor1: '#3498db',\n      fillColor2: '#e74c3c',\n      strokeColor: '#2c3e50',\n      strokeWidth: 1,\n    }}\n  />\n  {/* Reference circles with 10px radius on grid points */}\n  <circle cx={40} cy={40} r={9.5} fill=\"none\" stroke=\"#999\" strokeWidth={1} strokeDasharray=\"2 2\" />\n  <circle cx={80} cy={40} r={9.5} fill=\"none\" stroke=\"#999\" strokeWidth={1} strokeDasharray=\"2 2\" />\n</svg>;",
+          "template": [
+            "const ColorGradient = () => <svg width=\"300\" height=\"150\">\n  <PixelGrid width={300} height={150} />\n  <Dumbbell",
+            {
+              "kind": "attr",
+              "arg": "cx1",
+              "text": "\n    cx1={40}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "cy1",
+              "text": "\n    cy1={40}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "cx2",
+              "text": "\n    cx2={80}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "cy2",
+              "text": "\n    cy2={40}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "style",
+              "text": "\n    style={{\n      radius1: 10,\n      radius2: 10,\n      lineWidth: 4,\n      fillColor1: '#3498db',\n      fillColor2: '#e74c3c',\n      strokeColor: '#2c3e50',\n      strokeWidth: 1,\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "cx1",
+                "cy1",
+                "cx2",
+                "cy2",
+                "style"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n  {/* Reference circles with 10px radius on grid points */}\n  <circle cx={40} cy={40} r={9.5} fill=\"none\" stroke=\"#999\" strokeWidth={1} strokeDasharray=\"2 2\" />\n  <circle cx={80} cy={40} r={9.5} fill=\"none\" stroke=\"#999\" strokeWidth={1} strokeDasharray=\"2 2\" />\n</svg>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

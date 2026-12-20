@@ -1,0 +1,478 @@
+{
+  "components": {
+    "shapes-circle": {
+      "id": "shapes-circle",
+      "name": "Circle",
+      "path": "./src/shapes/Circle/Circle.stories.tsx",
+      "import": "import { Circle } from 'react-visualizations';",
+      "stories": {
+        "shapes-circle--default": {
+          "id": "shapes-circle--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <Circle top={50} left={50} width={100} height={100} fillColor=\"#3366CC\" />\n);",
+          "template": [
+            "const Default = () => (\n  <Circle",
+            {
+              "kind": "attr",
+              "arg": "top",
+              "text": " top={50}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "left",
+              "text": " left={50}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": " width={100}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": " height={100}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "fillColor",
+              "text": " fillColor=\"#3366CC\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "top",
+                "left",
+                "width",
+                "height",
+                "fillColor"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "shapes-circle--with-stroke": {
+          "id": "shapes-circle--with-stroke",
+          "name": "With Stroke",
+          "snippet": "const WithStroke = () => (\n  <Circle\n    top={50}\n    left={50}\n    width={100}\n    height={100}\n    fillColor=\"#3366CC\"\n    fillOpacity={0.5}\n    strokeColor=\"#000000\"\n    strokeWidth={2}\n  />\n);",
+          "template": [
+            "const WithStroke = () => (\n  <Circle",
+            {
+              "kind": "attr",
+              "arg": "top",
+              "text": "\n    top={50}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "left",
+              "text": "\n    left={50}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={100}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={100}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fillColor",
+              "text": "\n    fillColor=\"#3366CC\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fillOpacity",
+              "text": "\n    fillOpacity={0.5}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeColor",
+              "text": "\n    strokeColor=\"#000000\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeWidth",
+              "text": "\n    strokeWidth={2}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "top",
+                "left",
+                "width",
+                "height",
+                "fillColor",
+                "fillOpacity",
+                "strokeColor",
+                "strokeWidth"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "shapes-circle--dashed-stroke": {
+          "id": "shapes-circle--dashed-stroke",
+          "name": "Dashed Stroke",
+          "snippet": "const DashedStroke = () => (\n  <Circle\n    top={50}\n    left={50}\n    width={100}\n    height={100}\n    fillColor=\"#3366CC\"\n    strokeColor=\"#000000\"\n    strokeWidth={2}\n    strokeDasharray=\"4 2\"\n  />\n);",
+          "template": [
+            "const DashedStroke = () => (\n  <Circle",
+            {
+              "kind": "attr",
+              "arg": "top",
+              "text": "\n    top={50}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "left",
+              "text": "\n    left={50}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={100}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={100}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fillColor",
+              "text": "\n    fillColor=\"#3366CC\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeColor",
+              "text": "\n    strokeColor=\"#000000\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeWidth",
+              "text": "\n    strokeWidth={2}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeDasharray",
+              "text": "\n    strokeDasharray=\"4 2\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "top",
+                "left",
+                "width",
+                "height",
+                "fillColor",
+                "strokeColor",
+                "strokeWidth",
+                "strokeDasharray"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "shapes-circle--oval-container": {
+          "id": "shapes-circle--oval-container",
+          "name": "Oval Container",
+          "snippet": "const OvalContainer = () => <svg width=\"300\" height=\"150\">\n  {/* Show the bounding box */}\n  <rect \n    x={50} \n    y={50} \n    width={200} \n    height={100} \n    fill=\"none\" \n    stroke=\"#cccccc\" \n    strokeWidth={1}\n    strokeDasharray=\"4 2\"\n  />\n  <Circle top={50} left={50} width={200} height={100} fillColor=\"#3366CC\" />\n</svg>;",
+          "template": [
+            "const OvalContainer = () => <svg width=\"300\" height=\"150\">\n  {/* Show the bounding box */}\n  <rect",
+            {
+              "kind": "attr",
+              "arg": "left",
+              "name": "x",
+              "text": " \n    x={50}",
+              "space": " \n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "top",
+              "name": "y",
+              "text": " \n    y={50}",
+              "space": " \n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": " \n    width={200}",
+              "space": " \n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": " \n    height={100}",
+              "space": " \n    "
+            },
+            " \n    fill=\"none\" \n    stroke=\"#cccccc\" \n    strokeWidth={1}\n    strokeDasharray=\"4 2\"\n  />\n  <Circle",
+            {
+              "kind": "attr",
+              "arg": "top",
+              "text": " top={50}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "left",
+              "text": " left={50}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": " width={200}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": " height={100}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "fillColor",
+              "text": " fillColor=\"#3366CC\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "top",
+                "left",
+                "width",
+                "height",
+                "fillColor"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n</svg>;"
+          ]
+        },
+        "shapes-circle--centered-circles": {
+          "id": "shapes-circle--centered-circles",
+          "name": "Centered Circles",
+          "snippet": "const CenteredCircles = () => (\n  <svg width=\"480\" height=\"500\">\n    {/* Grid for reference */}\n    <g stroke=\"#eee\" strokeWidth={1}>\n      {Array.from({ length: 13 }).map((_, i) => (\n        <line key={`h${i}`} x1={0} y1={i * 40} x2={480} y2={i * 40} />\n      ))}\n      {Array.from({ length: 13 }).map((_, i) => (\n        <line key={`v${i}`} x1={i * 40} y1={0} x2={i * 40} y2={500} />\n      ))}\n    </g>\n    \n    {/* Legend */}\n    <g transform=\"translate(160, 420)\">\n      <rect \n        x={0} \n        y={0} \n        width={160} \n        height={60} \n        fill=\"white\" \n        stroke=\"#cccccc\" \n        strokeWidth={1}\n      />\n      <circle cx={15} cy={20} r={3} fill=\"red\" />\n      <text x={25} y={25} fontSize=\"12\" fill=\"#333\">Center point</text>\n      <rect x={10} y={40} width={20} height={10} fill=\"none\" stroke=\"#cccccc\" strokeWidth={1} />\n      <text x={35} y={45} fontSize=\"12\" fill=\"#333\">Bounding box</text>\n    </g>\n    \n    {/* Grid of different circle sizes */}\n    {[\n      // Row 1\n      { row: 0, col: 0, width: 80, height: 80, label: 'Square: 80×80' },\n      { row: 0, col: 1, width: 120, height: 80, label: 'Wide: 120×80' },\n      { row: 0, col: 2, width: 80, height: 120, label: 'Tall: 80×120' },\n    ].map((config, index) => {\n      // Calculate position in grid\n      const x = 40 + config.col * 160;\n      const y = 40 + config.row * 160;\n      \n      // Center point\n      const centerX = x + config.width/2;\n      const centerY = y + config.height/2;\n      \n      return (\n        <g key={index}>\n          <rect \n            x={x} \n            y={y} \n            width={config.width} \n            height={config.height} \n            fill=\"none\" \n            stroke=\"#cccccc\" \n            strokeWidth={1}\n          />\n          <circle cx={centerX} cy={centerY} r={3} fill=\"red\" />\n          <text \n            x={x + config.width/2} \n            y={y - 10} \n            textAnchor=\"middle\" \n            fontSize={12} \n            fill=\"#333\"\n          >\n            {config.label}\n          </text>\n          <Circle \n            left={x} \n            top={y} \n            width={config.width} \n            height={config.height}\n            fillColor=\"#3366CC\"\n            fillOpacity={0.5}\n            strokeColor=\"#000\"\n            strokeWidth={1}\n          />\n        </g>\n      );\n    })}\n  </svg>\n);",
+          "template": [
+            "const CenteredCircles = () => (\n  <svg width=\"480\" height=\"500\">\n    {/* Grid for reference */}\n    <g stroke=\"#eee\" strokeWidth={1}>\n      {Array.from({ length: 13 }).map((_, i) => (\n        <line key={`h${i}`} x1={0} y1={i * 40} x2={480} y2={i * 40} />\n      ))}\n      {Array.from({ length: 13 }).map((_, i) => (\n        <line key={`v${i}`} x1={i * 40} y1={0} x2={i * 40} y2={500} />\n      ))}\n    </g>\n    \n    {/* Legend */}\n    <g transform=\"translate(160, 420)\">\n      <rect \n        x={0} \n        y={0} \n        width={160} \n        height={60} \n        fill=\"white\" \n        stroke=\"#cccccc\" \n        strokeWidth={1}\n      />\n      <circle cx={15} cy={20} r={3} fill=\"red\" />\n      <text x={25} y={25} fontSize=\"12\" fill=\"#333\">Center point</text>\n      <rect x={10} y={40} width={20} height={10} fill=\"none\" stroke=\"#cccccc\" strokeWidth={1} />\n      <text x={35} y={45} fontSize=\"12\" fill=\"#333\">Bounding box</text>\n    </g>\n    \n    {/* Grid of different circle sizes */}\n    {[\n      // Row 1\n      { row: 0, col: 0, width: 80, height: 80, label: 'Square: 80×80' },\n      { row: 0, col: 1, width: 120, height: 80, label: 'Wide: 120×80' },\n      { row: 0, col: 2, width: 80, height: 120, label: 'Tall: 80×120' },\n    ].map((config, index) => {\n      // Calculate position in grid\n      const x = 40 + config.col * 160;\n      const y = 40 + config.row * 160;\n      \n      // Center point\n      const centerX = x + config.width/2;\n      const centerY = y + config.height/2;\n      \n      return (\n        <g key={index}>\n          <rect \n            x={x} \n            y={y} \n            width={config.width} \n            height={config.height} \n            fill=\"none\" \n            stroke=\"#cccccc\" \n            strokeWidth={1}\n          />\n          <circle cx={centerX} cy={centerY} r={3} fill=\"red\" />\n          <text \n            x={x + config.width/2} \n            y={y - 10} \n            textAnchor=\"middle\" \n            fontSize={12} \n            fill=\"#333\"\n          >\n            {config.label}\n          </text>\n          <Circle \n            left={x} \n            top={y} \n            width={config.width} \n            height={config.height}\n            fillColor=\"#3366CC\"\n            fillOpacity={0.5}\n            strokeColor=\"#000\"\n            strokeWidth={1}\n          />\n        </g>\n      );\n    })}\n  </svg>\n);"
+          ]
+        },
+        "shapes-circle--with-tooltip": {
+          "id": "shapes-circle--with-tooltip",
+          "name": "With Tooltip",
+          "snippet": "const WithTooltip = () => (\n  <Circle\n    top={50}\n    left={50}\n    width={100}\n    height={100}\n    fillColor=\"#3366CC\"\n    strokeColor=\"#000000\"\n    strokeWidth={2}\n    tooltipContent=\"This is a circle with radius 50px\"\n    isTooltipActive\n  />\n);",
+          "template": [
+            "const WithTooltip = () => (\n  <Circle",
+            {
+              "kind": "attr",
+              "arg": "top",
+              "text": "\n    top={50}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "left",
+              "text": "\n    left={50}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={100}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={100}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fillColor",
+              "text": "\n    fillColor=\"#3366CC\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeColor",
+              "text": "\n    strokeColor=\"#000000\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeWidth",
+              "text": "\n    strokeWidth={2}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tooltipContent",
+              "text": "\n    tooltipContent=\"This is a circle with radius 50px\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isTooltipActive",
+              "text": "\n    isTooltipActive",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "top",
+                "left",
+                "width",
+                "height",
+                "fillColor",
+                "strokeColor",
+                "strokeWidth",
+                "tooltipContent",
+                "isTooltipActive"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "shapes-circle--with-custom-tooltip": {
+          "id": "shapes-circle--with-custom-tooltip",
+          "name": "With Custom Tooltip",
+          "snippet": "const WithCustomTooltip = () => (\n  <Circle\n    top={50}\n    left={50}\n    width={100}\n    height={100}\n    fillColor=\"#3366CC\"\n    fillOpacity={0.5}\n    strokeColor=\"#000000\"\n    strokeWidth={2}\n    tooltipContent={<div style={{ textAlign: 'left', padding: '2px' }}>\n      <h4 style={{ margin: '0 0 5px 0' }}>Circle Info</h4>\n      <ul style={{ margin: 0, paddingLeft: 15 }}>\n        <li>Radius: 50px</li>\n        <li>Fill: #3366CC (50% opacity)</li>\n        <li>Stroke: 2px solid black</li>\n      </ul>\n    </div>}\n    isTooltipActive\n    tooltipStyle={{\n      placement: 'top',\n      backgroundColor: 'rgba(0, 0, 0, 0.85)',\n      padding: '10px 14px',\n      borderRadius: '6px',\n    }}\n  />\n);",
+          "template": [
+            "const WithCustomTooltip = () => (\n  <Circle",
+            {
+              "kind": "attr",
+              "arg": "top",
+              "text": "\n    top={50}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "left",
+              "text": "\n    left={50}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={100}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={100}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fillColor",
+              "text": "\n    fillColor=\"#3366CC\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fillOpacity",
+              "text": "\n    fillOpacity={0.5}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeColor",
+              "text": "\n    strokeColor=\"#000000\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeWidth",
+              "text": "\n    strokeWidth={2}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tooltipContent",
+              "text": "\n    tooltipContent={<div style={{ textAlign: 'left', padding: '2px' }}>\n      <h4 style={{ margin: '0 0 5px 0' }}>Circle Info</h4>\n      <ul style={{ margin: 0, paddingLeft: 15 }}>\n        <li>Radius: 50px</li>\n        <li>Fill: #3366CC (50% opacity)</li>\n        <li>Stroke: 2px solid black</li>\n      </ul>\n    </div>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isTooltipActive",
+              "text": "\n    isTooltipActive",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tooltipStyle",
+              "text": "\n    tooltipStyle={{\n      placement: 'top',\n      backgroundColor: 'rgba(0, 0, 0, 0.85)',\n      padding: '10px 14px',\n      borderRadius: '6px',\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "top",
+                "left",
+                "width",
+                "height",
+                "fillColor",
+                "fillOpacity",
+                "strokeColor",
+                "strokeWidth",
+                "tooltipContent",
+                "isTooltipActive",
+                "tooltipStyle"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

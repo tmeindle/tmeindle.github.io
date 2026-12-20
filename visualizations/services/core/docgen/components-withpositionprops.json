@@ -1,0 +1,907 @@
+{
+  "components": {
+    "components-withpositionprops": {
+      "id": "components-withpositionprops",
+      "path": "./src/components/withPositionProps/withPositionProps.stories.tsx",
+      "name": "PositionedAxis",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "PositionedAxis",
+        "exportName": "PositionedAxis",
+        "filePath": "src/components/withPositionProps/stories/index.ts",
+        "props": {
+          "id": {
+            "name": "id",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null
+          },
+          "left": {
+            "name": "left",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null
+          },
+          "top": {
+            "name": "top",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null
+          },
+          "length": {
+            "name": "length",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null
+          },
+          "tickSize": {
+            "name": "tickSize",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "10"
+            }
+          },
+          "axisAnchor": {
+            "name": "axisAnchor",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"end\" | \"middle\" | \"start\"",
+              "value": [
+                {
+                  "value": "\"end\""
+                },
+                {
+                  "value": "\"middle\""
+                },
+                {
+                  "value": "\"start\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'start'"
+            }
+          },
+          "tickValues": {
+            "name": "tickValues",
+            "required": false,
+            "type": {
+              "name": "number[]",
+              "element": {
+                "name": "number"
+              }
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "[]"
+            }
+          },
+          "orientation": {
+            "name": "orientation",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"horizontal\" | \"vertical\"",
+              "value": [
+                {
+                  "value": "\"horizontal\""
+                },
+                {
+                  "value": "\"vertical\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'horizontal'"
+            }
+          },
+          "tickAnchor": {
+            "name": "tickAnchor",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"end\" | \"middle\" | \"start\"",
+              "value": [
+                {
+                  "value": "\"end\""
+                },
+                {
+                  "value": "\"middle\""
+                },
+                {
+                  "value": "\"start\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'start'"
+            }
+          },
+          "showTicks": {
+            "name": "showTicks",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "true"
+            }
+          },
+          "strokeColor": {
+            "name": "strokeColor",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'black'"
+            }
+          },
+          "strokeWidth": {
+            "name": "strokeWidth",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "1"
+            }
+          },
+          "strokeOpacity": {
+            "name": "strokeOpacity",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null
+          },
+          "strokeDasharray": {
+            "name": "strokeDasharray",
+            "required": false,
+            "type": {
+              "name": "string | number | number[] | undefined"
+            },
+            "description": "",
+            "defaultValue": null
+          },
+          "tickStrokeColor": {
+            "name": "tickStrokeColor",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null
+          },
+          "tickStrokeWidth": {
+            "name": "tickStrokeWidth",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null
+          },
+          "tickStrokeOpacity": {
+            "name": "tickStrokeOpacity",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null
+          },
+          "tickStrokeDasharray": {
+            "name": "tickStrokeDasharray",
+            "required": false,
+            "type": {
+              "name": "string | number | number[] | undefined"
+            },
+            "description": "",
+            "defaultValue": null
+          },
+          "opacity": {
+            "name": "opacity",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null
+          },
+          "isTooltipActive": {
+            "name": "isTooltipActive",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null
+          },
+          "tooltipContent": {
+            "name": "tooltipContent",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null
+          },
+          "tooltipStyle": {
+            "name": "tooltipStyle",
+            "required": false,
+            "type": {
+              "name": "TooltipStyle"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "{}"
+            }
+          },
+          "onClick": {
+            "name": "onClick",
+            "required": false,
+            "type": {
+              "name": "MouseEventHandler"
+            },
+            "description": "",
+            "defaultValue": null
+          },
+          "onContextMenu": {
+            "name": "onContextMenu",
+            "required": false,
+            "type": {
+              "name": "MouseEventHandler"
+            },
+            "description": "",
+            "defaultValue": null
+          },
+          "onDoubleClick": {
+            "name": "onDoubleClick",
+            "required": false,
+            "type": {
+              "name": "MouseEventHandler"
+            },
+            "description": "",
+            "defaultValue": null
+          },
+          "onMouseDown": {
+            "name": "onMouseDown",
+            "required": false,
+            "type": {
+              "name": "MouseEventHandler"
+            },
+            "description": "",
+            "defaultValue": null
+          },
+          "onMouseUp": {
+            "name": "onMouseUp",
+            "required": false,
+            "type": {
+              "name": "MouseEventHandler"
+            },
+            "description": "",
+            "defaultValue": null
+          },
+          "onMouseEnter": {
+            "name": "onMouseEnter",
+            "required": false,
+            "type": {
+              "name": "MouseEventHandler"
+            },
+            "description": "",
+            "defaultValue": null
+          },
+          "onMouseLeave": {
+            "name": "onMouseLeave",
+            "required": false,
+            "type": {
+              "name": "MouseEventHandler"
+            },
+            "description": "",
+            "defaultValue": null
+          },
+          "onMouseMove": {
+            "name": "onMouseMove",
+            "required": false,
+            "type": {
+              "name": "MouseEventHandler"
+            },
+            "description": "",
+            "defaultValue": null
+          },
+          "onMouseOver": {
+            "name": "onMouseOver",
+            "required": false,
+            "type": {
+              "name": "MouseEventHandler"
+            },
+            "description": "",
+            "defaultValue": null
+          },
+          "onMouseOut": {
+            "name": "onMouseOut",
+            "required": false,
+            "type": {
+              "name": "MouseEventHandler"
+            },
+            "description": "",
+            "defaultValue": null
+          },
+          "onFocus": {
+            "name": "onFocus",
+            "required": false,
+            "type": {
+              "name": "FocusEventHandler"
+            },
+            "description": "",
+            "defaultValue": null
+          },
+          "onBlur": {
+            "name": "onBlur",
+            "required": false,
+            "type": {
+              "name": "FocusEventHandler"
+            },
+            "description": "",
+            "defaultValue": null
+          }
+        }
+      },
+      "argTypes": {
+        "id": {
+          "name": "id",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "left": {
+          "name": "left",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "top": {
+          "name": "top",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "length": {
+          "name": "length",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "tickSize": {
+          "name": "tickSize",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "10"
+            }
+          }
+        },
+        "axisAnchor": {
+          "name": "axisAnchor",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"end\" | \"middle\" | \"start\"",
+            "name": "enum",
+            "value": [
+              "end",
+              "middle",
+              "start"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"end\" | \"middle\" | \"start\""
+            },
+            "defaultValue": {
+              "summary": "'start'"
+            }
+          }
+        },
+        "tickValues": {
+          "name": "tickValues",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "number[]",
+            "name": "array",
+            "value": {
+              "name": "number"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "number[]"
+            },
+            "defaultValue": {
+              "summary": "[]"
+            }
+          }
+        },
+        "orientation": {
+          "name": "orientation",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"horizontal\" | \"vertical\"",
+            "name": "enum",
+            "value": [
+              "horizontal",
+              "vertical"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"horizontal\" | \"vertical\""
+            },
+            "defaultValue": {
+              "summary": "'horizontal'"
+            }
+          }
+        },
+        "tickAnchor": {
+          "name": "tickAnchor",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"end\" | \"middle\" | \"start\"",
+            "name": "enum",
+            "value": [
+              "end",
+              "middle",
+              "start"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"end\" | \"middle\" | \"start\""
+            },
+            "defaultValue": {
+              "summary": "'start'"
+            }
+          }
+        },
+        "showTicks": {
+          "name": "showTicks",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "strokeColor": {
+          "name": "strokeColor",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'black'"
+            }
+          }
+        },
+        "strokeWidth": {
+          "name": "strokeWidth",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "1"
+            }
+          }
+        },
+        "strokeOpacity": {
+          "name": "strokeOpacity",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "strokeDasharray": {
+          "name": "strokeDasharray",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "string | number | number[] | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "string | number | number[] | undefined"
+            }
+          }
+        },
+        "tickStrokeColor": {
+          "name": "tickStrokeColor",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "tickStrokeWidth": {
+          "name": "tickStrokeWidth",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "tickStrokeOpacity": {
+          "name": "tickStrokeOpacity",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "tickStrokeDasharray": {
+          "name": "tickStrokeDasharray",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "string | number | number[] | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "string | number | number[] | undefined"
+            }
+          }
+        },
+        "opacity": {
+          "name": "opacity",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "isTooltipActive": {
+          "name": "isTooltipActive",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "tooltipContent": {
+          "name": "tooltipContent",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "tooltipStyle": {
+          "name": "tooltipStyle",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "TooltipStyle"
+          },
+          "table": {
+            "type": {
+              "summary": "TooltipStyle"
+            },
+            "defaultValue": {
+              "summary": "{  }"
+            }
+          }
+        },
+        "onClick": {
+          "name": "onClick",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "MouseEventHandler"
+          },
+          "table": {
+            "type": {
+              "summary": "MouseEventHandler"
+            }
+          }
+        },
+        "onContextMenu": {
+          "name": "onContextMenu",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "MouseEventHandler"
+          },
+          "table": {
+            "type": {
+              "summary": "MouseEventHandler"
+            }
+          }
+        },
+        "onDoubleClick": {
+          "name": "onDoubleClick",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "MouseEventHandler"
+          },
+          "table": {
+            "type": {
+              "summary": "MouseEventHandler"
+            }
+          }
+        },
+        "onMouseDown": {
+          "name": "onMouseDown",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "MouseEventHandler"
+          },
+          "table": {
+            "type": {
+              "summary": "MouseEventHandler"
+            }
+          }
+        },
+        "onMouseUp": {
+          "name": "onMouseUp",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "MouseEventHandler"
+          },
+          "table": {
+            "type": {
+              "summary": "MouseEventHandler"
+            }
+          }
+        },
+        "onMouseEnter": {
+          "name": "onMouseEnter",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "MouseEventHandler"
+          },
+          "table": {
+            "type": {
+              "summary": "MouseEventHandler"
+            }
+          }
+        },
+        "onMouseLeave": {
+          "name": "onMouseLeave",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "MouseEventHandler"
+          },
+          "table": {
+            "type": {
+              "summary": "MouseEventHandler"
+            }
+          }
+        },
+        "onMouseMove": {
+          "name": "onMouseMove",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "MouseEventHandler"
+          },
+          "table": {
+            "type": {
+              "summary": "MouseEventHandler"
+            }
+          }
+        },
+        "onMouseOver": {
+          "name": "onMouseOver",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "MouseEventHandler"
+          },
+          "table": {
+            "type": {
+              "summary": "MouseEventHandler"
+            }
+          }
+        },
+        "onMouseOut": {
+          "name": "onMouseOut",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "MouseEventHandler"
+          },
+          "table": {
+            "type": {
+              "summary": "MouseEventHandler"
+            }
+          }
+        },
+        "onFocus": {
+          "name": "onFocus",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "FocusEventHandler"
+          },
+          "table": {
+            "type": {
+              "summary": "FocusEventHandler"
+            }
+          }
+        },
+        "onBlur": {
+          "name": "onBlur",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "FocusEventHandler"
+          },
+          "table": {
+            "type": {
+              "summary": "FocusEventHandler"
+            }
+          }
+        }
+      }
+    }
+  }
+}

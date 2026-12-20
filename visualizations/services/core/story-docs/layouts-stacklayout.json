@@ -1,0 +1,201 @@
+{
+  "components": {
+    "layouts-stacklayout": {
+      "id": "layouts-stacklayout",
+      "name": "StackLayout",
+      "path": "./src/layouts/StackLayout/StackLayout.stories.tsx",
+      "import": "import {\n  ContentViewport,\n  PositionalAxis,\n  PositionalGridLines,\n  ScatterPlot,\n  StackLayout,\n} from 'react-visualizations';\nimport { scaleLinear } from 'd3-scale';",
+      "stories": {
+        "layouts-stacklayout--basic": {
+          "id": "layouts-stacklayout--basic",
+          "name": "Basic",
+          "snippet": "const Basic = () => (\n  <StackLayout width={200} height={150} padding={10}>\n    <ContentViewport>\n      <rect width=\"100%\" height=\"100%\" fill=\"#f0f0f0\" stroke=\"#ccc\" strokeWidth={1} />\n      <rect width=\"100%\" height=\"100%\" fill=\"#4285f4\" opacity={0.7} />\n      <circle cx=\"50%\" cy=\"50%\" r=\"30\" fill=\"#ea4335\" opacity={0.8} />\n    </ContentViewport>\n  </StackLayout>\n);",
+          "template": [
+            "const Basic = () => (\n  <StackLayout",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": " width={200}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": " height={150}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": " padding={10}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <ContentViewport>\n      <rect width=\"100%\" height=\"100%\" fill=\"#f0f0f0\" stroke=\"#ccc\" strokeWidth={1} />\n      <rect width=\"100%\" height=\"100%\" fill=\"#4285f4\" opacity={0.7} />\n      <circle cx=\"50%\" cy=\"50%\" r=\"30\" fill=\"#ea4335\" opacity={0.8} />\n    </ContentViewport>",
+              "space": "\n    "
+            },
+            "\n  </StackLayout>\n);"
+          ]
+        },
+        "layouts-stacklayout--with-padding": {
+          "id": "layouts-stacklayout--with-padding",
+          "name": "With Padding",
+          "snippet": "const WithPadding = () => (\n  <StackLayout width={250} height={180} padding={[20, 15, 25, 30]}>\n    <ContentViewport>\n      <rect width=\"100%\" height=\"100%\" fill=\"#e3f2fd\" stroke=\"#1976d2\" strokeWidth={2} />\n      <rect width=\"100%\" height=\"100%\" fill=\"#bbdefb\" opacity={0.8} />\n      <text x=\"50%\" y=\"50%\" textAnchor=\"middle\" dominantBaseline=\"middle\" fill=\"#0d47a1\" fontSize=\"16\">\n        Padded Content\n      </text>\n    </ContentViewport>\n  </StackLayout>\n);",
+          "template": [
+            "const WithPadding = () => (\n  <StackLayout",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": " width={250}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": " height={180}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": " padding={[20, 15, 25, 30]}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <ContentViewport>\n      <rect width=\"100%\" height=\"100%\" fill=\"#e3f2fd\" stroke=\"#1976d2\" strokeWidth={2} />\n      <rect width=\"100%\" height=\"100%\" fill=\"#bbdefb\" opacity={0.8} />\n      <text x=\"50%\" y=\"50%\" textAnchor=\"middle\" dominantBaseline=\"middle\" fill=\"#0d47a1\" fontSize=\"16\">\n        Padded Content\n      </text>\n    </ContentViewport>",
+              "space": "\n    "
+            },
+            "\n  </StackLayout>\n);"
+          ]
+        },
+        "layouts-stacklayout--complex-chart": {
+          "id": "layouts-stacklayout--complex-chart",
+          "name": "Complex Chart",
+          "snippet": "const ComplexChart = () => (\n  <StackLayout width={640} height={490} padding={20}>\n    {[\n      <PositionalGridLines\n        key=\"major-grid\"\n        left={0}\n        top={0}\n        xTickValues={[0, 100, 200, 300, 400,500,600]}\n        yTickValues={[0, 75, 150, 225, 300, 375, 450]}\n        strokeColor=\"#d1d5db\"\n        strokeWidth={1}\n        strokeOpacity={0.8}\n      />,\n      // Axes\n      <PositionalAxis\n        key=\"y-axis\"\n        left={0}\n        top={0}\n        orientation=\"vertical\"\n        axisAnchor=\"start\"\n        tickValues={[0, 75, 150, 225, 300, 375, 450]}\n        tickSize={10}\n        tickAnchor=\"end\"\n        strokeColor=\"#1f2937\"\n        strokeWidth={2}\n      />,\n      \n      <PositionalAxis\n        key=\"x-axis\"\n        left={0}\n        top={450}\n        orientation=\"horizontal\"\n        axisAnchor=\"start\"\n        tickValues={[0, 100, 200, 300, 400,500,600]}\n        tickSize={10}\n        tickAnchor=\"start\"\n        strokeColor=\"#1f2937\"\n        strokeWidth={2}\n      />,\n      \n      // Data visualization\n      <ScatterPlot\n        key=\"main-data\"\n        padding={0}\n        data={Array.from({ length: 80 }, (_, i) => {\n          const category = Math.floor(i / 20);\n          const shapes = ['circle', 'star', 'polygon', 'asterisk'] as const;\n          const colors = ['#3b82f6', '#ef4444', '#10b981', '#f59e0b'];\n          \n          return {\n            x: Math.random() * 100,\n            y: Math.random() * 100,\n            shape: shapes[category],\n            size: 5 + Math.random() * 4,\n            style: {\n              fillColor: colors[category],\n              fillOpacity: 0.7,\n              strokeColor: \"#1f2937\",\n              strokeWidth: 1,\n            }\n          };\n        })}\n        xScale={scaleLinear().domain([0, 100]).range([0, 480])}\n        yScale={scaleLinear().domain([0, 100]).range([350, 0])}\n        config={{\n          strokeColor: \"#1f2937\",\n          strokeWidth: 1,\n        }}\n      />,\n    ]}\n  </StackLayout>\n);",
+          "template": [
+            "const ComplexChart = () => (\n  <StackLayout",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": " width={640}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": " height={490}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": " padding={20}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    {[\n      <PositionalGridLines\n        key=\"major-grid\"\n        left={0}\n        top={0}\n        xTickValues={[0, 100, 200, 300, 400,500,600]}\n        yTickValues={[0, 75, 150, 225, 300, 375, 450]}\n        strokeColor=\"#d1d5db\"\n        strokeWidth={1}\n        strokeOpacity={0.8}\n      />,\n      // Axes\n      <PositionalAxis\n        key=\"y-axis\"\n        left={0}\n        top={0}\n        orientation=\"vertical\"\n        axisAnchor=\"start\"\n        tickValues={[0, 75, 150, 225, 300, 375, 450]}\n        tickSize={10}\n        tickAnchor=\"end\"\n        strokeColor=\"#1f2937\"\n        strokeWidth={2}\n      />,\n      \n      <PositionalAxis\n        key=\"x-axis\"\n        left={0}\n        top={450}\n        orientation=\"horizontal\"\n        axisAnchor=\"start\"\n        tickValues={[0, 100, 200, 300, 400,500,600]}\n        tickSize={10}\n        tickAnchor=\"start\"\n        strokeColor=\"#1f2937\"\n        strokeWidth={2}\n      />,\n      \n      // Data visualization\n      <ScatterPlot\n        key=\"main-data\"\n        padding={0}\n        data={Array.from({ length: 80 }, (_, i) => {\n          const category = Math.floor(i / 20);\n          const shapes = ['circle', 'star', 'polygon', 'asterisk'] as const;\n          const colors = ['#3b82f6', '#ef4444', '#10b981', '#f59e0b'];\n          \n          return {\n            x: Math.random() * 100,\n            y: Math.random() * 100,\n            shape: shapes[category],\n            size: 5 + Math.random() * 4,\n            style: {\n              fillColor: colors[category],\n              fillOpacity: 0.7,\n              strokeColor: \"#1f2937\",\n              strokeWidth: 1,\n            }\n          };\n        })}\n        xScale={scaleLinear().domain([0, 100]).range([0, 480])}\n        yScale={scaleLinear().domain([0, 100]).range([350, 0])}\n        config={{\n          strokeColor: \"#1f2937\",\n          strokeWidth: 1,\n        }}\n      />,\n    ]}",
+              "space": "\n    "
+            },
+            "\n  </StackLayout>\n);"
+          ]
+        },
+        "layouts-stacklayout--simple-stack": {
+          "id": "layouts-stacklayout--simple-stack",
+          "name": "Simple Stack",
+          "snippet": "const SimpleStack = () => (\n  <StackLayout width={300} height={200} padding={20}>\n    <ContentViewport>\n      <rect width=\"100%\" height=\"100%\" fill=\"#fee2e2\" />\n      <rect width=\"100%\" height=\"100%\" fill=\"#fbbf24\" opacity={0.7} />\n      <rect width=\"100%\" height=\"100%\" fill=\"#34d399\" opacity={0.5} />\n    </ContentViewport>\n  </StackLayout>\n);",
+          "template": [
+            "const SimpleStack = () => (\n  <StackLayout",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": " width={300}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": " height={200}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": " padding={20}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <ContentViewport>\n      <rect width=\"100%\" height=\"100%\" fill=\"#fee2e2\" />\n      <rect width=\"100%\" height=\"100%\" fill=\"#fbbf24\" opacity={0.7} />\n      <rect width=\"100%\" height=\"100%\" fill=\"#34d399\" opacity={0.5} />\n    </ContentViewport>",
+              "space": "\n    "
+            },
+            "\n  </StackLayout>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

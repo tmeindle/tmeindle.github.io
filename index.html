@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Storybooks</title>
+    <style>
+      :root {
+        color-scheme: light dark;
+        --sidebar-background: #f6f9fc;
+        --sidebar-text: #2e3338;
+        --sidebar-divider: #d9e0e7;
+        --sidebar-hover: #e5eef8;
+        --sidebar-selected: #005fc7;
+        --sidebar-focus: #005fc7;
+      }
+
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --sidebar-background: #1b1c1d;
+          --sidebar-text: #c9cccf;
+          --sidebar-divider: #37393c;
+          --sidebar-hover: #2b3036;
+          --sidebar-focus: #85bfff;
+        }
+      }
+
+      body {
+        display: grid;
+        grid-template-columns: 10rem minmax(0, 1fr);
+        grid-template-rows: minmax(0, 1fr);
+        height: 100vh;
+        height: 100dvh;
+        margin: 0;
+        font-family: system-ui, sans-serif;
+      }
+
+      nav {
+        padding: 1rem;
+        overflow: auto;
+        color: var(--sidebar-text);
+        background: var(--sidebar-background);
+        box-shadow: inset -1px 0 var(--sidebar-divider);
+      }
+
+      h1 {
+        margin: 0 0 0.75rem;
+        font-size: 1.125rem;
+      }
+
+      .storybooks {
+        display: flex;
+        flex-direction: column;
+        gap: 0.25rem;
+      }
+
+      a {
+        padding: 0.5rem;
+        border-radius: 0.375rem;
+        color: inherit;
+      }
+
+      a:hover {
+        background: var(--sidebar-hover);
+      }
+
+      a:focus-visible {
+        outline: 2px solid var(--sidebar-focus);
+        outline-offset: 2px;
+      }
+
+      a[aria-current="true"] {
+        color: #fff;
+        background: var(--sidebar-selected);
+        font-weight: 600;
+      }
+
+      iframe {
+        display: block;
+        width: 100%;
+        height: 100%;
+        border: 0;
+      }
+
+      @media (max-width: 600px) {
+        body {
+          grid-template-columns: minmax(0, 1fr);
+          grid-template-rows: auto minmax(0, 1fr);
+        }
+
+        nav {
+          box-shadow: inset 0 -1px var(--sidebar-divider);
+        }
+
+        .storybooks {
+          flex-direction: row;
+          flex-wrap: wrap;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <nav aria-labelledby="menu-title">
+      <h1 id="menu-title">Storybooks</h1>
+      <div class="storybooks">
+        <a href="./base/index.html" target="storybook" aria-current="true">Base</a>
+        <a href="./components/index.html" target="storybook">Components</a>
+        <a href="./visualizations/index.html" target="storybook">Visualizations</a>
+      </div>
+    </nav>
+    <main>
+      <iframe name="storybook" src="./base/index.html" title="Storybook"></iframe>
+    </main>
+    <script>
+      const links = document.querySelectorAll('.storybooks a');
+      for (const link of links) {
+        link.addEventListener('click', (event) => {
+          if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+
+          document.querySelector('.storybooks [aria-current]').removeAttribute('aria-current');
+          link.setAttribute('aria-current', 'true');
+        });
+      }
+    </script>
+  </body>
+</html>

@@ -1,0 +1,309 @@
+{
+  "components": {
+    "shapes-asterisk": {
+      "id": "shapes-asterisk",
+      "name": "Asterisk",
+      "path": "./src/shapes/Asterisk/Asterisk.stories.tsx",
+      "import": "import { Asterisk } from 'react-visualizations';",
+      "stories": {
+        "shapes-asterisk--default": {
+          "id": "shapes-asterisk--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <Asterisk\n    cy={150}\n    cx={150}\n    r={100}\n    sides={5}\n    innerRadius={0.25}\n    armWidth={10}\n    fillColor=\"#3366CC\"\n  />\n);",
+          "template": [
+            "const Default = () => (\n  <Asterisk",
+            {
+              "kind": "attr",
+              "arg": "cy",
+              "text": "\n    cy={150}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "cx",
+              "text": "\n    cx={150}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "r",
+              "text": "\n    r={100}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "sides",
+              "text": "\n    sides={5}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "innerRadius",
+              "text": "\n    innerRadius={0.25}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "armWidth",
+              "text": "\n    armWidth={10}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fillColor",
+              "text": "\n    fillColor=\"#3366CC\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "cy",
+                "cx",
+                "r",
+                "sides",
+                "innerRadius",
+                "armWidth",
+                "fillColor"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "shapes-asterisk--various-arms": {
+          "id": "shapes-asterisk--various-arms",
+          "name": "Various Arms",
+          "snippet": "const VariousArms = () => (\n  <svg width=\"500\" height=\"500\">\n    <g stroke=\"#eee\" strokeWidth={1}>\n      {Array.from({ length: 8 }).map((_, i) => (\n        <line key={`h${i}`} x1={0} y1={i * 40} x2={500} y2={i * 40} />\n      ))}\n      {Array.from({ length: 13 }).map((_, i) => (\n        <line key={`v${i}`} x1={i * 40} y1={0} x2={i * 40} y2={300} />\n      ))}\n    </g>\n    \n    <text x={20} y={30} fontSize={16} fontWeight=\"bold\">Asterisks with Different Sides</text>\n    \n    {[\n      { x: 80, y: 120, sides: 3, label: \"3 Sides\" },\n      { x: 180, y: 120, sides: 4, label: \"4 Sides\" },\n      { x: 280, y: 120, sides: 5, label: \"5 Sides\" },\n      { x: 380, y: 120, sides: 6, label: \"6 Sides\" },\n    ].map((item, i) => (\n      <g key={i}>\n        {/* Bounding box */}\n        <rect \n          x={item.x - 40} \n          y={item.y - 40} \n          width={80}\n          height={80} \n          fill=\"none\" \n          stroke=\"#cccccc\" \n          strokeWidth={1}\n          strokeDasharray=\"4 2\"\n        />\n        \n        {/* Center point */}\n        <circle \n          cx={item.x}\n          cy={item.y}\n          r={2} \n          fill=\"red\" \n        />\n        \n        {/* Asterisk */}\n        <Asterisk \n          cx={item.x}\n          cy={item.y}\n          r={40}\n          sides={item.sides}\n          innerRadius={0.3}\n          armWidth={8}\n          fillColor=\"#3366CC\"\n          fillOpacity={0.7}\n          strokeColor=\"#000\"\n          strokeWidth={1}\n        />\n        \n        {/* Label */}\n        <text \n          x={item.x} \n          y={item.y + 60} \n          textAnchor=\"middle\" \n          fontSize={12} \n          fill=\"#333\"\n        >\n          {item.label}\n        </text>\n      </g>\n    ))}\n  </svg>\n);",
+          "template": [
+            "const VariousArms = () => (\n  <svg width=\"500\" height=\"500\">\n    <g stroke=\"#eee\" strokeWidth={1}>\n      {Array.from({ length: 8 }).map((_, i) => (\n        <line key={`h${i}`} x1={0} y1={i * 40} x2={500} y2={i * 40} />\n      ))}\n      {Array.from({ length: 13 }).map((_, i) => (\n        <line key={`v${i}`} x1={i * 40} y1={0} x2={i * 40} y2={300} />\n      ))}\n    </g>\n    \n    <text x={20} y={30} fontSize={16} fontWeight=\"bold\">Asterisks with Different Sides</text>\n    \n    {[\n      { x: 80, y: 120, sides: 3, label: \"3 Sides\" },\n      { x: 180, y: 120, sides: 4, label: \"4 Sides\" },\n      { x: 280, y: 120, sides: 5, label: \"5 Sides\" },\n      { x: 380, y: 120, sides: 6, label: \"6 Sides\" },\n    ].map((item, i) => (\n      <g key={i}>\n        {/* Bounding box */}\n        <rect \n          x={item.x - 40} \n          y={item.y - 40} \n          width={80}\n          height={80} \n          fill=\"none\" \n          stroke=\"#cccccc\" \n          strokeWidth={1}\n          strokeDasharray=\"4 2\"\n        />\n        \n        {/* Center point */}\n        <circle \n          cx={item.x}\n          cy={item.y}\n          r={2} \n          fill=\"red\" \n        />\n        \n        {/* Asterisk */}\n        <Asterisk \n          cx={item.x}\n          cy={item.y}\n          r={40}\n          sides={item.sides}\n          innerRadius={0.3}\n          armWidth={8}\n          fillColor=\"#3366CC\"\n          fillOpacity={0.7}\n          strokeColor=\"#000\"\n          strokeWidth={1}\n        />\n        \n        {/* Label */}\n        <text \n          x={item.x} \n          y={item.y + 60} \n          textAnchor=\"middle\" \n          fontSize={12} \n          fill=\"#333\"\n        >\n          {item.label}\n        </text>\n      </g>\n    ))}\n  </svg>\n);"
+          ]
+        },
+        "shapes-asterisk--inner-radius-variations": {
+          "id": "shapes-asterisk--inner-radius-variations",
+          "name": "Inner Radius Variations",
+          "snippet": "const InnerRadiusVariations = () => (\n  <svg width=\"500\" height=\"500\">\n    <g stroke=\"#eee\" strokeWidth={1}>\n      {Array.from({ length: 8 }).map((_, i) => (\n        <line key={`h${i}`} x1={0} y1={i * 40} x2={500} y2={i * 40} />\n      ))}\n      {Array.from({ length: 13 }).map((_, i) => (\n        <line key={`v${i}`} x1={i * 40} y1={0} x2={i * 40} y2={300} />\n      ))}\n    </g>\n    \n    <text x={20} y={30} fontSize={16} fontWeight=\"bold\">Asterisks with Different Inner Radius</text>\n    \n    {[\n      { x: 80, y: 120, innerRadius: 0.2, label: \"0.2\" },\n      { x: 180, y: 120, innerRadius: 0.3, label: \"0.3\" },\n      { x: 280, y: 120, innerRadius: 0.4, label: \"0.4\" },\n      { x: 380, y: 120, innerRadius: 0.5, label: \"0.5\" },\n    ].map((item, i) => (\n      <g key={i}>\n        {/* Bounding box */}\n        <rect \n          x={item.x - 40} \n          y={item.y - 40} \n          width={80}\n          height={80} \n          fill=\"none\" \n          stroke=\"#cccccc\" \n          strokeWidth={1}\n          strokeDasharray=\"4 2\"\n        />\n        \n        {/* Center point */}\n        <circle \n          cx={item.x}\n          cy={item.y}\n          r={2} \n          fill=\"red\" \n        />\n        \n        {/* Asterisk */}\n        <Asterisk \n          cx={item.x}\n          cy={item.y}\n          r={40}\n          sides={5}\n          innerRadius={item.innerRadius}\n          armWidth={8}\n          fillColor=\"#3366CC\"\n          fillOpacity={0.7}\n          strokeColor=\"#000\"\n          strokeWidth={1}\n        />\n        \n        {/* Label */}\n        <text \n          x={item.x} \n          y={item.y + 60} \n          textAnchor=\"middle\" \n          fontSize={12} \n          fill=\"#333\"\n        >\n          {item.label}\n        </text>\n      </g>\n    ))}\n  </svg>\n);",
+          "template": [
+            "const InnerRadiusVariations = () => (\n  <svg width=\"500\" height=\"500\">\n    <g stroke=\"#eee\" strokeWidth={1}>\n      {Array.from({ length: 8 }).map((_, i) => (\n        <line key={`h${i}`} x1={0} y1={i * 40} x2={500} y2={i * 40} />\n      ))}\n      {Array.from({ length: 13 }).map((_, i) => (\n        <line key={`v${i}`} x1={i * 40} y1={0} x2={i * 40} y2={300} />\n      ))}\n    </g>\n    \n    <text x={20} y={30} fontSize={16} fontWeight=\"bold\">Asterisks with Different Inner Radius</text>\n    \n    {[\n      { x: 80, y: 120, innerRadius: 0.2, label: \"0.2\" },\n      { x: 180, y: 120, innerRadius: 0.3, label: \"0.3\" },\n      { x: 280, y: 120, innerRadius: 0.4, label: \"0.4\" },\n      { x: 380, y: 120, innerRadius: 0.5, label: \"0.5\" },\n    ].map((item, i) => (\n      <g key={i}>\n        {/* Bounding box */}\n        <rect \n          x={item.x - 40} \n          y={item.y - 40} \n          width={80}\n          height={80} \n          fill=\"none\" \n          stroke=\"#cccccc\" \n          strokeWidth={1}\n          strokeDasharray=\"4 2\"\n        />\n        \n        {/* Center point */}\n        <circle \n          cx={item.x}\n          cy={item.y}\n          r={2} \n          fill=\"red\" \n        />\n        \n        {/* Asterisk */}\n        <Asterisk \n          cx={item.x}\n          cy={item.y}\n          r={40}\n          sides={5}\n          innerRadius={item.innerRadius}\n          armWidth={8}\n          fillColor=\"#3366CC\"\n          fillOpacity={0.7}\n          strokeColor=\"#000\"\n          strokeWidth={1}\n        />\n        \n        {/* Label */}\n        <text \n          x={item.x} \n          y={item.y + 60} \n          textAnchor=\"middle\" \n          fontSize={12} \n          fill=\"#333\"\n        >\n          {item.label}\n        </text>\n      </g>\n    ))}\n  </svg>\n);"
+          ]
+        },
+        "shapes-asterisk--arm-width-variations": {
+          "id": "shapes-asterisk--arm-width-variations",
+          "name": "Arm Width Variations",
+          "snippet": "const ArmWidthVariations = () => (\n  <svg width=\"500\" height=\"500\">\n    <g stroke=\"#eee\" strokeWidth={1}>\n      {Array.from({ length: 8 }).map((_, i) => (\n        <line key={`h${i}`} x1={0} y1={i * 40} x2={500} y2={i * 40} />\n      ))}\n      {Array.from({ length: 13 }).map((_, i) => (\n        <line key={`v${i}`} x1={i * 40} y1={0} x2={i * 40} y2={300} />\n      ))}\n    </g>\n    \n    <text x={20} y={30} fontSize={16} fontWeight=\"bold\">Asterisks with Different Arm Widths</text>\n    \n    {[\n      { x: 80, y: 120, armWidth: 1, label: \"1px\" },\n      { x: 180, y: 120, armWidth: 2, label: \"2px\" },\n      { x: 280, y: 120, armWidth: 4, label: \"4px\" },\n      { x: 380, y: 120, armWidth: 5, label: \"5px\" },\n    ].map((item, i) => (\n      <g key={i}>\n        {/* Bounding box */}\n        <rect \n          x={item.x - 40} \n          y={item.y - 40} \n          width={80}\n          height={80} \n          fill=\"none\" \n          stroke=\"#cccccc\" \n          strokeWidth={1}\n          strokeDasharray=\"4 2\"\n        />\n        \n        {/* Center point */}\n        <circle \n          cx={item.x}\n          cy={item.y}\n          r={2} \n          fill=\"red\" \n        />\n        \n        {/* Asterisk */}\n        <Asterisk \n          cx={item.x}\n          cy={item.y}\n          r={40}\n          sides={5}\n          innerRadius={0.3}\n          armWidth={item.armWidth}\n          fillColor=\"#3366CC\"\n          fillOpacity={0.7}\n          strokeColor=\"#000\"\n          strokeWidth={1}\n        />\n        \n        {/* Label */}\n        <text \n          x={item.x} \n          y={item.y + 60} \n          textAnchor=\"middle\" \n          fontSize={12} \n          fill=\"#333\"\n        >\n          {item.label}\n        </text>\n      </g>\n    ))}\n  </svg>\n);",
+          "template": [
+            "const ArmWidthVariations = () => (\n  <svg width=\"500\" height=\"500\">\n    <g stroke=\"#eee\" strokeWidth={1}>\n      {Array.from({ length: 8 }).map((_, i) => (\n        <line key={`h${i}`} x1={0} y1={i * 40} x2={500} y2={i * 40} />\n      ))}\n      {Array.from({ length: 13 }).map((_, i) => (\n        <line key={`v${i}`} x1={i * 40} y1={0} x2={i * 40} y2={300} />\n      ))}\n    </g>\n    \n    <text x={20} y={30} fontSize={16} fontWeight=\"bold\">Asterisks with Different Arm Widths</text>\n    \n    {[\n      { x: 80, y: 120, armWidth: 1, label: \"1px\" },\n      { x: 180, y: 120, armWidth: 2, label: \"2px\" },\n      { x: 280, y: 120, armWidth: 4, label: \"4px\" },\n      { x: 380, y: 120, armWidth: 5, label: \"5px\" },\n    ].map((item, i) => (\n      <g key={i}>\n        {/* Bounding box */}\n        <rect \n          x={item.x - 40} \n          y={item.y - 40} \n          width={80}\n          height={80} \n          fill=\"none\" \n          stroke=\"#cccccc\" \n          strokeWidth={1}\n          strokeDasharray=\"4 2\"\n        />\n        \n        {/* Center point */}\n        <circle \n          cx={item.x}\n          cy={item.y}\n          r={2} \n          fill=\"red\" \n        />\n        \n        {/* Asterisk */}\n        <Asterisk \n          cx={item.x}\n          cy={item.y}\n          r={40}\n          sides={5}\n          innerRadius={0.3}\n          armWidth={item.armWidth}\n          fillColor=\"#3366CC\"\n          fillOpacity={0.7}\n          strokeColor=\"#000\"\n          strokeWidth={1}\n        />\n        \n        {/* Label */}\n        <text \n          x={item.x} \n          y={item.y + 60} \n          textAnchor=\"middle\" \n          fontSize={12} \n          fill=\"#333\"\n        >\n          {item.label}\n        </text>\n      </g>\n    ))}\n  </svg>\n);"
+          ]
+        },
+        "shapes-asterisk--rotation-example": {
+          "id": "shapes-asterisk--rotation-example",
+          "name": "Rotation Example",
+          "snippet": "const RotationExample = () => (\n  <svg width=\"500\" height=\"500\">\n    <g stroke=\"#eee\" strokeWidth={1}>\n      {Array.from({ length: 8 }).map((_, i) => (\n        <line key={`h${i}`} x1={0} y1={i * 40} x2={500} y2={i * 40} />\n      ))}\n      {Array.from({ length: 13 }).map((_, i) => (\n        <line key={`v${i}`} x1={i * 40} y1={0} x2={i * 40} y2={300} />\n      ))}\n    </g>\n    \n    <text x={20} y={30} fontSize={16} fontWeight=\"bold\">Asterisk Rotation Examples</text>\n    \n    {[\n      { x: 80, y: 120, rotation: 0, label: \"0°\" },\n      { x: 180, y: 120, rotation: 15, label: \"15°\" },\n      { x: 280, y: 120, rotation: 30, label: \"30°\" },\n      { x: 380, y: 120, rotation: 45, label: \"45°\" },\n    ].map((item, i) => (\n      <g key={i}>\n        {/* Bounding box */}\n        <rect \n          x={item.x - 40} \n          y={item.y - 40} \n          width={80}\n          height={80} \n          fill=\"none\" \n          stroke=\"#cccccc\" \n          strokeWidth={1}\n          strokeDasharray=\"4 2\"\n        />\n        \n        {/* Center point */}\n        <circle \n          cx={item.x}\n          cy={item.y}\n          r={2} \n          fill=\"red\" \n        />\n        \n        {/* Asterisk */}\n        <Asterisk \n          cx={item.x}\n          cy={item.y}\n          r={40}\n          sides={5}\n          innerRadius={0.3}\n          armWidth={8}\n          rotation={item.rotation}\n          fillColor=\"#3366CC\"\n          fillOpacity={0.7}\n          strokeColor=\"#000\"\n          strokeWidth={1}\n        />\n        \n        {/* Label */}\n        <text \n          x={item.x} \n          y={item.y + 60} \n          textAnchor=\"middle\" \n          fontSize={12} \n          fill=\"#333\"\n        >\n          {item.label}\n        </text>\n      </g>\n    ))}\n  </svg>\n);",
+          "template": [
+            "const RotationExample = () => (\n  <svg width=\"500\" height=\"500\">\n    <g stroke=\"#eee\" strokeWidth={1}>\n      {Array.from({ length: 8 }).map((_, i) => (\n        <line key={`h${i}`} x1={0} y1={i * 40} x2={500} y2={i * 40} />\n      ))}\n      {Array.from({ length: 13 }).map((_, i) => (\n        <line key={`v${i}`} x1={i * 40} y1={0} x2={i * 40} y2={300} />\n      ))}\n    </g>\n    \n    <text x={20} y={30} fontSize={16} fontWeight=\"bold\">Asterisk Rotation Examples</text>\n    \n    {[\n      { x: 80, y: 120, rotation: 0, label: \"0°\" },\n      { x: 180, y: 120, rotation: 15, label: \"15°\" },\n      { x: 280, y: 120, rotation: 30, label: \"30°\" },\n      { x: 380, y: 120, rotation: 45, label: \"45°\" },\n    ].map((item, i) => (\n      <g key={i}>\n        {/* Bounding box */}\n        <rect \n          x={item.x - 40} \n          y={item.y - 40} \n          width={80}\n          height={80} \n          fill=\"none\" \n          stroke=\"#cccccc\" \n          strokeWidth={1}\n          strokeDasharray=\"4 2\"\n        />\n        \n        {/* Center point */}\n        <circle \n          cx={item.x}\n          cy={item.y}\n          r={2} \n          fill=\"red\" \n        />\n        \n        {/* Asterisk */}\n        <Asterisk \n          cx={item.x}\n          cy={item.y}\n          r={40}\n          sides={5}\n          innerRadius={0.3}\n          armWidth={8}\n          rotation={item.rotation}\n          fillColor=\"#3366CC\"\n          fillOpacity={0.7}\n          strokeColor=\"#000\"\n          strokeWidth={1}\n        />\n        \n        {/* Label */}\n        <text \n          x={item.x} \n          y={item.y + 60} \n          textAnchor=\"middle\" \n          fontSize={12} \n          fill=\"#333\"\n        >\n          {item.label}\n        </text>\n      </g>\n    ))}\n  </svg>\n);"
+          ]
+        },
+        "shapes-asterisk--with-tooltip": {
+          "id": "shapes-asterisk--with-tooltip",
+          "name": "With Tooltip",
+          "snippet": "const WithTooltip = () => <svg width=\"300\" height=\"150\">\n  <Asterisk\n    cy={75}\n    cx={150}\n    r={50}\n    sides={5}\n    innerRadius={0.3}\n    armWidth={10}\n    fillColor=\"#3366CC\"\n    strokeColor=\"#000000\"\n    strokeWidth={1}\n    tooltipContent=\"This is a 5-armed asterisk\"\n    isTooltipActive\n  />\n</svg>;",
+          "template": [
+            "const WithTooltip = () => <svg width=\"300\" height=\"150\">\n  <Asterisk",
+            {
+              "kind": "attr",
+              "arg": "cy",
+              "text": "\n    cy={75}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "cx",
+              "text": "\n    cx={150}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "r",
+              "text": "\n    r={50}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "sides",
+              "text": "\n    sides={5}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "innerRadius",
+              "text": "\n    innerRadius={0.3}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "armWidth",
+              "text": "\n    armWidth={10}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fillColor",
+              "text": "\n    fillColor=\"#3366CC\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeColor",
+              "text": "\n    strokeColor=\"#000000\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeWidth",
+              "text": "\n    strokeWidth={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tooltipContent",
+              "text": "\n    tooltipContent=\"This is a 5-armed asterisk\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isTooltipActive",
+              "text": "\n    isTooltipActive",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "cy",
+                "cx",
+                "r",
+                "sides",
+                "innerRadius",
+                "armWidth",
+                "fillColor",
+                "strokeColor",
+                "strokeWidth",
+                "tooltipContent",
+                "isTooltipActive"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</svg>;"
+          ]
+        },
+        "shapes-asterisk--with-custom-tooltip": {
+          "id": "shapes-asterisk--with-custom-tooltip",
+          "name": "With Custom Tooltip",
+          "snippet": "const WithCustomTooltip = () => (\n  <Asterisk\n    cy={150}\n    cx={150}\n    r={100}\n    sides={5}\n    innerRadius={0.3}\n    armWidth={10}\n    fillColor=\"#3366CC\"\n    strokeColor=\"#000000\"\n    strokeWidth={1}\n    tooltipContent={<div style={{ textAlign: 'left', padding: '2px' }}>\n      <h4 style={{ margin: '0 0 5px 0' }}>Asterisk Info</h4>\n      <ul style={{ margin: 0, paddingLeft: 15 }}>\n        <li>Arms: 5</li>\n        <li>Inner Radius: 0.3</li>\n        <li>Arm Width: 10px</li>\n      </ul>\n    </div>}\n    isTooltipActive\n    tooltipStyle={{\n      placement: 'left',\n      backgroundColor: 'rgba(0, 0, 0, 0.85)',\n      padding: '10px 14px',\n      borderRadius: '6px',\n    }}\n  />\n);",
+          "template": [
+            "const WithCustomTooltip = () => (\n  <Asterisk",
+            {
+              "kind": "attr",
+              "arg": "cy",
+              "text": "\n    cy={150}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "cx",
+              "text": "\n    cx={150}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "r",
+              "text": "\n    r={100}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "sides",
+              "text": "\n    sides={5}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "innerRadius",
+              "text": "\n    innerRadius={0.3}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "armWidth",
+              "text": "\n    armWidth={10}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fillColor",
+              "text": "\n    fillColor=\"#3366CC\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeColor",
+              "text": "\n    strokeColor=\"#000000\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeWidth",
+              "text": "\n    strokeWidth={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tooltipContent",
+              "text": "\n    tooltipContent={<div style={{ textAlign: 'left', padding: '2px' }}>\n      <h4 style={{ margin: '0 0 5px 0' }}>Asterisk Info</h4>\n      <ul style={{ margin: 0, paddingLeft: 15 }}>\n        <li>Arms: 5</li>\n        <li>Inner Radius: 0.3</li>\n        <li>Arm Width: 10px</li>\n      </ul>\n    </div>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isTooltipActive",
+              "text": "\n    isTooltipActive",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tooltipStyle",
+              "text": "\n    tooltipStyle={{\n      placement: 'left',\n      backgroundColor: 'rgba(0, 0, 0, 0.85)',\n      padding: '10px 14px',\n      borderRadius: '6px',\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "cy",
+                "cx",
+                "r",
+                "sides",
+                "innerRadius",
+                "armWidth",
+                "fillColor",
+                "strokeColor",
+                "strokeWidth",
+                "tooltipContent",
+                "isTooltipActive",
+                "tooltipStyle"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

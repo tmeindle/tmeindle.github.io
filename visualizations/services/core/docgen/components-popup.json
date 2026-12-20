@@ -1,0 +1,486 @@
+{
+  "components": {
+    "components-popup": {
+      "id": "components-popup",
+      "path": "./src/components/Popup/Popup.stories.tsx",
+      "name": "Popup",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Popup",
+        "exportName": "Popup",
+        "filePath": "src/components/Popup/index.ts",
+        "props": {
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "The className applied to the popup",
+            "defaultValue": null,
+            "parent": {
+              "name": "PopupProps",
+              "fileName": "src/components/Popup/Popup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PopupProps",
+                "fileName": "src/components/Popup/Popup.tsx"
+              }
+            ]
+          },
+          "role": {
+            "name": "role",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"menu\" | \"listbox\" | \"dialog\" | \"alertdialog\" | \"tree\" | \"grid\" | \"tooltip\" | \"presentation\" | \"none\"",
+              "value": [
+                {
+                  "value": "\"menu\""
+                },
+                {
+                  "value": "\"listbox\""
+                },
+                {
+                  "value": "\"dialog\""
+                },
+                {
+                  "value": "\"alertdialog\""
+                },
+                {
+                  "value": "\"tree\""
+                },
+                {
+                  "value": "\"grid\""
+                },
+                {
+                  "value": "\"tooltip\""
+                },
+                {
+                  "value": "\"presentation\""
+                },
+                {
+                  "value": "\"none\""
+                }
+              ]
+            },
+            "description": "role applied to the popup",
+            "defaultValue": null,
+            "parent": {
+              "name": "PopupProps",
+              "fileName": "src/components/Popup/Popup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PopupProps",
+                "fileName": "src/components/Popup/Popup.tsx"
+              }
+            ]
+          },
+          "anchor": {
+            "name": "anchor",
+            "required": false,
+            "type": {
+              "name": "HTMLElement | SVGElement | VirtualElement | null | undefined"
+            },
+            "description": "element - the element to use as the popup anchor",
+            "defaultValue": null,
+            "parent": {
+              "name": "PopupProps",
+              "fileName": "src/components/Popup/Popup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PopupProps",
+                "fileName": "src/components/Popup/Popup.tsx"
+              }
+            ]
+          },
+          "active": {
+            "name": "active",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PopupProps",
+              "fileName": "src/components/Popup/Popup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PopupProps",
+                "fileName": "src/components/Popup/Popup.tsx"
+              }
+            ]
+          },
+          "overlayHostId": {
+            "name": "overlayHostId",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "string - If of the element where the popup overlay will be appended",
+            "defaultValue": null,
+            "parent": {
+              "name": "PopupProps",
+              "fileName": "src/components/Popup/Popup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PopupProps",
+                "fileName": "src/components/Popup/Popup.tsx"
+              }
+            ]
+          },
+          "overlayId": {
+            "name": "overlayId",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "string - the id of the created popup popup overlay",
+            "defaultValue": null,
+            "parent": {
+              "name": "PopupProps",
+              "fileName": "src/components/Popup/Popup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PopupProps",
+                "fileName": "src/components/Popup/Popup.tsx"
+              }
+            ]
+          },
+          "popupStyle": {
+            "name": "popupStyle",
+            "required": false,
+            "type": {
+              "name": "PopupStyle"
+            },
+            "description": "the style appled to the popup",
+            "defaultValue": null,
+            "parent": {
+              "name": "PopupProps",
+              "fileName": "src/components/Popup/Popup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PopupProps",
+                "fileName": "src/components/Popup/Popup.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "the content of the popup",
+            "defaultValue": null,
+            "parent": {
+              "name": "PopupProps",
+              "fileName": "src/components/Popup/Popup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PopupProps",
+                "fileName": "src/components/Popup/Popup.tsx"
+              }
+            ]
+          },
+          "container": {
+            "name": "container",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"div\" | \"span\" | \"ul\" | \"ol\" | \"menu\"",
+              "value": [
+                {
+                  "value": "\"div\""
+                },
+                {
+                  "value": "\"span\""
+                },
+                {
+                  "value": "\"ul\""
+                },
+                {
+                  "value": "\"ol\""
+                },
+                {
+                  "value": "\"menu\""
+                }
+              ]
+            },
+            "description": "the element to use as the popup container",
+            "defaultValue": null,
+            "parent": {
+              "name": "PopupProps",
+              "fileName": "src/components/Popup/Popup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PopupProps",
+                "fileName": "src/components/Popup/Popup.tsx"
+              }
+            ]
+          },
+          "onMouseEnter": {
+            "name": "onMouseEnter",
+            "required": false,
+            "type": {
+              "name": "MouseEventHandler<PopupElementTypes>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PopupProps",
+              "fileName": "src/components/Popup/Popup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PopupProps",
+                "fileName": "src/components/Popup/Popup.tsx"
+              }
+            ]
+          },
+          "onMouseLeave": {
+            "name": "onMouseLeave",
+            "required": false,
+            "type": {
+              "name": "MouseEventHandler<PopupElementTypes>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PopupProps",
+              "fileName": "src/components/Popup/Popup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PopupProps",
+                "fileName": "src/components/Popup/Popup.tsx"
+              }
+            ]
+          },
+          "key": {
+            "name": "key",
+            "required": false,
+            "type": {
+              "name": "Key | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Attributes",
+              "fileName": "node_modules/.pnpm/@types+react@19.3.3/node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Attributes",
+                "fileName": "node_modules/.pnpm/@types+react@19.3.3/node_modules/@types/react/index.d.ts"
+              },
+              {
+                "name": "Attributes",
+                "fileName": "node_modules/.pnpm/@types+react@19.3.3/node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<PopupElementTypes> | undefined"
+            },
+            "description": "Allows getting a ref to the component instance.\nOnce the component unmounts, React will set `ref.current` to `null`\n(or call the ref with `null` if you passed a callback ref).",
+            "defaultValue": null,
+            "parent": {
+              "name": "RefAttributes",
+              "fileName": "node_modules/.pnpm/@types+react@19.3.3/node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "RefAttributes",
+                "fileName": "node_modules/.pnpm/@types+react@19.3.3/node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "className": {
+          "name": "className",
+          "description": "The className applied to the popup",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "role": {
+          "name": "role",
+          "description": "role applied to the popup",
+          "type": {
+            "required": false,
+            "raw": "\"menu\" | \"listbox\" | \"dialog\" | \"alertdialog\" | \"tree\" | \"grid\" | \"tooltip\" | \"presentation\" | \"none\"",
+            "name": "enum",
+            "value": [
+              "menu",
+              "listbox",
+              "dialog",
+              "alertdialog",
+              "tree",
+              "grid",
+              "tooltip",
+              "presentation",
+              "none"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"menu\" | \"listbox\" | \"dialog\" | \"alertdialog\" | \"tree\" | \"grid\" | \"tooltip\" | \"presentation\" | \"none\""
+            }
+          }
+        },
+        "anchor": {
+          "name": "anchor",
+          "description": "element - the element to use as the popup anchor",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "HTMLElement | SVGElement | VirtualElement | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "HTMLElement | SVGElement | VirtualElement | null | undefined"
+            }
+          }
+        },
+        "active": {
+          "name": "active",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "overlayHostId": {
+          "name": "overlayHostId",
+          "description": "string - If of the element where the popup overlay will be appended",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "overlayId": {
+          "name": "overlayId",
+          "description": "string - the id of the created popup popup overlay",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "popupStyle": {
+          "name": "popupStyle",
+          "description": "the style appled to the popup",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "PopupStyle"
+          },
+          "table": {
+            "type": {
+              "summary": "PopupStyle"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "the content of the popup",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "container": {
+          "name": "container",
+          "description": "the element to use as the popup container",
+          "type": {
+            "required": false,
+            "raw": "\"div\" | \"span\" | \"ul\" | \"ol\" | \"menu\"",
+            "name": "enum",
+            "value": [
+              "div",
+              "span",
+              "ul",
+              "ol",
+              "menu"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"div\" | \"span\" | \"ul\" | \"ol\" | \"menu\""
+            }
+          }
+        },
+        "onMouseEnter": {
+          "name": "onMouseEnter",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "MouseEventHandler<PopupElementTypes>"
+          },
+          "table": {
+            "type": {
+              "summary": "MouseEventHandler<PopupElementTypes>"
+            }
+          }
+        },
+        "onMouseLeave": {
+          "name": "onMouseLeave",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "MouseEventHandler<PopupElementTypes>"
+          },
+          "table": {
+            "type": {
+              "summary": "MouseEventHandler<PopupElementTypes>"
+            }
+          }
+        }
+      }
+    }
+  }
+}

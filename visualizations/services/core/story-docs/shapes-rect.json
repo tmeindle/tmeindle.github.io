@@ -1,0 +1,496 @@
+{
+  "components": {
+    "shapes-rect": {
+      "id": "shapes-rect",
+      "name": "Rect",
+      "path": "./src/shapes/Rect/Rect.stories.tsx",
+      "import": "import { Rect } from 'react-visualizations';\nimport styles from './stories/styles.module.scss';",
+      "stories": {
+        "shapes-rect--basic": {
+          "id": "shapes-rect--basic",
+          "name": "Basic",
+          "snippet": "const Basic = () => (\n  <Rect\n    width={120}\n    height={80}\n    fillColor=\"#4cc9f0\"\n    strokeColor=\"#4361ee\"\n    strokeWidth={2}\n    borderRadius={12}\n    opacity={1}\n  />\n);",
+          "template": [
+            "const Basic = () => (\n  <Rect",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={120}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={80}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fillColor",
+              "text": "\n    fillColor=\"#4cc9f0\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeColor",
+              "text": "\n    strokeColor=\"#4361ee\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeWidth",
+              "text": "\n    strokeWidth={2}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "borderRadius",
+              "text": "\n    borderRadius={12}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "opacity",
+              "text": "\n    opacity={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "fillColor",
+                "strokeColor",
+                "strokeWidth",
+                "borderRadius",
+                "opacity"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "shapes-rect--with-border-radius-array": {
+          "id": "shapes-rect--with-border-radius-array",
+          "name": "With Border Radius Array",
+          "snippet": "const WithBorderRadiusArray = () => (\n  <Rect\n    width={120}\n    height={80}\n    fillColor=\"#f72585\"\n    strokeColor=\"#b5179e\"\n    strokeWidth={3}\n    borderRadius={[20, 10, 30, 5]}\n    opacity={0.9}\n  />\n);",
+          "template": [
+            "const WithBorderRadiusArray = () => (\n  <Rect",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={120}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={80}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fillColor",
+              "text": "\n    fillColor=\"#f72585\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeColor",
+              "text": "\n    strokeColor=\"#b5179e\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeWidth",
+              "text": "\n    strokeWidth={3}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "borderRadius",
+              "text": "\n    borderRadius={[20, 10, 30, 5]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "opacity",
+              "text": "\n    opacity={0.9}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "fillColor",
+                "strokeColor",
+                "strokeWidth",
+                "borderRadius",
+                "opacity"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "shapes-rect--transparent": {
+          "id": "shapes-rect--transparent",
+          "name": "Transparent",
+          "snippet": "const Transparent = () => (\n  <Rect\n    width={120}\n    height={80}\n    fillColor=\"#b9fbc0\"\n    fillOpacity={0.3}\n    strokeColor=\"#2d6a4f\"\n    strokeWidth={2}\n    opacity={0.5}\n  />\n);",
+          "template": [
+            "const Transparent = () => (\n  <Rect",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={120}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={80}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fillColor",
+              "text": "\n    fillColor=\"#b9fbc0\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fillOpacity",
+              "text": "\n    fillOpacity={0.3}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeColor",
+              "text": "\n    strokeColor=\"#2d6a4f\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeWidth",
+              "text": "\n    strokeWidth={2}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "opacity",
+              "text": "\n    opacity={0.5}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "fillColor",
+                "fillOpacity",
+                "strokeColor",
+                "strokeWidth",
+                "opacity"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "shapes-rect--custom-css": {
+          "id": "shapes-rect--custom-css",
+          "name": "Custom CSS",
+          "snippet": "const CustomCSS = () => (\n  <Rect\n    width={120}\n    height={80}\n    fillColor=\"#ffd60a\"\n    strokeColor=\"#ff6f00\"\n    strokeWidth={4}\n    className={styles.dropShadow}\n  />\n);",
+          "template": [
+            "const CustomCSS = () => (\n  <Rect",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={120}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={80}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fillColor",
+              "text": "\n    fillColor=\"#ffd60a\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeColor",
+              "text": "\n    strokeColor=\"#ff6f00\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeWidth",
+              "text": "\n    strokeWidth={4}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": "\n    className={styles.dropShadow}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "fillColor",
+                "strokeColor",
+                "strokeWidth",
+                "className"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "shapes-rect--interactive": {
+          "id": "shapes-rect--interactive",
+          "name": "Interactive",
+          "snippet": "const Interactive = () => (\n  <Rect\n    width={120}\n    height={80}\n    fillColor=\"#00b4d8\"\n    strokeColor=\"#03045e\"\n    strokeWidth={2}\n    borderRadius={8}\n    onClick={() => alert(\"Rect clicked!\")}\n  />\n);",
+          "template": [
+            "const Interactive = () => (\n  <Rect",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={120}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={80}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fillColor",
+              "text": "\n    fillColor=\"#00b4d8\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeColor",
+              "text": "\n    strokeColor=\"#03045e\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeWidth",
+              "text": "\n    strokeWidth={2}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "borderRadius",
+              "text": "\n    borderRadius={8}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClick",
+              "text": "\n    onClick={() => alert(\"Rect clicked!\")}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "fillColor",
+                "strokeColor",
+                "strokeWidth",
+                "borderRadius",
+                "onClick"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "shapes-rect--with-tooltip": {
+          "id": "shapes-rect--with-tooltip",
+          "name": "With Tooltip",
+          "snippet": "const WithTooltip = () => (\n  <Rect\n    width={120}\n    height={80}\n    fillColor=\"#8338ec\"\n    strokeColor=\"#3a0ca3\"\n    strokeWidth={2}\n    borderRadius={8}\n    tooltipContent=\"This is a rectangle with a tooltip\"\n    isTooltipActive\n  />\n);",
+          "template": [
+            "const WithTooltip = () => (\n  <Rect",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={120}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={80}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fillColor",
+              "text": "\n    fillColor=\"#8338ec\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeColor",
+              "text": "\n    strokeColor=\"#3a0ca3\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeWidth",
+              "text": "\n    strokeWidth={2}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "borderRadius",
+              "text": "\n    borderRadius={8}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tooltipContent",
+              "text": "\n    tooltipContent=\"This is a rectangle with a tooltip\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isTooltipActive",
+              "text": "\n    isTooltipActive",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "fillColor",
+                "strokeColor",
+                "strokeWidth",
+                "borderRadius",
+                "tooltipContent",
+                "isTooltipActive"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "shapes-rect--with-custom-tooltip": {
+          "id": "shapes-rect--with-custom-tooltip",
+          "name": "With Custom Tooltip",
+          "snippet": "const WithCustomTooltip = () => (\n  <Rect\n    width={120}\n    height={80}\n    fillColor=\"#f15bb5\"\n    strokeColor=\"#9b5de5\"\n    strokeWidth={2}\n    borderRadius={8}\n    tooltipContent={<div style={{ textAlign: 'left', padding: '2px' }}>\n      <h4 style={{ margin: '0 0 5px 0' }}>Rectangle Info</h4>\n      <ul style={{ margin: 0, paddingLeft: 15 }}>\n        <li>Width: 120px</li>\n        <li>Height: 80px</li>\n        <li>Fill: #f15bb5</li>\n      </ul>\n    </div>}\n    isTooltipActive\n    tooltipStyle={{\n      placement: 'right',\n      backgroundColor: 'rgba(0, 0, 0, 0.85)',\n      padding: '10px 14px',\n      borderRadius: '6px',\n    }}\n  />\n);",
+          "template": [
+            "const WithCustomTooltip = () => (\n  <Rect",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={120}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={80}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fillColor",
+              "text": "\n    fillColor=\"#f15bb5\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeColor",
+              "text": "\n    strokeColor=\"#9b5de5\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeWidth",
+              "text": "\n    strokeWidth={2}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "borderRadius",
+              "text": "\n    borderRadius={8}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tooltipContent",
+              "text": "\n    tooltipContent={<div style={{ textAlign: 'left', padding: '2px' }}>\n      <h4 style={{ margin: '0 0 5px 0' }}>Rectangle Info</h4>\n      <ul style={{ margin: 0, paddingLeft: 15 }}>\n        <li>Width: 120px</li>\n        <li>Height: 80px</li>\n        <li>Fill: #f15bb5</li>\n      </ul>\n    </div>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isTooltipActive",
+              "text": "\n    isTooltipActive",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tooltipStyle",
+              "text": "\n    tooltipStyle={{\n      placement: 'right',\n      backgroundColor: 'rgba(0, 0, 0, 0.85)',\n      padding: '10px 14px',\n      borderRadius: '6px',\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "fillColor",
+                "strokeColor",
+                "strokeWidth",
+                "borderRadius",
+                "tooltipContent",
+                "isTooltipActive",
+                "tooltipStyle"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

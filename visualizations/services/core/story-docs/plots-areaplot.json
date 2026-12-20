@@ -1,0 +1,1505 @@
+{
+  "components": {
+    "plots-areaplot": {
+      "id": "plots-areaplot",
+      "name": "AreaPlot",
+      "path": "./src/plots/AreaPlot/AreaPlot.stories.tsx",
+      "import": "import { AreaPlot } from 'react-visualizations';\nimport { generateAreaData } from './stories';\nimport { curveCardinal, curveBasis, curveMonotoneX } from 'd3-shape';\nimport { scaleLinear, scaleTime, scaleLog, scalePow } from 'd3-scale';\nimport styles from './stories/styles.module.scss';",
+      "stories": {
+        "plots-areaplot--basic-area-plot": {
+          "id": "plots-areaplot--basic-area-plot",
+          "name": "Basic Area Plot",
+          "snippet": "const BasicAreaPlot = () => (\n  <AreaPlot\n    width={500}\n    height={300}\n    padding={20}\n    data={generateAreaData()}\n    config={{\n      fillColor: \"steelblue\",\n      fillOpacity: 0.6,\n    }}\n  />\n);",
+          "template": [
+            "const BasicAreaPlot = () => (\n  <AreaPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={generateAreaData()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{\n      fillColor: \"steelblue\",\n      fillOpacity: 0.6,\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data",
+                "config"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-areaplot--with-border-and-curve": {
+          "id": "plots-areaplot--with-border-and-curve",
+          "name": "With Border And Curve",
+          "snippet": "const WithBorderAndCurve = () => (\n  <AreaPlot\n    width={500}\n    height={300}\n    padding={20}\n    data={generateAreaData()}\n    config={{\n      fillColor: \"#3a86ff\",\n      fillOpacity: 0.5,\n      strokeColor: \"#0d47a1\",\n      strokeWidth: 2,\n      curve: curveCardinal,\n    }}\n  />\n);",
+          "template": [
+            "const WithBorderAndCurve = () => (\n  <AreaPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={generateAreaData()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{\n      fillColor: \"#3a86ff\",\n      fillOpacity: 0.5,\n      strokeColor: \"#0d47a1\",\n      strokeWidth: 2,\n      curve: curveCardinal,\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data",
+                "config"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-areaplot--multiple-areas": {
+          "id": "plots-areaplot--multiple-areas",
+          "name": "Multiple Areas",
+          "snippet": "const MultipleAreas = () => (\n  <AreaPlot\n    width={500}\n    height={300}\n    padding={20}\n    data={[\n      {\n        topPoints: [\n          { x: 0, y: 50 },\n          { x: 100, y: 70 },\n          { x: 200, y: 40 },\n          { x: 300, y: 80 },\n          { x: 400, y: 30 },\n          { x: 500, y: 60 },\n        ],\n        bottomPoints: [\n          { x: 0, y: 150 },\n          { x: 100, y: 180 },\n          { x: 200, y: 140 },\n          { x: 300, y: 190 },\n          { x: 400, y: 130 },\n          { x: 500, y: 170 },\n        ],\n        style: {\n          fillColor: \"#3a86ff\",\n          fillOpacity: 0.5,\n          curve: curveBasis,\n        },\n      },\n      {\n        topPoints: [\n          { x: 0, y: 160 },\n          { x: 100, y: 190 },\n          { x: 200, y: 150 },\n          { x: 300, y: 200 },\n          { x: 400, y: 140 },\n          { x: 500, y: 180 },\n        ],\n        bottomPoints: [\n          { x: 0, y: 220 },\n          { x: 100, y: 250 },\n          { x: 200, y: 210 },\n          { x: 300, y: 260 },\n          { x: 400, y: 200 },\n          { x: 500, y: 240 },\n        ],\n        style: {\n          fillColor: \"#ff006e\",\n          fillOpacity: 0.5,\n          curve: curveCardinal,\n        },\n      },\n    ]}\n  />\n);",
+          "template": [
+            "const MultipleAreas = () => (\n  <AreaPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[\n      {\n        topPoints: [\n          { x: 0, y: 50 },\n          { x: 100, y: 70 },\n          { x: 200, y: 40 },\n          { x: 300, y: 80 },\n          { x: 400, y: 30 },\n          { x: 500, y: 60 },\n        ],\n        bottomPoints: [\n          { x: 0, y: 150 },\n          { x: 100, y: 180 },\n          { x: 200, y: 140 },\n          { x: 300, y: 190 },\n          { x: 400, y: 130 },\n          { x: 500, y: 170 },\n        ],\n        style: {\n          fillColor: \"#3a86ff\",\n          fillOpacity: 0.5,\n          curve: curveBasis,\n        },\n      },\n      {\n        topPoints: [\n          { x: 0, y: 160 },\n          { x: 100, y: 190 },\n          { x: 200, y: 150 },\n          { x: 300, y: 200 },\n          { x: 400, y: 140 },\n          { x: 500, y: 180 },\n        ],\n        bottomPoints: [\n          { x: 0, y: 220 },\n          { x: 100, y: 250 },\n          { x: 200, y: 210 },\n          { x: 300, y: 260 },\n          { x: 400, y: 200 },\n          { x: 500, y: 240 },\n        ],\n        style: {\n          fillColor: \"#ff006e\",\n          fillOpacity: 0.5,\n          curve: curveCardinal,\n        },\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-areaplot--curve-types": {
+          "id": "plots-areaplot--curve-types",
+          "name": "Curve Types",
+          "snippet": "const CurveTypes = (args) => <div style={{ display: \"flex\", flexDirection: \"column\", gap: \"20px\" }}>\n  <div>\n    <h3>Linear (default)</h3>\n    <svg width={(args.width ?? 500) + 20} height={(args.height ?? 300) + 20}>\n      <AreaPlot\n        width={500}\n        height={150}\n        padding={20}\n        data={[{...args.data[0], style: { ...args.data[0].style, curve: curveLinear }}]}\n      />\n    </svg>\n  </div>\n  <div>\n    <h3>Basis</h3>\n    <svg width={(args.width ?? 500) + 20} height={(args.height ?? 300) + 20}>\n      <AreaPlot\n        width={500}\n        height={150}\n        padding={20}\n        data={[{...args.data[0], style: { ...args.data[0].style, curve: curveBasis }}]}\n      />\n    </svg>\n  </div>\n  <div>\n    <h3>Cardinal</h3>\n    <svg width={(args.width ?? 500) + 20} height={(args.height ?? 300) + 20}>\n      <AreaPlot\n        width={500}\n        height={150}\n        padding={20}\n        data={[{...args.data[0], style: { ...args.data[0].style, curve: curveCardinal }}]}\n      />\n    </svg>\n  </div>\n  <div>\n    <h3>Monotone X</h3>\n    <svg width={(args.width ?? 500) + 20} height={(args.height ?? 300) + 20}>\n      <AreaPlot\n        width={500}\n        height={150}\n        padding={20}\n        data={[{...args.data[0], style: { ...args.data[0].style, curve: curveMonotoneX }}]}\n      />\n    </svg>\n  </div>\n  <div>\n    <h3>Step</h3>\n    <svg width={(args.width ?? 500) + 20} height={(args.height ?? 300) + 20}>\n      <AreaPlot\n        width={500}\n        height={150}\n        padding={20}\n        data={[{...args.data[0], style: { ...args.data[0].style, curve: curveStep }}]}\n      />\n    </svg>\n  </div>\n  <div>\n    <h3>Step After</h3>\n    <svg width={(args.width ?? 500) + 20} height={(args.height ?? 300) + 20}>\n      <AreaPlot\n        width={500}\n        height={150}\n        padding={20}\n        data={[{...args.data[0], style: { ...args.data[0].style, curve: curveStepAfter }}]}\n      />\n    </svg>\n  </div>\n</div>;",
+          "template": [
+            "const CurveTypes = (args) => <div style={{ display: \"flex\", flexDirection: \"column\", gap: \"20px\" }}>\n  <div>\n    <h3>Linear (default)</h3>\n    <svg width={(args.width ?? 500) + 20} height={(args.height ?? 300) + 20}>\n      <AreaPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n        width={500}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n        height={150}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n        padding={20}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data",
+                "width",
+                "height",
+                "padding"
+              ],
+              "separator": "\n        ",
+              "text": "",
+              "space": "\n        "
+            },
+            "\n        data={[{...args.data[0], style: { ...args.data[0].style, curve: curveLinear }}]}\n      />\n    </svg>\n  </div>\n  <div>\n    <h3>Basis</h3>\n    <svg width={(args.width ?? 500) + 20} height={(args.height ?? 300) + 20}>\n      <AreaPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n        width={500}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n        height={150}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n        padding={20}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data",
+                "width",
+                "height",
+                "padding"
+              ],
+              "separator": "\n        ",
+              "text": "",
+              "space": "\n        "
+            },
+            "\n        data={[{...args.data[0], style: { ...args.data[0].style, curve: curveBasis }}]}\n      />\n    </svg>\n  </div>\n  <div>\n    <h3>Cardinal</h3>\n    <svg width={(args.width ?? 500) + 20} height={(args.height ?? 300) + 20}>\n      <AreaPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n        width={500}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n        height={150}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n        padding={20}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data",
+                "width",
+                "height",
+                "padding"
+              ],
+              "separator": "\n        ",
+              "text": "",
+              "space": "\n        "
+            },
+            "\n        data={[{...args.data[0], style: { ...args.data[0].style, curve: curveCardinal }}]}\n      />\n    </svg>\n  </div>\n  <div>\n    <h3>Monotone X</h3>\n    <svg width={(args.width ?? 500) + 20} height={(args.height ?? 300) + 20}>\n      <AreaPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n        width={500}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n        height={150}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n        padding={20}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data",
+                "width",
+                "height",
+                "padding"
+              ],
+              "separator": "\n        ",
+              "text": "",
+              "space": "\n        "
+            },
+            "\n        data={[{...args.data[0], style: { ...args.data[0].style, curve: curveMonotoneX }}]}\n      />\n    </svg>\n  </div>\n  <div>\n    <h3>Step</h3>\n    <svg width={(args.width ?? 500) + 20} height={(args.height ?? 300) + 20}>\n      <AreaPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n        width={500}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n        height={150}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n        padding={20}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data",
+                "width",
+                "height",
+                "padding"
+              ],
+              "separator": "\n        ",
+              "text": "",
+              "space": "\n        "
+            },
+            "\n        data={[{...args.data[0], style: { ...args.data[0].style, curve: curveStep }}]}\n      />\n    </svg>\n  </div>\n  <div>\n    <h3>Step After</h3>\n    <svg width={(args.width ?? 500) + 20} height={(args.height ?? 300) + 20}>\n      <AreaPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n        width={500}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n        height={150}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n        padding={20}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data",
+                "width",
+                "height",
+                "padding"
+              ],
+              "separator": "\n        ",
+              "text": "",
+              "space": "\n        "
+            },
+            "\n        data={[{...args.data[0], style: { ...args.data[0].style, curve: curveStepAfter }}]}\n      />\n    </svg>\n  </div>\n</div>;"
+          ]
+        },
+        "plots-areaplot--with-scales": {
+          "id": "plots-areaplot--with-scales",
+          "name": "With Scales",
+          "snippet": "const WithScales = () => (\n  <AreaPlot\n    width={500}\n    height={300}\n    padding={20}\n    data={generateAreaData(10, 100, 30, 70, 10, 10)}\n    xScale={scaleLinear().domain([0, 100])}\n    yScale={scaleLinear().domain([0, 100])}\n    config={{\n      fillColor: \"#8338ec\",\n      fillOpacity: 0.6,\n      strokeColor: \"#3a0ca3\",\n      strokeWidth: 2,\n    }}\n  />\n);",
+          "template": [
+            "const WithScales = () => (\n  <AreaPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={generateAreaData(10, 100, 30, 70, 10, 10)}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xScale",
+              "text": "\n    xScale={scaleLinear().domain([0, 100])}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yScale",
+              "text": "\n    yScale={scaleLinear().domain([0, 100])}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{\n      fillColor: \"#8338ec\",\n      fillOpacity: 0.6,\n      strokeColor: \"#3a0ca3\",\n      strokeWidth: 2,\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data",
+                "xScale",
+                "yScale",
+                "config"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-areaplot--with-no-domains-in-scales": {
+          "id": "plots-areaplot--with-no-domains-in-scales",
+          "name": "With No Domains In Scales",
+          "snippet": "const WithNoDomainsInScales = () => (\n  <AreaPlot\n    width={500}\n    height={300}\n    padding={20}\n    data={generateAreaData()}\n    xScale={scaleLinear()}\n    yScale={scaleLinear()}\n    config={{\n      fillColor: \"#8338ec\",\n      fillOpacity: 0.6,\n      strokeColor: \"#3a0ca3\",\n      strokeWidth: 2,\n    }}\n  />\n);",
+          "template": [
+            "const WithNoDomainsInScales = () => (\n  <AreaPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={generateAreaData()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xScale",
+              "text": "\n    xScale={scaleLinear()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yScale",
+              "text": "\n    yScale={scaleLinear()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{\n      fillColor: \"#8338ec\",\n      fillOpacity: 0.6,\n      strokeColor: \"#3a0ca3\",\n      strokeWidth: 2,\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data",
+                "xScale",
+                "yScale",
+                "config"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-areaplot--with-min-max-values": {
+          "id": "plots-areaplot--with-min-max-values",
+          "name": "With Min Max Values",
+          "snippet": "const WithMinMaxValues = () => (\n  <AreaPlot\n    width={500}\n    height={300}\n    padding={20}\n    data={generateAreaData()}\n    xMin={0}\n    xMax={500}\n    yMin={0}\n    yMax={300}\n    config={{\n      fillColor: \"#ff006e\",\n      fillOpacity: 0.6,\n      strokeColor: \"#d00000\",\n      strokeWidth: 2,\n    }}\n  />\n);",
+          "template": [
+            "const WithMinMaxValues = () => (\n  <AreaPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={generateAreaData()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xMin",
+              "text": "\n    xMin={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xMax",
+              "text": "\n    xMax={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yMin",
+              "text": "\n    yMin={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yMax",
+              "text": "\n    yMax={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{\n      fillColor: \"#ff006e\",\n      fillOpacity: 0.6,\n      strokeColor: \"#d00000\",\n      strokeWidth: 2,\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data",
+                "xMin",
+                "xMax",
+                "yMin",
+                "yMax",
+                "config"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-areaplot--with-inverted-y-axis": {
+          "id": "plots-areaplot--with-inverted-y-axis",
+          "name": "With Inverted Y Axis",
+          "snippet": "const WithInvertedYAxis = () => (\n  <AreaPlot\n    width={500}\n    height={300}\n    padding={20}\n    data={generateAreaData()}\n    xMin={0}\n    xMax={500}\n    yMin={0}\n    yMax={300}\n    invertYAxis\n    config={{\n      fillColor: \"#80b918\",\n      fillOpacity: 0.6,\n      strokeColor: \"#55a630\",\n      strokeWidth: 2,\n    }}\n  />\n);",
+          "template": [
+            "const WithInvertedYAxis = () => (\n  <AreaPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={generateAreaData()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xMin",
+              "text": "\n    xMin={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xMax",
+              "text": "\n    xMax={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yMin",
+              "text": "\n    yMin={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yMax",
+              "text": "\n    yMax={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "invertYAxis",
+              "text": "\n    invertYAxis",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{\n      fillColor: \"#80b918\",\n      fillOpacity: 0.6,\n      strokeColor: \"#55a630\",\n      strokeWidth: 2,\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data",
+                "xMin",
+                "xMax",
+                "yMin",
+                "yMax",
+                "invertYAxis",
+                "config"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-areaplot--with-inverted-y-axis-no-scale": {
+          "id": "plots-areaplot--with-inverted-y-axis-no-scale",
+          "name": "With Inverted Y Axis No Scale",
+          "snippet": "const WithInvertedYAxisNoScale = () => (\n  <AreaPlot\n    width={500}\n    height={300}\n    padding={20}\n    data={[\n      {\n        topPoints: [\n          { x: 50, y: 50 },\n          { x: 150, y: 30 },\n          { x: 250, y: 60 },\n          { x: 350, y: 40 },\n          { x: 450, y: 70 },\n        ],\n        bottomPoints: [\n          { x: 50, y: 150 },\n          { x: 150, y: 130 },\n          { x: 250, y: 160 },\n          { x: 350, y: 140 },\n          { x: 450, y: 170 },\n        ],\n        style: {\n          fillColor: \"#3a86ff\",\n          fillOpacity: 0.7,\n        }\n      }\n    ]}\n    invertYAxis\n  />\n);",
+          "template": [
+            "const WithInvertedYAxisNoScale = () => (\n  <AreaPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[\n      {\n        topPoints: [\n          { x: 50, y: 50 },\n          { x: 150, y: 30 },\n          { x: 250, y: 60 },\n          { x: 350, y: 40 },\n          { x: 450, y: 70 },\n        ],\n        bottomPoints: [\n          { x: 50, y: 150 },\n          { x: 150, y: 130 },\n          { x: 250, y: 160 },\n          { x: 350, y: 140 },\n          { x: 450, y: 170 },\n        ],\n        style: {\n          fillColor: \"#3a86ff\",\n          fillOpacity: 0.7,\n        }\n      }\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "invertYAxis",
+              "text": "\n    invertYAxis",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data",
+                "invertYAxis"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-areaplot--comparison-with-and-without-inversion": {
+          "id": "plots-areaplot--comparison-with-and-without-inversion",
+          "name": "Comparison With And Without Inversion",
+          "snippet": "const ComparisonWithAndWithoutInversion = (args) => <div>\n  <h3>Scaled Y values increase bottom to top (invertYAxis=false)</h3>\n  <svg width={(args.width ?? 500) + 20} height={(args.height ?? 300) + 20}>\n    <AreaPlot\n      width={500}\n      height={300}\n      padding={20}\n      data={generateAreaData()}\n      xMin={0}\n      xMax={500}\n      yMin={0}\n      yMax={300}\n      config={{\n        fillColor: \"#3a86ff\",\n        fillOpacity: 0.6,\n        strokeColor: \"#0d47a1\",\n        strokeWidth: 2,\n      }}\n      invertYAxis={false}\n    />\n  </svg>\n  \n  <h3>Scaled Y values increase top to bottom (invertYAxis=true)</h3>\n  <svg width={(args.width ?? 500) + 20} height={(args.height ?? 300) + 20}>\n    <AreaPlot\n      width={500}\n      height={300}\n      padding={20}\n      data={generateAreaData()}\n      xMin={0}\n      xMax={500}\n      yMin={0}\n      yMax={300}\n      config={{\n        fillColor: \"#3a86ff\",\n        fillOpacity: 0.6,\n        strokeColor: \"#0d47a1\",\n        strokeWidth: 2,\n      }}\n      invertYAxis={true}\n    />\n  </svg>\n</div>;",
+          "template": [
+            "const ComparisonWithAndWithoutInversion = (args) => <div>\n  <h3>Scaled Y values increase bottom to top (invertYAxis=false)</h3>\n  <svg width={(args.width ?? 500) + 20} height={(args.height ?? 300) + 20}>\n    <AreaPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n      width={500}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n      height={300}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n      padding={20}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n      data={generateAreaData()}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "xMin",
+              "text": "\n      xMin={0}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "xMax",
+              "text": "\n      xMax={500}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "yMin",
+              "text": "\n      yMin={0}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "yMax",
+              "text": "\n      yMax={300}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n      config={{\n        fillColor: \"#3a86ff\",\n        fillOpacity: 0.6,\n        strokeColor: \"#0d47a1\",\n        strokeWidth: 2,\n      }}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "invertYAxis",
+                "width",
+                "height",
+                "padding",
+                "data",
+                "xMin",
+                "xMax",
+                "yMin",
+                "yMax",
+                "config"
+              ],
+              "separator": "\n      ",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      invertYAxis={false}\n    />\n  </svg>\n  \n  <h3>Scaled Y values increase top to bottom (invertYAxis=true)</h3>\n  <svg width={(args.width ?? 500) + 20} height={(args.height ?? 300) + 20}>\n    <AreaPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n      width={500}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n      height={300}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n      padding={20}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n      data={generateAreaData()}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "xMin",
+              "text": "\n      xMin={0}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "xMax",
+              "text": "\n      xMax={500}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "yMin",
+              "text": "\n      yMin={0}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "yMax",
+              "text": "\n      yMax={300}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n      config={{\n        fillColor: \"#3a86ff\",\n        fillOpacity: 0.6,\n        strokeColor: \"#0d47a1\",\n        strokeWidth: 2,\n      }}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "invertYAxis",
+                "width",
+                "height",
+                "padding",
+                "data",
+                "xMin",
+                "xMax",
+                "yMin",
+                "yMax",
+                "config"
+              ],
+              "separator": "\n      ",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      invertYAxis={true}\n    />\n  </svg>\n</div>;"
+          ]
+        },
+        "plots-areaplot--scale-override-with-min-max": {
+          "id": "plots-areaplot--scale-override-with-min-max",
+          "name": "Scale Override With Min Max",
+          "snippet": "const ScaleOverrideWithMinMax = () => (\n  <AreaPlot\n    width={500}\n    height={300}\n    padding={20}\n    data={generateAreaData()}\n    xScale={scaleLinear().domain([0, 800])}\n    yScale={scaleLinear().domain([0, 400])}\n    xMin={0}\n    xMax={500}\n    yMin={50}\n    yMax={300}\n    config={{\n      fillColor: \"#ff006e\",\n      fillOpacity: 0.6,\n      strokeColor: \"#d00000\",\n      strokeWidth: 2,\n    }}\n  />\n);",
+          "template": [
+            "const ScaleOverrideWithMinMax = () => (\n  <AreaPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={generateAreaData()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xScale",
+              "text": "\n    xScale={scaleLinear().domain([0, 800])}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yScale",
+              "text": "\n    yScale={scaleLinear().domain([0, 400])}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xMin",
+              "text": "\n    xMin={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xMax",
+              "text": "\n    xMax={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yMin",
+              "text": "\n    yMin={50}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yMax",
+              "text": "\n    yMax={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{\n      fillColor: \"#ff006e\",\n      fillOpacity: 0.6,\n      strokeColor: \"#d00000\",\n      strokeWidth: 2,\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data",
+                "xScale",
+                "yScale",
+                "xMin",
+                "xMax",
+                "yMin",
+                "yMax",
+                "config"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-areaplot--stacked-areas": {
+          "id": "plots-areaplot--stacked-areas",
+          "name": "Stacked Areas",
+          "snippet": "const StackedAreas = () => (\n  <AreaPlot\n    width={500}\n    height={300}\n    padding={20}\n    data={[\n      // Bottom area\n      {\n        topPoints: [\n          { x: 0, y: 150 },\n          { x: 100, y: 170 },\n          { x: 200, y: 140 },\n          { x: 300, y: 180 },\n          { x: 400, y: 130 },\n          { x: 500, y: 160 },\n        ],\n        bottomPoints: [\n          { x: 0, y: 280 },\n          { x: 100, y: 280 },\n          { x: 200, y: 280 },\n          { x: 300, y: 280 },\n          { x: 400, y: 280 },\n          { x: 500, y: 280 },\n        ],\n        style: {\n          fillColor: \"#3a86ff\",\n          fillOpacity: 0.7,\n          curve: curveMonotoneX,\n        },\n      },\n      // Middle area\n      {\n        topPoints: [\n          { x: 0, y: 100 },\n          { x: 100, y: 80 },\n          { x: 200, y: 120 },\n          { x: 300, y: 70 },\n          { x: 400, y: 110 },\n          { x: 500, y: 90 },\n        ],\n        bottomPoints: [\n          { x: 0, y: 150 },\n          { x: 100, y: 170 },\n          { x: 200, y: 140 },\n          { x: 300, y: 180 },\n          { x: 400, y: 130 },\n          { x: 500, y: 160 },\n        ],\n        style: {\n          fillColor: \"#ff006e\",\n          fillOpacity: 0.7,\n          curve: curveMonotoneX,\n        },\n      },\n      // Top area\n      {\n        topPoints: [\n          { x: 0, y: 50 },\n          { x: 100, y: 50 },\n          { x: 200, y: 50 },\n          { x: 300, y: 50 },\n          { x: 400, y: 50 },\n          { x: 500, y: 50 },\n        ],\n        bottomPoints: [\n          { x: 0, y: 100 },\n          { x: 100, y: 80 },\n          { x: 200, y: 120 },\n          { x: 300, y: 70 },\n          { x: 400, y: 110 },\n          { x: 500, y: 90 },\n        ],\n        style: {\n          fillColor: \"#80b918\",\n          fillOpacity: 0.7,\n          curve: curveMonotoneX,\n        },\n      },\n    ]}\n  />\n);",
+          "template": [
+            "const StackedAreas = () => (\n  <AreaPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[\n      // Bottom area\n      {\n        topPoints: [\n          { x: 0, y: 150 },\n          { x: 100, y: 170 },\n          { x: 200, y: 140 },\n          { x: 300, y: 180 },\n          { x: 400, y: 130 },\n          { x: 500, y: 160 },\n        ],\n        bottomPoints: [\n          { x: 0, y: 280 },\n          { x: 100, y: 280 },\n          { x: 200, y: 280 },\n          { x: 300, y: 280 },\n          { x: 400, y: 280 },\n          { x: 500, y: 280 },\n        ],\n        style: {\n          fillColor: \"#3a86ff\",\n          fillOpacity: 0.7,\n          curve: curveMonotoneX,\n        },\n      },\n      // Middle area\n      {\n        topPoints: [\n          { x: 0, y: 100 },\n          { x: 100, y: 80 },\n          { x: 200, y: 120 },\n          { x: 300, y: 70 },\n          { x: 400, y: 110 },\n          { x: 500, y: 90 },\n        ],\n        bottomPoints: [\n          { x: 0, y: 150 },\n          { x: 100, y: 170 },\n          { x: 200, y: 140 },\n          { x: 300, y: 180 },\n          { x: 400, y: 130 },\n          { x: 500, y: 160 },\n        ],\n        style: {\n          fillColor: \"#ff006e\",\n          fillOpacity: 0.7,\n          curve: curveMonotoneX,\n        },\n      },\n      // Top area\n      {\n        topPoints: [\n          { x: 0, y: 50 },\n          { x: 100, y: 50 },\n          { x: 200, y: 50 },\n          { x: 300, y: 50 },\n          { x: 400, y: 50 },\n          { x: 500, y: 50 },\n        ],\n        bottomPoints: [\n          { x: 0, y: 100 },\n          { x: 100, y: 80 },\n          { x: 200, y: 120 },\n          { x: 300, y: 70 },\n          { x: 400, y: 110 },\n          { x: 500, y: 90 },\n        ],\n        style: {\n          fillColor: \"#80b918\",\n          fillOpacity: 0.7,\n          curve: curveMonotoneX,\n        },\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-areaplot--time-series-data": {
+          "id": "plots-areaplot--time-series-data",
+          "name": "Time Series Data",
+          "snippet": "const TimeSeriesData = () => (\n  <AreaPlot\n    width={500}\n    height={300}\n    padding={20}\n    data={[\n      {\n        topPoints: Array.from({ length: 12 }, (_, i) => ({\n          x: new Date(2023, i, 1).getTime(),\n          y: 50 + Math.random() * 30,\n        })),\n        bottomPoints: Array.from({ length: 12 }, (_, i) => ({\n          x: new Date(2023, i, 1).getTime(),\n          y: 150 + Math.random() * 30,\n        })),\n        style: {\n          fillColor: \"#3a86ff\",\n          fillOpacity: 0.6,\n          strokeColor: \"#0d47a1\",\n          strokeWidth: 2,\n          curve: curveMonotoneX,\n        },\n      },\n    ]}\n    xScale={scaleTime()\n      .domain([new Date(2023, 0, 1), new Date(2023, 11, 1)])}\n    yScale={scaleLinear().domain([0, 200])}\n  />\n);",
+          "template": [
+            "const TimeSeriesData = () => (\n  <AreaPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[\n      {\n        topPoints: Array.from({ length: 12 }, (_, i) => ({\n          x: new Date(2023, i, 1).getTime(),\n          y: 50 + Math.random() * 30,\n        })),\n        bottomPoints: Array.from({ length: 12 }, (_, i) => ({\n          x: new Date(2023, i, 1).getTime(),\n          y: 150 + Math.random() * 30,\n        })),\n        style: {\n          fillColor: \"#3a86ff\",\n          fillOpacity: 0.6,\n          strokeColor: \"#0d47a1\",\n          strokeWidth: 2,\n          curve: curveMonotoneX,\n        },\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xScale",
+              "text": "\n    xScale={scaleTime()\n      .domain([new Date(2023, 0, 1), new Date(2023, 11, 1)])}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yScale",
+              "text": "\n    yScale={scaleLinear().domain([0, 200])}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data",
+                "xScale",
+                "yScale"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-areaplot--logarithmic-scales": {
+          "id": "plots-areaplot--logarithmic-scales",
+          "name": "Logarithmic Scales",
+          "snippet": "const LogarithmicScales = () => (\n  <AreaPlot\n    width={500}\n    height={300}\n    padding={20}\n    data={[\n      {\n        topPoints: [\n          { x: 1, y: 100 },\n          { x: 10, y: 200 },\n          { x: 100, y: 400 },\n          { x: 1000, y: 800 },\n        ],\n        bottomPoints: [\n          { x: 1, y: 50 },\n          { x: 10, y: 100 },\n          { x: 100, y: 200 },\n          { x: 1000, y: 400 },\n        ],\n        style: {\n          fillColor: \"#3a86ff\",\n          fillOpacity: 0.6,\n          strokeColor: \"#0d47a1\",\n          strokeWidth: 2,\n        },\n      },\n    ]}\n    xScale={scaleLog()}\n    yScale={scaleLog()}\n  />\n);",
+          "template": [
+            "const LogarithmicScales = () => (\n  <AreaPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[\n      {\n        topPoints: [\n          { x: 1, y: 100 },\n          { x: 10, y: 200 },\n          { x: 100, y: 400 },\n          { x: 1000, y: 800 },\n        ],\n        bottomPoints: [\n          { x: 1, y: 50 },\n          { x: 10, y: 100 },\n          { x: 100, y: 200 },\n          { x: 1000, y: 400 },\n        ],\n        style: {\n          fillColor: \"#3a86ff\",\n          fillOpacity: 0.6,\n          strokeColor: \"#0d47a1\",\n          strokeWidth: 2,\n        },\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xScale",
+              "text": "\n    xScale={scaleLog()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yScale",
+              "text": "\n    yScale={scaleLog()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data",
+                "xScale",
+                "yScale"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-areaplot--power-scale": {
+          "id": "plots-areaplot--power-scale",
+          "name": "Power Scale",
+          "snippet": "const PowerScale = () => (\n  <AreaPlot\n    width={500}\n    height={300}\n    padding={20}\n    data={[\n      {\n        topPoints: Array.from({ length: 10 }, (_, i) => ({\n          x: i * 50,\n          y: 50 + Math.pow(i, 2) * 2,\n        })),\n        bottomPoints: Array.from({ length: 10 }, (_, i) => ({\n          x: i * 50,\n          y: 10 + Math.pow(i, 2) * 1,\n        })),\n        style: {\n          fillColor: \"#ff006e\",\n          fillOpacity: 0.6,\n          strokeColor: \"#d00000\",\n          strokeWidth: 2,\n        },\n      },\n    ]}\n    xScale={scaleLinear()}\n    yScale={scalePow().exponent(2)}\n  />\n);",
+          "template": [
+            "const PowerScale = () => (\n  <AreaPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[\n      {\n        topPoints: Array.from({ length: 10 }, (_, i) => ({\n          x: i * 50,\n          y: 50 + Math.pow(i, 2) * 2,\n        })),\n        bottomPoints: Array.from({ length: 10 }, (_, i) => ({\n          x: i * 50,\n          y: 10 + Math.pow(i, 2) * 1,\n        })),\n        style: {\n          fillColor: \"#ff006e\",\n          fillOpacity: 0.6,\n          strokeColor: \"#d00000\",\n          strokeWidth: 2,\n        },\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xScale",
+              "text": "\n    xScale={scaleLinear()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yScale",
+              "text": "\n    yScale={scalePow().exponent(2)}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data",
+                "xScale",
+                "yScale"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-areaplot--interactive-area": {
+          "id": "plots-areaplot--interactive-area",
+          "name": "Interactive Area",
+          "snippet": "const InteractiveArea = () => (\n  <AreaPlot\n    width={500}\n    height={300}\n    padding={20}\n    data={generateAreaData()}\n    xMin={0}\n    xMax={500}\n    yMin={0}\n    yMax={300}\n    config={{\n      fillColor: \"#3a86ff\",\n      fillOpacity: 0.6,\n      strokeColor: \"#0d47a1\",\n      strokeWidth: 2,\n      className: styles.fadeTransition,\n      onMouseEnter: ({ event }) => {\n        const target = event.target as SVGPathElement;\n        target.style.fillOpacity = \"0.8\";\n        target.style.fill = \"#ff006e\";\n      },\n      onMouseLeave: ({ event }) => {\n        const target = event.target as SVGPathElement;\n        target.style.fillOpacity = \"\";\n        target.style.fill = \"\";\n      },\n      onClick: ({ index }) => {\n        alert(`Area ${index + 1} clicked!`);\n      },\n    }}\n  />\n);",
+          "template": [
+            "const InteractiveArea = () => (\n  <AreaPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={generateAreaData()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xMin",
+              "text": "\n    xMin={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xMax",
+              "text": "\n    xMax={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yMin",
+              "text": "\n    yMin={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yMax",
+              "text": "\n    yMax={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{\n      fillColor: \"#3a86ff\",\n      fillOpacity: 0.6,\n      strokeColor: \"#0d47a1\",\n      strokeWidth: 2,\n      className: styles.fadeTransition,\n      onMouseEnter: ({ event }) => {\n        const target = event.target as SVGPathElement;\n        target.style.fillOpacity = \"0.8\";\n        target.style.fill = \"#ff006e\";\n      },\n      onMouseLeave: ({ event }) => {\n        const target = event.target as SVGPathElement;\n        target.style.fillOpacity = \"\";\n        target.style.fill = \"\";\n      },\n      onClick: ({ index }) => {\n        alert(`Area ${index + 1} clicked!`);\n      },\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data",
+                "xMin",
+                "xMax",
+                "yMin",
+                "yMax",
+                "config"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-areaplot--custom-styling": {
+          "id": "plots-areaplot--custom-styling",
+          "name": "Custom Styling",
+          "snippet": "const CustomStyling = () => (\n  <AreaPlot\n    width={500}\n    height={300}\n    padding={20}\n    data={[\n      {\n        topPoints: [\n          { x: 0, y: 50 },\n          { x: 100, y: 70 },\n          { x: 200, y: 40 },\n          { x: 300, y: 80 },\n          { x: 400, y: 30 },\n          { x: 500, y: 60 },\n        ],\n        bottomPoints: [\n          { x: 0, y: 150 },\n          { x: 100, y: 180 },\n          { x: 200, y: 140 },\n          { x: 300, y: 190 },\n          { x: 400, y: 130 },\n          { x: 500, y: 170 },\n        ],\n        style: {\n          fillColor: \"#3a86ff\",\n          fillOpacity: 0.6,\n          strokeColor: \"#0d47a1\",\n          strokeWidth: 2,\n          className: styles.dropShadow,\n        },\n      },\n    ]}\n  />\n);",
+          "template": [
+            "const CustomStyling = () => (\n  <AreaPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[\n      {\n        topPoints: [\n          { x: 0, y: 50 },\n          { x: 100, y: 70 },\n          { x: 200, y: 40 },\n          { x: 300, y: 80 },\n          { x: 400, y: 30 },\n          { x: 500, y: 60 },\n        ],\n        bottomPoints: [\n          { x: 0, y: 150 },\n          { x: 100, y: 180 },\n          { x: 200, y: 140 },\n          { x: 300, y: 190 },\n          { x: 400, y: 130 },\n          { x: 500, y: 170 },\n        ],\n        style: {\n          fillColor: \"#3a86ff\",\n          fillOpacity: 0.6,\n          strokeColor: \"#0d47a1\",\n          strokeWidth: 2,\n          className: styles.dropShadow,\n        },\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-areaplot--with-padding": {
+          "id": "plots-areaplot--with-padding",
+          "name": "With Padding",
+          "snippet": "const WithPadding = () => (\n  <AreaPlot\n    width={500}\n    height={300}\n    padding={[40, 20, 30, 50]}\n    data={generateAreaData()}\n    xMin={0}\n    xMax={500}\n    yMin={0}\n    yMax={300}\n    config={{\n      fillColor: \"#3a86ff\",\n      fillOpacity: 0.6,\n      strokeColor: \"#0d47a1\", \n      strokeWidth: 2,\n    }}\n  />\n);",
+          "template": [
+            "const WithPadding = () => (\n  <AreaPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={[40, 20, 30, 50]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={generateAreaData()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xMin",
+              "text": "\n    xMin={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xMax",
+              "text": "\n    xMax={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yMin",
+              "text": "\n    yMin={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yMax",
+              "text": "\n    yMax={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{\n      fillColor: \"#3a86ff\",\n      fillOpacity: 0.6,\n      strokeColor: \"#0d47a1\", \n      strokeWidth: 2,\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data",
+                "xMin",
+                "xMax",
+                "yMin",
+                "yMax",
+                "config"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-areaplot--with-opacity": {
+          "id": "plots-areaplot--with-opacity",
+          "name": "With Opacity",
+          "snippet": "const WithOpacity = () => (\n  <AreaPlot\n    width={500}\n    height={300}\n    padding={20}\n    data={[\n      {\n        topPoints: [\n          { x: 0, y: 50 },\n          { x: 100, y: 70 },\n          { x: 200, y: 40 },\n          { x: 300, y: 80 },\n          { x: 400, y: 30 },\n          { x: 500, y: 60 },\n        ],\n        bottomPoints: [\n          { x: 0, y: 150 },\n          { x: 100, y: 180 },\n          { x: 200, y: 140 },\n          { x: 300, y: 190 },\n          { x: 400, y: 130 },\n          { x: 500, y: 170 },\n        ],\n        style: {\n          fillColor: \"#3a86ff\",\n          fillOpacity: 0.4,\n          strokeColor: \"#0d47a1\",\n          strokeWidth: 2,\n          strokeOpacity: 0.7,\n          opacity: 0.8,\n        },\n      },\n    ]}\n  />\n);",
+          "template": [
+            "const WithOpacity = () => (\n  <AreaPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[\n      {\n        topPoints: [\n          { x: 0, y: 50 },\n          { x: 100, y: 70 },\n          { x: 200, y: 40 },\n          { x: 300, y: 80 },\n          { x: 400, y: 30 },\n          { x: 500, y: 60 },\n        ],\n        bottomPoints: [\n          { x: 0, y: 150 },\n          { x: 100, y: 180 },\n          { x: 200, y: 140 },\n          { x: 300, y: 190 },\n          { x: 400, y: 130 },\n          { x: 500, y: 170 },\n        ],\n        style: {\n          fillColor: \"#3a86ff\",\n          fillOpacity: 0.4,\n          strokeColor: \"#0d47a1\",\n          strokeWidth: 2,\n          strokeOpacity: 0.7,\n          opacity: 0.8,\n        },\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-areaplot--with-events": {
+          "id": "plots-areaplot--with-events",
+          "name": "With Events",
+          "snippet": "const WithEvents = () => (\n  <AreaPlot\n    width={500}\n    height={300}\n    padding={20}\n    data={[\n      {\n        topPoints: [\n          { x: 0, y: 50 },\n          { x: 100, y: 70 },\n          { x: 200, y: 40 },\n          { x: 300, y: 80 },\n          { x: 400, y: 30 },\n          { x: 500, y: 60 },\n        ],\n        bottomPoints: [\n          { x: 0, y: 150 },\n          { x: 100, y: 180 },\n          { x: 200, y: 140 },\n          { x: 300, y: 190 },\n          { x: 400, y: 130 },\n          { x: 500, y: 170 },\n        ],\n      },\n    ]}\n    config={{\n      fillColor: \"#3a86ff\",\n      fillOpacity: 0.6,\n      strokeColor: \"#0d47a1\",\n      strokeWidth: 2,\n      onClick: ({ index }) => \n        alert(`Clicked area ${index}.`),\n      onMouseEnter: ({ event }) => (event.target as SVGPathElement).style.fill = \"#ff006e\",\n      onMouseLeave: ({ event }) => (event.target as SVGPathElement).style.fill = \"\",\n      onMouseDown: ({ event }) => (event.target as SVGPathElement).style.fillOpacity = \"0.8\",\n      onMouseUp: ({ event }) => (event.target as SVGPathElement).style.fillOpacity = \"0.6\",\n      onDoubleClick: () => alert(\"Double clicked!\"),\n      onContextMenu: () => alert(\"Context menu opened!\"),\n      onFocus: ({ event }) => (event.target as SVGPathElement).style.fill = \"#80b918\",\n      onBlur: ({ event }) => (event.target as SVGPathElement).style.fill = \"\",\n    }}\n  />\n);",
+          "template": [
+            "const WithEvents = () => (\n  <AreaPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[\n      {\n        topPoints: [\n          { x: 0, y: 50 },\n          { x: 100, y: 70 },\n          { x: 200, y: 40 },\n          { x: 300, y: 80 },\n          { x: 400, y: 30 },\n          { x: 500, y: 60 },\n        ],\n        bottomPoints: [\n          { x: 0, y: 150 },\n          { x: 100, y: 180 },\n          { x: 200, y: 140 },\n          { x: 300, y: 190 },\n          { x: 400, y: 130 },\n          { x: 500, y: 170 },\n        ],\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{\n      fillColor: \"#3a86ff\",\n      fillOpacity: 0.6,\n      strokeColor: \"#0d47a1\",\n      strokeWidth: 2,\n      onClick: ({ index }) => \n        alert(`Clicked area ${index}.`),\n      onMouseEnter: ({ event }) => (event.target as SVGPathElement).style.fill = \"#ff006e\",\n      onMouseLeave: ({ event }) => (event.target as SVGPathElement).style.fill = \"\",\n      onMouseDown: ({ event }) => (event.target as SVGPathElement).style.fillOpacity = \"0.8\",\n      onMouseUp: ({ event }) => (event.target as SVGPathElement).style.fillOpacity = \"0.6\",\n      onDoubleClick: () => alert(\"Double clicked!\"),\n      onContextMenu: () => alert(\"Context menu opened!\"),\n      onFocus: ({ event }) => (event.target as SVGPathElement).style.fill = \"#80b918\",\n      onBlur: ({ event }) => (event.target as SVGPathElement).style.fill = \"\",\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data",
+                "config"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

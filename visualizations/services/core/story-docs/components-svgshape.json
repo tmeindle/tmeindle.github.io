@@ -1,0 +1,273 @@
+{
+  "components": {
+    "components-svgshape": {
+      "id": "components-svgshape",
+      "name": "SvgShape",
+      "path": "./src/components/SvgShape/SvgShape.stories.tsx",
+      "import": "import { SvgShape, SvgWrapper } from 'react-visualizations';",
+      "stories": {
+        "components-svgshape--basic-shapes": {
+          "id": "components-svgshape--basic-shapes",
+          "name": "Basic Shapes",
+          "snippet": "const BasicShapes = () => (\n  <SvgWrapper width={600} height={300}>\n    {/* Path */}\n    <SvgShape as=\"path\" d=\"M 10 50 Q 50 10 90 50 T 170 50\" stroke=\"blue\" strokeWidth={2} fill=\"none\" />\n    <text x=\"10\" y=\"80\" fontSize=\"12\" fill=\"#666\">Path (Bezier curve)</text>\n    \n    {/* Circle */}\n    <SvgShape as=\"circle\" cx={250} cy={50} r={30} fill=\"red\" fillOpacity={0.7} />\n    <text x=\"220\" y=\"95\" fontSize=\"12\" fill=\"#666\">Circle</text>\n    \n    {/* Rectangle */}\n    <SvgShape as=\"rect\" x={320} y={20} width={60} height={40} fill=\"green\" stroke=\"darkgreen\" strokeWidth={2} />\n    <text x=\"330\" y=\"75\" fontSize=\"12\" fill=\"#666\">Rectangle</text>\n    \n    {/* Ellipse */}\n    <SvgShape as=\"ellipse\" cx={450} cy={50} rx={40} ry={25} fill=\"purple\" fillOpacity={0.6} />\n    <text x=\"420\" y=\"85\" fontSize=\"12\" fill=\"#666\">Ellipse</text>\n    \n    {/* Line */}\n    <SvgShape as=\"line\" x1={520} y1={20} x2={570} y2={70} stroke=\"orange\" strokeWidth={3} />\n    <text x=\"530\" y=\"85\" fontSize=\"12\" fill=\"#666\">Line</text>\n    \n    {/* Polygon */}\n    <SvgShape as=\"polygon\" points=\"10,150 50,120 90,150 70,190 30,190\" fill=\"cyan\" stroke=\"darkcyan\" strokeWidth={2} />\n    <text x=\"20\" y=\"210\" fontSize=\"12\" fill=\"#666\">Polygon (Pentagon)</text>\n    \n    {/* Polyline */}\n    <SvgShape as=\"polyline\" points=\"150,150 180,120 210,140 240,110 270,130\" stroke=\"magenta\" strokeWidth={3} fill=\"none\" />\n    <text x=\"170\" y=\"165\" fontSize=\"12\" fill=\"#666\">Polyline</text>\n    \n    {/* Text */}\n    <SvgShape as=\"text\" x={350} y={150} fontSize=\"18\" fill=\"navy\" fontWeight=\"bold\">\n      SVG Text\n    </SvgShape>\n    <text x=\"350\" y=\"170\" fontSize=\"12\" fill=\"#666\">Text Element</text>\n  </SvgWrapper>\n);",
+          "template": [
+            "const BasicShapes = () => (\n  <SvgWrapper width={600} height={300}>\n    {/* Path */}\n    <SvgShape as=\"path\" d=\"M 10 50 Q 50 10 90 50 T 170 50\" stroke=\"blue\" strokeWidth={2} fill=\"none\" />\n    <text x=\"10\" y=\"80\" fontSize=\"12\" fill=\"#666\">Path (Bezier curve)</text>\n    \n    {/* Circle */}\n    <SvgShape as=\"circle\" cx={250} cy={50} r={30} fill=\"red\" fillOpacity={0.7} />\n    <text x=\"220\" y=\"95\" fontSize=\"12\" fill=\"#666\">Circle</text>\n    \n    {/* Rectangle */}\n    <SvgShape as=\"rect\" x={320} y={20} width={60} height={40} fill=\"green\" stroke=\"darkgreen\" strokeWidth={2} />\n    <text x=\"330\" y=\"75\" fontSize=\"12\" fill=\"#666\">Rectangle</text>\n    \n    {/* Ellipse */}\n    <SvgShape as=\"ellipse\" cx={450} cy={50} rx={40} ry={25} fill=\"purple\" fillOpacity={0.6} />\n    <text x=\"420\" y=\"85\" fontSize=\"12\" fill=\"#666\">Ellipse</text>\n    \n    {/* Line */}\n    <SvgShape as=\"line\" x1={520} y1={20} x2={570} y2={70} stroke=\"orange\" strokeWidth={3} />\n    <text x=\"530\" y=\"85\" fontSize=\"12\" fill=\"#666\">Line</text>\n    \n    {/* Polygon */}\n    <SvgShape as=\"polygon\" points=\"10,150 50,120 90,150 70,190 30,190\" fill=\"cyan\" stroke=\"darkcyan\" strokeWidth={2} />\n    <text x=\"20\" y=\"210\" fontSize=\"12\" fill=\"#666\">Polygon (Pentagon)</text>\n    \n    {/* Polyline */}\n    <SvgShape as=\"polyline\" points=\"150,150 180,120 210,140 240,110 270,130\" stroke=\"magenta\" strokeWidth={3} fill=\"none\" />\n    <text x=\"170\" y=\"165\" fontSize=\"12\" fill=\"#666\">Polyline</text>\n    \n    {/* Text */}\n    <SvgShape as=\"text\" x={350} y={150} fontSize=\"18\" fill=\"navy\" fontWeight=\"bold\">\n      SVG Text\n    </SvgShape>\n    <text x=\"350\" y=\"170\" fontSize=\"12\" fill=\"#666\">Text Element</text>\n  </SvgWrapper>\n);"
+          ]
+        },
+        "components-svgshape--stroke-styles": {
+          "id": "components-svgshape--stroke-styles",
+          "name": "Stroke Styles",
+          "snippet": "const StrokeStyles = () => (\n  <SvgWrapper width={500} height={300}>\n    {/* Solid stroke */}\n    <SvgShape as=\"rect\" x={20} y={20} width={80} height={40} fill=\"lightblue\" stroke=\"blue\" strokeWidth={2} />\n    <text x=\"25\" y=\"75\" fontSize=\"12\" fill=\"#666\">Solid stroke</text>\n    \n    {/* Dashed stroke */}\n    <SvgShape as=\"rect\" x={130} y={20} width={80} height={40} fill=\"lightgreen\" stroke=\"green\" strokeWidth={2} strokeDasharray=\"5 3\" />\n    <text x=\"135\" y=\"75\" fontSize=\"12\" fill=\"#666\">Dashed stroke</text>\n    \n    {/* Dotted stroke */}\n    <SvgShape as=\"rect\" x={240} y={20} width={80} height={40} fill=\"lightcoral\" stroke=\"red\" strokeWidth={2} strokeDasharray=\"2 2\" />\n    <text x=\"250\" y=\"75\" fontSize=\"12\" fill=\"#666\">Dotted stroke</text>\n    \n    {/* Thick stroke */}\n    <SvgShape as=\"rect\" x={350} y={20} width={80} height={40} fill=\"lightyellow\" stroke=\"orange\" strokeWidth={6} />\n    <text x=\"365\" y=\"75\" fontSize=\"12\" fill=\"#666\">Thick stroke</text>\n    \n    {/* Variable opacity */}\n    <SvgShape as=\"circle\" cx={60} cy={140} r={25} fill=\"purple\" fillOpacity={0.3} stroke=\"purple\" strokeWidth={3} strokeOpacity={0.8} />\n    <text x=\"25\" y=\"180\" fontSize=\"12\" fill=\"#666\">Fill/stroke opacity</text>\n    \n    {/* No fill */}\n    <SvgShape as=\"circle\" cx={170} cy={140} r={25} fill=\"none\" stroke=\"teal\" strokeWidth={3} />\n    <text x=\"145\" y=\"180\" fontSize=\"12\" fill=\"#666\">No fill</text>\n    \n    {/* No stroke */}\n    <SvgShape as=\"circle\" cx={280} cy={140} r={25} fill=\"gold\" stroke=\"none\" />\n    <text x=\"255\" y=\"180\" fontSize=\"12\" fill=\"#666\">No stroke</text>\n    \n    {/* Complex dash pattern */}\n    <SvgShape as=\"circle\" cx={390} cy={140} r={25} fill=\"lightpink\" stroke=\"hotpink\" strokeWidth={3} strokeDasharray=\"10 5 3 5\" />\n    <text x=\"350\" y=\"180\" fontSize=\"12\" fill=\"#666\">Complex dash</text>\n  </SvgWrapper>\n);",
+          "template": [
+            "const StrokeStyles = () => (\n  <SvgWrapper width={500} height={300}>\n    {/* Solid stroke */}\n    <SvgShape as=\"rect\" x={20} y={20} width={80} height={40} fill=\"lightblue\" stroke=\"blue\" strokeWidth={2} />\n    <text x=\"25\" y=\"75\" fontSize=\"12\" fill=\"#666\">Solid stroke</text>\n    \n    {/* Dashed stroke */}\n    <SvgShape as=\"rect\" x={130} y={20} width={80} height={40} fill=\"lightgreen\" stroke=\"green\" strokeWidth={2} strokeDasharray=\"5 3\" />\n    <text x=\"135\" y=\"75\" fontSize=\"12\" fill=\"#666\">Dashed stroke</text>\n    \n    {/* Dotted stroke */}\n    <SvgShape as=\"rect\" x={240} y={20} width={80} height={40} fill=\"lightcoral\" stroke=\"red\" strokeWidth={2} strokeDasharray=\"2 2\" />\n    <text x=\"250\" y=\"75\" fontSize=\"12\" fill=\"#666\">Dotted stroke</text>\n    \n    {/* Thick stroke */}\n    <SvgShape as=\"rect\" x={350} y={20} width={80} height={40} fill=\"lightyellow\" stroke=\"orange\" strokeWidth={6} />\n    <text x=\"365\" y=\"75\" fontSize=\"12\" fill=\"#666\">Thick stroke</text>\n    \n    {/* Variable opacity */}\n    <SvgShape as=\"circle\" cx={60} cy={140} r={25} fill=\"purple\" fillOpacity={0.3} stroke=\"purple\" strokeWidth={3} strokeOpacity={0.8} />\n    <text x=\"25\" y=\"180\" fontSize=\"12\" fill=\"#666\">Fill/stroke opacity</text>\n    \n    {/* No fill */}\n    <SvgShape as=\"circle\" cx={170} cy={140} r={25} fill=\"none\" stroke=\"teal\" strokeWidth={3} />\n    <text x=\"145\" y=\"180\" fontSize=\"12\" fill=\"#666\">No fill</text>\n    \n    {/* No stroke */}\n    <SvgShape as=\"circle\" cx={280} cy={140} r={25} fill=\"gold\" stroke=\"none\" />\n    <text x=\"255\" y=\"180\" fontSize=\"12\" fill=\"#666\">No stroke</text>\n    \n    {/* Complex dash pattern */}\n    <SvgShape as=\"circle\" cx={390} cy={140} r={25} fill=\"lightpink\" stroke=\"hotpink\" strokeWidth={3} strokeDasharray=\"10 5 3 5\" />\n    <text x=\"350\" y=\"180\" fontSize=\"12\" fill=\"#666\">Complex dash</text>\n  </SvgWrapper>\n);"
+          ]
+        },
+        "components-svgshape--transformations": {
+          "id": "components-svgshape--transformations",
+          "name": "Transformations",
+          "snippet": "const Transformations = () => (\n  <SvgWrapper width={600} height={400}>\n    {/* Reference shape */}\n    <SvgShape as=\"rect\" x={50} y={50} width={60} height={40} fill=\"lightgray\" stroke=\"gray\" strokeWidth={1} />\n    <text x=\"55\" y=\"105\" fontSize=\"12\" fill=\"#666\">Original</text>\n    \n    {/* Rotation */}\n    <SvgShape as=\"rect\" x={50} y={50} width={60} height={40} fill=\"lightblue\" stroke=\"blue\" strokeWidth={2} \n              transform=\"rotate(30deg)\" transformOrigin=\"center\" />\n    <text x=\"150\" y=\"70\" fontSize=\"12\" fill=\"#666\">Rotated 30°</text>\n    \n    {/* Scale */}\n    <SvgShape as=\"rect\" x={50} y={150} width={60} height={40} fill=\"lightgreen\" stroke=\"green\" strokeWidth={2}\n              transform=\"scale(1.5)\" transformOrigin=\"center\" />\n    <text x=\"150\" y=\"180\" fontSize=\"12\" fill=\"#666\">Scaled 1.5x</text>\n    \n    {/* Skew */}\n    <SvgShape as=\"rect\" x={50} y={250} width={60} height={40} fill=\"lightcoral\" stroke=\"red\" strokeWidth={2}\n              transform=\"skewX(20deg)\" transformOrigin=\"center\" />\n    <text x=\"150\" y=\"280\" fontSize=\"12\" fill=\"#666\">Skewed X 20°</text>\n    \n    {/* Translate */}\n    <SvgShape as=\"rect\" x={50} y={50} width={60} height={40} fill=\"lightyellow\" stroke=\"orange\" strokeWidth={2}\n              transform=\"translate(200px, 100px)\" />\n    <text x=\"350\" y=\"170\" fontSize=\"12\" fill=\"#666\">Translated</text>\n    \n    {/* Combined transforms */}\n    <SvgShape as=\"rect\" x={50} y={50} width={60} height={40} fill=\"lightpink\" stroke=\"hotpink\" strokeWidth={2}\n              transform=\"rotate(45deg) scale(0.8) translate(300px, 150px)\" transformOrigin=\"center\" />\n    <text x=\"450\" y=\"280\" fontSize=\"12\" fill=\"#666\">Combined</text>\n  </SvgWrapper>\n);",
+          "template": [
+            "const Transformations = () => (\n  <SvgWrapper width={600} height={400}>\n    {/* Reference shape */}\n    <SvgShape as=\"rect\" x={50} y={50} width={60} height={40} fill=\"lightgray\" stroke=\"gray\" strokeWidth={1} />\n    <text x=\"55\" y=\"105\" fontSize=\"12\" fill=\"#666\">Original</text>\n    \n    {/* Rotation */}\n    <SvgShape as=\"rect\" x={50} y={50} width={60} height={40} fill=\"lightblue\" stroke=\"blue\" strokeWidth={2} \n              transform=\"rotate(30deg)\" transformOrigin=\"center\" />\n    <text x=\"150\" y=\"70\" fontSize=\"12\" fill=\"#666\">Rotated 30°</text>\n    \n    {/* Scale */}\n    <SvgShape as=\"rect\" x={50} y={150} width={60} height={40} fill=\"lightgreen\" stroke=\"green\" strokeWidth={2}\n              transform=\"scale(1.5)\" transformOrigin=\"center\" />\n    <text x=\"150\" y=\"180\" fontSize=\"12\" fill=\"#666\">Scaled 1.5x</text>\n    \n    {/* Skew */}\n    <SvgShape as=\"rect\" x={50} y={250} width={60} height={40} fill=\"lightcoral\" stroke=\"red\" strokeWidth={2}\n              transform=\"skewX(20deg)\" transformOrigin=\"center\" />\n    <text x=\"150\" y=\"280\" fontSize=\"12\" fill=\"#666\">Skewed X 20°</text>\n    \n    {/* Translate */}\n    <SvgShape as=\"rect\" x={50} y={50} width={60} height={40} fill=\"lightyellow\" stroke=\"orange\" strokeWidth={2}\n              transform=\"translate(200px, 100px)\" />\n    <text x=\"350\" y=\"170\" fontSize=\"12\" fill=\"#666\">Translated</text>\n    \n    {/* Combined transforms */}\n    <SvgShape as=\"rect\" x={50} y={50} width={60} height={40} fill=\"lightpink\" stroke=\"hotpink\" strokeWidth={2}\n              transform=\"rotate(45deg) scale(0.8) translate(300px, 150px)\" transformOrigin=\"center\" />\n    <text x=\"450\" y=\"280\" fontSize=\"12\" fill=\"#666\">Combined</text>\n  </SvgWrapper>\n);"
+          ]
+        },
+        "components-svgshape--transform-origins": {
+          "id": "components-svgshape--transform-origins",
+          "name": "Transform Origins",
+          "snippet": "const TransformOrigins = () => (\n  <SvgWrapper width={500} height={350}>\n    {/* Grid for reference */}\n    <defs>\n      <pattern id=\"transformGrid\" width=\"20\" height=\"20\" patternUnits=\"userSpaceOnUse\">\n        <path d=\"M 20 0 L 0 0 0 20\" fill=\"none\" stroke=\"#f0f0f0\" strokeWidth=\"1\"/>\n      </pattern>\n    </defs>\n    <rect width=\"100%\" height=\"100%\" fill=\"url(#transformGrid)\" />\n    \n    {/* Origin markers */}\n    <circle cx=\"100\" cy=\"80\" r=\"2\" fill=\"red\" />\n    <circle cx=\"250\" cy=\"80\" r=\"2\" fill=\"red\" />\n    <circle cx=\"400\" cy=\"80\" r=\"2\" fill=\"red\" />\n    <circle cx=\"100\" cy=\"180\" r=\"2\" fill=\"red\" />\n    <circle cx=\"250\" cy=\"180\" r=\"2\" fill=\"red\" />\n    <circle cx=\"400\" cy=\"180\" r=\"2\" fill=\"red\" />\n    <circle cx=\"100\" cy=\"280\" r=\"2\" fill=\"red\" />\n    <circle cx=\"250\" cy=\"280\" r=\"2\" fill=\"red\" />\n    <circle cx=\"400\" cy=\"280\" r=\"2\" fill=\"red\" />\n    \n    {/* Transform origin demonstrations with rotation */}\n    <SvgShape as=\"rect\" x={80} y={60} width={40} height={20} fill=\"blue\" fillOpacity={0.7}\n              transform=\"rotate(45deg)\" transformOrigin=\"left top\" />\n    <text x=\"70\" y=\"110\" fontSize=\"10\" fill=\"#666\">left top</text>\n    \n    <SvgShape as=\"rect\" x={230} y={60} width={40} height={20} fill=\"green\" fillOpacity={0.7}\n              transform=\"rotate(45deg)\" transformOrigin=\"center top\" />\n    <text x=\"220\" y=\"110\" fontSize=\"10\" fill=\"#666\">center top</text>\n    \n    <SvgShape as=\"rect\" x={380} y={60} width={40} height={20} fill=\"purple\" fillOpacity={0.7}\n              transform=\"rotate(45deg)\" transformOrigin=\"right top\" />\n    <text x=\"370\" y=\"110\" fontSize=\"10\" fill=\"#666\">right top</text>\n    \n    <SvgShape as=\"rect\" x={80} y={160} width={40} height={20} fill=\"orange\" fillOpacity={0.7}\n              transform=\"rotate(45deg)\" transformOrigin=\"left center\" />\n    <text x=\"70\" y=\"210\" fontSize=\"10\" fill=\"#666\">left center</text>\n    \n    <SvgShape as=\"rect\" x={230} y={160} width={40} height={20} fill=\"red\" fillOpacity={0.7}\n              transform=\"rotate(45deg)\" transformOrigin=\"center\" />\n    <text x=\"230\" y=\"210\" fontSize=\"10\" fill=\"#666\">center</text>\n    \n    <SvgShape as=\"rect\" x={380} y={160} width={40} height={20} fill=\"brown\" fillOpacity={0.7}\n              transform=\"rotate(45deg)\" transformOrigin=\"right center\" />\n    <text x=\"365\" y=\"210\" fontSize=\"10\" fill=\"#666\">right center</text>\n    \n    <SvgShape as=\"rect\" x={80} y={260} width={40} height={20} fill=\"navy\" fillOpacity={0.7}\n              transform=\"rotate(45deg)\" transformOrigin=\"left bottom\" />\n    <text x=\"70\" y=\"310\" fontSize=\"10\" fill=\"#666\">left bottom</text>\n    \n    <SvgShape as=\"rect\" x={230} y={260} width={40} height={20} fill=\"darkgreen\" fillOpacity={0.7}\n              transform=\"rotate(45deg)\" transformOrigin=\"center bottom\" />\n    <text x=\"215\" y=\"310\" fontSize=\"10\" fill=\"#666\">center bottom</text>\n    \n    <SvgShape as=\"rect\" x={380} y={260} width={40} height={20} fill=\"maroon\" fillOpacity={0.7}\n              transform=\"rotate(45deg)\" transformOrigin=\"right bottom\" />\n    <text x=\"365\" y=\"310\" fontSize=\"10\" fill=\"#666\">right bottom</text>\n    \n    <text x=\"10\" y=\"20\" fontSize=\"14\" fontWeight=\"bold\" fill=\"#333\">Transform Origins (45° rotation)</text>\n  </SvgWrapper>\n);",
+          "template": [
+            "const TransformOrigins = () => (\n  <SvgWrapper width={500} height={350}>\n    {/* Grid for reference */}\n    <defs>\n      <pattern id=\"transformGrid\" width=\"20\" height=\"20\" patternUnits=\"userSpaceOnUse\">\n        <path d=\"M 20 0 L 0 0 0 20\" fill=\"none\" stroke=\"#f0f0f0\" strokeWidth=\"1\"/>\n      </pattern>\n    </defs>\n    <rect width=\"100%\" height=\"100%\" fill=\"url(#transformGrid)\" />\n    \n    {/* Origin markers */}\n    <circle cx=\"100\" cy=\"80\" r=\"2\" fill=\"red\" />\n    <circle cx=\"250\" cy=\"80\" r=\"2\" fill=\"red\" />\n    <circle cx=\"400\" cy=\"80\" r=\"2\" fill=\"red\" />\n    <circle cx=\"100\" cy=\"180\" r=\"2\" fill=\"red\" />\n    <circle cx=\"250\" cy=\"180\" r=\"2\" fill=\"red\" />\n    <circle cx=\"400\" cy=\"180\" r=\"2\" fill=\"red\" />\n    <circle cx=\"100\" cy=\"280\" r=\"2\" fill=\"red\" />\n    <circle cx=\"250\" cy=\"280\" r=\"2\" fill=\"red\" />\n    <circle cx=\"400\" cy=\"280\" r=\"2\" fill=\"red\" />\n    \n    {/* Transform origin demonstrations with rotation */}\n    <SvgShape as=\"rect\" x={80} y={60} width={40} height={20} fill=\"blue\" fillOpacity={0.7}\n              transform=\"rotate(45deg)\" transformOrigin=\"left top\" />\n    <text x=\"70\" y=\"110\" fontSize=\"10\" fill=\"#666\">left top</text>\n    \n    <SvgShape as=\"rect\" x={230} y={60} width={40} height={20} fill=\"green\" fillOpacity={0.7}\n              transform=\"rotate(45deg)\" transformOrigin=\"center top\" />\n    <text x=\"220\" y=\"110\" fontSize=\"10\" fill=\"#666\">center top</text>\n    \n    <SvgShape as=\"rect\" x={380} y={60} width={40} height={20} fill=\"purple\" fillOpacity={0.7}\n              transform=\"rotate(45deg)\" transformOrigin=\"right top\" />\n    <text x=\"370\" y=\"110\" fontSize=\"10\" fill=\"#666\">right top</text>\n    \n    <SvgShape as=\"rect\" x={80} y={160} width={40} height={20} fill=\"orange\" fillOpacity={0.7}\n              transform=\"rotate(45deg)\" transformOrigin=\"left center\" />\n    <text x=\"70\" y=\"210\" fontSize=\"10\" fill=\"#666\">left center</text>\n    \n    <SvgShape as=\"rect\" x={230} y={160} width={40} height={20} fill=\"red\" fillOpacity={0.7}\n              transform=\"rotate(45deg)\" transformOrigin=\"center\" />\n    <text x=\"230\" y=\"210\" fontSize=\"10\" fill=\"#666\">center</text>\n    \n    <SvgShape as=\"rect\" x={380} y={160} width={40} height={20} fill=\"brown\" fillOpacity={0.7}\n              transform=\"rotate(45deg)\" transformOrigin=\"right center\" />\n    <text x=\"365\" y=\"210\" fontSize=\"10\" fill=\"#666\">right center</text>\n    \n    <SvgShape as=\"rect\" x={80} y={260} width={40} height={20} fill=\"navy\" fillOpacity={0.7}\n              transform=\"rotate(45deg)\" transformOrigin=\"left bottom\" />\n    <text x=\"70\" y=\"310\" fontSize=\"10\" fill=\"#666\">left bottom</text>\n    \n    <SvgShape as=\"rect\" x={230} y={260} width={40} height={20} fill=\"darkgreen\" fillOpacity={0.7}\n              transform=\"rotate(45deg)\" transformOrigin=\"center bottom\" />\n    <text x=\"215\" y=\"310\" fontSize=\"10\" fill=\"#666\">center bottom</text>\n    \n    <SvgShape as=\"rect\" x={380} y={260} width={40} height={20} fill=\"maroon\" fillOpacity={0.7}\n              transform=\"rotate(45deg)\" transformOrigin=\"right bottom\" />\n    <text x=\"365\" y=\"310\" fontSize=\"10\" fill=\"#666\">right bottom</text>\n    \n    <text x=\"10\" y=\"20\" fontSize=\"14\" fontWeight=\"bold\" fill=\"#333\">Transform Origins (45° rotation)</text>\n  </SvgWrapper>\n);"
+          ]
+        },
+        "components-svgshape--interactive-effects": {
+          "id": "components-svgshape--interactive-effects",
+          "name": "Interactive Effects",
+          "snippet": "const InteractiveEffects = () => (\n  <SvgWrapper width={500} height={300}>\n    {/* Hover effects */}\n    <SvgShape as=\"rect\" x={50} y={50} width={80} height={50} fill=\"lightblue\" stroke=\"blue\" strokeWidth={2}\n              cursor=\"pointer\" className={styles.hoverEffect} />\n    <text x=\"60\" y=\"120\" fontSize=\"12\" fill=\"#666\">Hover me</text>\n    \n    {/* Pointer events */}\n    <SvgShape as=\"rect\" x={180} y={50} width={80} height={50} fill=\"lightgray\" stroke=\"gray\" strokeWidth={2}\n              pointerEvents=\"none\" />\n    <text x=\"185\" y=\"120\" fontSize=\"12\" fill=\"#666\">No pointer events</text>\n    \n    {/* Different cursors */}\n    <SvgShape as=\"circle\" cx={350} cy={75} r={30} fill=\"lightgreen\" stroke=\"green\" strokeWidth={2}\n              cursor=\"grab\" />\n    <text x=\"325\" y=\"120\" fontSize=\"12\" fill=\"#666\">Grab cursor</text>\n    \n    {/* Transition effects */}\n    <SvgShape as=\"polygon\" points=\"50,170 90,150 130,170 110,210 70,210\" fill=\"lightyellow\" stroke=\"orange\" strokeWidth={2}\n              transition=\"all 0.3s ease\" className={styles.hoverEffect} cursor=\"pointer\" />\n    <text x=\"70\" y=\"230\" fontSize=\"12\" fill=\"#666\">Smooth transition</text>\n    \n    {/* Opacity effects */}\n    <SvgShape as=\"ellipse\" cx={280} cy={190} rx={40} ry={25} fill=\"lightpink\" stroke=\"hotpink\" strokeWidth={2}\n              opacity={0.7} cursor=\"pointer\" />\n    <text x=\"250\" y=\"230\" fontSize=\"12\" fill=\"#666\">Semi-transparent</text>\n    \n    {/* Complex interaction */}\n    <SvgShape as=\"path\" d=\"M 380 170 Q 420 150 460 170 T 540 170\" stroke=\"purple\" strokeWidth={4} fill=\"none\"\n              cursor=\"pointer\" transition=\"all 0.2s ease\" className={styles.hoverEffect} />\n    <text x=\"430\" y=\"200\" fontSize=\"12\" fill=\"#666\">Interactive path</text>\n  </SvgWrapper>\n);",
+          "template": [
+            "const InteractiveEffects = () => (\n  <SvgWrapper width={500} height={300}>\n    {/* Hover effects */}\n    <SvgShape as=\"rect\" x={50} y={50} width={80} height={50} fill=\"lightblue\" stroke=\"blue\" strokeWidth={2}\n              cursor=\"pointer\" className={styles.hoverEffect} />\n    <text x=\"60\" y=\"120\" fontSize=\"12\" fill=\"#666\">Hover me</text>\n    \n    {/* Pointer events */}\n    <SvgShape as=\"rect\" x={180} y={50} width={80} height={50} fill=\"lightgray\" stroke=\"gray\" strokeWidth={2}\n              pointerEvents=\"none\" />\n    <text x=\"185\" y=\"120\" fontSize=\"12\" fill=\"#666\">No pointer events</text>\n    \n    {/* Different cursors */}\n    <SvgShape as=\"circle\" cx={350} cy={75} r={30} fill=\"lightgreen\" stroke=\"green\" strokeWidth={2}\n              cursor=\"grab\" />\n    <text x=\"325\" y=\"120\" fontSize=\"12\" fill=\"#666\">Grab cursor</text>\n    \n    {/* Transition effects */}\n    <SvgShape as=\"polygon\" points=\"50,170 90,150 130,170 110,210 70,210\" fill=\"lightyellow\" stroke=\"orange\" strokeWidth={2}\n              transition=\"all 0.3s ease\" className={styles.hoverEffect} cursor=\"pointer\" />\n    <text x=\"70\" y=\"230\" fontSize=\"12\" fill=\"#666\">Smooth transition</text>\n    \n    {/* Opacity effects */}\n    <SvgShape as=\"ellipse\" cx={280} cy={190} rx={40} ry={25} fill=\"lightpink\" stroke=\"hotpink\" strokeWidth={2}\n              opacity={0.7} cursor=\"pointer\" />\n    <text x=\"250\" y=\"230\" fontSize=\"12\" fill=\"#666\">Semi-transparent</text>\n    \n    {/* Complex interaction */}\n    <SvgShape as=\"path\" d=\"M 380 170 Q 420 150 460 170 T 540 170\" stroke=\"purple\" strokeWidth={4} fill=\"none\"\n              cursor=\"pointer\" transition=\"all 0.2s ease\" className={styles.hoverEffect} />\n    <text x=\"430\" y=\"200\" fontSize=\"12\" fill=\"#666\">Interactive path</text>\n  </SvgWrapper>\n);"
+          ]
+        },
+        "components-svgshape--shape-rendering": {
+          "id": "components-svgshape--shape-rendering",
+          "name": "Shape Rendering",
+          "snippet": "const ShapeRendering = () => (\n  <SvgWrapper width={600} height={200}>\n    {/* Auto rendering */}\n    <SvgShape as=\"rect\" x={20} y={20} width={100} height={80} fill=\"lightblue\" stroke=\"blue\" strokeWidth={1}\n              shapeRendering=\"auto\" />\n    <text x=\"30\" y=\"120\" fontSize=\"12\" fill=\"#666\">auto</text>\n    \n    {/* Crisp edges */}\n    <SvgShape as=\"rect\" x={160} y={20} width={100} height={80} fill=\"lightgreen\" stroke=\"green\" strokeWidth={1}\n              shapeRendering=\"crispEdges\" />\n    <text x=\"175\" y=\"120\" fontSize=\"12\" fill=\"#666\">crispEdges</text>\n    \n    {/* Geometric precision */}\n    <SvgShape as=\"rect\" x={300} y={20} width={100} height={80} fill=\"lightcoral\" stroke=\"red\" strokeWidth={1}\n              shapeRendering=\"geometricPrecision\" />\n    <text x=\"305\" y=\"120\" fontSize=\"12\" fill=\"#666\">geometricPrecision</text>\n    \n    {/* Optimize speed */}\n    <SvgShape as=\"rect\" x={440} y={20} width={100} height={80} fill=\"lightyellow\" stroke=\"orange\" strokeWidth={1}\n              shapeRendering=\"optimizeSpeed\" />\n    <text x=\"460\" y=\"120\" fontSize=\"12\" fill=\"#666\">optimizeSpeed</text>\n    \n    <text x=\"10\" y=\"160\" fontSize=\"14\" fontWeight=\"bold\" fill=\"#333\">Shape Rendering Comparison</text>\n    <text x=\"10\" y=\"180\" fontSize=\"12\" fill=\"#666\">Different rendering optimizations for SVG shapes</text>\n  </SvgWrapper>\n);",
+          "template": [
+            "const ShapeRendering = () => (\n  <SvgWrapper width={600} height={200}>\n    {/* Auto rendering */}\n    <SvgShape as=\"rect\" x={20} y={20} width={100} height={80} fill=\"lightblue\" stroke=\"blue\" strokeWidth={1}\n              shapeRendering=\"auto\" />\n    <text x=\"30\" y=\"120\" fontSize=\"12\" fill=\"#666\">auto</text>\n    \n    {/* Crisp edges */}\n    <SvgShape as=\"rect\" x={160} y={20} width={100} height={80} fill=\"lightgreen\" stroke=\"green\" strokeWidth={1}\n              shapeRendering=\"crispEdges\" />\n    <text x=\"175\" y=\"120\" fontSize=\"12\" fill=\"#666\">crispEdges</text>\n    \n    {/* Geometric precision */}\n    <SvgShape as=\"rect\" x={300} y={20} width={100} height={80} fill=\"lightcoral\" stroke=\"red\" strokeWidth={1}\n              shapeRendering=\"geometricPrecision\" />\n    <text x=\"305\" y=\"120\" fontSize=\"12\" fill=\"#666\">geometricPrecision</text>\n    \n    {/* Optimize speed */}\n    <SvgShape as=\"rect\" x={440} y={20} width={100} height={80} fill=\"lightyellow\" stroke=\"orange\" strokeWidth={1}\n              shapeRendering=\"optimizeSpeed\" />\n    <text x=\"460\" y=\"120\" fontSize=\"12\" fill=\"#666\">optimizeSpeed</text>\n    \n    <text x=\"10\" y=\"160\" fontSize=\"14\" fontWeight=\"bold\" fill=\"#333\">Shape Rendering Comparison</text>\n    <text x=\"10\" y=\"180\" fontSize=\"12\" fill=\"#666\">Different rendering optimizations for SVG shapes</text>\n  </SvgWrapper>\n);"
+          ]
+        },
+        "components-svgshape--advanced-paths": {
+          "id": "components-svgshape--advanced-paths",
+          "name": "Advanced Paths",
+          "snippet": "const AdvancedPaths = () => (\n  <SvgWrapper width={500} height={300}>\n    {/* Smooth curve */}\n    <SvgShape as=\"path\" d=\"M 20 50 Q 80 20 140 50 T 260 50\" stroke=\"blue\" strokeWidth={3} fill=\"none\" />\n    <text x=\"20\" y=\"80\" fontSize=\"12\" fill=\"#666\">Quadratic Bezier</text>\n    \n    {/* Complex path */}\n    <SvgShape as=\"path\" d=\"M 20 120 C 20 120, 50 90, 80 120 S 140 150, 170 120\" stroke=\"green\" strokeWidth={3} fill=\"none\" />\n    <text x=\"20\" y=\"150\" fontSize=\"12\" fill=\"#666\">Cubic Bezier</text>\n    \n    {/* Filled path */}\n    <SvgShape as=\"path\" d=\"M 300 50 L 350 80 L 400 50 L 380 100 L 320 100 Z\" fill=\"lightpink\" stroke=\"hotpink\" strokeWidth={2} />\n    <text x=\"330\" y=\"130\" fontSize=\"12\" fill=\"#666\">Closed path (star)</text>\n    \n    {/* Arc path */}\n    <SvgShape as=\"path\" d=\"M 300 180 A 40 30 0 1 1 380 180\" stroke=\"purple\" strokeWidth={3} fill=\"none\" />\n    <text x=\"320\" y=\"210\" fontSize=\"12\" fill=\"#666\">Arc path</text>\n    \n    {/* Dashed complex path */}\n    <SvgShape as=\"path\" d=\"M 20 200 Q 60 170 100 200 T 180 200 L 200 230 L 160 250 L 120 230 Z\" \n              stroke=\"orange\" strokeWidth={2} fill=\"lightyellow\" strokeDasharray=\"8 4\" />\n    <text x=\"20\" y=\"270\" fontSize=\"12\" fill=\"#666\">Complex dashed path</text>\n  </SvgWrapper>\n);",
+          "template": [
+            "const AdvancedPaths = () => (\n  <SvgWrapper width={500} height={300}>\n    {/* Smooth curve */}\n    <SvgShape as=\"path\" d=\"M 20 50 Q 80 20 140 50 T 260 50\" stroke=\"blue\" strokeWidth={3} fill=\"none\" />\n    <text x=\"20\" y=\"80\" fontSize=\"12\" fill=\"#666\">Quadratic Bezier</text>\n    \n    {/* Complex path */}\n    <SvgShape as=\"path\" d=\"M 20 120 C 20 120, 50 90, 80 120 S 140 150, 170 120\" stroke=\"green\" strokeWidth={3} fill=\"none\" />\n    <text x=\"20\" y=\"150\" fontSize=\"12\" fill=\"#666\">Cubic Bezier</text>\n    \n    {/* Filled path */}\n    <SvgShape as=\"path\" d=\"M 300 50 L 350 80 L 400 50 L 380 100 L 320 100 Z\" fill=\"lightpink\" stroke=\"hotpink\" strokeWidth={2} />\n    <text x=\"330\" y=\"130\" fontSize=\"12\" fill=\"#666\">Closed path (star)</text>\n    \n    {/* Arc path */}\n    <SvgShape as=\"path\" d=\"M 300 180 A 40 30 0 1 1 380 180\" stroke=\"purple\" strokeWidth={3} fill=\"none\" />\n    <text x=\"320\" y=\"210\" fontSize=\"12\" fill=\"#666\">Arc path</text>\n    \n    {/* Dashed complex path */}\n    <SvgShape as=\"path\" d=\"M 20 200 Q 60 170 100 200 T 180 200 L 200 230 L 160 250 L 120 230 Z\" \n              stroke=\"orange\" strokeWidth={2} fill=\"lightyellow\" strokeDasharray=\"8 4\" />\n    <text x=\"20\" y=\"270\" fontSize=\"12\" fill=\"#666\">Complex dashed path</text>\n  </SvgWrapper>\n);"
+          ]
+        },
+        "components-svgshape--interactive-controls": {
+          "id": "components-svgshape--interactive-controls",
+          "name": "Interactive Controls",
+          "snippet": "const InteractiveControls = (args) => <SvgWrapper width={300} height={200}>\n  <SvgShape\n    as=\"rect\"\n    x={50}\n    y={50}\n    width={100}\n    height={60}\n    fill=\"#4285f4\"\n    stroke=\"#1a73e8\"\n    strokeWidth={2}\n    fillOpacity={1}\n    strokeOpacity={1}\n    opacity={1}\n    transform=\"none\"\n    transformOrigin=\"center\"\n    shapeRendering=\"auto\"\n    cursor=\"default\"\n  />\n  {args.as === 'circle' && <circle cx={args.x} cy={args.y} r=\"2\" fill=\"red\" opacity=\"0.5\" />}\n  {args.as === 'rect' && <circle cx={+(args.x || 0)} cy={+(args.y || 0)} r=\"2\" fill=\"red\" opacity=\"0.5\" />}\n</SvgWrapper>;",
+          "template": [
+            "const InteractiveControls = (args) => <SvgWrapper width={300} height={200}>\n  <SvgShape",
+            {
+              "kind": "attr",
+              "arg": "as",
+              "text": "\n    as=\"rect\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "x",
+              "text": "\n    x={50}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "y",
+              "text": "\n    y={50}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={100}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={60}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fill",
+              "text": "\n    fill=\"#4285f4\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "stroke",
+              "text": "\n    stroke=\"#1a73e8\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeWidth",
+              "text": "\n    strokeWidth={2}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fillOpacity",
+              "text": "\n    fillOpacity={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeOpacity",
+              "text": "\n    strokeOpacity={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "opacity",
+              "text": "\n    opacity={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "transform",
+              "text": "\n    transform=\"none\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "transformOrigin",
+              "text": "\n    transformOrigin=\"center\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "shapeRendering",
+              "text": "\n    shapeRendering=\"auto\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "cursor",
+              "text": "\n    cursor=\"default\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "as",
+                "x",
+                "y",
+                "width",
+                "height",
+                "fill",
+                "stroke",
+                "strokeWidth",
+                "fillOpacity",
+                "strokeOpacity",
+                "opacity",
+                "transform",
+                "transformOrigin",
+                "shapeRendering",
+                "cursor"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n  {args.as === 'circle' && <circle cx={args.x} cy={args.y} r=\"2\" fill=\"red\" opacity=\"0.5\" />}\n  {args.as === 'rect' && <circle cx={+(args.x || 0)} cy={+(args.y || 0)} r=\"2\" fill=\"red\" opacity=\"0.5\" />}\n</SvgWrapper>;"
+          ]
+        },
+        "components-svgshape--experimental-playground": {
+          "id": "components-svgshape--experimental-playground",
+          "name": "Experimental Playground",
+          "snippet": "const ExperimentalPlayground = () => <SvgWrapper width={300} height={200}>\n  <defs>\n    <pattern id=\"playgroundGrid\" width=\"10\" height=\"10\" patternUnits=\"userSpaceOnUse\">\n      <path d=\"M 10 0 L 0 0 0 10\" fill=\"none\" stroke=\"#f8f8f8\" strokeWidth=\"0.5\"/>\n    </pattern>\n  </defs>\n  <rect width=\"100%\" height=\"100%\" fill=\"url(#playgroundGrid)\" />\n  \n  <SvgShape\n    as=\"polygon\"\n    points=\"50,20 90,80 10,80\"\n    fill=\"#ff6b6b\"\n    stroke=\"#ee5a52\"\n    strokeWidth={3}\n    transform=\"none\"\n    transformOrigin=\"center\"\n    fillOpacity={0.8}\n    strokeDasharray=\"\"\n  />\n  \n  <text x=\"5\" y=\"15\" fontSize=\"10\" fill=\"#999\">Experimental Playground</text>\n</SvgWrapper>;",
+          "template": [
+            "const ExperimentalPlayground = () => <SvgWrapper width={300} height={200}>\n  <defs>\n    <pattern id=\"playgroundGrid\" width=\"10\" height=\"10\" patternUnits=\"userSpaceOnUse\">\n      <path d=\"M 10 0 L 0 0 0 10\" fill=\"none\" stroke=\"#f8f8f8\" strokeWidth=\"0.5\"/>\n    </pattern>\n  </defs>\n  <rect width=\"100%\" height=\"100%\" fill=\"url(#playgroundGrid)\" />\n  \n  <SvgShape",
+            {
+              "kind": "attr",
+              "arg": "as",
+              "text": "\n    as=\"polygon\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "points",
+              "text": "\n    points=\"50,20 90,80 10,80\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fill",
+              "text": "\n    fill=\"#ff6b6b\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "stroke",
+              "text": "\n    stroke=\"#ee5a52\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeWidth",
+              "text": "\n    strokeWidth={3}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "transform",
+              "text": "\n    transform=\"none\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "transformOrigin",
+              "text": "\n    transformOrigin=\"center\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fillOpacity",
+              "text": "\n    fillOpacity={0.8}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeDasharray",
+              "text": "\n    strokeDasharray=\"\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "as",
+                "points",
+                "fill",
+                "stroke",
+                "strokeWidth",
+                "transform",
+                "transformOrigin",
+                "fillOpacity",
+                "strokeDasharray"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n  \n  <text x=\"5\" y=\"15\" fontSize=\"10\" fill=\"#999\">Experimental Playground</text>\n</SvgWrapper>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,383 @@
+{
+  "components": {
+    "plots-rangebargraph": {
+      "id": "plots-rangebargraph",
+      "name": "RangeBarGraph",
+      "path": "./src/plots/RangeBarGraph/RangeBarGraph.stories.tsx",
+      "import": "import { RangeBarGraph } from 'react-visualizations';\nimport { scaleLinear } from 'd3-scale';",
+      "stories": {
+        "plots-rangebargraph--vertical-range-bars": {
+          "id": "plots-rangebargraph--vertical-range-bars",
+          "name": "Vertical Range Bars",
+          "snippet": "const VerticalRangeBars = () => (\n  <RangeBarGraph\n    width={500}\n    height={300}\n    padding={[30, 20, 20, 40]}\n    data={[\n      { x1: 0, y1: 20, y2: 120, style: { fillColor: \"#3a86ff\" } },\n      { x1: 1, y1: 85, y2: 150, style: { fillColor: \"#ff006e\" } },\n      { x1: 2, y1: 50, y2: 200, style: { fillColor: \"#fb5607\" } },\n      { x1: 3, y1: 65, y2: 100, style: { fillColor: \"#80b918\" } },\n      { x1: 4, y1: 110, y2: 180, style: { fillColor: \"#8338ec\" } },\n      { x1: 5, y1: 95, y2: 95, style: { fillColor: \"#ffbe0b\" } }, // zero-length bar\n      { x1: 6, y1: 150, style: { fillColor: \"#f72585\" } }, // y2 omitted, should go to 0\n    ]}\n    xScale={scaleLinear().domain([-0.5, 6.5])}\n    yScale={scaleLinear().domain([0, 220])}\n    config={{\n      strokeColor: \"#333\",\n      strokeWidth: 1,\n      barWidth: 0.8,\n    }}\n    vertical\n  />\n);",
+          "template": [
+            "const VerticalRangeBars = () => (\n  <RangeBarGraph",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={[30, 20, 20, 40]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[\n      { x1: 0, y1: 20, y2: 120, style: { fillColor: \"#3a86ff\" } },\n      { x1: 1, y1: 85, y2: 150, style: { fillColor: \"#ff006e\" } },\n      { x1: 2, y1: 50, y2: 200, style: { fillColor: \"#fb5607\" } },\n      { x1: 3, y1: 65, y2: 100, style: { fillColor: \"#80b918\" } },\n      { x1: 4, y1: 110, y2: 180, style: { fillColor: \"#8338ec\" } },\n      { x1: 5, y1: 95, y2: 95, style: { fillColor: \"#ffbe0b\" } }, // zero-length bar\n      { x1: 6, y1: 150, style: { fillColor: \"#f72585\" } }, // y2 omitted, should go to 0\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xScale",
+              "text": "\n    xScale={scaleLinear().domain([-0.5, 6.5])}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yScale",
+              "text": "\n    yScale={scaleLinear().domain([0, 220])}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{\n      strokeColor: \"#333\",\n      strokeWidth: 1,\n      barWidth: 0.8,\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "vertical",
+              "text": "\n    vertical",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data",
+                "xScale",
+                "yScale",
+                "config",
+                "vertical"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-rangebargraph--horizontal-range-bars": {
+          "id": "plots-rangebargraph--horizontal-range-bars",
+          "name": "Horizontal Range Bars",
+          "snippet": "const HorizontalRangeBars = () => (\n  <RangeBarGraph\n    width={500}\n    height={300}\n    padding={[20, 20, 20, 100]}\n    data={[\n      { y1: 0, x1: 20, x2: 120, style: { fillColor: \"#3a86ff\" } },\n      { y1: 1, x1: 85, x2: 150, style: { fillColor: \"#ff006e\" } },\n      { y1: 2, x1: 50, x2: 200, style: { fillColor: \"#fb5607\" } },\n      { y1: 3, x1: 65, x2: 100, style: { fillColor: \"#80b918\" } },\n      { y1: 4, x1: 110, x2: 180, style: { fillColor: \"#8338ec\" } },\n      { y1: 5, x1: 95, x2: 95, style: { fillColor: \"#ffbe0b\" } }, // zero-length bar\n      { y1: 6, x1: 150, style: { fillColor: \"#f72585\" } }, // x2 omitted, should go to 0\n    ]}\n    xScale={scaleLinear().domain([0, 220])}\n    yScale={scaleLinear().domain([-0.5, 6.5])}\n    config={{\n      strokeColor: \"#333\",\n      strokeWidth: 1,\n      barWidth: 0.8,\n    }}\n    vertical={false}\n  />\n);",
+          "template": [
+            "const HorizontalRangeBars = () => (\n  <RangeBarGraph",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={[20, 20, 20, 100]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[\n      { y1: 0, x1: 20, x2: 120, style: { fillColor: \"#3a86ff\" } },\n      { y1: 1, x1: 85, x2: 150, style: { fillColor: \"#ff006e\" } },\n      { y1: 2, x1: 50, x2: 200, style: { fillColor: \"#fb5607\" } },\n      { y1: 3, x1: 65, x2: 100, style: { fillColor: \"#80b918\" } },\n      { y1: 4, x1: 110, x2: 180, style: { fillColor: \"#8338ec\" } },\n      { y1: 5, x1: 95, x2: 95, style: { fillColor: \"#ffbe0b\" } }, // zero-length bar\n      { y1: 6, x1: 150, style: { fillColor: \"#f72585\" } }, // x2 omitted, should go to 0\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xScale",
+              "text": "\n    xScale={scaleLinear().domain([0, 220])}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yScale",
+              "text": "\n    yScale={scaleLinear().domain([-0.5, 6.5])}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{\n      strokeColor: \"#333\",\n      strokeWidth: 1,\n      barWidth: 0.8,\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "vertical",
+              "text": "\n    vertical={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data",
+                "xScale",
+                "yScale",
+                "config",
+                "vertical"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-rangebargraph--vertical-range-bars-with-spaced-intervals": {
+          "id": "plots-rangebargraph--vertical-range-bars-with-spaced-intervals",
+          "name": "Vertical Range Bars With Spaced Intervals",
+          "snippet": "const VerticalRangeBarsWithSpacedIntervals = () => (\n  <RangeBarGraph\n    width={500}\n    height={300}\n    padding={[30, 20, 20, 40]}\n    data={[\n      { x1: 0, y1: 20, y2: 120, style: { fillColor: \"#3a86ff\" } },\n      { x1: 1, y1: 85, y2: 150, style: { fillColor: \"#ff006e\" } },\n      { x1: 2, y1: 50, y2: 200, style: { fillColor: \"#fb5607\" } },\n      { x1: 3, y1: 65, y2: 100, style: { fillColor: \"#80b918\" } },\n      { x1: 4, y1: 110, y2: 180, style: { fillColor: \"#8338ec\" } },\n    ]}\n    xScale={scaleLinear().domain([0, 5])}\n    yScale={scaleLinear().domain([0, 220])}\n    config={{\n      strokeColor: \"#333\",\n      strokeWidth: 1,\n      barWidth: 0.8,\n    }}\n    vertical\n  />\n);",
+          "template": [
+            "const VerticalRangeBarsWithSpacedIntervals = () => (\n  <RangeBarGraph",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={[30, 20, 20, 40]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[\n      { x1: 0, y1: 20, y2: 120, style: { fillColor: \"#3a86ff\" } },\n      { x1: 1, y1: 85, y2: 150, style: { fillColor: \"#ff006e\" } },\n      { x1: 2, y1: 50, y2: 200, style: { fillColor: \"#fb5607\" } },\n      { x1: 3, y1: 65, y2: 100, style: { fillColor: \"#80b918\" } },\n      { x1: 4, y1: 110, y2: 180, style: { fillColor: \"#8338ec\" } },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xScale",
+              "text": "\n    xScale={scaleLinear().domain([0, 5])}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yScale",
+              "text": "\n    yScale={scaleLinear().domain([0, 220])}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{\n      strokeColor: \"#333\",\n      strokeWidth: 1,\n      barWidth: 0.8,\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "vertical",
+              "text": "\n    vertical",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data",
+                "xScale",
+                "yScale",
+                "config",
+                "vertical"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-rangebargraph--horizontal-range-bars-with-spaced-intervals": {
+          "id": "plots-rangebargraph--horizontal-range-bars-with-spaced-intervals",
+          "name": "Horizontal Range Bars With Spaced Intervals",
+          "snippet": "const HorizontalRangeBarsWithSpacedIntervals = () => (\n  <RangeBarGraph\n    width={500}\n    height={300}\n    padding={[20, 20, 20, 40]}\n    data={[\n      { y1: 0, x1: 20, x2: 120, style: { fillColor: \"#3a86ff\" } },\n      { y1: 1, x1: 85, x2: 150, style: { fillColor: \"#ff006e\" } },\n      { y1: 2, x1: 50, x2: 200, style: { fillColor: \"#fb5607\" } },\n      { y1: 3, x1: 65, x2: 100, style: { fillColor: \"#80b918\" } },\n      { y1: 4, x1: 110, x2: 180, style: { fillColor: \"#8338ec\" } },\n    ]}\n    xScale={scaleLinear().domain([0, 220])}\n    yScale={scaleLinear().domain([0, 5])}\n    config={{\n      strokeColor: \"#333\",\n      strokeWidth: 1,\n      barWidth: 0.8,\n    }}\n    vertical={false}\n  />\n);",
+          "template": [
+            "const HorizontalRangeBarsWithSpacedIntervals = () => (\n  <RangeBarGraph",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={[20, 20, 20, 40]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[\n      { y1: 0, x1: 20, x2: 120, style: { fillColor: \"#3a86ff\" } },\n      { y1: 1, x1: 85, x2: 150, style: { fillColor: \"#ff006e\" } },\n      { y1: 2, x1: 50, x2: 200, style: { fillColor: \"#fb5607\" } },\n      { y1: 3, x1: 65, x2: 100, style: { fillColor: \"#80b918\" } },\n      { y1: 4, x1: 110, x2: 180, style: { fillColor: \"#8338ec\" } },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xScale",
+              "text": "\n    xScale={scaleLinear().domain([0, 220])}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yScale",
+              "text": "\n    yScale={scaleLinear().domain([0, 5])}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{\n      strokeColor: \"#333\",\n      strokeWidth: 1,\n      barWidth: 0.8,\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "vertical",
+              "text": "\n    vertical={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data",
+                "xScale",
+                "yScale",
+                "config",
+                "vertical"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-rangebargraph--range-bars-with-negative-values": {
+          "id": "plots-rangebargraph--range-bars-with-negative-values",
+          "name": "Range Bars With Negative Values",
+          "snippet": "const RangeBarsWithNegativeValues = () => (\n  <RangeBarGraph\n    width={500}\n    height={300}\n    padding={[30, 20, 20, 40]}\n    data={[\n      { x1: 0, y1: 120, y2: 20, style: { fillColor: \"#3a86ff\" } }, // reversed\n      { x1: 1, y1: 85, y2: -50, style: { fillColor: \"#ff006e\" } }, // negative\n      { x1: 2, y1: 0, y2: 150, style: { fillColor: \"#fb5607\" } },\n      { x1: 3, y1: -65, y2: 65, style: { fillColor: \"#80b918\" } },\n      { x1: 4, y1: 110, y2: 80, style: { fillColor: \"#8338ec\" } },\n    ]}\n    xScale={scaleLinear().domain([-0.5, 4.5])}\n    yScale={scaleLinear().domain([-100, 200])}\n    config={{\n      strokeColor: \"#333\",\n      strokeWidth: 1,\n      barWidth: 0.8,\n    }}\n    vertical\n  />\n);",
+          "template": [
+            "const RangeBarsWithNegativeValues = () => (\n  <RangeBarGraph",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={[30, 20, 20, 40]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[\n      { x1: 0, y1: 120, y2: 20, style: { fillColor: \"#3a86ff\" } }, // reversed\n      { x1: 1, y1: 85, y2: -50, style: { fillColor: \"#ff006e\" } }, // negative\n      { x1: 2, y1: 0, y2: 150, style: { fillColor: \"#fb5607\" } },\n      { x1: 3, y1: -65, y2: 65, style: { fillColor: \"#80b918\" } },\n      { x1: 4, y1: 110, y2: 80, style: { fillColor: \"#8338ec\" } },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xScale",
+              "text": "\n    xScale={scaleLinear().domain([-0.5, 4.5])}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yScale",
+              "text": "\n    yScale={scaleLinear().domain([-100, 200])}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{\n      strokeColor: \"#333\",\n      strokeWidth: 1,\n      barWidth: 0.8,\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "vertical",
+              "text": "\n    vertical",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data",
+                "xScale",
+                "yScale",
+                "config",
+                "vertical"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

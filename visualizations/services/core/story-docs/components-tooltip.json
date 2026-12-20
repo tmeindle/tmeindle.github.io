@@ -1,0 +1,212 @@
+{
+  "components": {
+    "components-tooltip": {
+      "id": "components-tooltip",
+      "name": "Tooltip",
+      "path": "./src/components/Tooltip/Tooltip.stories.tsx",
+      "import": "import { Tooltip, TooltipDemo } from 'react-visualizations';\nimport styles from './stories/styles.module.scss';",
+      "stories": {
+        "components-tooltip--basic": {
+          "id": "components-tooltip--basic",
+          "name": "Basic",
+          "snippet": "const Basic = () => <TooltipDemo />;",
+          "template": [
+            "const Basic = () => <TooltipDemo",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-tooltip--bottom-placement": {
+          "id": "components-tooltip--bottom-placement",
+          "name": "Bottom Placement",
+          "snippet": "const BottomPlacement = () => <TooltipDemo\n  tooltipStyle={{\n    placement: 'bottom',\n  }}\n>\n  Tooltip on bottom\n</TooltipDemo>;",
+          "template": [
+            "const BottomPlacement = () => <TooltipDemo",
+            {
+              "kind": "attr",
+              "arg": "tooltipStyle",
+              "text": "\n  tooltipStyle={{\n    placement: 'bottom',\n  }}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tooltipStyle",
+                "children"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n>",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n  Tooltip on bottom",
+              "space": "\n  "
+            },
+            "\n</TooltipDemo>;"
+          ]
+        },
+        "components-tooltip--right-placement": {
+          "id": "components-tooltip--right-placement",
+          "name": "Right Placement",
+          "snippet": "const RightPlacement = () => <TooltipDemo\n  tooltipStyle={{\n    placement: 'right',\n  }}\n>\n  Tooltip on right\n</TooltipDemo>;",
+          "template": [
+            "const RightPlacement = () => <TooltipDemo",
+            {
+              "kind": "attr",
+              "arg": "tooltipStyle",
+              "text": "\n  tooltipStyle={{\n    placement: 'right',\n  }}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tooltipStyle",
+                "children"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n>",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n  Tooltip on right",
+              "space": "\n  "
+            },
+            "\n</TooltipDemo>;"
+          ]
+        },
+        "components-tooltip--left-placement": {
+          "id": "components-tooltip--left-placement",
+          "name": "Left Placement",
+          "snippet": "const LeftPlacement = () => <TooltipDemo\n  tooltipStyle={{\n    placement: 'left',\n  }}\n>\n  Tooltip on left\n</TooltipDemo>;",
+          "template": [
+            "const LeftPlacement = () => <TooltipDemo",
+            {
+              "kind": "attr",
+              "arg": "tooltipStyle",
+              "text": "\n  tooltipStyle={{\n    placement: 'left',\n  }}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tooltipStyle",
+                "children"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n>",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n  Tooltip on left",
+              "space": "\n  "
+            },
+            "\n</TooltipDemo>;"
+          ]
+        },
+        "components-tooltip--custom-style": {
+          "id": "components-tooltip--custom-style",
+          "name": "Custom Style",
+          "snippet": "const CustomStyle = () => <TooltipDemo\n  tooltipStyle={{\n    backgroundColor: '#6366f1',\n    borderRadius: '8px',\n    boxShadow: '0 10px 15px -3px rgba(0, 0, 0, 0.1)',\n    padding: '10px 16px',\n  }}\n>\n  Custom styled tooltip\n</TooltipDemo>;",
+          "template": [
+            "const CustomStyle = () => <TooltipDemo",
+            {
+              "kind": "attr",
+              "arg": "tooltipStyle",
+              "text": "\n  tooltipStyle={{\n    backgroundColor: '#6366f1',\n    borderRadius: '8px',\n    boxShadow: '0 10px 15px -3px rgba(0, 0, 0, 0.1)',\n    padding: '10px 16px',\n  }}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tooltipStyle",
+                "children"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n>",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n  Custom styled tooltip",
+              "space": "\n  "
+            },
+            "\n</TooltipDemo>;"
+          ]
+        },
+        "components-tooltip--largechildren": {
+          "id": "components-tooltip--largechildren",
+          "name": "Largechildren",
+          "snippet": "const Largechildren = () => <TooltipDemo>This is a tooltip with a lot of children. It demonstrates how the tooltip handles longer text that might wrap onto multiple lines while still maintaining readability.</TooltipDemo>;",
+          "template": [
+            "const Largechildren = () => <TooltipDemo",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "This is a tooltip with a lot of children. It demonstrates how the tooltip handles longer text that might wrap onto multiple lines while still maintaining readability."
+            },
+            "</TooltipDemo>;"
+          ]
+        },
+        "components-tooltip--richchildren": {
+          "id": "components-tooltip--richchildren",
+          "name": "Richchildren",
+          "snippet": "const Richchildren = () => <TooltipDemo><div className={styles.richchildren}>\n  <h4>Custom HTML children</h4>\n  <p>Tooltips can contain <strong>rich HTML</strong> children including:</p>\n  <ul>\n    <li>Formatted text</li>\n    <li>Lists</li>\n    <li>Other elements</li>\n  </ul>\n</div></TooltipDemo>;",
+          "template": [
+            "const Richchildren = () => <TooltipDemo",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "<div className={styles.richchildren}>\n  <h4>Custom HTML children</h4>\n  <p>Tooltips can contain <strong>rich HTML</strong> children including:</p>\n  <ul>\n    <li>Formatted text</li>\n    <li>Lists</li>\n    <li>Other elements</li>\n  </ul>\n</div>"
+            },
+            "</TooltipDemo>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

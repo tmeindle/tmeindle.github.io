@@ -1,0 +1,520 @@
+{
+  "components": {
+    "shapes-star": {
+      "id": "shapes-star",
+      "name": "Star",
+      "path": "./src/shapes/Star/Star.stories.tsx",
+      "import": "import { Star } from 'react-visualizations';\nimport styles from './stories/styles.module.scss';",
+      "stories": {
+        "shapes-star--default": {
+          "id": "shapes-star--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <Star\n    cx={150}\n    cy={75}\n    r={50}\n    sides={5}\n    innerRadius={0.4}\n    fillColor=\"#3366CC\"\n  />\n);",
+          "template": [
+            "const Default = () => (\n  <Star",
+            {
+              "kind": "attr",
+              "arg": "cx",
+              "text": "\n    cx={150}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "cy",
+              "text": "\n    cy={75}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "r",
+              "text": "\n    r={50}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "sides",
+              "text": "\n    sides={5}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "innerRadius",
+              "text": "\n    innerRadius={0.4}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fillColor",
+              "text": "\n    fillColor=\"#3366CC\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "cx",
+                "cy",
+                "r",
+                "sides",
+                "innerRadius",
+                "fillColor"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "shapes-star--with-stroke": {
+          "id": "shapes-star--with-stroke",
+          "name": "With Stroke",
+          "snippet": "const WithStroke = () => (\n  <Star\n    cx={150}\n    cy={75}\n    r={50}\n    sides={5}\n    innerRadius={0.4}\n    fillColor=\"#3366CC\"\n    fillOpacity={0.5}\n    strokeColor=\"#000000\"\n    strokeWidth={2}\n  />\n);",
+          "template": [
+            "const WithStroke = () => (\n  <Star",
+            {
+              "kind": "attr",
+              "arg": "cx",
+              "text": "\n    cx={150}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "cy",
+              "text": "\n    cy={75}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "r",
+              "text": "\n    r={50}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "sides",
+              "text": "\n    sides={5}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "innerRadius",
+              "text": "\n    innerRadius={0.4}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fillColor",
+              "text": "\n    fillColor=\"#3366CC\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fillOpacity",
+              "text": "\n    fillOpacity={0.5}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeColor",
+              "text": "\n    strokeColor=\"#000000\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeWidth",
+              "text": "\n    strokeWidth={2}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "cx",
+                "cy",
+                "r",
+                "sides",
+                "innerRadius",
+                "fillColor",
+                "fillOpacity",
+                "strokeColor",
+                "strokeWidth"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "shapes-star--dashed-stroke": {
+          "id": "shapes-star--dashed-stroke",
+          "name": "Dashed Stroke",
+          "snippet": "const DashedStroke = () => (\n  <Star\n    cx={150}\n    cy={75}\n    r={50}\n    sides={5}\n    innerRadius={0.4}\n    fillColor=\"#3366CC\"\n    strokeColor=\"#000000\"\n    strokeWidth={2}\n    className={styles.dashedStroke}\n  />\n);",
+          "template": [
+            "const DashedStroke = () => (\n  <Star",
+            {
+              "kind": "attr",
+              "arg": "cx",
+              "text": "\n    cx={150}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "cy",
+              "text": "\n    cy={75}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "r",
+              "text": "\n    r={50}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "sides",
+              "text": "\n    sides={5}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "innerRadius",
+              "text": "\n    innerRadius={0.4}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fillColor",
+              "text": "\n    fillColor=\"#3366CC\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeColor",
+              "text": "\n    strokeColor=\"#000000\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeWidth",
+              "text": "\n    strokeWidth={2}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": "\n    className={styles.dashedStroke}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "cx",
+                "cy",
+                "r",
+                "sides",
+                "innerRadius",
+                "fillColor",
+                "strokeColor",
+                "strokeWidth",
+                "className"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "shapes-star--rectangular-container": {
+          "id": "shapes-star--rectangular-container",
+          "name": "Rectangular Container",
+          "snippet": "const RectangularContainer = () => <svg width=\"300\" height=\"200\">\n  {/* Show the bounding circle */}\n  <circle \n    cx={150} \n    cy={100} \n    r={80} \n    className={styles.boundingBox}\n  />\n  <Star\n    cx={150}\n    cy={100}\n    r={80}\n    sides={5}\n    innerRadius={0.4}\n    fillColor=\"#3366CC\"\n  />\n</svg>;",
+          "template": [
+            "const RectangularContainer = () => <svg width=\"300\" height=\"200\">\n  {/* Show the bounding circle */}\n  <circle",
+            {
+              "kind": "attr",
+              "arg": "cx",
+              "text": " \n    cx={150}",
+              "space": " \n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "cy",
+              "text": " \n    cy={100}",
+              "space": " \n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "r",
+              "text": " \n    r={80}",
+              "space": " \n    "
+            },
+            " \n    className={styles.boundingBox}\n  />\n  <Star",
+            {
+              "kind": "attr",
+              "arg": "cx",
+              "text": "\n    cx={150}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "cy",
+              "text": "\n    cy={100}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "r",
+              "text": "\n    r={80}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "sides",
+              "text": "\n    sides={5}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "innerRadius",
+              "text": "\n    innerRadius={0.4}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fillColor",
+              "text": "\n    fillColor=\"#3366CC\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "cx",
+                "cy",
+                "r",
+                "sides",
+                "innerRadius",
+                "fillColor"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</svg>;"
+          ]
+        },
+        "shapes-star--different-point-counts": {
+          "id": "shapes-star--different-point-counts",
+          "name": "Different Point Counts",
+          "snippet": "const DifferentPointCounts = () => (\n  <svg width=\"480\" height=\"500\">\n    {/* Grid for reference */}\n    <g className={styles.gridLine}>\n      {Array.from({ length: 13 }).map((_, i) => (\n        <line key={`h${i}`} x1={0} y1={i * 40} x2={480} y2={i * 40} />\n      ))}\n      {Array.from({ length: 13 }).map((_, i) => (\n        <line key={`v${i}`} x1={i * 40} y1={0} x2={i * 40} y2={500} />\n      ))}\n    </g>\n    \n    {/* Legend */}\n    <g transform=\"translate(160, 420)\">\n      <rect \n        x={0} \n        y={0} \n        width={160} \n        height={60} \n        fill=\"white\" \n        stroke=\"#cccccc\" \n        strokeWidth={1}\n      />\n      <circle cx={15} cy={20} r={3} fill=\"red\" />\n      <text x={25} y={25} fontSize=\"12\" fill=\"#333\">Center point</text>\n      <circle cx={20} cy={45} r={10} fill=\"none\" stroke=\"#cccccc\" strokeWidth={1} />\n      <text x={35} y={50} fontSize=\"12\" fill=\"#333\">Radius</text>\n    </g>\n    \n    {/* Grid of stars with different point counts */}\n    {[\n      { row: 0, col: 0, points: 3, label: '3 Points' },\n      { row: 0, col: 1, points: 5, label: '5 Points' },\n      { row: 0, col: 2, points: 8, label: '8 Points' },\n      { row: 1, col: 0, points: 4, label: '4 Points' },\n      { row: 1, col: 1, points: 6, label: '6 Points' },\n      { row: 1, col: 2, points: 12, label: '12 Points' },\n    ].map((config, index) => {\n      // Calculate position in grid\n      const centerX = 80 + config.col * 160;\n      const centerY = 80 + config.row * 160;\n      \n      return (\n        <g key={index}>\n          <circle \n            cx={centerX} \n            cy={centerY} \n            r={40} \n            fill=\"none\" \n            stroke=\"#cccccc\" \n            strokeWidth={1}\n          />\n          <circle cx={centerX} cy={centerY} r={3} fill=\"red\" />\n          <text \n            x={centerX} \n            y={centerY - 50} \n            textAnchor=\"middle\" \n            fontSize={12} \n            fill=\"#333\"\n          >\n            {config.label}\n          </text>\n          <Star \n            cx={centerX}\n            cy={centerY}\n            r={40}\n            sides={config.points}\n            innerRadius={0.4}\n            fillColor=\"#3366CC\"\n            fillOpacity={0.5}\n            strokeColor=\"#000\"\n            strokeWidth={1}\n          />\n        </g>\n      );\n    })}\n  </svg>\n);",
+          "template": [
+            "const DifferentPointCounts = () => (\n  <svg width=\"480\" height=\"500\">\n    {/* Grid for reference */}\n    <g className={styles.gridLine}>\n      {Array.from({ length: 13 }).map((_, i) => (\n        <line key={`h${i}`} x1={0} y1={i * 40} x2={480} y2={i * 40} />\n      ))}\n      {Array.from({ length: 13 }).map((_, i) => (\n        <line key={`v${i}`} x1={i * 40} y1={0} x2={i * 40} y2={500} />\n      ))}\n    </g>\n    \n    {/* Legend */}\n    <g transform=\"translate(160, 420)\">\n      <rect \n        x={0} \n        y={0} \n        width={160} \n        height={60} \n        fill=\"white\" \n        stroke=\"#cccccc\" \n        strokeWidth={1}\n      />\n      <circle cx={15} cy={20} r={3} fill=\"red\" />\n      <text x={25} y={25} fontSize=\"12\" fill=\"#333\">Center point</text>\n      <circle cx={20} cy={45} r={10} fill=\"none\" stroke=\"#cccccc\" strokeWidth={1} />\n      <text x={35} y={50} fontSize=\"12\" fill=\"#333\">Radius</text>\n    </g>\n    \n    {/* Grid of stars with different point counts */}\n    {[\n      { row: 0, col: 0, points: 3, label: '3 Points' },\n      { row: 0, col: 1, points: 5, label: '5 Points' },\n      { row: 0, col: 2, points: 8, label: '8 Points' },\n      { row: 1, col: 0, points: 4, label: '4 Points' },\n      { row: 1, col: 1, points: 6, label: '6 Points' },\n      { row: 1, col: 2, points: 12, label: '12 Points' },\n    ].map((config, index) => {\n      // Calculate position in grid\n      const centerX = 80 + config.col * 160;\n      const centerY = 80 + config.row * 160;\n      \n      return (\n        <g key={index}>\n          <circle \n            cx={centerX} \n            cy={centerY} \n            r={40} \n            fill=\"none\" \n            stroke=\"#cccccc\" \n            strokeWidth={1}\n          />\n          <circle cx={centerX} cy={centerY} r={3} fill=\"red\" />\n          <text \n            x={centerX} \n            y={centerY - 50} \n            textAnchor=\"middle\" \n            fontSize={12} \n            fill=\"#333\"\n          >\n            {config.label}\n          </text>\n          <Star \n            cx={centerX}\n            cy={centerY}\n            r={40}\n            sides={config.points}\n            innerRadius={0.4}\n            fillColor=\"#3366CC\"\n            fillOpacity={0.5}\n            strokeColor=\"#000\"\n            strokeWidth={1}\n          />\n        </g>\n      );\n    })}\n  </svg>\n);"
+          ]
+        },
+        "shapes-star--different-inner-radii": {
+          "id": "shapes-star--different-inner-radii",
+          "name": "Different Inner Radii",
+          "snippet": "const DifferentInnerRadii = () => (\n  <svg width=\"480\" height=\"240\">\n    {/* Grid for reference */}\n    <g stroke=\"#eee\" strokeWidth={1}>\n      {Array.from({ length: 7 }).map((_, i) => (\n        <line key={`h${i}`} x1={0} y1={i * 40} x2={480} y2={i * 40} />\n      ))}\n      {Array.from({ length: 13 }).map((_, i) => (\n        <line key={`v${i}`} x1={i * 40} y1={0} x2={i * 40} y2={240} />\n      ))}\n    </g>\n    \n    <text x={20} y={30} fontSize={16} fontWeight=\"bold\">Stars with Different Inner Radii</text>\n    \n    {[\n      { cx: 80, innerRadius: 0.2, label: \"0.2\" },\n      { cx: 180, innerRadius: 0.4, label: \"0.4\" },\n      { cx: 280, innerRadius: 0.6, label: \"0.6\" },\n      { cx: 380, innerRadius: 0.7, label: \"0.7\" },\n    ].map((item, i) => (\n      <g key={i}>\n        {/* Bounding circle */}\n        <circle \n          cx={item.cx} \n          cy={120} \n          r={40} \n          fill=\"none\" \n          stroke=\"#cccccc\" \n          strokeWidth={1}\n          strokeDasharray=\"4 2\"\n        />\n        \n        {/* Star */}\n        <Star \n          cx={item.cx}\n          cy={120}\n          r={40}\n          sides={5}\n          innerRadius={item.innerRadius}\n          fillColor=\"#3366CC\"\n          fillOpacity={0.5}\n          strokeColor=\"#000\"\n          strokeWidth={1}\n        />\n        \n        {/* Label */}\n        <text \n          x={item.cx} \n          y={180} \n          textAnchor=\"middle\" \n          fontSize={12} \n          fill=\"#333\"\n        >\n          Inner Radius: {item.label}\n        </text>\n      </g>\n    ))}\n  </svg>\n);",
+          "template": [
+            "const DifferentInnerRadii = () => (\n  <svg width=\"480\" height=\"240\">\n    {/* Grid for reference */}\n    <g stroke=\"#eee\" strokeWidth={1}>\n      {Array.from({ length: 7 }).map((_, i) => (\n        <line key={`h${i}`} x1={0} y1={i * 40} x2={480} y2={i * 40} />\n      ))}\n      {Array.from({ length: 13 }).map((_, i) => (\n        <line key={`v${i}`} x1={i * 40} y1={0} x2={i * 40} y2={240} />\n      ))}\n    </g>\n    \n    <text x={20} y={30} fontSize={16} fontWeight=\"bold\">Stars with Different Inner Radii</text>\n    \n    {[\n      { cx: 80, innerRadius: 0.2, label: \"0.2\" },\n      { cx: 180, innerRadius: 0.4, label: \"0.4\" },\n      { cx: 280, innerRadius: 0.6, label: \"0.6\" },\n      { cx: 380, innerRadius: 0.7, label: \"0.7\" },\n    ].map((item, i) => (\n      <g key={i}>\n        {/* Bounding circle */}\n        <circle \n          cx={item.cx} \n          cy={120} \n          r={40} \n          fill=\"none\" \n          stroke=\"#cccccc\" \n          strokeWidth={1}\n          strokeDasharray=\"4 2\"\n        />\n        \n        {/* Star */}\n        <Star \n          cx={item.cx}\n          cy={120}\n          r={40}\n          sides={5}\n          innerRadius={item.innerRadius}\n          fillColor=\"#3366CC\"\n          fillOpacity={0.5}\n          strokeColor=\"#000\"\n          strokeWidth={1}\n        />\n        \n        {/* Label */}\n        <text \n          x={item.cx} \n          y={180} \n          textAnchor=\"middle\" \n          fontSize={12} \n          fill=\"#333\"\n        >\n          Inner Radius: {item.label}\n        </text>\n      </g>\n    ))}\n  </svg>\n);"
+          ]
+        },
+        "shapes-star--with-tooltip": {
+          "id": "shapes-star--with-tooltip",
+          "name": "With Tooltip",
+          "snippet": "const WithTooltip = () => (\n  <Star\n    cx={150}\n    cy={75}\n    r={50}\n    sides={5}\n    innerRadius={0.4}\n    fillColor=\"#3366CC\"\n    strokeColor=\"#000000\"\n    strokeWidth={2}\n    tooltipContent=\"This is a star with 5 points\"\n    isTooltipActive\n  />\n);",
+          "template": [
+            "const WithTooltip = () => (\n  <Star",
+            {
+              "kind": "attr",
+              "arg": "cx",
+              "text": "\n    cx={150}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "cy",
+              "text": "\n    cy={75}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "r",
+              "text": "\n    r={50}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "sides",
+              "text": "\n    sides={5}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "innerRadius",
+              "text": "\n    innerRadius={0.4}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fillColor",
+              "text": "\n    fillColor=\"#3366CC\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeColor",
+              "text": "\n    strokeColor=\"#000000\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeWidth",
+              "text": "\n    strokeWidth={2}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tooltipContent",
+              "text": "\n    tooltipContent=\"This is a star with 5 points\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isTooltipActive",
+              "text": "\n    isTooltipActive",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "cx",
+                "cy",
+                "r",
+                "sides",
+                "innerRadius",
+                "fillColor",
+                "strokeColor",
+                "strokeWidth",
+                "tooltipContent",
+                "isTooltipActive"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "shapes-star--with-custom-tooltip": {
+          "id": "shapes-star--with-custom-tooltip",
+          "name": "With Custom Tooltip",
+          "snippet": "const WithCustomTooltip = () => (\n  <Star\n    cx={150}\n    cy={75}\n    r={50}\n    sides={5}\n    innerRadius={0.4}\n    fillColor=\"#3366CC\"\n    fillOpacity={0.7}\n    strokeColor=\"#000000\"\n    strokeWidth={2}\n    tooltipContent={<div style={{ textAlign: 'left', padding: '2px' }}>\n      <h4 style={{ margin: '0 0 5px 0' }}>Star Info</h4>\n      <ul style={{ margin: 0, paddingLeft: 15 }}>\n        <li>Points: 5</li>\n        <li>Inner radius: 0.4</li>\n        <li>Color: #3366CC</li>\n      </ul>\n    </div>}\n    isTooltipActive\n    tooltipStyle={{\n      placement: 'right',\n      backgroundColor: 'rgba(0, 0, 0, 0.85)',\n      padding: '10px 14px',\n      borderRadius: '6px',\n    }}\n  />\n);",
+          "template": [
+            "const WithCustomTooltip = () => (\n  <Star",
+            {
+              "kind": "attr",
+              "arg": "cx",
+              "text": "\n    cx={150}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "cy",
+              "text": "\n    cy={75}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "r",
+              "text": "\n    r={50}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "sides",
+              "text": "\n    sides={5}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "innerRadius",
+              "text": "\n    innerRadius={0.4}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fillColor",
+              "text": "\n    fillColor=\"#3366CC\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fillOpacity",
+              "text": "\n    fillOpacity={0.7}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeColor",
+              "text": "\n    strokeColor=\"#000000\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeWidth",
+              "text": "\n    strokeWidth={2}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tooltipContent",
+              "text": "\n    tooltipContent={<div style={{ textAlign: 'left', padding: '2px' }}>\n      <h4 style={{ margin: '0 0 5px 0' }}>Star Info</h4>\n      <ul style={{ margin: 0, paddingLeft: 15 }}>\n        <li>Points: 5</li>\n        <li>Inner radius: 0.4</li>\n        <li>Color: #3366CC</li>\n      </ul>\n    </div>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isTooltipActive",
+              "text": "\n    isTooltipActive",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tooltipStyle",
+              "text": "\n    tooltipStyle={{\n      placement: 'right',\n      backgroundColor: 'rgba(0, 0, 0, 0.85)',\n      padding: '10px 14px',\n      borderRadius: '6px',\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "cx",
+                "cy",
+                "r",
+                "sides",
+                "innerRadius",
+                "fillColor",
+                "fillOpacity",
+                "strokeColor",
+                "strokeWidth",
+                "tooltipContent",
+                "isTooltipActive",
+                "tooltipStyle"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

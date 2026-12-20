@@ -1,0 +1,425 @@
+{
+  "components": {
+    "plots-geoprojection": {
+      "id": "plots-geoprojection",
+      "path": "./src/plots/GeoProjection/GeoProjection.stories.tsx",
+      "name": "GeoProjection",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "GeoProjection",
+        "exportName": "default",
+        "filePath": "src/plots/GeoProjection/index.ts",
+        "props": {
+          "projectionType": {
+            "name": "projectionType",
+            "required": true,
+            "type": {
+              "name": "enum",
+              "raw": "\"albers\" | \"conicConformal\" | \"mercator\"",
+              "value": [
+                {
+                  "value": "\"albers\""
+                },
+                {
+                  "value": "\"conicConformal\""
+                },
+                {
+                  "value": "\"mercator\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'mercator'"
+            },
+            "parent": {
+              "name": "GeoProjectionProps",
+              "fileName": "src/plots/GeoProjection/GeoProjection.tsx"
+            },
+            "declarations": [
+              {
+                "name": "GeoProjectionProps",
+                "fileName": "src/plots/GeoProjection/GeoProjection.tsx"
+              }
+            ]
+          },
+          "featureStyle": {
+            "name": "featureStyle",
+            "required": false,
+            "type": {
+              "name": "GeoFeatureDataItem"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "{\n  stroke: '#000',\n  strokeWidth: 1,\n  fill: 'transparent',\n}"
+            },
+            "parent": {
+              "name": "GeoProjectionProps",
+              "fileName": "src/plots/GeoProjection/GeoProjection.tsx"
+            },
+            "declarations": [
+              {
+                "name": "GeoProjectionProps",
+                "fileName": "src/plots/GeoProjection/GeoProjection.tsx"
+              }
+            ]
+          },
+          "padding": {
+            "name": "padding",
+            "required": false,
+            "type": {
+              "name": "[number, number, number, number]"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "GeoProjectionProps",
+              "fileName": "src/plots/GeoProjection/GeoProjection.tsx"
+            },
+            "declarations": [
+              {
+                "name": "GeoProjectionProps",
+                "fileName": "src/plots/GeoProjection/GeoProjection.tsx"
+              }
+            ]
+          },
+          "angle": {
+            "name": "angle",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "0"
+            },
+            "parent": {
+              "name": "GeoProjectionProps",
+              "fileName": "src/plots/GeoProjection/GeoProjection.tsx"
+            },
+            "declarations": [
+              {
+                "name": "GeoProjectionProps",
+                "fileName": "src/plots/GeoProjection/GeoProjection.tsx"
+              }
+            ]
+          },
+          "geoJson": {
+            "name": "geoJson",
+            "required": true,
+            "type": {
+              "name": "ExtendedFeatureCollection<ExtendedFeature<GeoGeometryObjects | null, GeoJsonProperties>>"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "{\n  type: 'FeatureCollection',\n  features: [],\n}"
+            },
+            "parent": {
+              "name": "GeoProjectionProps",
+              "fileName": "src/plots/GeoProjection/GeoProjection.tsx"
+            },
+            "declarations": [
+              {
+                "name": "GeoProjectionProps",
+                "fileName": "src/plots/GeoProjection/GeoProjection.tsx"
+              }
+            ]
+          },
+          "data": {
+            "name": "data",
+            "required": false,
+            "type": {
+              "name": "GeoFeatureData"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "{}"
+            },
+            "parent": {
+              "name": "GeoProjectionProps",
+              "fileName": "src/plots/GeoProjection/GeoProjection.tsx"
+            },
+            "declarations": [
+              {
+                "name": "GeoProjectionProps",
+                "fileName": "src/plots/GeoProjection/GeoProjection.tsx"
+              }
+            ]
+          },
+          "dataKey": {
+            "name": "dataKey",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Property used for item styles and event identity; falls back to id, FIPS, then position.",
+            "defaultValue": {
+              "value": "'state'"
+            },
+            "parent": {
+              "name": "GeoProjectionProps",
+              "fileName": "src/plots/GeoProjection/GeoProjection.tsx"
+            },
+            "declarations": [
+              {
+                "name": "GeoProjectionProps",
+                "fileName": "src/plots/GeoProjection/GeoProjection.tsx"
+              }
+            ]
+          },
+          "top": {
+            "name": "top",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/plots/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/plots/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "left": {
+            "name": "left",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/plots/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/plots/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "width": {
+            "name": "width",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/plots/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/plots/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "height": {
+            "name": "height",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/plots/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/plots/Plot/Plot.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "projectionType": {
+          "name": "projectionType",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "\"albers\" | \"conicConformal\" | \"mercator\"",
+            "name": "enum",
+            "value": [
+              "albers",
+              "conicConformal",
+              "mercator"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"albers\" | \"conicConformal\" | \"mercator\""
+            },
+            "defaultValue": {
+              "summary": "'mercator'"
+            }
+          }
+        },
+        "featureStyle": {
+          "name": "featureStyle",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "GeoFeatureDataItem"
+          },
+          "table": {
+            "type": {
+              "summary": "GeoFeatureDataItem"
+            },
+            "defaultValue": {
+              "summary": "object",
+              "detail": "{\n  stroke: '#000',\n  strokeWidth: 1,\n  fill: 'transparent'\n}"
+            }
+          }
+        },
+        "padding": {
+          "name": "padding",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "[number, number, number, number]"
+          },
+          "table": {
+            "type": {
+              "summary": "[number, number, number, number]"
+            }
+          }
+        },
+        "angle": {
+          "name": "angle",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "0"
+            }
+          }
+        },
+        "geoJson": {
+          "name": "geoJson",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ExtendedFeatureCollection<ExtendedFeature<GeoGeometryObjects | null, GeoJsonProperties>>"
+          },
+          "table": {
+            "type": {
+              "summary": "ExtendedFeatureCollection<ExtendedFeature<GeoGeometryObjects | null, GeoJsonProperties>>"
+            },
+            "defaultValue": {
+              "summary": "object",
+              "detail": "{\n  type: 'FeatureCollection',\n  features: []\n}"
+            }
+          }
+        },
+        "data": {
+          "name": "data",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "GeoFeatureData"
+          },
+          "table": {
+            "type": {
+              "summary": "GeoFeatureData"
+            },
+            "defaultValue": {
+              "summary": "{  }"
+            }
+          }
+        },
+        "dataKey": {
+          "name": "dataKey",
+          "description": "Property used for item styles and event identity; falls back to id, FIPS, then position.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'state'"
+            }
+          }
+        },
+        "top": {
+          "name": "top",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "left": {
+          "name": "left",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "width": {
+          "name": "width",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "height": {
+          "name": "height",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        }
+      }
+    }
+  }
+}

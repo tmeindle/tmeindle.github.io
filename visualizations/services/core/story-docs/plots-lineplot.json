@@ -1,0 +1,1361 @@
+{
+  "components": {
+    "plots-lineplot": {
+      "id": "plots-lineplot",
+      "name": "LinePlot",
+      "path": "./src/plots/LinePlot/LinePlot.stories.tsx",
+      "import": "import { LinePlot } from 'react-visualizations';\nimport { generateSineWaveData } from './stories';\nimport { scaleLinear, scaleTime, scaleLog, scalePow, scaleSymlog } from 'd3-scale';\nimport styles from './stories/styles.module.scss';",
+      "stories": {
+        "plots-lineplot--basic-line-plot": {
+          "id": "plots-lineplot--basic-line-plot",
+          "name": "Basic Line Plot",
+          "snippet": "const BasicLinePlot = () => (\n  <LinePlot\n    width={500}\n    height={300}\n    padding={20}\n    data={[\n      {\n        points: [\n          { x: 20, y: 20 },\n          { x: 100, y: 60 },\n          { x: 180, y: 40 },\n          { x: 240, y: 120 },\n          { x: 300, y: 80 },\n          { x: 400, y: 160 },\n          { x: 480, y: 100 },\n        ],\n        style: {\n          strokeColor: \"#3a86ff\",\n          strokeWidth: 3,\n        },\n      },\n    ]}\n  />\n);",
+          "template": [
+            "const BasicLinePlot = () => (\n  <LinePlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[\n      {\n        points: [\n          { x: 20, y: 20 },\n          { x: 100, y: 60 },\n          { x: 180, y: 40 },\n          { x: 240, y: 120 },\n          { x: 300, y: 80 },\n          { x: 400, y: 160 },\n          { x: 480, y: 100 },\n        ],\n        style: {\n          strokeColor: \"#3a86ff\",\n          strokeWidth: 3,\n        },\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-lineplot--multiple-lines": {
+          "id": "plots-lineplot--multiple-lines",
+          "name": "Multiple Lines",
+          "snippet": "const MultipleLines = () => (\n  <LinePlot\n    width={500}\n    height={300}\n    padding={20}\n    data={[\n      {\n        points: [\n          { x: 20, y: 20 },\n          { x: 100, y: 60 },\n          { x: 180, y: 40 },\n          { x: 240, y: 120 },\n          { x: 300, y: 80 },\n          { x: 400, y: 160 },\n          { x: 480, y: 100 },\n        ],\n        style: {\n          strokeColor: \"#3a86ff\",\n          strokeWidth: 3,\n        },\n      },\n      {\n        points: [\n          { x: 20, y: 100 },\n          { x: 100, y: 140 },\n          { x: 180, y: 80 },\n          { x: 240, y: 180 },\n          { x: 300, y: 120 },\n          { x: 400, y: 200 },\n          { x: 480, y: 160 },\n        ],\n        style: {\n          strokeColor: \"#ff006e\",\n          strokeWidth: 3,\n          strokeOpacity: 0.8,\n        },\n      },\n    ]}\n  />\n);",
+          "template": [
+            "const MultipleLines = () => (\n  <LinePlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[\n      {\n        points: [\n          { x: 20, y: 20 },\n          { x: 100, y: 60 },\n          { x: 180, y: 40 },\n          { x: 240, y: 120 },\n          { x: 300, y: 80 },\n          { x: 400, y: 160 },\n          { x: 480, y: 100 },\n        ],\n        style: {\n          strokeColor: \"#3a86ff\",\n          strokeWidth: 3,\n        },\n      },\n      {\n        points: [\n          { x: 20, y: 100 },\n          { x: 100, y: 140 },\n          { x: 180, y: 80 },\n          { x: 240, y: 180 },\n          { x: 300, y: 120 },\n          { x: 400, y: 200 },\n          { x: 480, y: 160 },\n        ],\n        style: {\n          strokeColor: \"#ff006e\",\n          strokeWidth: 3,\n          strokeOpacity: 0.8,\n        },\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-lineplot--curve-types": {
+          "id": "plots-lineplot--curve-types",
+          "name": "Curve Types",
+          "snippet": "const CurveTypes = () => (\n  <LinePlot\n    width={500}\n    height={300}\n    padding={20}\n    data={[\n      {\n        points: [\n          { x: 20, y: 40 },\n          { x: 100, y: 80 },\n          { x: 180, y: 40 },\n          { x: 240, y: 120 },\n          { x: 300, y: 80 },\n          { x: 400, y: 160 },\n          { x: 480, y: 100 },\n        ],\n        style: {\n          strokeColor: \"#3a86ff\",\n          strokeWidth: 3,\n          curveType: \"linear\",\n        },\n      },\n      {\n        points: [\n          { x: 20, y: 60 },\n          { x: 100, y: 100 },\n          { x: 180, y: 60 },\n          { x: 240, y: 140 },\n          { x: 300, y: 100 },\n          { x: 400, y: 180 },\n          { x: 480, y: 120 },\n        ],\n        style: {\n          strokeColor: \"#ff006e\",\n          strokeWidth: 3,\n          curveType: \"basis\",\n        },\n      },\n      {\n        points: [\n          { x: 20, y: 80 },\n          { x: 100, y: 120 },\n          { x: 180, y: 80 },\n          { x: 240, y: 160 },\n          { x: 300, y: 120 },\n          { x: 400, y: 200 },\n          { x: 480, y: 140 },\n        ],\n        style: {\n          strokeColor: \"#fb5607\",\n          strokeWidth: 3,\n          curveType: \"step\",\n        },\n      },\n      {\n        points: [\n          { x: 20, y: 100 },\n          { x: 100, y: 140 },\n          { x: 180, y: 100 },\n          { x: 240, y: 180 },\n          { x: 300, y: 140 },\n          { x: 400, y: 220 },\n          { x: 480, y: 160 },\n        ],\n        style: {\n          strokeColor: \"#80b918\",\n          strokeWidth: 3,\n          curveType: \"monotoneX\",\n        },\n      },\n    ]}\n  />\n);",
+          "template": [
+            "const CurveTypes = () => (\n  <LinePlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[\n      {\n        points: [\n          { x: 20, y: 40 },\n          { x: 100, y: 80 },\n          { x: 180, y: 40 },\n          { x: 240, y: 120 },\n          { x: 300, y: 80 },\n          { x: 400, y: 160 },\n          { x: 480, y: 100 },\n        ],\n        style: {\n          strokeColor: \"#3a86ff\",\n          strokeWidth: 3,\n          curveType: \"linear\",\n        },\n      },\n      {\n        points: [\n          { x: 20, y: 60 },\n          { x: 100, y: 100 },\n          { x: 180, y: 60 },\n          { x: 240, y: 140 },\n          { x: 300, y: 100 },\n          { x: 400, y: 180 },\n          { x: 480, y: 120 },\n        ],\n        style: {\n          strokeColor: \"#ff006e\",\n          strokeWidth: 3,\n          curveType: \"basis\",\n        },\n      },\n      {\n        points: [\n          { x: 20, y: 80 },\n          { x: 100, y: 120 },\n          { x: 180, y: 80 },\n          { x: 240, y: 160 },\n          { x: 300, y: 120 },\n          { x: 400, y: 200 },\n          { x: 480, y: 140 },\n        ],\n        style: {\n          strokeColor: \"#fb5607\",\n          strokeWidth: 3,\n          curveType: \"step\",\n        },\n      },\n      {\n        points: [\n          { x: 20, y: 100 },\n          { x: 100, y: 140 },\n          { x: 180, y: 100 },\n          { x: 240, y: 180 },\n          { x: 300, y: 140 },\n          { x: 400, y: 220 },\n          { x: 480, y: 160 },\n        ],\n        style: {\n          strokeColor: \"#80b918\",\n          strokeWidth: 3,\n          curveType: \"monotoneX\",\n        },\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-lineplot--with-scales": {
+          "id": "plots-lineplot--with-scales",
+          "name": "With Scales",
+          "snippet": "const WithScales = () => (\n  <LinePlot\n    width={500}\n    height={300}\n    padding={30}\n    data={generateSineWaveData()}\n    xScale={scaleLinear().domain([0, 500])}\n    yScale={scaleLinear().domain([0, 200])}\n    config={{\n      strokeColor: \"#0066ff\",\n      strokeWidth: 2,\n      curveType: \"monotoneX\",\n    }}\n  />\n);",
+          "template": [
+            "const WithScales = () => (\n  <LinePlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={30}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={generateSineWaveData()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xScale",
+              "text": "\n    xScale={scaleLinear().domain([0, 500])}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yScale",
+              "text": "\n    yScale={scaleLinear().domain([0, 200])}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{\n      strokeColor: \"#0066ff\",\n      strokeWidth: 2,\n      curveType: \"monotoneX\",\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data",
+                "xScale",
+                "yScale",
+                "config"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-lineplot--with-no-domains-in-scales": {
+          "id": "plots-lineplot--with-no-domains-in-scales",
+          "name": "With No Domains In Scales",
+          "snippet": "const WithNoDomainsInScales = () => (\n  <LinePlot\n    width={500}\n    height={300}\n    padding={30}\n    data={generateSineWaveData()}\n    xScale={scaleLinear()}\n    yScale={scaleLinear()}\n    config={{\n      strokeColor: \"#0066ff\",\n      strokeWidth: 2,\n      curveType: \"monotoneX\",\n    }}\n  />\n);",
+          "template": [
+            "const WithNoDomainsInScales = () => (\n  <LinePlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={30}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={generateSineWaveData()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xScale",
+              "text": "\n    xScale={scaleLinear()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yScale",
+              "text": "\n    yScale={scaleLinear()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{\n      strokeColor: \"#0066ff\",\n      strokeWidth: 2,\n      curveType: \"monotoneX\",\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data",
+                "xScale",
+                "yScale",
+                "config"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-lineplot--with-min-max-values": {
+          "id": "plots-lineplot--with-min-max-values",
+          "name": "With Min Max Values",
+          "snippet": "const WithMinMaxValues = () => (\n  <LinePlot\n    width={500}\n    height={300}\n    padding={30}\n    data={generateSineWaveData()}\n    xMin={0}\n    xMax={500}\n    yMin={0}\n    yMax={200}\n    config={{\n      strokeColor: \"#ff006e\",\n      strokeWidth: 2,\n      curveType: \"monotoneX\",\n    }}\n  />\n);",
+          "template": [
+            "const WithMinMaxValues = () => (\n  <LinePlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={30}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={generateSineWaveData()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xMin",
+              "text": "\n    xMin={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xMax",
+              "text": "\n    xMax={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yMin",
+              "text": "\n    yMin={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yMax",
+              "text": "\n    yMax={200}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{\n      strokeColor: \"#ff006e\",\n      strokeWidth: 2,\n      curveType: \"monotoneX\",\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data",
+                "xMin",
+                "xMax",
+                "yMin",
+                "yMax",
+                "config"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-lineplot--with-inverted-y-axis": {
+          "id": "plots-lineplot--with-inverted-y-axis",
+          "name": "With Inverted Y Axis",
+          "snippet": "const WithInvertedYAxis = () => (\n  <LinePlot\n    width={500}\n    height={300}\n    padding={30}\n    data={generateSineWaveData()}\n    xMin={0}\n    xMax={500}\n    yMin={0}\n    yMax={200}\n    invertYAxis\n    config={{\n      strokeColor: \"#fb5607\",\n      strokeWidth: 2,\n      curveType: \"monotoneX\",\n    }}\n  />\n);",
+          "template": [
+            "const WithInvertedYAxis = () => (\n  <LinePlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={30}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={generateSineWaveData()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xMin",
+              "text": "\n    xMin={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xMax",
+              "text": "\n    xMax={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yMin",
+              "text": "\n    yMin={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yMax",
+              "text": "\n    yMax={200}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "invertYAxis",
+              "text": "\n    invertYAxis",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{\n      strokeColor: \"#fb5607\",\n      strokeWidth: 2,\n      curveType: \"monotoneX\",\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data",
+                "xMin",
+                "xMax",
+                "yMin",
+                "yMax",
+                "invertYAxis",
+                "config"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-lineplot--with-inverted-y-axis-no-scale": {
+          "id": "plots-lineplot--with-inverted-y-axis-no-scale",
+          "name": "With Inverted Y Axis No Scale",
+          "snippet": "const WithInvertedYAxisNoScale = () => (\n  <LinePlot\n    width={500}\n    height={300}\n    padding={30}\n    data={[\n      {\n        points: [\n          { x: 50, y: 50 },\n          { x: 150, y: 100 },\n          { x: 250, y: 50 },\n          { x: 350, y: 150 },\n          { x: 450, y: 100 },\n        ],\n        style: {\n          strokeColor: \"#3a86ff\",\n          strokeWidth: 3,\n        },\n      },\n    ]}\n    invertYAxis\n  />\n);",
+          "template": [
+            "const WithInvertedYAxisNoScale = () => (\n  <LinePlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={30}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[\n      {\n        points: [\n          { x: 50, y: 50 },\n          { x: 150, y: 100 },\n          { x: 250, y: 50 },\n          { x: 350, y: 150 },\n          { x: 450, y: 100 },\n        ],\n        style: {\n          strokeColor: \"#3a86ff\",\n          strokeWidth: 3,\n        },\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "invertYAxis",
+              "text": "\n    invertYAxis",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data",
+                "invertYAxis"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-lineplot--comparison-with-and-without-inversion": {
+          "id": "plots-lineplot--comparison-with-and-without-inversion",
+          "name": "Comparison With And Without Inversion",
+          "snippet": "const ComparisonWithAndWithoutInversion = (args) => <div>\n  <h3>Scaled Y values increase bottom to top (invertYAxis=false)</h3>\n  <svg width={(args.width ?? 500) + 20} height={(args.height ?? 300) + 20}>\n    <LinePlot\n      width={500}\n      height={300}\n      padding={30}\n      data={generateSineWaveData()}\n      xMin={0}\n      xMax={500}\n      yMin={0}\n      yMax={200}\n      config={{\n        strokeColor: \"#80b918\",\n        strokeWidth: 2,\n        curveType: \"monotoneX\",\n      }}\n      invertYAxis={false}\n    />\n  </svg>\n  \n  <h3>Scaled Y values increase top to bottom (invertYAxis=true)</h3>\n  <svg width={(args.width ?? 500) + 20} height={(args.height ?? 300) + 20}>\n    <LinePlot\n      width={500}\n      height={300}\n      padding={30}\n      data={generateSineWaveData()}\n      xMin={0}\n      xMax={500}\n      yMin={0}\n      yMax={200}\n      config={{\n        strokeColor: \"#80b918\",\n        strokeWidth: 2,\n        curveType: \"monotoneX\",\n      }}\n      invertYAxis={true}\n    />\n  </svg>\n</div>;",
+          "template": [
+            "const ComparisonWithAndWithoutInversion = (args) => <div>\n  <h3>Scaled Y values increase bottom to top (invertYAxis=false)</h3>\n  <svg width={(args.width ?? 500) + 20} height={(args.height ?? 300) + 20}>\n    <LinePlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n      width={500}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n      height={300}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n      padding={30}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n      data={generateSineWaveData()}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "xMin",
+              "text": "\n      xMin={0}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "xMax",
+              "text": "\n      xMax={500}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "yMin",
+              "text": "\n      yMin={0}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "yMax",
+              "text": "\n      yMax={200}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n      config={{\n        strokeColor: \"#80b918\",\n        strokeWidth: 2,\n        curveType: \"monotoneX\",\n      }}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "invertYAxis",
+                "width",
+                "height",
+                "padding",
+                "data",
+                "xMin",
+                "xMax",
+                "yMin",
+                "yMax",
+                "config"
+              ],
+              "separator": "\n      ",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      invertYAxis={false}\n    />\n  </svg>\n  \n  <h3>Scaled Y values increase top to bottom (invertYAxis=true)</h3>\n  <svg width={(args.width ?? 500) + 20} height={(args.height ?? 300) + 20}>\n    <LinePlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n      width={500}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n      height={300}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n      padding={30}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n      data={generateSineWaveData()}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "xMin",
+              "text": "\n      xMin={0}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "xMax",
+              "text": "\n      xMax={500}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "yMin",
+              "text": "\n      yMin={0}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "yMax",
+              "text": "\n      yMax={200}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n      config={{\n        strokeColor: \"#80b918\",\n        strokeWidth: 2,\n        curveType: \"monotoneX\",\n      }}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "invertYAxis",
+                "width",
+                "height",
+                "padding",
+                "data",
+                "xMin",
+                "xMax",
+                "yMin",
+                "yMax",
+                "config"
+              ],
+              "separator": "\n      ",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      invertYAxis={true}\n    />\n  </svg>\n</div>;"
+          ]
+        },
+        "plots-lineplot--scale-override-with-min-max": {
+          "id": "plots-lineplot--scale-override-with-min-max",
+          "name": "Scale Override With Min Max",
+          "snippet": "const ScaleOverrideWithMinMax = () => (\n  <LinePlot\n    width={500}\n    height={300}\n    padding={30}\n    data={generateSineWaveData()}\n    xScale={scaleLinear().domain([0, 800])}\n    yScale={scaleLinear().domain([0, 300])}\n    xMin={0}\n    xMax={500}\n    yMin={0}\n    yMax={200}\n    config={{\n      strokeColor: \"#ff006e\",\n      strokeWidth: 2,\n    }}\n  />\n);",
+          "template": [
+            "const ScaleOverrideWithMinMax = () => (\n  <LinePlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={30}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={generateSineWaveData()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xScale",
+              "text": "\n    xScale={scaleLinear().domain([0, 800])}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yScale",
+              "text": "\n    yScale={scaleLinear().domain([0, 300])}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xMin",
+              "text": "\n    xMin={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xMax",
+              "text": "\n    xMax={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yMin",
+              "text": "\n    yMin={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yMax",
+              "text": "\n    yMax={200}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{\n      strokeColor: \"#ff006e\",\n      strokeWidth: 2,\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data",
+                "xScale",
+                "yScale",
+                "xMin",
+                "xMax",
+                "yMin",
+                "yMax",
+                "config"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-lineplot--interactive-line": {
+          "id": "plots-lineplot--interactive-line",
+          "name": "Interactive Line",
+          "snippet": "const InteractiveLine = () => (\n  <LinePlot\n    width={500}\n    height={300}\n    padding={30}\n    data={generateSineWaveData()}\n    xMin={0}\n    xMax={500}\n    yMin={0}\n    yMax={200}\n    config={{\n      strokeColor: \"#3a86ff\",\n      strokeWidth: 2,\n      curveType: \"monotoneX\",\n      className: styles.transitionStroke,\n      onMouseEnter: ({ event }) => {\n        const target = event.target as SVGPathElement;\n        target.style.strokeWidth = \"5\";\n        target.style.stroke = \"#ff006e\";\n      },\n      onMouseLeave: ({ event }) => {\n        const target = event.target as SVGPathElement;\n        target.style.strokeWidth = \"\";\n        target.style.stroke = \"\";\n      },\n      onClick: ({ index }) => {\n        alert(`Line ${index + 1} clicked!`);\n      },\n    }}\n  />\n);",
+          "template": [
+            "const InteractiveLine = () => (\n  <LinePlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={30}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={generateSineWaveData()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xMin",
+              "text": "\n    xMin={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xMax",
+              "text": "\n    xMax={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yMin",
+              "text": "\n    yMin={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yMax",
+              "text": "\n    yMax={200}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{\n      strokeColor: \"#3a86ff\",\n      strokeWidth: 2,\n      curveType: \"monotoneX\",\n      className: styles.transitionStroke,\n      onMouseEnter: ({ event }) => {\n        const target = event.target as SVGPathElement;\n        target.style.strokeWidth = \"5\";\n        target.style.stroke = \"#ff006e\";\n      },\n      onMouseLeave: ({ event }) => {\n        const target = event.target as SVGPathElement;\n        target.style.strokeWidth = \"\";\n        target.style.stroke = \"\";\n      },\n      onClick: ({ index }) => {\n        alert(`Line ${index + 1} clicked!`);\n      },\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data",
+                "xMin",
+                "xMax",
+                "yMin",
+                "yMax",
+                "config"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-lineplot--time-series-data": {
+          "id": "plots-lineplot--time-series-data",
+          "name": "Time Series Data",
+          "snippet": "const TimeSeriesData = () => (\n  <LinePlot\n    width={500}\n    height={300}\n    padding={30}\n    data={[\n      {\n        points: Array.from({ length: 12 }, (_, i) => ({\n          x: new Date(2023, i, 1).getTime(),\n          y: 50 + Math.random() * 100,\n        })),\n        style: {\n          strokeColor: \"#3a86ff\",\n          strokeWidth: 2,\n          curveType: \"monotoneX\",\n        },\n      },\n    ]}\n    xScale={scaleTime()\n      .domain([new Date(2023, 0, 1), new Date(2023, 11, 1)])}\n    yScale={scaleLinear().domain([0, 200])}\n  />\n);",
+          "template": [
+            "const TimeSeriesData = () => (\n  <LinePlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={30}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[\n      {\n        points: Array.from({ length: 12 }, (_, i) => ({\n          x: new Date(2023, i, 1).getTime(),\n          y: 50 + Math.random() * 100,\n        })),\n        style: {\n          strokeColor: \"#3a86ff\",\n          strokeWidth: 2,\n          curveType: \"monotoneX\",\n        },\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xScale",
+              "text": "\n    xScale={scaleTime()\n      .domain([new Date(2023, 0, 1), new Date(2023, 11, 1)])}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yScale",
+              "text": "\n    yScale={scaleLinear().domain([0, 200])}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data",
+                "xScale",
+                "yScale"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-lineplot--logarithmic-scale": {
+          "id": "plots-lineplot--logarithmic-scale",
+          "name": "Logarithmic Scale",
+          "snippet": "const LogarithmicScale = () => (\n  <LinePlot\n    width={500}\n    height={300}\n    padding={30}\n    data={[\n      {\n        points: [\n          { x: 1, y: 10 },\n          { x: 10, y: 100 },\n          { x: 100, y: 200 },\n          { x: 1000, y: 1000 },\n          { x: 10000, y: 5000 },\n        ],\n        style: {\n          strokeColor: \"#3a86ff\",\n          strokeWidth: 2,\n        },\n      },\n    ]}\n    xScale={scaleLog().domain([1, 10000])}\n    yScale={scaleLog().domain([10, 10000])}\n  />\n);",
+          "template": [
+            "const LogarithmicScale = () => (\n  <LinePlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={30}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[\n      {\n        points: [\n          { x: 1, y: 10 },\n          { x: 10, y: 100 },\n          { x: 100, y: 200 },\n          { x: 1000, y: 1000 },\n          { x: 10000, y: 5000 },\n        ],\n        style: {\n          strokeColor: \"#3a86ff\",\n          strokeWidth: 2,\n        },\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xScale",
+              "text": "\n    xScale={scaleLog().domain([1, 10000])}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yScale",
+              "text": "\n    yScale={scaleLog().domain([10, 10000])}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data",
+                "xScale",
+                "yScale"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-lineplot--power-scale": {
+          "id": "plots-lineplot--power-scale",
+          "name": "Power Scale",
+          "snippet": "const PowerScale = () => (\n  <LinePlot\n    width={500}\n    height={300}\n    padding={30}\n    data={[\n      {\n        points: Array.from({ length: 20 }, (_, i) => ({\n          x: i * 25,\n          y: Math.pow(i, 2) * 2,\n        })),\n        style: {\n          strokeColor: \"#ff006e\",\n          strokeWidth: 2,\n        },\n      },\n    ]}\n    xScale={scaleLinear()}\n    yScale={scalePow().exponent(2)}\n  />\n);",
+          "template": [
+            "const PowerScale = () => (\n  <LinePlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={30}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[\n      {\n        points: Array.from({ length: 20 }, (_, i) => ({\n          x: i * 25,\n          y: Math.pow(i, 2) * 2,\n        })),\n        style: {\n          strokeColor: \"#ff006e\",\n          strokeWidth: 2,\n        },\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xScale",
+              "text": "\n    xScale={scaleLinear()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yScale",
+              "text": "\n    yScale={scalePow().exponent(2)}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data",
+                "xScale",
+                "yScale"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-lineplot--symmetric-log-scale": {
+          "id": "plots-lineplot--symmetric-log-scale",
+          "name": "Symmetric Log Scale",
+          "snippet": "const SymmetricLogScale = () => (\n  <LinePlot\n    width={500}\n    height={300}\n    padding={30}\n    data={[\n      {\n        points: Array.from({ length: 21 }, (_, i) => ({\n          x: i * 25 - 250,\n          y: Math.pow(i - 10, 3),\n        })),\n        style: {\n          strokeColor: \"#fb5607\",\n          strokeWidth: 2,\n        },\n      },\n    ]}\n    xScale={scaleLinear()}\n    yScale={scaleSymlog()}\n  />\n);",
+          "template": [
+            "const SymmetricLogScale = () => (\n  <LinePlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={30}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[\n      {\n        points: Array.from({ length: 21 }, (_, i) => ({\n          x: i * 25 - 250,\n          y: Math.pow(i - 10, 3),\n        })),\n        style: {\n          strokeColor: \"#fb5607\",\n          strokeWidth: 2,\n        },\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xScale",
+              "text": "\n    xScale={scaleLinear()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yScale",
+              "text": "\n    yScale={scaleSymlog()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data",
+                "xScale",
+                "yScale"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-lineplot--custom-styling": {
+          "id": "plots-lineplot--custom-styling",
+          "name": "Custom Styling",
+          "snippet": "const CustomStyling = () => (\n  <LinePlot\n    width={500}\n    height={300}\n    padding={30}\n    data={[\n      {\n        points: generateSineWaveData(25, 40, 0.2)[0].points,\n        style: {\n          strokeColor: \"#3a86ff\",\n          strokeWidth: 3,\n          className: styles.dashed,\n        },\n      },\n      {\n        points: generateSineWaveData(25, 40, 0.2)[0].points.map(pt => ({ \n          x: pt.x, \n          y: pt.y + 50 \n        })),\n        style: {\n          strokeColor: \"#ff006e\",\n          strokeWidth: 3,\n          className: styles.dropShadow,\n        },\n      },\n    ]}\n    xMin={0}\n    xMax={250}\n    yMin={0}\n    yMax={200}\n  />\n);",
+          "template": [
+            "const CustomStyling = () => (\n  <LinePlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={30}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[\n      {\n        points: generateSineWaveData(25, 40, 0.2)[0].points,\n        style: {\n          strokeColor: \"#3a86ff\",\n          strokeWidth: 3,\n          className: styles.dashed,\n        },\n      },\n      {\n        points: generateSineWaveData(25, 40, 0.2)[0].points.map(pt => ({ \n          x: pt.x, \n          y: pt.y + 50 \n        })),\n        style: {\n          strokeColor: \"#ff006e\",\n          strokeWidth: 3,\n          className: styles.dropShadow,\n        },\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xMin",
+              "text": "\n    xMin={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xMax",
+              "text": "\n    xMax={250}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yMin",
+              "text": "\n    yMin={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yMax",
+              "text": "\n    yMax={200}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data",
+                "xMin",
+                "xMax",
+                "yMin",
+                "yMax"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-lineplot--with-padding": {
+          "id": "plots-lineplot--with-padding",
+          "name": "With Padding",
+          "snippet": "const WithPadding = () => (\n  <LinePlot\n    width={500}\n    height={300}\n    padding={[40, 20, 30, 50]}\n    data={generateSineWaveData()}\n    xMin={0}\n    xMax={500}\n    yMin={0}\n    yMax={200}\n    config={{\n      strokeColor: \"#3a86ff\",\n      strokeWidth: 2,\n    }}\n  />\n);",
+          "template": [
+            "const WithPadding = () => (\n  <LinePlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={[40, 20, 30, 50]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={generateSineWaveData()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xMin",
+              "text": "\n    xMin={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xMax",
+              "text": "\n    xMax={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yMin",
+              "text": "\n    yMin={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yMax",
+              "text": "\n    yMax={200}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{\n      strokeColor: \"#3a86ff\",\n      strokeWidth: 2,\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data",
+                "xMin",
+                "xMax",
+                "yMin",
+                "yMax",
+                "config"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-lineplot--with-opacity": {
+          "id": "plots-lineplot--with-opacity",
+          "name": "With Opacity",
+          "snippet": "const WithOpacity = () => (\n  <LinePlot\n    width={500}\n    height={300}\n    padding={30}\n    data={[\n      {\n        points: generateSineWaveData(25, 40, 0.2)[0].points,\n        style: {\n          strokeColor: \"#3a86ff\",\n          strokeWidth: 5,\n          strokeOpacity: 0.3,\n          opacity: 0.7,\n        },\n      },\n      {\n        points: generateSineWaveData(25, 40, 0.2)[0].points.map(pt => ({ \n          x: pt.x, \n          y: pt.y + 50 \n        })),\n        style: {\n          strokeColor: \"#ff006e\",\n          strokeWidth: 5,\n          strokeOpacity: 0.8,\n        },\n      },\n    ]}\n    xMin={0}\n    xMax={250}\n    yMin={0}\n    yMax={200}\n  />\n);",
+          "template": [
+            "const WithOpacity = () => (\n  <LinePlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={30}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[\n      {\n        points: generateSineWaveData(25, 40, 0.2)[0].points,\n        style: {\n          strokeColor: \"#3a86ff\",\n          strokeWidth: 5,\n          strokeOpacity: 0.3,\n          opacity: 0.7,\n        },\n      },\n      {\n        points: generateSineWaveData(25, 40, 0.2)[0].points.map(pt => ({ \n          x: pt.x, \n          y: pt.y + 50 \n        })),\n        style: {\n          strokeColor: \"#ff006e\",\n          strokeWidth: 5,\n          strokeOpacity: 0.8,\n        },\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xMin",
+              "text": "\n    xMin={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xMax",
+              "text": "\n    xMax={250}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yMin",
+              "text": "\n    yMin={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yMax",
+              "text": "\n    yMax={200}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data",
+                "xMin",
+                "xMax",
+                "yMin",
+                "yMax"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-lineplot--with-events": {
+          "id": "plots-lineplot--with-events",
+          "name": "With Events",
+          "snippet": "const WithEvents = () => (\n  <LinePlot\n    width={500}\n    height={300}\n    padding={30}\n    data={[\n      {\n        points: [\n          { x: 20, y: 40 },\n          { x: 100, y: 80 },\n          { x: 180, y: 40 },\n          { x: 240, y: 120 },\n          { x: 300, y: 80 },\n          { x: 400, y: 160 },\n          { x: 480, y: 100 },\n        ],\n        style: {\n          strokeColor: \"#3a86ff\",\n          strokeWidth: 3,\n          curveType: \"linear\",\n        },\n      },\n    ]}\n    config={{\n      onClick: ({ index }) => alert(`Clicked line ${index}`),\n      onMouseEnter: ({ event }) => (event.target as SVGPathElement).style.stroke = \"#ff006e\",\n      onMouseLeave: ({ event }) => (event.target as SVGPathElement).style.stroke = \"\",\n      onMouseDown: ({ event }) => (event.target as SVGPathElement).style.strokeWidth = \"6\",\n      onMouseUp: ({ event }) => (event.target as SVGPathElement).style.strokeWidth = \"3\",\n      onDoubleClick: () => alert(\"Double clicked!\"),\n      onContextMenu: () => alert(\"Context menu opened!\"),\n      onFocus: ({ event }) => (event.target as SVGPathElement).style.stroke = \"#80b918\",\n      onBlur: ({ event }) => (event.target as SVGPathElement).style.stroke = \"\",\n    }}\n  />\n);",
+          "template": [
+            "const WithEvents = () => (\n  <LinePlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={30}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[\n      {\n        points: [\n          { x: 20, y: 40 },\n          { x: 100, y: 80 },\n          { x: 180, y: 40 },\n          { x: 240, y: 120 },\n          { x: 300, y: 80 },\n          { x: 400, y: 160 },\n          { x: 480, y: 100 },\n        ],\n        style: {\n          strokeColor: \"#3a86ff\",\n          strokeWidth: 3,\n          curveType: \"linear\",\n        },\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{\n      onClick: ({ index }) => alert(`Clicked line ${index}`),\n      onMouseEnter: ({ event }) => (event.target as SVGPathElement).style.stroke = \"#ff006e\",\n      onMouseLeave: ({ event }) => (event.target as SVGPathElement).style.stroke = \"\",\n      onMouseDown: ({ event }) => (event.target as SVGPathElement).style.strokeWidth = \"6\",\n      onMouseUp: ({ event }) => (event.target as SVGPathElement).style.strokeWidth = \"3\",\n      onDoubleClick: () => alert(\"Double clicked!\"),\n      onContextMenu: () => alert(\"Context menu opened!\"),\n      onFocus: ({ event }) => (event.target as SVGPathElement).style.stroke = \"#80b918\",\n      onBlur: ({ event }) => (event.target as SVGPathElement).style.stroke = \"\",\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data",
+                "config"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

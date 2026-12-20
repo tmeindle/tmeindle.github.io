@@ -1,0 +1,66 @@
+{
+  "components": {
+    "components-withpositionprops": {
+      "id": "components-withpositionprops",
+      "name": "PositionedAxis",
+      "path": "./src/components/withPositionProps/withPositionProps.stories.tsx",
+      "import": "import { PositionedAxis } from 'react-visualizations';",
+      "stories": {
+        "components-withpositionprops--offset-axis": {
+          "id": "components-withpositionprops--offset-axis",
+          "name": "Offset Axis",
+          "snippet": "const OffsetAxis = () => <svg width={200} height={60}><PositionedAxis\n  left={20}\n  top={30}\n  length={160}\n  orientation=\"horizontal\"\n  tickValues={[0, 80, 160]}\n/></svg>;",
+          "template": [
+            "const OffsetAxis = () => <svg width={200} height={60}><PositionedAxis",
+            {
+              "kind": "attr",
+              "arg": "left",
+              "text": "\n  left={20}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "top",
+              "text": "\n  top={30}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "length",
+              "text": "\n  length={160}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "orientation",
+              "text": "\n  orientation=\"horizontal\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "tickValues",
+              "text": "\n  tickValues={[0, 80, 160]}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "left",
+                "top",
+                "length",
+                "orientation",
+                "tickValues"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/></svg>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,671 @@
+{
+  "components": {
+    "shapes-arc": {
+      "id": "shapes-arc",
+      "name": "Arc",
+      "path": "./src/shapes/Arc/Arc.stories.tsx",
+      "import": "import { Arc } from 'react-visualizations';\nimport styles from './stories/styles.module.scss';",
+      "stories": {
+        "shapes-arc--basic": {
+          "id": "shapes-arc--basic",
+          "name": "Basic",
+          "snippet": "const Basic = () => (\n  <Arc\n    cx={110}\n    cy={110}\n    innerRadius={40}\n    outerRadius={100}\n    startAngle={0}\n    endAngle={270}\n    fillColor=\"#4cc9f0\"\n    strokeColor=\"#4361ee\"\n    strokeWidth={2}\n    opacity={1}\n  />\n);",
+          "template": [
+            "const Basic = () => (\n  <Arc",
+            {
+              "kind": "attr",
+              "arg": "cx",
+              "text": "\n    cx={110}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "cy",
+              "text": "\n    cy={110}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "innerRadius",
+              "text": "\n    innerRadius={40}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "outerRadius",
+              "text": "\n    outerRadius={100}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "startAngle",
+              "text": "\n    startAngle={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "endAngle",
+              "text": "\n    endAngle={270}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fillColor",
+              "text": "\n    fillColor=\"#4cc9f0\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeColor",
+              "text": "\n    strokeColor=\"#4361ee\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeWidth",
+              "text": "\n    strokeWidth={2}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "opacity",
+              "text": "\n    opacity={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "cx",
+                "cy",
+                "innerRadius",
+                "outerRadius",
+                "startAngle",
+                "endAngle",
+                "fillColor",
+                "strokeColor",
+                "strokeWidth",
+                "opacity"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "shapes-arc--with-corner-radius": {
+          "id": "shapes-arc--with-corner-radius",
+          "name": "With Corner Radius",
+          "snippet": "const WithCornerRadius = () => (\n  <Arc\n    cx={110}\n    cy={110}\n    innerRadius={50}\n    outerRadius={100}\n    startAngle={0}\n    endAngle={180}\n    cornerRadius={12}\n    fillColor=\"#f72585\"\n    strokeColor=\"#b5179e\"\n    strokeWidth={3}\n    opacity={0.9}\n  />\n);",
+          "template": [
+            "const WithCornerRadius = () => (\n  <Arc",
+            {
+              "kind": "attr",
+              "arg": "cx",
+              "text": "\n    cx={110}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "cy",
+              "text": "\n    cy={110}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "innerRadius",
+              "text": "\n    innerRadius={50}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "outerRadius",
+              "text": "\n    outerRadius={100}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "startAngle",
+              "text": "\n    startAngle={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "endAngle",
+              "text": "\n    endAngle={180}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "cornerRadius",
+              "text": "\n    cornerRadius={12}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fillColor",
+              "text": "\n    fillColor=\"#f72585\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeColor",
+              "text": "\n    strokeColor=\"#b5179e\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeWidth",
+              "text": "\n    strokeWidth={3}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "opacity",
+              "text": "\n    opacity={0.9}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "cx",
+                "cy",
+                "innerRadius",
+                "outerRadius",
+                "startAngle",
+                "endAngle",
+                "cornerRadius",
+                "fillColor",
+                "strokeColor",
+                "strokeWidth",
+                "opacity"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "shapes-arc--transparent": {
+          "id": "shapes-arc--transparent",
+          "name": "Transparent",
+          "snippet": "const Transparent = () => (\n  <Arc\n    cx={110}\n    cy={110}\n    innerRadius={60}\n    outerRadius={100}\n    startAngle={90}\n    endAngle={360}\n    fillColor=\"#b9fbc0\"\n    fillOpacity={0.3}\n    strokeColor=\"#2d6a4f\"\n    strokeWidth={2}\n    opacity={0.5}\n  />\n);",
+          "template": [
+            "const Transparent = () => (\n  <Arc",
+            {
+              "kind": "attr",
+              "arg": "cx",
+              "text": "\n    cx={110}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "cy",
+              "text": "\n    cy={110}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "innerRadius",
+              "text": "\n    innerRadius={60}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "outerRadius",
+              "text": "\n    outerRadius={100}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "startAngle",
+              "text": "\n    startAngle={90}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "endAngle",
+              "text": "\n    endAngle={360}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fillColor",
+              "text": "\n    fillColor=\"#b9fbc0\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fillOpacity",
+              "text": "\n    fillOpacity={0.3}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeColor",
+              "text": "\n    strokeColor=\"#2d6a4f\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeWidth",
+              "text": "\n    strokeWidth={2}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "opacity",
+              "text": "\n    opacity={0.5}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "cx",
+                "cy",
+                "innerRadius",
+                "outerRadius",
+                "startAngle",
+                "endAngle",
+                "fillColor",
+                "fillOpacity",
+                "strokeColor",
+                "strokeWidth",
+                "opacity"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "shapes-arc--custom-css": {
+          "id": "shapes-arc--custom-css",
+          "name": "Custom CSS",
+          "snippet": "const CustomCSS = () => (\n  <Arc\n    cx={110}\n    cy={110}\n    innerRadius={40}\n    outerRadius={100}\n    startAngle={0}\n    endAngle={225}\n    fillColor=\"#ffd60a\"\n    strokeColor=\"#ff6f00\"\n    strokeWidth={4}\n    className={styles.customShadow}\n  />\n);",
+          "template": [
+            "const CustomCSS = () => (\n  <Arc",
+            {
+              "kind": "attr",
+              "arg": "cx",
+              "text": "\n    cx={110}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "cy",
+              "text": "\n    cy={110}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "innerRadius",
+              "text": "\n    innerRadius={40}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "outerRadius",
+              "text": "\n    outerRadius={100}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "startAngle",
+              "text": "\n    startAngle={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "endAngle",
+              "text": "\n    endAngle={225}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fillColor",
+              "text": "\n    fillColor=\"#ffd60a\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeColor",
+              "text": "\n    strokeColor=\"#ff6f00\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeWidth",
+              "text": "\n    strokeWidth={4}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": "\n    className={styles.customShadow}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "cx",
+                "cy",
+                "innerRadius",
+                "outerRadius",
+                "startAngle",
+                "endAngle",
+                "fillColor",
+                "strokeColor",
+                "strokeWidth",
+                "className"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "shapes-arc--interactive": {
+          "id": "shapes-arc--interactive",
+          "name": "Interactive",
+          "snippet": "const Interactive = () => (\n  <Arc\n    cx={110}\n    cy={110}\n    innerRadius={60}\n    outerRadius={100}\n    startAngle={0}\n    endAngle={270}\n    fillColor=\"#00b4d8\"\n    strokeColor=\"#03045e\"\n    strokeWidth={2}\n    cornerRadius={8}\n    onClick={() => alert(\"Arc clicked!\")}\n  />\n);",
+          "template": [
+            "const Interactive = () => (\n  <Arc",
+            {
+              "kind": "attr",
+              "arg": "cx",
+              "text": "\n    cx={110}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "cy",
+              "text": "\n    cy={110}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "innerRadius",
+              "text": "\n    innerRadius={60}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "outerRadius",
+              "text": "\n    outerRadius={100}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "startAngle",
+              "text": "\n    startAngle={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "endAngle",
+              "text": "\n    endAngle={270}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fillColor",
+              "text": "\n    fillColor=\"#00b4d8\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeColor",
+              "text": "\n    strokeColor=\"#03045e\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeWidth",
+              "text": "\n    strokeWidth={2}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "cornerRadius",
+              "text": "\n    cornerRadius={8}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClick",
+              "text": "\n    onClick={() => alert(\"Arc clicked!\")}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "cx",
+                "cy",
+                "innerRadius",
+                "outerRadius",
+                "startAngle",
+                "endAngle",
+                "fillColor",
+                "strokeColor",
+                "strokeWidth",
+                "cornerRadius",
+                "onClick"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "shapes-arc--with-tooltip": {
+          "id": "shapes-arc--with-tooltip",
+          "name": "With Tooltip",
+          "snippet": "const WithTooltip = () => (\n  <Arc\n    cx={110}\n    cy={110}\n    innerRadius={50}\n    outerRadius={100}\n    startAngle={0}\n    endAngle={270}\n    fillColor=\"#8338ec\"\n    strokeColor=\"#3a0ca3\"\n    strokeWidth={2}\n    tooltipContent=\"This is a 270° arc\"\n    isTooltipActive\n  />\n);",
+          "template": [
+            "const WithTooltip = () => (\n  <Arc",
+            {
+              "kind": "attr",
+              "arg": "cx",
+              "text": "\n    cx={110}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "cy",
+              "text": "\n    cy={110}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "innerRadius",
+              "text": "\n    innerRadius={50}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "outerRadius",
+              "text": "\n    outerRadius={100}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "startAngle",
+              "text": "\n    startAngle={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "endAngle",
+              "text": "\n    endAngle={270}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fillColor",
+              "text": "\n    fillColor=\"#8338ec\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeColor",
+              "text": "\n    strokeColor=\"#3a0ca3\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeWidth",
+              "text": "\n    strokeWidth={2}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tooltipContent",
+              "text": "\n    tooltipContent=\"This is a 270° arc\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isTooltipActive",
+              "text": "\n    isTooltipActive",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "cx",
+                "cy",
+                "innerRadius",
+                "outerRadius",
+                "startAngle",
+                "endAngle",
+                "fillColor",
+                "strokeColor",
+                "strokeWidth",
+                "tooltipContent",
+                "isTooltipActive"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "shapes-arc--with-custom-tooltip": {
+          "id": "shapes-arc--with-custom-tooltip",
+          "name": "With Custom Tooltip",
+          "snippet": "const WithCustomTooltip = () => (\n  <Arc\n    cx={110}\n    cy={110}\n    innerRadius={50}\n    outerRadius={100}\n    startAngle={0}\n    endAngle={270}\n    fillColor=\"#8338ec\"\n    strokeColor=\"#3a0ca3\"\n    strokeWidth={2}\n    tooltipContent={<div style={{ textAlign: 'left', padding: '2px' }}>\n      <h4 style={{ margin: '0 0 5px 0' }}>Arc Info</h4>\n      <ul style={{ margin: 0, paddingLeft: 15 }}>\n        <li>Start Angle: 0°</li>\n        <li>End Angle: 270°</li>\n        <li>Inner Radius: 50px</li>\n        <li>Outer Radius: 100px</li>\n      </ul>\n    </div>}\n    isTooltipActive\n    tooltipStyle={{\n      placement: 'right',\n      backgroundColor: 'rgba(0, 0, 0, 0.85)',\n      padding: '10px 14px',\n      borderRadius: '6px',\n    }}\n  />\n);",
+          "template": [
+            "const WithCustomTooltip = () => (\n  <Arc",
+            {
+              "kind": "attr",
+              "arg": "cx",
+              "text": "\n    cx={110}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "cy",
+              "text": "\n    cy={110}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "innerRadius",
+              "text": "\n    innerRadius={50}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "outerRadius",
+              "text": "\n    outerRadius={100}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "startAngle",
+              "text": "\n    startAngle={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "endAngle",
+              "text": "\n    endAngle={270}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fillColor",
+              "text": "\n    fillColor=\"#8338ec\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeColor",
+              "text": "\n    strokeColor=\"#3a0ca3\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeWidth",
+              "text": "\n    strokeWidth={2}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tooltipContent",
+              "text": "\n    tooltipContent={<div style={{ textAlign: 'left', padding: '2px' }}>\n      <h4 style={{ margin: '0 0 5px 0' }}>Arc Info</h4>\n      <ul style={{ margin: 0, paddingLeft: 15 }}>\n        <li>Start Angle: 0°</li>\n        <li>End Angle: 270°</li>\n        <li>Inner Radius: 50px</li>\n        <li>Outer Radius: 100px</li>\n      </ul>\n    </div>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isTooltipActive",
+              "text": "\n    isTooltipActive",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tooltipStyle",
+              "text": "\n    tooltipStyle={{\n      placement: 'right',\n      backgroundColor: 'rgba(0, 0, 0, 0.85)',\n      padding: '10px 14px',\n      borderRadius: '6px',\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "cx",
+                "cy",
+                "innerRadius",
+                "outerRadius",
+                "startAngle",
+                "endAngle",
+                "fillColor",
+                "strokeColor",
+                "strokeWidth",
+                "tooltipContent",
+                "isTooltipActive",
+                "tooltipStyle"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

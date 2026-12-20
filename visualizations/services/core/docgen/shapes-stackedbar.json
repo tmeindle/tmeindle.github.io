@@ -1,0 +1,1156 @@
+{
+  "components": {
+    "shapes-stackedbar": {
+      "id": "shapes-stackedbar",
+      "path": "./src/shapes/StackedBar/StackedBar.stories.tsx",
+      "name": "StackedBar",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "StackedBar",
+        "exportName": "default",
+        "filePath": "src/shapes/StackedBar/index.ts",
+        "props": {
+          "x": {
+            "name": "x",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "StackedBarProps",
+              "fileName": "src/shapes/StackedBar/StackedBar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "StackedBarProps",
+                "fileName": "src/shapes/StackedBar/StackedBar.tsx"
+              }
+            ]
+          },
+          "y": {
+            "name": "y",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "StackedBarProps",
+              "fileName": "src/shapes/StackedBar/StackedBar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "StackedBarProps",
+                "fileName": "src/shapes/StackedBar/StackedBar.tsx"
+              }
+            ]
+          },
+          "width": {
+            "name": "width",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "StackedBarProps",
+              "fileName": "src/shapes/StackedBar/StackedBar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "StackedBarProps",
+                "fileName": "src/shapes/StackedBar/StackedBar.tsx"
+              }
+            ]
+          },
+          "height": {
+            "name": "height",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "StackedBarProps",
+              "fileName": "src/shapes/StackedBar/StackedBar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "StackedBarProps",
+                "fileName": "src/shapes/StackedBar/StackedBar.tsx"
+              }
+            ]
+          },
+          "total": {
+            "name": "total",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "StackedBarProps",
+              "fileName": "src/shapes/StackedBar/StackedBar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "StackedBarProps",
+                "fileName": "src/shapes/StackedBar/StackedBar.tsx"
+              }
+            ]
+          },
+          "orientation": {
+            "name": "orientation",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"vertical\" | \"horizontal\"",
+              "value": [
+                {
+                  "value": "\"vertical\""
+                },
+                {
+                  "value": "\"horizontal\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'vertical'"
+            },
+            "parent": {
+              "name": "StackedBarProps",
+              "fileName": "src/shapes/StackedBar/StackedBar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "StackedBarProps",
+                "fileName": "src/shapes/StackedBar/StackedBar.tsx"
+              }
+            ]
+          },
+          "data": {
+            "name": "data",
+            "required": true,
+            "type": {
+              "name": "StackedBarData",
+              "element": {
+                "name": "StackedBarSegment"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "StackedBarProps",
+              "fileName": "src/shapes/StackedBar/StackedBar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "StackedBarProps",
+                "fileName": "src/shapes/StackedBar/StackedBar.tsx"
+              }
+            ]
+          },
+          "colorScale": {
+            "name": "colorScale",
+            "required": false,
+            "type": {
+              "name": "string[]",
+              "element": {
+                "name": "string"
+              }
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "['#3a86ff', '#ff006e', '#fb5607', '#80b918', '#8338ec', '#ffbe0b']"
+            },
+            "parent": {
+              "name": "StackedBarProps",
+              "fileName": "src/shapes/StackedBar/StackedBar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "StackedBarProps",
+                "fileName": "src/shapes/StackedBar/StackedBar.tsx"
+              }
+            ]
+          },
+          "gap": {
+            "name": "gap",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "0"
+            },
+            "parent": {
+              "name": "StackedBarProps",
+              "fileName": "src/shapes/StackedBar/StackedBar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "StackedBarProps",
+                "fileName": "src/shapes/StackedBar/StackedBar.tsx"
+              }
+            ]
+          },
+          "isTooltipActive": {
+            "name": "isTooltipActive",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "StackedBarProps",
+              "fileName": "src/shapes/StackedBar/StackedBar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "StackedBarProps",
+                "fileName": "src/shapes/StackedBar/StackedBar.tsx"
+              }
+            ]
+          },
+          "tooltipContent": {
+            "name": "tooltipContent",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "StackedBarProps",
+              "fileName": "src/shapes/StackedBar/StackedBar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "StackedBarProps",
+                "fileName": "src/shapes/StackedBar/StackedBar.tsx"
+              }
+            ]
+          },
+          "tooltipStyle": {
+            "name": "tooltipStyle",
+            "required": false,
+            "type": {
+              "name": "TooltipStyle"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "{}"
+            },
+            "parent": {
+              "name": "StackedBarProps",
+              "fileName": "src/shapes/StackedBar/StackedBar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "StackedBarProps",
+                "fileName": "src/shapes/StackedBar/StackedBar.tsx"
+              }
+            ]
+          },
+          "onClick": {
+            "name": "onClick",
+            "required": false,
+            "type": {
+              "name": "MouseEventHandler<SVGGElement>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "StackedBarProps",
+              "fileName": "src/shapes/StackedBar/StackedBar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "StackedBarProps",
+                "fileName": "src/shapes/StackedBar/StackedBar.tsx"
+              }
+            ]
+          },
+          "onContextMenu": {
+            "name": "onContextMenu",
+            "required": false,
+            "type": {
+              "name": "MouseEventHandler<SVGGElement>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "StackedBarProps",
+              "fileName": "src/shapes/StackedBar/StackedBar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "StackedBarProps",
+                "fileName": "src/shapes/StackedBar/StackedBar.tsx"
+              }
+            ]
+          },
+          "onDoubleClick": {
+            "name": "onDoubleClick",
+            "required": false,
+            "type": {
+              "name": "MouseEventHandler<SVGGElement>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "StackedBarProps",
+              "fileName": "src/shapes/StackedBar/StackedBar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "StackedBarProps",
+                "fileName": "src/shapes/StackedBar/StackedBar.tsx"
+              }
+            ]
+          },
+          "onMouseDown": {
+            "name": "onMouseDown",
+            "required": false,
+            "type": {
+              "name": "MouseEventHandler<SVGGElement>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "StackedBarProps",
+              "fileName": "src/shapes/StackedBar/StackedBar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "StackedBarProps",
+                "fileName": "src/shapes/StackedBar/StackedBar.tsx"
+              }
+            ]
+          },
+          "onMouseUp": {
+            "name": "onMouseUp",
+            "required": false,
+            "type": {
+              "name": "MouseEventHandler<SVGGElement>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "StackedBarProps",
+              "fileName": "src/shapes/StackedBar/StackedBar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "StackedBarProps",
+                "fileName": "src/shapes/StackedBar/StackedBar.tsx"
+              }
+            ]
+          },
+          "onMouseEnter": {
+            "name": "onMouseEnter",
+            "required": false,
+            "type": {
+              "name": "MouseEventHandler<SVGGElement>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "StackedBarProps",
+              "fileName": "src/shapes/StackedBar/StackedBar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "StackedBarProps",
+                "fileName": "src/shapes/StackedBar/StackedBar.tsx"
+              }
+            ]
+          },
+          "onMouseLeave": {
+            "name": "onMouseLeave",
+            "required": false,
+            "type": {
+              "name": "MouseEventHandler<SVGGElement>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "StackedBarProps",
+              "fileName": "src/shapes/StackedBar/StackedBar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "StackedBarProps",
+                "fileName": "src/shapes/StackedBar/StackedBar.tsx"
+              }
+            ]
+          },
+          "onMouseMove": {
+            "name": "onMouseMove",
+            "required": false,
+            "type": {
+              "name": "MouseEventHandler<SVGGElement>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "StackedBarProps",
+              "fileName": "src/shapes/StackedBar/StackedBar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "StackedBarProps",
+                "fileName": "src/shapes/StackedBar/StackedBar.tsx"
+              }
+            ]
+          },
+          "onMouseOver": {
+            "name": "onMouseOver",
+            "required": false,
+            "type": {
+              "name": "MouseEventHandler<SVGGElement>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "StackedBarProps",
+              "fileName": "src/shapes/StackedBar/StackedBar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "StackedBarProps",
+                "fileName": "src/shapes/StackedBar/StackedBar.tsx"
+              }
+            ]
+          },
+          "onMouseOut": {
+            "name": "onMouseOut",
+            "required": false,
+            "type": {
+              "name": "MouseEventHandler<SVGGElement>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "StackedBarProps",
+              "fileName": "src/shapes/StackedBar/StackedBar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "StackedBarProps",
+                "fileName": "src/shapes/StackedBar/StackedBar.tsx"
+              }
+            ]
+          },
+          "onFocus": {
+            "name": "onFocus",
+            "required": false,
+            "type": {
+              "name": "FocusEventHandler<SVGGElement>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "StackedBarProps",
+              "fileName": "src/shapes/StackedBar/StackedBar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "StackedBarProps",
+                "fileName": "src/shapes/StackedBar/StackedBar.tsx"
+              }
+            ]
+          },
+          "onBlur": {
+            "name": "onBlur",
+            "required": false,
+            "type": {
+              "name": "FocusEventHandler<SVGGElement>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "StackedBarProps",
+              "fileName": "src/shapes/StackedBar/StackedBar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "StackedBarProps",
+                "fileName": "src/shapes/StackedBar/StackedBar.tsx"
+              }
+            ]
+          },
+          "borderRadius": {
+            "name": "borderRadius",
+            "required": false,
+            "type": {
+              "name": "number | number[] | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "RectStyle",
+              "fileName": "src/types/style/style.ts"
+            },
+            "declarations": [
+              {
+                "name": "RectStyle",
+                "fileName": "src/types/style/style.ts"
+              }
+            ]
+          },
+          "fillColor": {
+            "name": "fillColor",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'#3a86ff'"
+            },
+            "parent": {
+              "name": "ShapeStyle",
+              "fileName": "src/types/style/style.ts"
+            },
+            "declarations": [
+              {
+                "name": "ShapeStyle",
+                "fileName": "src/types/style/style.ts"
+              }
+            ]
+          },
+          "fillOpacity": {
+            "name": "fillOpacity",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ShapeStyle",
+              "fileName": "src/types/style/style.ts"
+            },
+            "declarations": [
+              {
+                "name": "ShapeStyle",
+                "fileName": "src/types/style/style.ts"
+              }
+            ]
+          },
+          "strokeColor": {
+            "name": "strokeColor",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'black'"
+            },
+            "parent": {
+              "name": "ShapeStyle",
+              "fileName": "src/types/style/style.ts"
+            },
+            "declarations": [
+              {
+                "name": "ShapeStyle",
+                "fileName": "src/types/style/style.ts"
+              }
+            ]
+          },
+          "strokeWidth": {
+            "name": "strokeWidth",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "1"
+            },
+            "parent": {
+              "name": "ShapeStyle",
+              "fileName": "src/types/style/style.ts"
+            },
+            "declarations": [
+              {
+                "name": "ShapeStyle",
+                "fileName": "src/types/style/style.ts"
+              }
+            ]
+          },
+          "strokeOpacity": {
+            "name": "strokeOpacity",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ShapeStyle",
+              "fileName": "src/types/style/style.ts"
+            },
+            "declarations": [
+              {
+                "name": "ShapeStyle",
+                "fileName": "src/types/style/style.ts"
+              }
+            ]
+          },
+          "strokeDasharray": {
+            "name": "strokeDasharray",
+            "required": false,
+            "type": {
+              "name": "string | number[] | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ShapeStyle",
+              "fileName": "src/types/style/style.ts"
+            },
+            "declarations": [
+              {
+                "name": "ShapeStyle",
+                "fileName": "src/types/style/style.ts"
+              }
+            ]
+          },
+          "opacity": {
+            "name": "opacity",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ShapeStyle",
+              "fileName": "src/types/style/style.ts"
+            },
+            "declarations": [
+              {
+                "name": "ShapeStyle",
+                "fileName": "src/types/style/style.ts"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ShapeStyle",
+              "fileName": "src/types/style/style.ts"
+            },
+            "declarations": [
+              {
+                "name": "ShapeStyle",
+                "fileName": "src/types/style/style.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "x": {
+          "name": "x",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "y": {
+          "name": "y",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "width": {
+          "name": "width",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "height": {
+          "name": "height",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "total": {
+          "name": "total",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "orientation": {
+          "name": "orientation",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"vertical\" | \"horizontal\"",
+            "name": "enum",
+            "value": [
+              "vertical",
+              "horizontal"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"vertical\" | \"horizontal\""
+            },
+            "defaultValue": {
+              "summary": "'vertical'"
+            }
+          }
+        },
+        "data": {
+          "name": "data",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "StackedBarData",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "StackedBarSegment"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "StackedBarData"
+            }
+          }
+        },
+        "colorScale": {
+          "name": "colorScale",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "string[]",
+            "name": "array",
+            "value": {
+              "name": "string"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "string[]"
+            },
+            "defaultValue": {
+              "summary": "array",
+              "detail": "[\n  '#3a86ff',\n  '#ff006e',\n  '#fb5607',\n  '#80b918',\n  '#8338ec',\n  '#ffbe0b'\n]"
+            }
+          }
+        },
+        "gap": {
+          "name": "gap",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "0"
+            }
+          }
+        },
+        "isTooltipActive": {
+          "name": "isTooltipActive",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "tooltipContent": {
+          "name": "tooltipContent",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "tooltipStyle": {
+          "name": "tooltipStyle",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "TooltipStyle"
+          },
+          "table": {
+            "type": {
+              "summary": "TooltipStyle"
+            },
+            "defaultValue": {
+              "summary": "{  }"
+            }
+          }
+        },
+        "onClick": {
+          "name": "onClick",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "MouseEventHandler<SVGGElement>"
+          },
+          "table": {
+            "type": {
+              "summary": "MouseEventHandler<SVGGElement>"
+            }
+          }
+        },
+        "onContextMenu": {
+          "name": "onContextMenu",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "MouseEventHandler<SVGGElement>"
+          },
+          "table": {
+            "type": {
+              "summary": "MouseEventHandler<SVGGElement>"
+            }
+          }
+        },
+        "onDoubleClick": {
+          "name": "onDoubleClick",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "MouseEventHandler<SVGGElement>"
+          },
+          "table": {
+            "type": {
+              "summary": "MouseEventHandler<SVGGElement>"
+            }
+          }
+        },
+        "onMouseDown": {
+          "name": "onMouseDown",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "MouseEventHandler<SVGGElement>"
+          },
+          "table": {
+            "type": {
+              "summary": "MouseEventHandler<SVGGElement>"
+            }
+          }
+        },
+        "onMouseUp": {
+          "name": "onMouseUp",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "MouseEventHandler<SVGGElement>"
+          },
+          "table": {
+            "type": {
+              "summary": "MouseEventHandler<SVGGElement>"
+            }
+          }
+        },
+        "onMouseEnter": {
+          "name": "onMouseEnter",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "MouseEventHandler<SVGGElement>"
+          },
+          "table": {
+            "type": {
+              "summary": "MouseEventHandler<SVGGElement>"
+            }
+          }
+        },
+        "onMouseLeave": {
+          "name": "onMouseLeave",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "MouseEventHandler<SVGGElement>"
+          },
+          "table": {
+            "type": {
+              "summary": "MouseEventHandler<SVGGElement>"
+            }
+          }
+        },
+        "onMouseMove": {
+          "name": "onMouseMove",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "MouseEventHandler<SVGGElement>"
+          },
+          "table": {
+            "type": {
+              "summary": "MouseEventHandler<SVGGElement>"
+            }
+          }
+        },
+        "onMouseOver": {
+          "name": "onMouseOver",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "MouseEventHandler<SVGGElement>"
+          },
+          "table": {
+            "type": {
+              "summary": "MouseEventHandler<SVGGElement>"
+            }
+          }
+        },
+        "onMouseOut": {
+          "name": "onMouseOut",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "MouseEventHandler<SVGGElement>"
+          },
+          "table": {
+            "type": {
+              "summary": "MouseEventHandler<SVGGElement>"
+            }
+          }
+        },
+        "onFocus": {
+          "name": "onFocus",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "FocusEventHandler<SVGGElement>"
+          },
+          "table": {
+            "type": {
+              "summary": "FocusEventHandler<SVGGElement>"
+            }
+          }
+        },
+        "onBlur": {
+          "name": "onBlur",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "FocusEventHandler<SVGGElement>"
+          },
+          "table": {
+            "type": {
+              "summary": "FocusEventHandler<SVGGElement>"
+            }
+          }
+        },
+        "borderRadius": {
+          "name": "borderRadius",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "number | number[] | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "number | number[] | undefined"
+            }
+          }
+        },
+        "fillColor": {
+          "name": "fillColor",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'#3a86ff'"
+            }
+          }
+        },
+        "fillOpacity": {
+          "name": "fillOpacity",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "strokeColor": {
+          "name": "strokeColor",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'black'"
+            }
+          }
+        },
+        "strokeWidth": {
+          "name": "strokeWidth",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "1"
+            }
+          }
+        },
+        "strokeOpacity": {
+          "name": "strokeOpacity",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "strokeDasharray": {
+          "name": "strokeDasharray",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "string | number[] | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "string | number[] | undefined"
+            }
+          }
+        },
+        "opacity": {
+          "name": "opacity",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}
