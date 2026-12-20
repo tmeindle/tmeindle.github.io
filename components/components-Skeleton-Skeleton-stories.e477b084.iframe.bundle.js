@@ -1,0 +1,31 @@
+/*! LICENSE: components-Skeleton-Skeleton-stories.e477b084.iframe.bundle.js.LICENSE.txt */
+"use strict";(globalThis.rspackChunkui_components||=[]).push([["jq"],{"./src/components/Skeleton/Skeleton.stories.tsx"(e,t,s){s.r(t);var o=s("../../common/temp/node_modules/.pnpm/react@18.3.1/node_modules/react/jsx-runtime.js"),n=s("../../common/temp/node_modules/.pnpm/react@18.3.1/node_modules/react/index.js"),a=s("./.storybook/Examples.tsx"),l=s("./src/components/Button/Button.tsx"),c=s("./src/components/Skeleton/Skeleton.tsx");function LoadingRecordPreview(){let[e,t]=(0,n.useState)(!0);return(0,o.jsxs)(a.R,{title:"Order summary",children:[(0,o.jsx)(l.$,{variant:"outline",onPress:()=>t(!e),children:e?"Show result":"Show loading state"}),(0,o.jsx)("output",{children:e?"Loading order summary":"Order summary loaded"}),(0,o.jsx)("article",{"aria-label":"Order summary","aria-busy":e,style:{display:"grid",gap:"0.75rem",width:"min(100%, 20rem)"},children:e?(0,o.jsxs)(o.Fragment,{children:[(0,o.jsx)(c.E,{shape:"circle",width:40,height:40}),(0,o.jsx)(c.E,{shape:"text",width:"65%"}),(0,o.jsx)(c.E,{shape:"rectangle",height:72})]}):(0,o.jsxs)(o.Fragment,{children:[(0,o.jsx)("strong",{children:"Order ORD-1052"}),(0,o.jsx)("span",{children:"Ready to ship"}),(0,o.jsx)("p",{style:{margin:0},children:"Two items are packed for pickup on Thursday."})]})})]})}t.default={title:"Components/Skeleton",component:c.E,tags:["autodocs"],argTypes:{shape:{control:"select",options:["text","rectangle","circle"]},motion:{control:"select",options:["pulse","none"]}}};let i={name:"Loading and loaded content",parameters:{controls:{disable:!0}},render:()=>(0,o.jsx)(LoadingRecordPreview,{})},d={args:{width:240}},m={args:{shape:"rectangle",width:240,height:100}},p={args:{shape:"circle",width:48,height:48}},u={args:{width:240,motion:"none"}};i.parameters={...i.parameters,docs:{...i.parameters?.docs,source:{originalSource:`{
+  name: 'Loading and loaded content',
+  parameters: {
+    controls: {
+      disable: true
+    }
+  },
+  render: () => <LoadingRecordPreview />
+}`,...i.parameters?.docs?.source}}},d.parameters={...d.parameters,docs:{...d.parameters?.docs,source:{originalSource:`{
+  args: {
+    width: 240
+  }
+}`,...d.parameters?.docs?.source}}},m.parameters={...m.parameters,docs:{...m.parameters?.docs,source:{originalSource:`{
+  args: {
+    shape: 'rectangle',
+    width: 240,
+    height: 100
+  }
+}`,...m.parameters?.docs?.source}}},p.parameters={...p.parameters,docs:{...p.parameters?.docs,source:{originalSource:`{
+  args: {
+    shape: 'circle',
+    width: 48,
+    height: 48
+  }
+}`,...p.parameters?.docs?.source}}},u.parameters={...u.parameters,docs:{...u.parameters?.docs,source:{originalSource:`{
+  args: {
+    width: 240,
+    motion: 'none'
+  }
+}`,...u.parameters?.docs?.source}}},s.d(t,{},{Circle:p,Rectangle:m,Showcase:i,Static:u,Text:d,__namedExportsOrder:["Showcase","Text","Rectangle","Circle","Static"]})},"../../common/temp/node_modules/.pnpm/clsx@2.1.1/node_modules/clsx/dist/clsx.mjs"(e,t){function r(e){var t,s,o="";if("string"==typeof e||"number"==typeof e)o+=e;else if("object"==typeof e)if(Array.isArray(e)){var n=e.length;for(t=0;t<n;t++)e[t]&&(s=r(e[t]))&&(o&&(o+=" "),o+=s)}else for(s in e)e[s]&&(o&&(o+=" "),o+=s);return o}t.A=function clsx(){for(var e,t,s=0,o="",n=arguments.length;s<n;s++)(e=arguments[s])&&(t=r(e))&&(o&&(o+=" "),o+=t);return o}},"../../common/temp/node_modules/.pnpm/react@18.3.1/node_modules/react/cjs/react-jsx-runtime.production.min.js"(e,t,s){var o=s("../../common/temp/node_modules/.pnpm/react@18.3.1/node_modules/react/index.js"),n=Symbol.for("react.element"),a=Symbol.for("react.fragment"),l=Object.prototype.hasOwnProperty,c=o.__SECRET_INTERNALS_DO_NOT_USE_OR_YOU_WILL_BE_FIRED.ReactCurrentOwner,i={key:!0,ref:!0,__self:!0,__source:!0};function q(e,t,s){var o,a={},d=null,m=null;for(o in void 0!==s&&(d=""+s),void 0!==t.key&&(d=""+t.key),void 0!==t.ref&&(m=t.ref),t)l.call(t,o)&&!i.hasOwnProperty(o)&&(a[o]=t[o]);if(e&&e.defaultProps)for(o in t=e.defaultProps)void 0===a[o]&&(a[o]=t[o]);return{$$typeof:n,type:e,key:d,ref:m,props:a,_owner:c.current}}t.Fragment=a,t.jsx=q,t.jsxs=q},"../../common/temp/node_modules/.pnpm/react@18.3.1/node_modules/react/jsx-runtime.js"(e,t,s){e.exports=s("../../common/temp/node_modules/.pnpm/react@18.3.1/node_modules/react/cjs/react-jsx-runtime.production.min.js")},"./src/components/Skeleton/Skeleton.tsx"(e,t,s){s.d(t,{E:()=>Skeleton,X:()=>renderDefaultSkeleton});var o=s("../../common/temp/node_modules/.pnpm/react@18.3.1/node_modules/react/jsx-runtime.js"),n=s("../../common/temp/node_modules/.pnpm/clsx@2.1.1/node_modules/clsx/dist/clsx.mjs"),a={skeleton:"skeleton-W6c63QKjWF",pulse:"pulse-wt6G78jYO6","skeleton-pulse":"skeleton-pulse-KGJrG1QDx5",skeletonPulse:"skeleton-pulse-KGJrG1QDx5",text:"text-TBbDab5cS4",rectangle:"rectangle-LN1rN3emTT",circle:"circle-fNuJl4uV3e"};function getSkeletonVisual({shape:e="text",width:t,height:s,motion:o="pulse",className:l}){return{className:n.A(a.skeleton,a[e],"pulse"===o&&a.pulse,l),style:{width:t,height:s}}}function renderDefaultSkeleton(){return getSkeletonVisual({})}function Skeleton(e){let{className:t,style:s}=getSkeletonVisual(e);return(0,o.jsx)("span",{"aria-hidden":"true",className:t,style:s})}Skeleton.__docgenInfo={description:"Decorative placeholder; the collection's single loading status supplies its meaning.",methods:[],displayName:"Skeleton",props:{shape:{required:!1,tsType:{name:"union",raw:"'text' | 'rectangle' | 'circle'",elements:[{name:"literal",value:"'text'"},{name:"literal",value:"'rectangle'"},{name:"literal",value:"'circle'"}]},description:""},width:{required:!1,tsType:{name:"CSSProperties['width']",raw:"CSSProperties['width']"},description:""},height:{required:!1,tsType:{name:"CSSProperties['height']",raw:"CSSProperties['height']"},description:""},motion:{required:!1,tsType:{name:"union",raw:"'pulse' | 'none'",elements:[{name:"literal",value:"'pulse'"},{name:"literal",value:"'none'"}]},description:""},className:{required:!1,tsType:{name:"string"},description:""}}}}}]);
