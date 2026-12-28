@@ -1,0 +1,543 @@
+{
+  "components": {
+    "plots-candlestickplot": {
+      "id": "plots-candlestickplot",
+      "path": "./src/plots/CandlestickPlot/CandlestickPlot.stories.tsx",
+      "name": "CandlestickPlot",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "CandlestickPlot",
+        "exportName": "default",
+        "filePath": "src/plots/CandlestickPlot/index.ts",
+        "props": {
+          "xScale": {
+            "name": "xScale",
+            "required": false,
+            "type": {
+              "name": "[\"x\" extends keyof T ? NonNullable<T[keyof T & \"x\"]> : CategoryKey] extends [never] ? ContinuousScale : CartesianScale<\"x\" extends keyof T ? NonNullable<...> : CategoryKey>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CartesianPlotLayoutProps",
+              "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CartesianPlotLayoutProps",
+                "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
+              }
+            ]
+          },
+          "yScale": {
+            "name": "yScale",
+            "required": false,
+            "type": {
+              "name": "ContinuousScale | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CartesianPlotLayoutProps",
+              "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CartesianPlotLayoutProps",
+                "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
+              }
+            ]
+          },
+          "top": {
+            "name": "top",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/frames/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/frames/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "left": {
+            "name": "left",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/frames/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/frames/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "width": {
+            "name": "width",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/frames/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/frames/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "height": {
+            "name": "height",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/frames/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/frames/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "padding": {
+            "name": "padding",
+            "required": false,
+            "type": {
+              "name": "number | number[] | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/frames/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/frames/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/frames/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/frames/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "zIndex": {
+            "name": "zIndex",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/frames/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/frames/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "xMin": {
+            "name": "xMin",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "AxisProps",
+              "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AxisProps",
+                "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
+              }
+            ]
+          },
+          "xMax": {
+            "name": "xMax",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "AxisProps",
+              "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AxisProps",
+                "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
+              }
+            ]
+          },
+          "yMin": {
+            "name": "yMin",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "AxisProps",
+              "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AxisProps",
+                "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
+              }
+            ]
+          },
+          "yMax": {
+            "name": "yMax",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "AxisProps",
+              "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AxisProps",
+                "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
+              }
+            ]
+          },
+          "invertYAxis": {
+            "name": "invertYAxis",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "AxisProps",
+              "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AxisProps",
+                "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
+              }
+            ]
+          },
+          "data": {
+            "name": "data",
+            "required": true,
+            "type": {
+              "name": "readonly T[]",
+              "element": {
+                "name": "CandlestickData<CategoryKey>"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PriceLayoutProps",
+              "fileName": "src/hooks/usePriceLayout/usePriceLayout.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/hooks/usePriceLayout/usePriceLayout.ts"
+              }
+            ]
+          },
+          "config": {
+            "name": "config",
+            "required": false,
+            "type": {
+              "name": "CandlestickPlotConfig<T>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CandlestickPlotProps",
+              "fileName": "src/plots/CandlestickPlot/CandlestickPlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/plots/CandlestickPlot/CandlestickPlot.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "xScale": {
+          "name": "xScale",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "[\"x\" extends keyof T ? NonNullable<T[keyof T & \"x\"]> : CategoryKey] extends [never] ? ContinuousScale : CartesianScale<\"x\" extends keyof T ? NonNullable<...> : CategoryKey>"
+          },
+          "table": {
+            "type": {
+              "summary": "[\"x\" extends keyof T ? NonNullable<T[keyof T & \"x\"]> : CategoryKey] extends [never] ? ContinuousScale : CartesianScale<\"x\" extends keyof T ? NonNullable<...> : CategoryKey>"
+            }
+          }
+        },
+        "yScale": {
+          "name": "yScale",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ContinuousScale | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "ContinuousScale | undefined"
+            }
+          }
+        },
+        "top": {
+          "name": "top",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "left": {
+          "name": "left",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "width": {
+          "name": "width",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "height": {
+          "name": "height",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "padding": {
+          "name": "padding",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "number | number[] | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "number | number[] | undefined"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "zIndex": {
+          "name": "zIndex",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "xMin": {
+          "name": "xMin",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "xMax": {
+          "name": "xMax",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "yMin": {
+          "name": "yMin",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "yMax": {
+          "name": "yMax",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "invertYAxis": {
+          "name": "invertYAxis",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "data": {
+          "name": "data",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "readonly T[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "CandlestickData<CategoryKey>"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "readonly T[]"
+            }
+          }
+        },
+        "config": {
+          "name": "config",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CandlestickPlotConfig<T>"
+          },
+          "table": {
+            "type": {
+              "summary": "CandlestickPlotConfig<T>"
+            }
+          }
+        }
+      }
+    }
+  }
+}

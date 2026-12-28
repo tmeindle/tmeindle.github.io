@@ -1,0 +1,117 @@
+{
+  "components": {
+    "plots-roseplot": {
+      "id": "plots-roseplot",
+      "name": "RosePlot",
+      "path": "./src/plots/RosePlot/RosePlot.stories.tsx",
+      "import": "import { RosePlot } from 'react-visualizations';",
+      "stories": {
+        "plots-roseplot--wind-direction": {
+          "id": "plots-roseplot--wind-direction",
+          "name": "Wind Direction",
+          "snippet": "const WindDirection = () => <RosePlot width={380} innerRadius={0} />;",
+          "template": [
+            "const WindDirection = () => <RosePlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": " width={380}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "innerRadius",
+              "text": " innerRadius={0}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "innerRadius"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "plots-roseplot--wind-direction-with-hole": {
+          "id": "plots-roseplot--wind-direction-with-hole",
+          "name": "Wind Direction With Hole",
+          "snippet": "const WindDirectionWithHole = () => <RosePlot width={380} innerRadius={20} />;",
+          "template": [
+            "const WindDirectionWithHole = () => <RosePlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": " width={380}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "innerRadius",
+              "text": " innerRadius={20}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "innerRadius"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "plots-roseplot--eight-directions": {
+          "id": "plots-roseplot--eight-directions",
+          "name": "Eight Directions",
+          "snippet": "const EightDirections = () => (\n  <RosePlot\n    width={380}\n    innerRadius={28}\n    data={['N', 'NE', 'E', 'SE', 'S', 'SW', 'W', 'NW'].map((id, i) => ({ id, value: [2, 3, 4, 2, 1, 3, 2, 1][i] }))}\n  />\n);",
+          "template": [
+            "const EightDirections = () => (\n  <RosePlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={380}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "innerRadius",
+              "text": "\n    innerRadius={28}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={['N', 'NE', 'E', 'SE', 'S', 'SW', 'W', 'NW'].map((id, i) => ({ id, value: [2, 3, 4, 2, 1, 3, 2, 1][i] }))}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "innerRadius",
+                "data"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Compare the four cardinal directions and the four intermediate directions."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

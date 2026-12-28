@@ -4,8 +4,16 @@
       "id": "plots-bargraph",
       "name": "BarGraph",
       "path": "./src/plots/BarGraph/BarGraph.stories.tsx",
-      "import": "import { BarGraph } from 'react-visualizations';\nimport { scaleLinear } from 'd3-scale';\nimport { action } from 'storybook/actions';",
+      "import": "import { BarGraph, MonthlySales } from 'react-visualizations';\nimport { scaleLinear } from 'd3-scale';\nimport { action } from 'storybook/actions';",
       "stories": {
+        "plots-bargraph--monthly-sales-by-category": {
+          "id": "plots-bargraph--monthly-sales-by-category",
+          "name": "Monthly Sales By Category",
+          "snippet": "const MonthlySalesByCategory = ({ width, vertical }) => <MonthlySales width={width} vertical={vertical} />;",
+          "template": [
+            "const MonthlySalesByCategory = ({ width, vertical }) => <MonthlySales width={width} vertical={vertical} />;"
+          ]
+        },
         "plots-bargraph--simple-vertical-bar-graph": {
           "id": "plots-bargraph--simple-vertical-bar-graph",
           "name": "Simple Vertical Bar Graph",

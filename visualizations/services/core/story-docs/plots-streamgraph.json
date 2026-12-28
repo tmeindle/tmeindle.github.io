@@ -1,0 +1,141 @@
+{
+  "components": {
+    "plots-streamgraph": {
+      "id": "plots-streamgraph",
+      "name": "Streamgraph",
+      "path": "./src/plots/Streamgraph/Streamgraph.stories.tsx",
+      "import": "import { Streamgraph } from 'react-visualizations';\nimport { genres } from './stories';",
+      "stories": {
+        "plots-streamgraph--listening-by-genre": {
+          "id": "plots-streamgraph--listening-by-genre",
+          "name": "Listening By Genre",
+          "snippet": "const ListeningByGenre = () => (\n  <Streamgraph data={genres} width={660} height={320} />\n);",
+          "template": [
+            "const ListeningByGenre = () => (\n  <Streamgraph",
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": " data={genres}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": " width={660}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": " height={320}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data",
+                "width",
+                "height"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "plots-streamgraph--weekend-peak": {
+          "id": "plots-streamgraph--weekend-peak",
+          "name": "Weekend Peak",
+          "snippet": "const WeekendPeak = () => (\n  <Streamgraph\n    data={[\n      weeklyHours('Jazz', [2, 2, 3, 2, 2, 5, 4]),\n      weeklyHours('Folk', [2, 3, 2, 2, 3, 4, 3]),\n      weeklyHours('Soul', [3, 3, 2, 3, 4, 5, 5]),\n    ]}\n    width={660}\n    height={320}\n  />\n);",
+          "template": [
+            "const WeekendPeak = () => (\n  <Streamgraph",
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[\n      weeklyHours('Jazz', [2, 2, 3, 2, 2, 5, 4]),\n      weeklyHours('Folk', [2, 3, 2, 2, 3, 4, 3]),\n      weeklyHours('Soul', [3, 3, 2, 3, 4, 5, 5]),\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={660}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={320}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data",
+                "width",
+                "height"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "All three genres grow toward Saturday.",
+          "warning": "Incomplete snippet: `weeklyHours` could not be resolved statically."
+        },
+        "plots-streamgraph--changing-mix": {
+          "id": "plots-streamgraph--changing-mix",
+          "name": "Changing Mix",
+          "snippet": "const ChangingMix = () => (\n  <Streamgraph\n    data={[weeklyHours('Jazz', [7, 6, 5, 4, 3, 2, 1]), weeklyHours('Folk', [1, 2, 3, 4, 5, 6, 7])]}\n    width={660}\n    height={320}\n    config={{ strokeColor: 'white', strokeWidth: 2 }}\n  />\n);",
+          "template": [
+            "const ChangingMix = () => (\n  <Streamgraph",
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[weeklyHours('Jazz', [7, 6, 5, 4, 3, 2, 1]), weeklyHours('Folk', [1, 2, 3, 4, 5, 6, 7])]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={660}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={320}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{ strokeColor: 'white', strokeWidth: 2 }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data",
+                "width",
+                "height",
+                "config"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Listening stays at eight hours each day as the mix shifts from jazz to folk.",
+          "warning": "Incomplete snippet: `weeklyHours` could not be resolved statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

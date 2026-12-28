@@ -1,0 +1,575 @@
+{
+  "components": {
+    "plots-violinplot": {
+      "id": "plots-violinplot",
+      "path": "./src/plots/ViolinPlot/ViolinPlot.stories.tsx",
+      "name": "ViolinPlot",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "ViolinPlot",
+        "exportName": "default",
+        "filePath": "src/plots/ViolinPlot/index.ts",
+        "props": {
+          "bandwidth": {
+            "name": "bandwidth",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "Positive kernel radius in observation units.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ViolinPlotProps",
+              "fileName": "src/plots/ViolinPlot/ViolinPlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ViolinPlotProps",
+                "fileName": "src/plots/ViolinPlot/ViolinPlot.tsx"
+              }
+            ]
+          },
+          "config": {
+            "name": "config",
+            "required": false,
+            "type": {
+              "name": "ViolinPlotConfig<T>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ViolinPlotProps",
+              "fileName": "src/plots/ViolinPlot/ViolinPlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ViolinPlotProps",
+                "fileName": "src/plots/ViolinPlot/ViolinPlot.tsx"
+              }
+            ]
+          },
+          "data": {
+            "name": "data",
+            "required": true,
+            "type": {
+              "name": "readonly T[]",
+              "element": {
+                "name": "ViolinGroup"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "GroupBandProps",
+              "fileName": "src/hooks/useGroupBands/useGroupBands.ts"
+            },
+            "declarations": [
+              {
+                "name": "GroupBandProps",
+                "fileName": "src/hooks/useGroupBands/useGroupBands.ts"
+              }
+            ]
+          },
+          "xScale": {
+            "name": "xScale",
+            "required": false,
+            "type": {
+              "name": "ScaleBand<T[\"id\"]>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "GroupBandProps",
+              "fileName": "src/hooks/useGroupBands/useGroupBands.ts"
+            },
+            "declarations": [
+              {
+                "name": "GroupBandProps",
+                "fileName": "src/hooks/useGroupBands/useGroupBands.ts"
+              }
+            ]
+          },
+          "top": {
+            "name": "top",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/frames/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/frames/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "left": {
+            "name": "left",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/frames/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/frames/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "width": {
+            "name": "width",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/frames/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/frames/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "height": {
+            "name": "height",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/frames/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/frames/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "padding": {
+            "name": "padding",
+            "required": false,
+            "type": {
+              "name": "number | number[] | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/frames/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/frames/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/frames/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/frames/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "zIndex": {
+            "name": "zIndex",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/frames/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/frames/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "yScale": {
+            "name": "yScale",
+            "required": false,
+            "type": {
+              "name": "ContinuousScale | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CartesianPlotLayoutProps",
+              "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CartesianPlotLayoutProps",
+                "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
+              }
+            ]
+          },
+          "xMin": {
+            "name": "xMin",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "AxisProps",
+              "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AxisProps",
+                "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
+              }
+            ]
+          },
+          "xMax": {
+            "name": "xMax",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "AxisProps",
+              "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AxisProps",
+                "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
+              }
+            ]
+          },
+          "yMin": {
+            "name": "yMin",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "AxisProps",
+              "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AxisProps",
+                "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
+              }
+            ]
+          },
+          "yMax": {
+            "name": "yMax",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "AxisProps",
+              "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AxisProps",
+                "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
+              }
+            ]
+          },
+          "invertYAxis": {
+            "name": "invertYAxis",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "AxisProps",
+              "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AxisProps",
+                "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "bandwidth": {
+          "name": "bandwidth",
+          "description": "Positive kernel radius in observation units.",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "config": {
+          "name": "config",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ViolinPlotConfig<T>"
+          },
+          "table": {
+            "type": {
+              "summary": "ViolinPlotConfig<T>"
+            }
+          }
+        },
+        "data": {
+          "name": "data",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "readonly T[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "ViolinGroup"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "readonly T[]"
+            }
+          }
+        },
+        "xScale": {
+          "name": "xScale",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ScaleBand<T[\"id\"]>"
+          },
+          "table": {
+            "type": {
+              "summary": "ScaleBand<T[\"id\"]>"
+            }
+          }
+        },
+        "top": {
+          "name": "top",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "left": {
+          "name": "left",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "width": {
+          "name": "width",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "height": {
+          "name": "height",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "padding": {
+          "name": "padding",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "number | number[] | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "number | number[] | undefined"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "zIndex": {
+          "name": "zIndex",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "yScale": {
+          "name": "yScale",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ContinuousScale | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "ContinuousScale | undefined"
+            }
+          }
+        },
+        "xMin": {
+          "name": "xMin",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "xMax": {
+          "name": "xMax",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "yMin": {
+          "name": "yMin",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "yMax": {
+          "name": "yMax",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "invertYAxis": {
+          "name": "invertYAxis",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        }
+      }
+    }
+  }
+}

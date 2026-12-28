@@ -4,8 +4,54 @@
       "id": "plots-scatterplot",
       "name": "ScatterPlot",
       "path": "./src/plots/ScatterPlot/ScatterPlot.stories.tsx",
-      "import": "import { ScatterPlot } from 'react-visualizations';\nimport { scaleLinear, scaleLog, scaleTime } from 'd3-scale';\nimport styles from './stories/styles.module.scss';\nimport { action } from 'storybook/actions';",
+      "import": "import { ScatterPlot } from 'react-visualizations';\nimport { action } from 'storybook/actions';\nimport { scaleLinear, scaleLog, scaleTime } from 'd3-scale';\nimport styles from './stories/styles.module.scss';",
       "stories": {
+        "plots-scatterplot--sales-and-targets": {
+          "id": "plots-scatterplot--sales-and-targets",
+          "name": "Sales And Targets",
+          "snippet": "const SalesAndTargets = () => (\n  <ScatterPlot\n    span={300}\n    horizontal={false}\n    invertYAxis={false}\n    onSelect={action('Selected month')}\n  />\n);",
+          "template": [
+            "const SalesAndTargets = () => (\n  <ScatterPlot",
+            {
+              "kind": "attr",
+              "arg": "span",
+              "text": "\n    span={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "horizontal",
+              "text": "\n    horizontal={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "invertYAxis",
+              "text": "\n    invertYAxis={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onSelect",
+              "text": "\n    onSelect={action('Selected month')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "span",
+                "horizontal",
+                "invertYAxis",
+                "onSelect"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
         "plots-scatterplot--basic-scatter": {
           "id": "plots-scatterplot--basic-scatter",
           "name": "Basic Scatter",
@@ -62,7 +108,7 @@
         "plots-scatterplot--different-shapes": {
           "id": "plots-scatterplot--different-shapes",
           "name": "Different Shapes",
-          "snippet": "const DifferentShapes = () => (\n  <ScatterPlot\n    width={500}\n    height={300}\n    padding={20}\n    data={[\n      // Circles\n      ...Array.from({ length: 5 }, (_, i) => ({\n        x: 100,\n        y: 50 * (i + 1),\n        shape: 'circle' as const,\n        size: 8,\n        style: { fillColor: '#3a86ff', innerRadius: i / 8 },\n      })),\n\n      // Polygons\n      ...Array.from({ length: 5 }, (_, i) => ({\n        x: 200,\n        y: 50 * (i + 1),\n        shape: 'polygon' as const,\n        size: 8,\n        style: {\n          fillColor: '#ff006e',\n          sides: i + 3, // 3 to 7 sides\n        },\n      })),\n\n      // Stars\n      ...Array.from({ length: 5 }, (_, i) => ({\n        x: 300,\n        y: 50 * (i + 1),\n        shape: 'star' as const,\n        size: 10,\n        style: {\n          fillColor: '#fb5607',\n          sides: i + 4, // 4 to 8 points\n          innerRadius: 0.4,\n        },\n      })),\n\n      // Asterisks\n      ...Array.from({ length: 5 }, (_, i) => ({\n        x: 400,\n        y: 50 * (i + 1),\n        shape: 'asterisk' as const,\n        size: 10,\n        style: {\n          fillColor: '#80b918',\n          sides: i + 3, // 3 to 7 sides\n          armWidth: 3,\n        },\n      })),\n    ]}\n  />\n);",
+          "snippet": "const DifferentShapes = () => (\n  <ScatterPlot\n    width={500}\n    height={300}\n    padding={20}\n    data={[\n      // Circles\n      ...Array.from({ length: 5 }, (_, i) => ({\n        x: 100,\n        y: 50 * (i + 1),\n        shape: 'ring' as const,\n        size: 8,\n        style: { fillColor: '#3a86ff', innerRadius: i / 8 },\n      })),\n\n      // Polygons\n      ...Array.from({ length: 5 }, (_, i) => ({\n        x: 200,\n        y: 50 * (i + 1),\n        shape: 'polygon' as const,\n        size: 8,\n        style: {\n          fillColor: '#ff006e',\n          sides: i + 3, // 3 to 7 sides\n        },\n      })),\n\n      // Stars\n      ...Array.from({ length: 5 }, (_, i) => ({\n        x: 300,\n        y: 50 * (i + 1),\n        shape: 'star' as const,\n        size: 10,\n        style: {\n          fillColor: '#fb5607',\n          sides: i + 4, // 4 to 8 points\n          innerRadius: 0.4,\n        },\n      })),\n\n      // Asterisks\n      ...Array.from({ length: 5 }, (_, i) => ({\n        x: 400,\n        y: 50 * (i + 1),\n        shape: 'asterisk' as const,\n        size: 10,\n        style: {\n          fillColor: '#80b918',\n          sides: i + 3, // 3 to 7 sides\n          armWidth: 3,\n        },\n      })),\n    ]}\n  />\n);",
           "template": [
             "const DifferentShapes = () => (\n  <ScatterPlot",
             {
@@ -86,7 +132,7 @@
             {
               "kind": "attr",
               "arg": "data",
-              "text": "\n    data={[\n      // Circles\n      ...Array.from({ length: 5 }, (_, i) => ({\n        x: 100,\n        y: 50 * (i + 1),\n        shape: 'circle' as const,\n        size: 8,\n        style: { fillColor: '#3a86ff', innerRadius: i / 8 },\n      })),\n\n      // Polygons\n      ...Array.from({ length: 5 }, (_, i) => ({\n        x: 200,\n        y: 50 * (i + 1),\n        shape: 'polygon' as const,\n        size: 8,\n        style: {\n          fillColor: '#ff006e',\n          sides: i + 3, // 3 to 7 sides\n        },\n      })),\n\n      // Stars\n      ...Array.from({ length: 5 }, (_, i) => ({\n        x: 300,\n        y: 50 * (i + 1),\n        shape: 'star' as const,\n        size: 10,\n        style: {\n          fillColor: '#fb5607',\n          sides: i + 4, // 4 to 8 points\n          innerRadius: 0.4,\n        },\n      })),\n\n      // Asterisks\n      ...Array.from({ length: 5 }, (_, i) => ({\n        x: 400,\n        y: 50 * (i + 1),\n        shape: 'asterisk' as const,\n        size: 10,\n        style: {\n          fillColor: '#80b918',\n          sides: i + 3, // 3 to 7 sides\n          armWidth: 3,\n        },\n      })),\n    ]}",
+              "text": "\n    data={[\n      // Circles\n      ...Array.from({ length: 5 }, (_, i) => ({\n        x: 100,\n        y: 50 * (i + 1),\n        shape: 'ring' as const,\n        size: 8,\n        style: { fillColor: '#3a86ff', innerRadius: i / 8 },\n      })),\n\n      // Polygons\n      ...Array.from({ length: 5 }, (_, i) => ({\n        x: 200,\n        y: 50 * (i + 1),\n        shape: 'polygon' as const,\n        size: 8,\n        style: {\n          fillColor: '#ff006e',\n          sides: i + 3, // 3 to 7 sides\n        },\n      })),\n\n      // Stars\n      ...Array.from({ length: 5 }, (_, i) => ({\n        x: 300,\n        y: 50 * (i + 1),\n        shape: 'star' as const,\n        size: 10,\n        style: {\n          fillColor: '#fb5607',\n          sides: i + 4, // 4 to 8 points\n          innerRadius: 0.4,\n        },\n      })),\n\n      // Asterisks\n      ...Array.from({ length: 5 }, (_, i) => ({\n        x: 400,\n        y: 50 * (i + 1),\n        shape: 'asterisk' as const,\n        size: 10,\n        style: {\n          fillColor: '#80b918',\n          sides: i + 3, // 3 to 7 sides\n          armWidth: 3,\n        },\n      })),\n    ]}",
               "space": "\n    "
             },
             {
@@ -526,12 +572,12 @@
             "\n  />\n);"
           ]
         },
-        "plots-scatterplot--circles-with-inner-radius": {
-          "id": "plots-scatterplot--circles-with-inner-radius",
-          "name": "Circles With Inner Radius",
-          "snippet": "const CirclesWithInnerRadius = () => (\n  <ScatterPlot\n    width={500}\n    height={300}\n    padding={30}\n    data={[\n      // Row 1: Regular circles vs circles with innerRadius\n      { x: 80, y: 40, shape: 'circle', size: 20, style: { fillColor: '#3a86ff' } }, // Regular circle\n      { x: 180, y: 40, shape: 'circle', size: 20, style: { innerRadius: 0.3, fillColor: '#3a86ff' } }, // Circle with innerRadius=0.3\n      { x: 280, y: 40, shape: 'circle', size: 20, style: { innerRadius: 0.5, fillColor: '#3a86ff' } }, // Circle with innerRadius=0.5\n      { x: 380, y: 40, shape: 'circle', size: 20, style: { innerRadius: 0.7, fillColor: '#3a86ff' } }, // Circle with innerRadius=0.7\n\n      // Row 2: Different colors with strokes\n      {\n        x: 80,\n        y: 120,\n        shape: 'circle',\n        size: 20,\n        style: { innerRadius: 0.4, fillColor: '#ff006e', strokeColor: '#000', strokeWidth: 2 },\n      },\n      {\n        x: 180,\n        y: 120,\n        shape: 'circle',\n        size: 20,\n        style: { innerRadius: 0.4, fillColor: '#fb5607', strokeColor: '#000', strokeWidth: 2 },\n      },\n      {\n        x: 280,\n        y: 120,\n        shape: 'circle',\n        size: 20,\n        style: { innerRadius: 0.4, fillColor: '#ffbe0b', strokeColor: '#000', strokeWidth: 2 },\n      },\n      {\n        x: 380,\n        y: 120,\n        shape: 'circle',\n        size: 20,\n        style: { innerRadius: 0.4, fillColor: '#8338ec', strokeColor: '#000', strokeWidth: 2 },\n      },\n\n      // Row 3: Varying sizes\n      { x: 80, y: 200, shape: 'circle', size: 12, style: { innerRadius: 0.5, fillColor: '#06d6a0' } },\n      { x: 180, y: 200, shape: 'circle', size: 16, style: { innerRadius: 0.5, fillColor: '#06d6a0' } },\n      { x: 280, y: 200, shape: 'circle', size: 20, style: { innerRadius: 0.5, fillColor: '#06d6a0' } },\n      { x: 380, y: 200, shape: 'circle', size: 24, style: { innerRadius: 0.5, fillColor: '#06d6a0' } },\n    ]}\n    config={{\n      strokeColor: '#333',\n      strokeWidth: 1,\n    }}\n  />\n);",
+        "plots-scatterplot--rings": {
+          "id": "plots-scatterplot--rings",
+          "name": "Rings",
+          "snippet": "const Rings = () => (\n  <ScatterPlot\n    width={500}\n    height={300}\n    padding={30}\n    data={[\n      // Row 1: Solid circle and rings\n      { x: 80, y: 40, shape: 'circle', size: 20, style: { fillColor: '#3a86ff' } }, // Regular circle\n      { x: 180, y: 40, shape: 'ring', size: 20, style: { innerRadius: 0.3, fillColor: '#3a86ff' } },\n      { x: 280, y: 40, shape: 'ring', size: 20, style: { innerRadius: 0.5, fillColor: '#3a86ff' } },\n      { x: 380, y: 40, shape: 'ring', size: 20, style: { innerRadius: 0.7, fillColor: '#3a86ff' } },\n\n      // Row 2: Different colors with strokes\n      {\n        x: 80,\n        y: 120,\n        shape: 'ring',\n        size: 20,\n        style: { innerRadius: 0.4, fillColor: '#ff006e', strokeColor: '#000', strokeWidth: 2 },\n      },\n      {\n        x: 180,\n        y: 120,\n        shape: 'ring',\n        size: 20,\n        style: { innerRadius: 0.4, fillColor: '#fb5607', strokeColor: '#000', strokeWidth: 2 },\n      },\n      {\n        x: 280,\n        y: 120,\n        shape: 'ring',\n        size: 20,\n        style: { innerRadius: 0.4, fillColor: '#ffbe0b', strokeColor: '#000', strokeWidth: 2 },\n      },\n      {\n        x: 380,\n        y: 120,\n        shape: 'ring',\n        size: 20,\n        style: { innerRadius: 0.4, fillColor: '#8338ec', strokeColor: '#000', strokeWidth: 2 },\n      },\n\n      // Row 3: Varying sizes\n      { x: 80, y: 200, shape: 'ring', size: 12, style: { innerRadius: 0.5, fillColor: '#06d6a0' } },\n      { x: 180, y: 200, shape: 'ring', size: 16, style: { innerRadius: 0.5, fillColor: '#06d6a0' } },\n      { x: 280, y: 200, shape: 'ring', size: 20, style: { innerRadius: 0.5, fillColor: '#06d6a0' } },\n      { x: 380, y: 200, shape: 'ring', size: 24, style: { innerRadius: 0.5, fillColor: '#06d6a0' } },\n    ]}\n    config={{\n      strokeColor: '#333',\n      strokeWidth: 1,\n    }}\n  />\n);",
           "template": [
-            "const CirclesWithInnerRadius = () => (\n  <ScatterPlot",
+            "const Rings = () => (\n  <ScatterPlot",
             {
               "kind": "attr",
               "arg": "width",
@@ -553,7 +599,7 @@
             {
               "kind": "attr",
               "arg": "data",
-              "text": "\n    data={[\n      // Row 1: Regular circles vs circles with innerRadius\n      { x: 80, y: 40, shape: 'circle', size: 20, style: { fillColor: '#3a86ff' } }, // Regular circle\n      { x: 180, y: 40, shape: 'circle', size: 20, style: { innerRadius: 0.3, fillColor: '#3a86ff' } }, // Circle with innerRadius=0.3\n      { x: 280, y: 40, shape: 'circle', size: 20, style: { innerRadius: 0.5, fillColor: '#3a86ff' } }, // Circle with innerRadius=0.5\n      { x: 380, y: 40, shape: 'circle', size: 20, style: { innerRadius: 0.7, fillColor: '#3a86ff' } }, // Circle with innerRadius=0.7\n\n      // Row 2: Different colors with strokes\n      {\n        x: 80,\n        y: 120,\n        shape: 'circle',\n        size: 20,\n        style: { innerRadius: 0.4, fillColor: '#ff006e', strokeColor: '#000', strokeWidth: 2 },\n      },\n      {\n        x: 180,\n        y: 120,\n        shape: 'circle',\n        size: 20,\n        style: { innerRadius: 0.4, fillColor: '#fb5607', strokeColor: '#000', strokeWidth: 2 },\n      },\n      {\n        x: 280,\n        y: 120,\n        shape: 'circle',\n        size: 20,\n        style: { innerRadius: 0.4, fillColor: '#ffbe0b', strokeColor: '#000', strokeWidth: 2 },\n      },\n      {\n        x: 380,\n        y: 120,\n        shape: 'circle',\n        size: 20,\n        style: { innerRadius: 0.4, fillColor: '#8338ec', strokeColor: '#000', strokeWidth: 2 },\n      },\n\n      // Row 3: Varying sizes\n      { x: 80, y: 200, shape: 'circle', size: 12, style: { innerRadius: 0.5, fillColor: '#06d6a0' } },\n      { x: 180, y: 200, shape: 'circle', size: 16, style: { innerRadius: 0.5, fillColor: '#06d6a0' } },\n      { x: 280, y: 200, shape: 'circle', size: 20, style: { innerRadius: 0.5, fillColor: '#06d6a0' } },\n      { x: 380, y: 200, shape: 'circle', size: 24, style: { innerRadius: 0.5, fillColor: '#06d6a0' } },\n    ]}",
+              "text": "\n    data={[\n      // Row 1: Solid circle and rings\n      { x: 80, y: 40, shape: 'circle', size: 20, style: { fillColor: '#3a86ff' } }, // Regular circle\n      { x: 180, y: 40, shape: 'ring', size: 20, style: { innerRadius: 0.3, fillColor: '#3a86ff' } },\n      { x: 280, y: 40, shape: 'ring', size: 20, style: { innerRadius: 0.5, fillColor: '#3a86ff' } },\n      { x: 380, y: 40, shape: 'ring', size: 20, style: { innerRadius: 0.7, fillColor: '#3a86ff' } },\n\n      // Row 2: Different colors with strokes\n      {\n        x: 80,\n        y: 120,\n        shape: 'ring',\n        size: 20,\n        style: { innerRadius: 0.4, fillColor: '#ff006e', strokeColor: '#000', strokeWidth: 2 },\n      },\n      {\n        x: 180,\n        y: 120,\n        shape: 'ring',\n        size: 20,\n        style: { innerRadius: 0.4, fillColor: '#fb5607', strokeColor: '#000', strokeWidth: 2 },\n      },\n      {\n        x: 280,\n        y: 120,\n        shape: 'ring',\n        size: 20,\n        style: { innerRadius: 0.4, fillColor: '#ffbe0b', strokeColor: '#000', strokeWidth: 2 },\n      },\n      {\n        x: 380,\n        y: 120,\n        shape: 'ring',\n        size: 20,\n        style: { innerRadius: 0.4, fillColor: '#8338ec', strokeColor: '#000', strokeWidth: 2 },\n      },\n\n      // Row 3: Varying sizes\n      { x: 80, y: 200, shape: 'ring', size: 12, style: { innerRadius: 0.5, fillColor: '#06d6a0' } },\n      { x: 180, y: 200, shape: 'ring', size: 16, style: { innerRadius: 0.5, fillColor: '#06d6a0' } },\n      { x: 280, y: 200, shape: 'ring', size: 20, style: { innerRadius: 0.5, fillColor: '#06d6a0' } },\n      { x: 380, y: 200, shape: 'ring', size: 24, style: { innerRadius: 0.5, fillColor: '#06d6a0' } },\n    ]}",
               "space": "\n    "
             },
             {

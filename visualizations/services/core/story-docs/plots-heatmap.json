@@ -4,7 +4,7 @@
       "id": "plots-heatmap",
       "name": "Heatmap",
       "path": "./src/plots/Heatmap/Heatmap.stories.tsx",
-      "import": "import { CorrelationMatrixExample, Example, Heatmap } from 'react-visualizations';\nimport { regions, hourlyTraffic } from './stories';\nimport { scaleLinear } from 'd3-scale';",
+      "import": "import { CorrelationMatrixExample, Example, Heatmap, WeekdayTraffic } from 'react-visualizations';\nimport { regions, hourlyTraffic } from './stories';\nimport { scaleLinear } from 'd3-scale';",
       "stories": {
         "plots-heatmap--equal-areas": {
           "id": "plots-heatmap--equal-areas",
@@ -50,6 +50,14 @@
               "space": "\n  "
             },
             "\n/>;"
+          ]
+        },
+        "plots-heatmap--categorical-grid": {
+          "id": "plots-heatmap--categorical-grid",
+          "name": "Categorical Grid",
+          "snippet": "const CategoricalGrid = () => <WeekdayTraffic />;",
+          "template": [
+            "const CategoricalGrid = () => <WeekdayTraffic />;"
           ]
         },
         "plots-heatmap--fixed-grid": {

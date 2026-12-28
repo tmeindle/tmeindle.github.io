@@ -1,0 +1,724 @@
+{
+  "components": {
+    "plots-contourplot": {
+      "id": "plots-contourplot",
+      "path": "./src/plots/ContourPlot/ContourPlot.stories.tsx",
+      "name": "ContourPlot",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "ContourPlot",
+        "exportName": "default",
+        "filePath": "src/plots/ContourPlot/index.ts",
+        "props": {
+          "data": {
+            "name": "data",
+            "required": true,
+            "type": {
+              "name": "readonly number[]",
+              "element": {
+                "name": "number"
+              }
+            },
+            "description": "Row-major samples at cell centers. Columns run from xMin to xMax.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ContourPlotProps",
+              "fileName": "src/plots/ContourPlot/ContourPlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ContourPlotProps",
+                "fileName": "src/plots/ContourPlot/ContourPlot.tsx"
+              }
+            ]
+          },
+          "columns": {
+            "name": "columns",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ContourPlotProps",
+              "fileName": "src/plots/ContourPlot/ContourPlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ContourPlotProps",
+                "fileName": "src/plots/ContourPlot/ContourPlot.tsx"
+              }
+            ]
+          },
+          "rows": {
+            "name": "rows",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ContourPlotProps",
+              "fileName": "src/plots/ContourPlot/ContourPlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ContourPlotProps",
+                "fileName": "src/plots/ContourPlot/ContourPlot.tsx"
+              }
+            ]
+          },
+          "bounds": {
+            "name": "bounds",
+            "required": true,
+            "type": {
+              "name": "{ xMin: number; xMax: number; yMin: number; yMax: number; }"
+            },
+            "description": "Outer edges in data units, independent of the visible axis domains.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ContourPlotProps",
+              "fileName": "src/plots/ContourPlot/ContourPlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ContourPlotProps",
+                "fileName": "src/plots/ContourPlot/ContourPlot.tsx"
+              }
+            ]
+          },
+          "rowDirection": {
+            "name": "rowDirection",
+            "required": true,
+            "type": {
+              "name": "enum",
+              "raw": "\"ascending\" | \"descending\"",
+              "value": [
+                {
+                  "value": "\"ascending\""
+                },
+                {
+                  "value": "\"descending\""
+                }
+              ]
+            },
+            "description": "Ascending starts at yMin, descending starts at yMax, before projection.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ContourPlotProps",
+              "fileName": "src/plots/ContourPlot/ContourPlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ContourPlotProps",
+                "fileName": "src/plots/ContourPlot/ContourPlot.tsx"
+              }
+            ]
+          },
+          "thresholds": {
+            "name": "thresholds",
+            "required": true,
+            "type": {
+              "name": "readonly number[]",
+              "element": {
+                "name": "number"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ContourPlotProps",
+              "fileName": "src/plots/ContourPlot/ContourPlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ContourPlotProps",
+                "fileName": "src/plots/ContourPlot/ContourPlot.tsx"
+              }
+            ]
+          },
+          "config": {
+            "name": "config",
+            "required": false,
+            "type": {
+              "name": "ContourConfig"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ContourPlotProps",
+              "fileName": "src/plots/ContourPlot/ContourPlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ContourPlotProps",
+                "fileName": "src/plots/ContourPlot/ContourPlot.tsx"
+              }
+            ]
+          },
+          "xScale": {
+            "name": "xScale",
+            "required": false,
+            "type": {
+              "name": "ContinuousScale | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CartesianPlotLayoutProps",
+              "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CartesianPlotLayoutProps",
+                "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
+              }
+            ]
+          },
+          "yScale": {
+            "name": "yScale",
+            "required": false,
+            "type": {
+              "name": "ContinuousScale | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CartesianPlotLayoutProps",
+              "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CartesianPlotLayoutProps",
+                "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
+              }
+            ]
+          },
+          "top": {
+            "name": "top",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/frames/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/frames/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "left": {
+            "name": "left",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/frames/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/frames/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "width": {
+            "name": "width",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/frames/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/frames/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "height": {
+            "name": "height",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/frames/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/frames/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "padding": {
+            "name": "padding",
+            "required": false,
+            "type": {
+              "name": "number | number[] | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/frames/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/frames/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/frames/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/frames/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "zIndex": {
+            "name": "zIndex",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/frames/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/frames/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "xMin": {
+            "name": "xMin",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "AxisProps",
+              "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AxisProps",
+                "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
+              }
+            ]
+          },
+          "xMax": {
+            "name": "xMax",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "AxisProps",
+              "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AxisProps",
+                "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
+              }
+            ]
+          },
+          "yMin": {
+            "name": "yMin",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "AxisProps",
+              "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AxisProps",
+                "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
+              }
+            ]
+          },
+          "yMax": {
+            "name": "yMax",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "AxisProps",
+              "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AxisProps",
+                "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
+              }
+            ]
+          },
+          "invertYAxis": {
+            "name": "invertYAxis",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "AxisProps",
+              "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AxisProps",
+                "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "data": {
+          "name": "data",
+          "description": "Row-major samples at cell centers. Columns run from xMin to xMax.",
+          "type": {
+            "required": true,
+            "raw": "readonly number[]",
+            "name": "array",
+            "value": {
+              "name": "number"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "readonly number[]"
+            }
+          }
+        },
+        "columns": {
+          "name": "columns",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "rows": {
+          "name": "rows",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "bounds": {
+          "name": "bounds",
+          "description": "Outer edges in data units, independent of the visible axis domains.",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "{ xMin: number; xMax: number; yMin: number; yMax: number; }"
+          },
+          "table": {
+            "type": {
+              "summary": "{ xMin: number; xMax: number; yMin: number; yMax: number; }"
+            }
+          }
+        },
+        "rowDirection": {
+          "name": "rowDirection",
+          "description": "Ascending starts at yMin, descending starts at yMax, before projection.",
+          "type": {
+            "required": true,
+            "raw": "\"ascending\" | \"descending\"",
+            "name": "enum",
+            "value": [
+              "ascending",
+              "descending"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"ascending\" | \"descending\""
+            }
+          }
+        },
+        "thresholds": {
+          "name": "thresholds",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "readonly number[]",
+            "name": "array",
+            "value": {
+              "name": "number"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "readonly number[]"
+            }
+          }
+        },
+        "config": {
+          "name": "config",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ContourConfig"
+          },
+          "table": {
+            "type": {
+              "summary": "ContourConfig"
+            }
+          }
+        },
+        "xScale": {
+          "name": "xScale",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ContinuousScale | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "ContinuousScale | undefined"
+            }
+          }
+        },
+        "yScale": {
+          "name": "yScale",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ContinuousScale | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "ContinuousScale | undefined"
+            }
+          }
+        },
+        "top": {
+          "name": "top",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "left": {
+          "name": "left",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "width": {
+          "name": "width",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "height": {
+          "name": "height",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "padding": {
+          "name": "padding",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "number | number[] | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "number | number[] | undefined"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "zIndex": {
+          "name": "zIndex",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "xMin": {
+          "name": "xMin",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "xMax": {
+          "name": "xMax",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "yMin": {
+          "name": "yMin",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "yMax": {
+          "name": "yMax",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "invertYAxis": {
+          "name": "invertYAxis",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        }
+      }
+    }
+  }
+}

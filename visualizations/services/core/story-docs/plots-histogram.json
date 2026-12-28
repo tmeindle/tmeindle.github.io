@@ -1,0 +1,138 @@
+{
+  "components": {
+    "plots-histogram": {
+      "id": "plots-histogram",
+      "name": "Histogram",
+      "path": "./src/plots/Histogram/Histogram.stories.tsx",
+      "import": "import { Histogram } from 'react-visualizations';",
+      "stories": {
+        "plots-histogram--request-counts": {
+          "id": "plots-histogram--request-counts",
+          "name": "Request Counts",
+          "snippet": "const RequestCounts = () => (\n  <Histogram width={520} edges={[0, 2, 4]} mode=\"count\" />\n);",
+          "template": [
+            "const RequestCounts = () => (\n  <Histogram",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": " width={520}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "edges",
+              "text": " edges={[0, 2, 4]}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "mode",
+              "text": " mode=\"count\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "edges",
+                "mode"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "plots-histogram--unequal-intervals": {
+          "id": "plots-histogram--unequal-intervals",
+          "name": "Unequal Intervals",
+          "snippet": "const UnequalIntervals = () => (\n  <Histogram width={520} edges={[0, 1, 2, 4]} mode=\"density\" />\n);",
+          "template": [
+            "const UnequalIntervals = () => (\n  <Histogram",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": " width={520}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "edges",
+              "text": " edges={[0, 1, 2, 4]}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "mode",
+              "text": " mode=\"density\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "edges",
+                "mode"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "plots-histogram--empty-interval": {
+          "id": "plots-histogram--empty-interval",
+          "name": "Empty Interval",
+          "snippet": "const EmptyInterval = () => (\n  <Histogram\n    width={520}\n    edges={[0, 1, 2, 3, 4, 5]}\n    mode=\"count\"\n    data={[0.2, 0.3, 0.4, 0.7, 0.9, 1, 1.3, 1.5, 3.4, 3.8, 5].map((value) => ({ value }))}\n  />\n);",
+          "template": [
+            "const EmptyInterval = () => (\n  <Histogram",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={520}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "edges",
+              "text": "\n    edges={[0, 1, 2, 3, 4, 5]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "mode",
+              "text": "\n    mode=\"count\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[0.2, 0.3, 0.4, 0.7, 0.9, 1, 1.3, 1.5, 3.4, 3.8, 5].map((value) => ({ value }))}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "edges",
+                "mode",
+                "data"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Select the empty two-to-three-second interval or inspect the last bin, which includes five seconds."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

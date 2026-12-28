@@ -1,0 +1,167 @@
+{
+  "components": {
+    "plots-funnelplot": {
+      "id": "plots-funnelplot",
+      "name": "FunnelPlot",
+      "path": "./src/plots/FunnelPlot/FunnelPlot.stories.tsx",
+      "import": "import { FunnelPlot } from 'react-visualizations';\nimport { stages } from './stories';\nimport { action } from 'storybook/actions';",
+      "stories": {
+        "plots-funnelplot--visit-to-purchase": {
+          "id": "plots-funnelplot--visit-to-purchase",
+          "name": "Visit To Purchase",
+          "snippet": "const VisitToPurchase = () => (\n  <FunnelPlot\n    data={stages}\n    width={300}\n    height={250}\n    config={{ gap: 5, onClick: action('Selected stage') }}\n  />\n);",
+          "template": [
+            "const VisitToPurchase = () => (\n  <FunnelPlot",
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={stages}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={250}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{ gap: 5, onClick: action('Selected stage') }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data",
+                "width",
+                "height",
+                "config"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-funnelplot--checkout-steps": {
+          "id": "plots-funnelplot--checkout-steps",
+          "name": "Checkout Steps",
+          "snippet": "const CheckoutSteps = () => (\n  <FunnelPlot\n    data={[\n      { id: 'cart', label: 'Cart', value: 240, style: { fillColor: '#533a86' } },\n      { id: 'address', label: 'Address', value: 198, style: { fillColor: '#554ca1' } },\n      { id: 'payment', label: 'Payment', value: 180, style: { fillColor: '#35549c' } },\n      { id: 'paid', label: 'Confirmed', value: 158, style: { fillColor: '#21658a' } },\n    ]}\n    width={300}\n    height={250}\n    config={{ gap: 5, onClick: action('Selected stage') }}\n    title=\"Checkout completion\"\n  />\n);",
+          "template": [
+            "const CheckoutSteps = () => (\n  <FunnelPlot",
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[\n      { id: 'cart', label: 'Cart', value: 240, style: { fillColor: '#533a86' } },\n      { id: 'address', label: 'Address', value: 198, style: { fillColor: '#554ca1' } },\n      { id: 'payment', label: 'Payment', value: 180, style: { fillColor: '#35549c' } },\n      { id: 'paid', label: 'Confirmed', value: 158, style: { fillColor: '#21658a' } },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={250}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{ gap: 5, onClick: action('Selected stage') }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Checkout completion\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data",
+                "width",
+                "height",
+                "config",
+                "title"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-funnelplot--trial-retention": {
+          "id": "plots-funnelplot--trial-retention",
+          "name": "Trial Retention",
+          "snippet": "const TrialRetention = () => (\n  <FunnelPlot\n    data={[\n      { id: 'start', label: 'Started trial', value: 80 },\n      { id: 'week', label: 'Active after one week', value: 40, style: { fillColor: '#176169' } },\n      { id: 'month', label: 'Active after one month', value: 40, style: { fillColor: '#107563' } },\n    ]}\n    width={300}\n    height={250}\n    config={{ ...VisitToPurchase.args?.config, gap: 0 }}\n    title=\"Trial retention\"\n  />\n);",
+          "template": [
+            "const TrialRetention = () => (\n  <FunnelPlot",
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[\n      { id: 'start', label: 'Started trial', value: 80 },\n      { id: 'week', label: 'Active after one week', value: 40, style: { fillColor: '#176169' } },\n      { id: 'month', label: 'Active after one month', value: 40, style: { fillColor: '#107563' } },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={250}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{ ...VisitToPurchase.args?.config, gap: 0 }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Trial retention\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data",
+                "width",
+                "height",
+                "config",
+                "title"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Consecutive equal counts give a straight-sided stage.",
+          "warning": "Incomplete snippet: `...VisitToPurchase.args?.config`, `VisitToPurchase` could not be resolved statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,791 @@
+{
+  "components": {
+    "shapes-candlestick": {
+      "id": "shapes-candlestick",
+      "path": "./src/shapes/Candlestick/Candlestick.stories.tsx",
+      "name": "Candlestick",
+      "description": "All four values are SVG Y positions. The high can be above or below the low.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Candlestick",
+        "exportName": "default",
+        "filePath": "src/shapes/Candlestick/index.ts",
+        "props": {
+          "id": {
+            "name": "id",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CandlestickProps",
+              "fileName": "src/shapes/Candlestick/Candlestick.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CandlestickProps",
+                "fileName": "src/shapes/Candlestick/Candlestick.tsx"
+              }
+            ]
+          },
+          "role": {
+            "name": "role",
+            "required": false,
+            "type": {
+              "name": "AriaRole | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CandlestickProps",
+              "fileName": "src/shapes/Candlestick/Candlestick.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CandlestickProps",
+                "fileName": "src/shapes/Candlestick/Candlestick.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CandlestickProps",
+              "fileName": "src/shapes/Candlestick/Candlestick.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CandlestickProps",
+                "fileName": "src/shapes/Candlestick/Candlestick.tsx"
+              }
+            ]
+          },
+          "tabIndex": {
+            "name": "tabIndex",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CandlestickProps",
+              "fileName": "src/shapes/Candlestick/Candlestick.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CandlestickProps",
+                "fileName": "src/shapes/Candlestick/Candlestick.tsx"
+              }
+            ]
+          },
+          "x": {
+            "name": "x",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "Horizontal center of the body and wicks.",
+            "defaultValue": null,
+            "parent": {
+              "name": "CandlestickProps",
+              "fileName": "src/shapes/Candlestick/Candlestick.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CandlestickProps",
+                "fileName": "src/shapes/Candlestick/Candlestick.tsx"
+              }
+            ]
+          },
+          "width": {
+            "name": "width",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CandlestickProps",
+              "fileName": "src/shapes/Candlestick/Candlestick.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CandlestickProps",
+                "fileName": "src/shapes/Candlestick/Candlestick.tsx"
+              }
+            ]
+          },
+          "direction": {
+            "name": "direction",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"up\" | \"down\" | \"flat\"",
+              "value": [
+                {
+                  "value": "\"up\""
+                },
+                {
+                  "value": "\"down\""
+                },
+                {
+                  "value": "\"flat\""
+                }
+              ]
+            },
+            "description": "Price movement before projection. Inferred from the high and low positions when omitted.",
+            "defaultValue": {
+              "value": "getOHLCDirection({ open, high, low, close })"
+            },
+            "parent": {
+              "name": "CandlestickProps",
+              "fileName": "src/shapes/Candlestick/Candlestick.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CandlestickProps",
+                "fileName": "src/shapes/Candlestick/Candlestick.tsx"
+              }
+            ]
+          },
+          "open": {
+            "name": "open",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "OHLCValues",
+              "fileName": "src/types/ohlc/ohlc.ts"
+            },
+            "declarations": [
+              {
+                "name": "OHLCValues",
+                "fileName": "src/types/ohlc/ohlc.ts"
+              }
+            ]
+          },
+          "high": {
+            "name": "high",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "OHLCValues",
+              "fileName": "src/types/ohlc/ohlc.ts"
+            },
+            "declarations": [
+              {
+                "name": "OHLCValues",
+                "fileName": "src/types/ohlc/ohlc.ts"
+              }
+            ]
+          },
+          "low": {
+            "name": "low",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "OHLCValues",
+              "fileName": "src/types/ohlc/ohlc.ts"
+            },
+            "declarations": [
+              {
+                "name": "OHLCValues",
+                "fileName": "src/types/ohlc/ohlc.ts"
+              }
+            ]
+          },
+          "close": {
+            "name": "close",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "OHLCValues",
+              "fileName": "src/types/ohlc/ohlc.ts"
+            },
+            "declarations": [
+              {
+                "name": "OHLCValues",
+                "fileName": "src/types/ohlc/ohlc.ts"
+              }
+            ]
+          },
+          "wickColor": {
+            "name": "wickColor",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Defaults to the outline color.",
+            "defaultValue": null,
+            "parent": {
+              "name": "CandlestickStyle",
+              "fileName": "src/shapes/Candlestick/Candlestick.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CandlestickStyle",
+                "fileName": "src/shapes/Candlestick/Candlestick.tsx"
+              }
+            ]
+          },
+          "wickWidth": {
+            "name": "wickWidth",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Independent of the body outline, in SVG units.",
+            "defaultValue": {
+              "value": "1.5"
+            },
+            "parent": {
+              "name": "CandlestickStyle",
+              "fileName": "src/shapes/Candlestick/Candlestick.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CandlestickStyle",
+                "fileName": "src/shapes/Candlestick/Candlestick.tsx"
+              }
+            ]
+          },
+          "fillColor": {
+            "name": "fillColor",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ShapeStyle",
+              "fileName": "src/types/style/style.ts"
+            },
+            "declarations": [
+              {
+                "name": "ShapeStyle",
+                "fileName": "src/types/style/style.ts"
+              }
+            ]
+          },
+          "fillOpacity": {
+            "name": "fillOpacity",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ShapeStyle",
+              "fileName": "src/types/style/style.ts"
+            },
+            "declarations": [
+              {
+                "name": "ShapeStyle",
+                "fileName": "src/types/style/style.ts"
+              }
+            ]
+          },
+          "strokeColor": {
+            "name": "strokeColor",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ShapeStyle",
+              "fileName": "src/types/style/style.ts"
+            },
+            "declarations": [
+              {
+                "name": "ShapeStyle",
+                "fileName": "src/types/style/style.ts"
+              }
+            ]
+          },
+          "strokeWidth": {
+            "name": "strokeWidth",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "1"
+            },
+            "parent": {
+              "name": "ShapeStyle",
+              "fileName": "src/types/style/style.ts"
+            },
+            "declarations": [
+              {
+                "name": "ShapeStyle",
+                "fileName": "src/types/style/style.ts"
+              }
+            ]
+          },
+          "strokeOpacity": {
+            "name": "strokeOpacity",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ShapeStyle",
+              "fileName": "src/types/style/style.ts"
+            },
+            "declarations": [
+              {
+                "name": "ShapeStyle",
+                "fileName": "src/types/style/style.ts"
+              }
+            ]
+          },
+          "opacity": {
+            "name": "opacity",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ShapeStyle",
+              "fileName": "src/types/style/style.ts"
+            },
+            "declarations": [
+              {
+                "name": "ShapeStyle",
+                "fileName": "src/types/style/style.ts"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ShapeStyle",
+              "fileName": "src/types/style/style.ts"
+            },
+            "declarations": [
+              {
+                "name": "ShapeStyle",
+                "fileName": "src/types/style/style.ts"
+              }
+            ]
+          },
+          "upColor": {
+            "name": "upColor",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "OHLCColors",
+              "fileName": "src/types/ohlc/ohlc.ts"
+            },
+            "declarations": [
+              {
+                "name": "OHLCColors",
+                "fileName": "src/types/ohlc/ohlc.ts"
+              }
+            ]
+          },
+          "downColor": {
+            "name": "downColor",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "OHLCColors",
+              "fileName": "src/types/ohlc/ohlc.ts"
+            },
+            "declarations": [
+              {
+                "name": "OHLCColors",
+                "fileName": "src/types/ohlc/ohlc.ts"
+              }
+            ]
+          },
+          "flatColor": {
+            "name": "flatColor",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "OHLCColors",
+              "fileName": "src/types/ohlc/ohlc.ts"
+            },
+            "declarations": [
+              {
+                "name": "OHLCColors",
+                "fileName": "src/types/ohlc/ohlc.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "id": {
+          "name": "id",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "role": {
+          "name": "role",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "AriaRole | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "AriaRole | undefined"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "tabIndex": {
+          "name": "tabIndex",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "x": {
+          "name": "x",
+          "description": "Horizontal center of the body and wicks.",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "width": {
+          "name": "width",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "direction": {
+          "name": "direction",
+          "description": "Price movement before projection. Inferred from the high and low positions when omitted.",
+          "type": {
+            "required": false,
+            "raw": "\"up\" | \"down\" | \"flat\"",
+            "name": "enum",
+            "value": [
+              "up",
+              "down",
+              "flat"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"up\" | \"down\" | \"flat\""
+            },
+            "defaultValue": {
+              "summary": "getOHLCDirection({ open, high, low, close })"
+            }
+          }
+        },
+        "open": {
+          "name": "open",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "high": {
+          "name": "high",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "low": {
+          "name": "low",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "close": {
+          "name": "close",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "wickColor": {
+          "name": "wickColor",
+          "description": "Defaults to the outline color.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "wickWidth": {
+          "name": "wickWidth",
+          "description": "Independent of the body outline, in SVG units.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "1.5"
+            }
+          }
+        },
+        "fillColor": {
+          "name": "fillColor",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "fillOpacity": {
+          "name": "fillOpacity",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "strokeColor": {
+          "name": "strokeColor",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "strokeWidth": {
+          "name": "strokeWidth",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "1"
+            }
+          }
+        },
+        "strokeOpacity": {
+          "name": "strokeOpacity",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "opacity": {
+          "name": "opacity",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "upColor": {
+          "name": "upColor",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "downColor": {
+          "name": "downColor",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "flatColor": {
+          "name": "flatColor",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

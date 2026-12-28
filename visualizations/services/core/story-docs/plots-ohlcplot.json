@@ -1,0 +1,134 @@
+{
+  "components": {
+    "plots-ohlcplot": {
+      "id": "plots-ohlcplot",
+      "name": "OHLCPlot",
+      "path": "./src/plots/OHLCPlot/OHLCPlot.stories.tsx",
+      "import": "import { OHLCPlot } from 'react-visualizations';\nimport { sessions } from './stories';\nimport { action } from 'storybook/actions';",
+      "stories": {
+        "plots-ohlcplot--anatomy": {
+          "id": "plots-ohlcplot--anatomy",
+          "name": "Anatomy",
+          "snippet": "const Anatomy = () => <OHLCPlot width={780} />;",
+          "template": [
+            "const Anatomy = () => <OHLCPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": " width={780}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "The tick on the left marks the open. The tick on the right marks the close."
+        },
+        "plots-ohlcplot--daily-prices": {
+          "id": "plots-ohlcplot--daily-prices",
+          "name": "Daily Prices",
+          "snippet": "const DailyPrices = () => (\n  <OHLCPlot\n    data={sessions}\n    width={660}\n    height={300}\n    config={{ onClick: action('Selected session') }}\n  />\n);",
+          "template": [
+            "const DailyPrices = () => (\n  <OHLCPlot",
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={sessions}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={660}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{ onClick: action('Selected session') }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data",
+                "width",
+                "height",
+                "config"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Select a bar or weekday to read the four prices. These five sessions use illustrative data."
+        },
+        "plots-ohlcplot--opening-gaps": {
+          "id": "plots-ohlcplot--opening-gaps",
+          "name": "Opening Gaps",
+          "snippet": "const OpeningGaps = () => (\n  <OHLCPlot\n    data={[\n      { x: 'Mon', open: 99, high: 103, low: 97, close: 102 },\n      { x: 'Tue', open: 108, high: 112, low: 106, close: 110 },\n      { x: 'Wed', open: 111, high: 113, low: 108, close: 111 },\n      { x: 'Thu', open: 104, high: 105, low: 98, close: 100 },\n      { x: 'Fri', open: 100, high: 106, low: 97, close: 104 },\n    ]}\n    width={660}\n    height={300}\n    config={{ ...DailyPrices.args?.config, barWidth: 28, flatColor: '#673a99' }}\n  />\n);",
+          "template": [
+            "const OpeningGaps = () => (\n  <OHLCPlot",
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[\n      { x: 'Mon', open: 99, high: 103, low: 97, close: 102 },\n      { x: 'Tue', open: 108, high: 112, low: 106, close: 110 },\n      { x: 'Wed', open: 111, high: 113, low: 108, close: 111 },\n      { x: 'Thu', open: 104, high: 105, low: 98, close: 100 },\n      { x: 'Fri', open: 100, high: 106, low: 97, close: 104 },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={660}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{ ...DailyPrices.args?.config, barWidth: 28, flatColor: '#673a99' }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data",
+                "width",
+                "height",
+                "config"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Tuesday opens above Monday’s high. Thursday opens below Wednesday’s low.",
+          "warning": "Incomplete snippet: `...DailyPrices.args?.config`, `DailyPrices` could not be resolved statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

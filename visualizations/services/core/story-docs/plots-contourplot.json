@@ -1,0 +1,152 @@
+{
+  "components": {
+    "plots-contourplot": {
+      "id": "plots-contourplot",
+      "name": "ContourPlot",
+      "path": "./src/plots/ContourPlot/ContourPlot.stories.tsx",
+      "import": "import { ContourPlot } from 'react-visualizations';\nimport { action } from 'storybook/actions';",
+      "stories": {
+        "plots-contourplot--hill": {
+          "id": "plots-contourplot--hill",
+          "name": "Hill",
+          "snippet": "const Hill = () => (\n  <ContourPlot\n    width={300}\n    terrain=\"hill\"\n    invertYAxis={false}\n    config={{ onClick: action('Selected elevation') }}\n  />\n);",
+          "template": [
+            "const Hill = () => (\n  <ContourPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "terrain",
+              "text": "\n    terrain=\"hill\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "invertYAxis",
+              "text": "\n    invertYAxis={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{ onClick: action('Selected elevation') }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "terrain",
+                "invertYAxis",
+                "config"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-contourplot--basin": {
+          "id": "plots-contourplot--basin",
+          "name": "Basin",
+          "snippet": "const Basin = () => (\n  <ContourPlot\n    width={300}\n    terrain=\"basin\"\n    invertYAxis={false}\n    config={{ onClick: action('Selected elevation') }}\n  />\n);",
+          "template": [
+            "const Basin = () => (\n  <ContourPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "terrain",
+              "text": "\n    terrain=\"basin\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "invertYAxis",
+              "text": "\n    invertYAxis={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{ onClick: action('Selected elevation') }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "terrain",
+                "invertYAxis",
+                "config"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-contourplot--ridge": {
+          "id": "plots-contourplot--ridge",
+          "name": "Ridge",
+          "snippet": "const Ridge = () => (\n  <ContourPlot\n    width={300}\n    terrain=\"ridge\"\n    invertYAxis={false}\n    config={{ onClick: action('Selected elevation') }}\n  />\n);",
+          "template": [
+            "const Ridge = () => (\n  <ContourPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "terrain",
+              "text": "\n    terrain=\"ridge\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "invertYAxis",
+              "text": "\n    invertYAxis={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{ onClick: action('Selected elevation') }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "terrain",
+                "invertYAxis",
+                "config"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Follow the five-meter contour as it bends east."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

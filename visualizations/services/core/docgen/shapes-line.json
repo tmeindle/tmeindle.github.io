@@ -425,12 +425,12 @@
               "value": "'none'"
             },
             "parent": {
-              "name": "LineStyle",
+              "name": "StraightLineStyle",
               "fileName": "src/types/style/style.ts"
             },
             "declarations": [
               {
-                "name": "LineStyle",
+                "name": "StraightLineStyle",
                 "fileName": "src/types/style/style.ts"
               }
             ]
@@ -458,12 +458,12 @@
               "value": "'none'"
             },
             "parent": {
-              "name": "LineStyle",
+              "name": "StraightLineStyle",
               "fileName": "src/types/style/style.ts"
             },
             "declarations": [
               {
-                "name": "LineStyle",
+                "name": "StraightLineStyle",
                 "fileName": "src/types/style/style.ts"
               }
             ]
@@ -477,12 +477,12 @@
             "description": "Circle diameter or arrow length in SVG units. Defaults to 6. Zero hides both caps.",
             "defaultValue": null,
             "parent": {
-              "name": "LineStyle",
+              "name": "StraightLineStyle",
               "fileName": "src/types/style/style.ts"
             },
             "declarations": [
               {
-                "name": "LineStyle",
+                "name": "StraightLineStyle",
                 "fileName": "src/types/style/style.ts"
               }
             ]
@@ -534,6 +534,25 @@
             "required": false,
             "type": {
               "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ShapeStyle",
+              "fileName": "src/types/style/style.ts"
+            },
+            "declarations": [
+              {
+                "name": "ShapeStyle",
+                "fileName": "src/types/style/style.ts"
+              }
+            ]
+          },
+          "strokeDasharray": {
+            "name": "strokeDasharray",
+            "required": false,
+            "type": {
+              "name": "string | number[] | undefined"
             },
             "description": "",
             "defaultValue": null,
@@ -970,6 +989,20 @@
           "table": {
             "type": {
               "summary": "number"
+            }
+          }
+        },
+        "strokeDasharray": {
+          "name": "strokeDasharray",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "string | number[] | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "string | number[] | undefined"
             }
           }
         },

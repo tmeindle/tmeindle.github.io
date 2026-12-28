@@ -10,63 +10,49 @@
         "exportName": "default",
         "filePath": "src/plots/BoxPlot/index.ts",
         "props": {
-          "data": {
-            "name": "data",
-            "required": true,
+          "xScale": {
+            "name": "xScale",
+            "required": false,
             "type": {
-              "name": "readonly T[]",
-              "element": {
-                "name": "BoxData"
-              }
+              "name": "((ScaleLinear<number, number, never> | ScaleLogarithmic<number, number, never> | ScaleTime<number, number, never> | ScalePower<number, number, never> | ... 4 more ... | ScalePoint<...>) & ScaleLinear<...>) | ... 7 more ... | undefined"
             },
             "description": "",
             "defaultValue": null,
             "parent": {
-              "name": "BoxPlotProps",
-              "fileName": "src/plots/BoxPlot/BoxPlot.tsx"
+              "name": "CartesianPlotLayoutProps",
+              "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
             },
             "declarations": [
               {
-                "name": "BoxPlotProps",
-                "fileName": "src/plots/BoxPlot/BoxPlot.tsx"
+                "name": "CartesianPlotLayoutProps",
+                "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
+              },
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/hooks/useCategorySlots/useCategorySlots.ts"
               }
             ]
           },
-          "config": {
-            "name": "config",
+          "yScale": {
+            "name": "yScale",
             "required": false,
             "type": {
-              "name": "BoxPlotConfig<T>"
+              "name": "((ScaleLinear<number, number, never> | ScaleLogarithmic<number, number, never> | ScaleTime<number, number, never> | ScalePower<number, number, never> | ... 4 more ... | ScalePoint<...>) & ScaleLinear<...>) | ... 7 more ... | undefined"
             },
             "description": "",
             "defaultValue": null,
             "parent": {
-              "name": "BoxPlotProps",
-              "fileName": "src/plots/BoxPlot/BoxPlot.tsx"
+              "name": "CartesianPlotLayoutProps",
+              "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
             },
             "declarations": [
               {
-                "name": "BoxPlotProps",
-                "fileName": "src/plots/BoxPlot/BoxPlot.tsx"
-              }
-            ]
-          },
-          "vertical": {
-            "name": "vertical",
-            "required": false,
-            "type": {
-              "name": "boolean"
-            },
-            "description": "Horizontal rows share X by default. Vertical columns share Y.",
-            "defaultValue": null,
-            "parent": {
-              "name": "BoxPlotProps",
-              "fileName": "src/plots/BoxPlot/BoxPlot.tsx"
-            },
-            "declarations": [
+                "name": "CartesianPlotLayoutProps",
+                "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
+              },
               {
-                "name": "BoxPlotProps",
-                "fileName": "src/plots/BoxPlot/BoxPlot.tsx"
+                "name": "TypeLiteral",
+                "fileName": "src/hooks/useCategorySlots/useCategorySlots.ts"
               }
             ]
           },
@@ -203,44 +189,6 @@
               }
             ]
           },
-          "xScale": {
-            "name": "xScale",
-            "required": false,
-            "type": {
-              "name": "ContinuousScale | undefined"
-            },
-            "description": "",
-            "defaultValue": null,
-            "parent": {
-              "name": "AxisProps",
-              "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
-            },
-            "declarations": [
-              {
-                "name": "AxisProps",
-                "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
-              }
-            ]
-          },
-          "yScale": {
-            "name": "yScale",
-            "required": false,
-            "type": {
-              "name": "ContinuousScale | undefined"
-            },
-            "description": "",
-            "defaultValue": null,
-            "parent": {
-              "name": "AxisProps",
-              "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
-            },
-            "declarations": [
-              {
-                "name": "AxisProps",
-                "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
-              }
-            ]
-          },
           "xMin": {
             "name": "xMin",
             "required": false,
@@ -335,52 +283,95 @@
                 "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
               }
             ]
+          },
+          "data": {
+            "name": "data",
+            "required": true,
+            "type": {
+              "name": "readonly (T & { category?: K | undefined; })[]",
+              "element": {
+                "name": "BoxData<CategoryKey> & { category?: K | undefined; }"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CategorySlotProps",
+              "fileName": "src/hooks/useCategorySlots/useCategorySlots.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/hooks/useCategorySlots/useCategorySlots.ts"
+              }
+            ]
+          },
+          "vertical": {
+            "name": "vertical",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CategorySlotProps",
+              "fileName": "src/hooks/useCategorySlots/useCategorySlots.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/hooks/useCategorySlots/useCategorySlots.ts"
+              }
+            ]
+          },
+          "config": {
+            "name": "config",
+            "required": false,
+            "type": {
+              "name": "BoxPlotConfig<T>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BoxPlotProps",
+              "fileName": "src/plots/BoxPlot/BoxPlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/plots/BoxPlot/BoxPlot.tsx"
+              }
+            ]
           }
         }
       },
       "argTypes": {
-        "data": {
-          "name": "data",
-          "description": "",
-          "type": {
-            "required": true,
-            "raw": "readonly T[]",
-            "name": "array",
-            "value": {
-              "name": "other",
-              "value": "BoxData"
-            }
-          },
-          "table": {
-            "type": {
-              "summary": "readonly T[]"
-            }
-          }
-        },
-        "config": {
-          "name": "config",
+        "xScale": {
+          "name": "xScale",
           "description": "",
           "type": {
             "required": false,
             "name": "other",
-            "value": "BoxPlotConfig<T>"
+            "value": "((ScaleLinear<number, number, never> | ScaleLogarithmic<number, number, never> | ScaleTime<number, number, never> | ScalePower<number, number, never> | ... 4 more ... | ScalePoint<...>) & ScaleLinear<...>) | ... 7 more ... | undefined"
           },
           "table": {
             "type": {
-              "summary": "BoxPlotConfig<T>"
+              "summary": "((ScaleLinear<number, number, never> | ScaleLogarithmic<number, number, never> | ScaleTime<number, number, never> | ScalePower<number, number, never> | ... 4 more ... | ScalePoint<...>) & ScaleLinear<...>) | ... 7 more ... | undefined"
             }
           }
         },
-        "vertical": {
-          "name": "vertical",
-          "description": "Horizontal rows share X by default. Vertical columns share Y.",
+        "yScale": {
+          "name": "yScale",
+          "description": "",
           "type": {
             "required": false,
-            "name": "boolean"
+            "name": "other",
+            "value": "((ScaleLinear<number, number, never> | ScaleLogarithmic<number, number, never> | ScaleTime<number, number, never> | ScalePower<number, number, never> | ... 4 more ... | ScalePoint<...>) & ScaleLinear<...>) | ... 7 more ... | undefined"
           },
           "table": {
             "type": {
-              "summary": "boolean"
+              "summary": "((ScaleLinear<number, number, never> | ScaleLogarithmic<number, number, never> | ScaleTime<number, number, never> | ScalePower<number, number, never> | ... 4 more ... | ScalePoint<...>) & ScaleLinear<...>) | ... 7 more ... | undefined"
             }
           }
         },
@@ -476,34 +467,6 @@
             }
           }
         },
-        "xScale": {
-          "name": "xScale",
-          "description": "",
-          "type": {
-            "required": false,
-            "name": "other",
-            "value": "ContinuousScale | undefined"
-          },
-          "table": {
-            "type": {
-              "summary": "ContinuousScale | undefined"
-            }
-          }
-        },
-        "yScale": {
-          "name": "yScale",
-          "description": "",
-          "type": {
-            "required": false,
-            "name": "other",
-            "value": "ContinuousScale | undefined"
-          },
-          "table": {
-            "type": {
-              "summary": "ContinuousScale | undefined"
-            }
-          }
-        },
         "xMin": {
           "name": "xMin",
           "description": "",
@@ -566,6 +529,51 @@
           "table": {
             "type": {
               "summary": "boolean"
+            }
+          }
+        },
+        "data": {
+          "name": "data",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "readonly (T & { category?: K | undefined; })[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "BoxData<CategoryKey> & { category?: K | undefined; }"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "readonly (T & { category?: K | undefined; })[]"
+            }
+          }
+        },
+        "vertical": {
+          "name": "vertical",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "config": {
+          "name": "config",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "BoxPlotConfig<T>"
+          },
+          "table": {
+            "type": {
+              "summary": "BoxPlotConfig<T>"
             }
           }
         }

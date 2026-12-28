@@ -1,0 +1,215 @@
+{
+  "components": {
+    "shapes-ohlcbar": {
+      "id": "shapes-ohlcbar",
+      "name": "OHLCBar",
+      "path": "./src/shapes/OHLCBar/OHLCBar.stories.tsx",
+      "import": "import { OHLCBar } from 'react-visualizations';",
+      "stories": {
+        "shapes-ohlcbar--rising": {
+          "id": "shapes-ohlcbar--rising",
+          "name": "Rising",
+          "snippet": "const Rising = (args) => <svg\n  width={140}\n  height={220}\n  role=\"img\"\n  aria-label={`OHLC bar in SVG coordinates. Open ${args.open}, high ${args.high}, low ${args.low}, close ${args.close}.`}\n>\n  <OHLCBar\n    x={70}\n    width={76}\n    open={154}\n    high={16}\n    low={204}\n    close={62}\n    strokeWidth={3}\n  />\n</svg>;",
+          "template": [
+            "const Rising = (args) => <svg\n  width={140}\n  height={220}\n  role=\"img\"\n  aria-label={`OHLC bar in SVG coordinates. Open ${args.open}, high ${args.high}, low ${args.low}, close ${args.close}.`}\n>\n  <OHLCBar",
+            {
+              "kind": "attr",
+              "arg": "x",
+              "text": "\n    x={70}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={76}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "open",
+              "text": "\n    open={154}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "high",
+              "text": "\n    high={16}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "low",
+              "text": "\n    low={204}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "close",
+              "text": "\n    close={62}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeWidth",
+              "text": "\n    strokeWidth={3}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "x",
+                "width",
+                "open",
+                "high",
+                "low",
+                "close",
+                "strokeWidth"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</svg>;"
+          ],
+          "description": "Higher prices appear closer to the top of this SVG."
+        },
+        "shapes-ohlcbar--falling": {
+          "id": "shapes-ohlcbar--falling",
+          "name": "Falling",
+          "snippet": "const Falling = (args) => <svg\n  width={140}\n  height={220}\n  role=\"img\"\n  aria-label={`OHLC bar in SVG coordinates. Open ${args.open}, high ${args.high}, low ${args.low}, close ${args.close}.`}\n>\n  <OHLCBar\n    x={70}\n    width={76}\n    open={62}\n    high={16}\n    low={204}\n    close={154}\n    strokeWidth={3}\n  />\n</svg>;",
+          "template": [
+            "const Falling = (args) => <svg\n  width={140}\n  height={220}\n  role=\"img\"\n  aria-label={`OHLC bar in SVG coordinates. Open ${args.open}, high ${args.high}, low ${args.low}, close ${args.close}.`}\n>\n  <OHLCBar",
+            {
+              "kind": "attr",
+              "arg": "x",
+              "text": "\n    x={70}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={76}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "open",
+              "text": "\n    open={62}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "high",
+              "text": "\n    high={16}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "low",
+              "text": "\n    low={204}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "close",
+              "text": "\n    close={154}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeWidth",
+              "text": "\n    strokeWidth={3}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "x",
+                "width",
+                "open",
+                "high",
+                "low",
+                "close",
+                "strokeWidth"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</svg>;"
+          ]
+        },
+        "shapes-ohlcbar--unchanged": {
+          "id": "shapes-ohlcbar--unchanged",
+          "name": "Unchanged",
+          "snippet": "const Unchanged = (args) => <svg\n  width={140}\n  height={220}\n  role=\"img\"\n  aria-label={`OHLC bar in SVG coordinates. Open ${args.open}, high ${args.high}, low ${args.low}, close ${args.close}.`}\n>\n  <OHLCBar\n    x={70}\n    width={76}\n    open={110}\n    high={16}\n    low={204}\n    close={110}\n    strokeWidth={3}\n  />\n</svg>;",
+          "template": [
+            "const Unchanged = (args) => <svg\n  width={140}\n  height={220}\n  role=\"img\"\n  aria-label={`OHLC bar in SVG coordinates. Open ${args.open}, high ${args.high}, low ${args.low}, close ${args.close}.`}\n>\n  <OHLCBar",
+            {
+              "kind": "attr",
+              "arg": "x",
+              "text": "\n    x={70}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={76}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "open",
+              "text": "\n    open={110}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "high",
+              "text": "\n    high={16}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "low",
+              "text": "\n    low={204}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "close",
+              "text": "\n    close={110}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeWidth",
+              "text": "\n    strokeWidth={3}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "x",
+                "width",
+                "open",
+                "high",
+                "low",
+                "close",
+                "strokeWidth"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</svg>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,344 @@
+{
+  "components": {
+    "plots-voronoiplot": {
+      "id": "plots-voronoiplot",
+      "path": "./src/plots/VoronoiPlot/VoronoiPlot.stories.tsx",
+      "name": "VoronoiPlot",
+      "description": "Draw bounded polygons in layer-local SVG units, using the same sites as nearest-point lookup.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "VoronoiPlot",
+        "exportName": "default",
+        "filePath": "src/plots/VoronoiPlot/index.ts",
+        "props": {
+          "spatialIndex": {
+            "name": "spatialIndex",
+            "required": true,
+            "type": {
+              "name": "SpatialIndex<T> | undefined"
+            },
+            "description": "The two-dimensional lookup for this layer's projected centers and padded bounds.",
+            "defaultValue": null,
+            "parent": {
+              "name": "VoronoiPlotProps",
+              "fileName": "src/plots/VoronoiPlot/VoronoiPlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "VoronoiPlotProps",
+                "fileName": "src/plots/VoronoiPlot/VoronoiPlot.tsx"
+              }
+            ]
+          },
+          "config": {
+            "name": "config",
+            "required": false,
+            "type": {
+              "name": "VoronoiPlotConfig<T>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "VoronoiPlotProps",
+              "fileName": "src/plots/VoronoiPlot/VoronoiPlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "VoronoiPlotProps",
+                "fileName": "src/plots/VoronoiPlot/VoronoiPlot.tsx"
+              }
+            ]
+          },
+          "cellStyle": {
+            "name": "cellStyle",
+            "required": false,
+            "type": {
+              "name": "(site: SpatialSite<T>) => ShapeStyle"
+            },
+            "description": "Override individual style properties for a site, including coincident centers.",
+            "defaultValue": null,
+            "parent": {
+              "name": "VoronoiPlotProps",
+              "fileName": "src/plots/VoronoiPlot/VoronoiPlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "VoronoiPlotProps",
+                "fileName": "src/plots/VoronoiPlot/VoronoiPlot.tsx"
+              }
+            ]
+          },
+          "top": {
+            "name": "top",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/frames/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/frames/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "left": {
+            "name": "left",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/frames/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/frames/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "width": {
+            "name": "width",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/frames/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/frames/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "height": {
+            "name": "height",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/frames/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/frames/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "padding": {
+            "name": "padding",
+            "required": false,
+            "type": {
+              "name": "number | number[] | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/frames/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/frames/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/frames/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/frames/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "zIndex": {
+            "name": "zIndex",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/frames/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/frames/Plot/Plot.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "spatialIndex": {
+          "name": "spatialIndex",
+          "description": "The two-dimensional lookup for this layer's projected centers and padded bounds.",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "SpatialIndex<T> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "SpatialIndex<T> | undefined"
+            }
+          }
+        },
+        "config": {
+          "name": "config",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "VoronoiPlotConfig<T>"
+          },
+          "table": {
+            "type": {
+              "summary": "VoronoiPlotConfig<T>"
+            }
+          }
+        },
+        "cellStyle": {
+          "name": "cellStyle",
+          "description": "Override individual style properties for a site, including coincident centers.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(site: SpatialSite<T>) => ShapeStyle"
+          },
+          "table": {
+            "type": {
+              "summary": "(site: SpatialSite<T>) => ShapeStyle"
+            }
+          }
+        },
+        "top": {
+          "name": "top",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "left": {
+          "name": "left",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "width": {
+          "name": "width",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "height": {
+          "name": "height",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "padding": {
+          "name": "padding",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "number | number[] | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "number | number[] | undefined"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "zIndex": {
+          "name": "zIndex",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        }
+      }
+    }
+  }
+}

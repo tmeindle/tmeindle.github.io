@@ -1,0 +1,167 @@
+{
+  "components": {
+    "plots-densitycontourplot": {
+      "id": "plots-densitycontourplot",
+      "name": "DensityContourPlot",
+      "path": "./src/plots/DensityContourPlot/DensityContourPlot.stories.tsx",
+      "import": "import { DensityContourPlot } from 'react-visualizations';\nimport { action } from 'storybook/actions';",
+      "stories": {
+        "plots-densitycontourplot--two-clusters": {
+          "id": "plots-densitycontourplot--two-clusters",
+          "name": "Two Clusters",
+          "snippet": "const TwoClusters = () => (\n  <DensityContourPlot\n    width={300}\n    bandwidth={14}\n    invertYAxis={false}\n    config={{ onClick: action('Selected density') }}\n  />\n);",
+          "template": [
+            "const TwoClusters = () => (\n  <DensityContourPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "bandwidth",
+              "text": "\n    bandwidth={14}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "invertYAxis",
+              "text": "\n    invertYAxis={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{ onClick: action('Selected density') }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "bandwidth",
+                "invertYAxis",
+                "config"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-densitycontourplot--diagonal-trend": {
+          "id": "plots-densitycontourplot--diagonal-trend",
+          "name": "Diagonal Trend",
+          "snippet": "const DiagonalTrend = () => (\n  <DensityContourPlot\n    width={300}\n    bandwidth={17}\n    invertYAxis={false}\n    config={{ onClick: action('Selected density') }}\n    data={Array.from({ length: 21 }, (_, i) => ({ x: 20 + i * 3, y: 20 + i * 3 + ((i % 3) - 1) * 5 }))}\n  />\n);",
+          "template": [
+            "const DiagonalTrend = () => (\n  <DensityContourPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "bandwidth",
+              "text": "\n    bandwidth={17}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "invertYAxis",
+              "text": "\n    invertYAxis={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{ onClick: action('Selected density') }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={Array.from({ length: 21 }, (_, i) => ({ x: 20 + i * 3, y: 20 + i * 3 + ((i % 3) - 1) * 5 }))}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "bandwidth",
+                "invertYAxis",
+                "config",
+                "data"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Nearby observations merge into a ridge running from low to high values."
+        },
+        "plots-densitycontourplot--central-cluster": {
+          "id": "plots-densitycontourplot--central-cluster",
+          "name": "Central Cluster",
+          "snippet": "const CentralCluster = () => (\n  <DensityContourPlot\n    width={300}\n    bandwidth={20}\n    invertYAxis={false}\n    config={{ onClick: action('Selected density') }}\n    data={[\n      { x: 45, y: 48 },\n      { x: 51, y: 47 },\n      { x: 50, y: 50 },\n      { x: 53, y: 55 },\n      { x: 47, y: 56 },\n      { x: 48, y: 44 },\n      { x: 10, y: 88 },\n      { x: 92, y: 12 },\n    ]}\n  />\n);",
+          "template": [
+            "const CentralCluster = () => (\n  <DensityContourPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "bandwidth",
+              "text": "\n    bandwidth={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "invertYAxis",
+              "text": "\n    invertYAxis={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{ onClick: action('Selected density') }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[\n      { x: 45, y: 48 },\n      { x: 51, y: 47 },\n      { x: 50, y: 50 },\n      { x: 53, y: 55 },\n      { x: 47, y: 56 },\n      { x: 48, y: 44 },\n      { x: 10, y: 88 },\n      { x: 92, y: 12 },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "bandwidth",
+                "invertYAxis",
+                "config",
+                "data"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Six nearby observations form a peak between two outliers."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

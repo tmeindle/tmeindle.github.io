@@ -1,0 +1,374 @@
+{
+  "components": {
+    "plots-radialtreeplot": {
+      "id": "plots-radialtreeplot",
+      "path": "./src/plots/RadialTreePlot/RadialTreePlot.stories.tsx",
+      "name": "RadialTreePlot",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "RadialTreePlot",
+        "exportName": "default",
+        "filePath": "src/plots/RadialTreePlot/index.ts",
+        "props": {
+          "startAngle": {
+            "name": "startAngle",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Rotate the tree clockwise from twelve o'clock in degrees. Defaults to zero.",
+            "defaultValue": null,
+            "parent": {
+              "name": "RadialTreePlotProps",
+              "fileName": "src/plots/RadialTreePlot/RadialTreePlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "RadialTreePlotProps",
+                "fileName": "src/plots/RadialTreePlot/RadialTreePlot.tsx"
+              }
+            ]
+          },
+          "labelGutter": {
+            "name": "labelGutter",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Space outside the outermost markers for leaf names, in SVG units. Defaults to zero.",
+            "defaultValue": null,
+            "parent": {
+              "name": "RadialTreePlotProps",
+              "fileName": "src/plots/RadialTreePlot/RadialTreePlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "RadialTreePlotProps",
+                "fileName": "src/plots/RadialTreePlot/RadialTreePlot.tsx"
+              }
+            ]
+          },
+          "data": {
+            "name": "data",
+            "required": true,
+            "type": {
+              "name": "TreeNode & HierarchyDatum<T>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TreePlotProps",
+              "fileName": "src/helpers/getHorizontalTreeLayout/getHorizontalTreeLayout.ts"
+            },
+            "declarations": [
+              {
+                "name": "TreePlotProps",
+                "fileName": "src/helpers/getHorizontalTreeLayout/getHorizontalTreeLayout.ts"
+              }
+            ]
+          },
+          "config": {
+            "name": "config",
+            "required": false,
+            "type": {
+              "name": "TreePlotConfig<NoInfer<T>>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TreePlotProps",
+              "fileName": "src/helpers/getHorizontalTreeLayout/getHorizontalTreeLayout.ts"
+            },
+            "declarations": [
+              {
+                "name": "TreePlotProps",
+                "fileName": "src/helpers/getHorizontalTreeLayout/getHorizontalTreeLayout.ts"
+              }
+            ]
+          },
+          "top": {
+            "name": "top",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/frames/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/frames/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "left": {
+            "name": "left",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/frames/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/frames/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "width": {
+            "name": "width",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/frames/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/frames/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "height": {
+            "name": "height",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/frames/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/frames/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "padding": {
+            "name": "padding",
+            "required": false,
+            "type": {
+              "name": "number | number[] | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/frames/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/frames/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/frames/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/frames/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "zIndex": {
+            "name": "zIndex",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/frames/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/frames/Plot/Plot.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "startAngle": {
+          "name": "startAngle",
+          "description": "Rotate the tree clockwise from twelve o'clock in degrees. Defaults to zero.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "labelGutter": {
+          "name": "labelGutter",
+          "description": "Space outside the outermost markers for leaf names, in SVG units. Defaults to zero.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "data": {
+          "name": "data",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "TreeNode & HierarchyDatum<T>"
+          },
+          "table": {
+            "type": {
+              "summary": "TreeNode & HierarchyDatum<T>"
+            }
+          }
+        },
+        "config": {
+          "name": "config",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "TreePlotConfig<NoInfer<T>>"
+          },
+          "table": {
+            "type": {
+              "summary": "TreePlotConfig<NoInfer<T>>"
+            }
+          }
+        },
+        "top": {
+          "name": "top",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "left": {
+          "name": "left",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "width": {
+          "name": "width",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "height": {
+          "name": "height",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "padding": {
+          "name": "padding",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "number | number[] | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "number | number[] | undefined"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "zIndex": {
+          "name": "zIndex",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        }
+      }
+    }
+  }
+}

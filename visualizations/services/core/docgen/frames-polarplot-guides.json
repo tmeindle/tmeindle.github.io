@@ -1,0 +1,14 @@
+{
+  "components": {
+    "frames-polarplot-guides": {
+      "id": "frames-polarplot-guides",
+      "path": "./src/plots/PolarAxesPlot/PolarAxesPlot.stories.tsx",
+      "name": "Guides",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nsrc/plots/PolarAxesPlot/PolarAxesPlot.stories.tsx: (6:0)\n> 6 | const meta: Meta<PolarAxes> = {\n    | ^\n\n./src/plots/PolarAxesPlot/PolarAxesPlot.stories.tsx:\nimport type { Meta, StoryObj } from 'storybook-react-rsbuild';\n\nimport { Compass } from './stories';\nimport type { PolarAxes } from '.';\n\nconst meta: Meta<PolarAxes> = {\n  title: 'Frames/PolarPlot/Guides',\n  parameters: { layout: 'centered' },\n  render: Compass,\n  args: {\n    angleTicks: [0, 90, 180, 270, 360],\n    radiusTicks: [25, 50, 100],\n    labelInset: 46,\n    ringShape: 'circle',\n    showSpokes: true,\n    showRings: true,\n    showTicks: true,\n    showLabels: true,\n  },\n};\nexport default meta;\n\nexport const Circular: StoryObj<PolarAxes> = {};\nexport const Polygon: StoryObj<PolarAxes> = { args: { ringShape: 'polygon' } };\n\n/** Keep distance rings and tick labels while removing the radial spokes. */\nexport const DistanceRings: StoryObj<PolarAxes> = {\n  args: {\n    showSpokes: false,\n    labelStyle: { backgroundColor: 'white' },\n    ringStyle: { strokeColor: '#158386', strokeWidth: 2 },\n  },\n};\n"
+      }
+    }
+  }
+}

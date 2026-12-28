@@ -14,9 +14,9 @@
             "name": "data",
             "required": true,
             "type": {
-              "name": "readonly ScatterPointData[]",
+              "name": "readonly T[]",
               "element": {
-                "name": "ScatterPointData"
+                "name": "ScatterPointData<CategoryKey, CategoryKey>"
               }
             },
             "description": "",
@@ -40,7 +40,7 @@
             },
             "description": "",
             "defaultValue": {
-              "value": "{\n  defaultShape: 'circle',\n  fillColor: '#3366CC',\n  strokeColor: 'none',\n  strokeWidth: 0,\n  // Polygon defaults\n  sides: 6,\n  rotation: 0,\n  // Star defaults\n  innerRadius: undefined,\n  // Asterisk defaults\n  armWidth: 4,\n}"
+              "value": "{}"
             },
             "parent": {
               "name": "ScatterPlotProps",
@@ -50,6 +50,44 @@
               {
                 "name": "ScatterPlotProps",
                 "fileName": "src/plots/ScatterPlot/ScatterPlot.tsx"
+              }
+            ]
+          },
+          "xScale": {
+            "name": "xScale",
+            "required": false,
+            "type": {
+              "name": "[T[\"x\"]] extends [never] ? ContinuousScale : CartesianScale<T[\"x\"]>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CartesianPlotLayoutProps",
+              "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CartesianPlotLayoutProps",
+                "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
+              }
+            ]
+          },
+          "yScale": {
+            "name": "yScale",
+            "required": false,
+            "type": {
+              "name": "[T[\"y\"]] extends [never] ? ContinuousScale : CartesianScale<T[\"y\"]>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CartesianPlotLayoutProps",
+              "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CartesianPlotLayoutProps",
+                "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
               }
             ]
           },
@@ -186,44 +224,6 @@
               }
             ]
           },
-          "xScale": {
-            "name": "xScale",
-            "required": false,
-            "type": {
-              "name": "ContinuousScale | undefined"
-            },
-            "description": "",
-            "defaultValue": null,
-            "parent": {
-              "name": "AxisProps",
-              "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
-            },
-            "declarations": [
-              {
-                "name": "AxisProps",
-                "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
-              }
-            ]
-          },
-          "yScale": {
-            "name": "yScale",
-            "required": false,
-            "type": {
-              "name": "ContinuousScale | undefined"
-            },
-            "description": "",
-            "defaultValue": null,
-            "parent": {
-              "name": "AxisProps",
-              "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
-            },
-            "declarations": [
-              {
-                "name": "AxisProps",
-                "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
-              }
-            ]
-          },
           "xMin": {
             "name": "xMin",
             "required": false,
@@ -327,16 +327,16 @@
           "description": "",
           "type": {
             "required": true,
-            "raw": "readonly ScatterPointData[]",
+            "raw": "readonly T[]",
             "name": "array",
             "value": {
               "name": "other",
-              "value": "ScatterPointData"
+              "value": "ScatterPointData<CategoryKey, CategoryKey>"
             }
           },
           "table": {
             "type": {
-              "summary": "readonly ScatterPointData[]"
+              "summary": "readonly T[]"
             }
           }
         },
@@ -353,8 +353,35 @@
               "summary": "ScatterConfig"
             },
             "defaultValue": {
-              "summary": "object",
-              "detail": "{\n  defaultShape: 'circle',\n  fillColor: '#3366CC',\n  strokeColor: 'none',\n  strokeWidth: 0,\n  sides: 6,\n  rotation: 0,\n  innerRadius: undefined,\n  armWidth: 4\n}"
+              "summary": "{  }"
+            }
+          }
+        },
+        "xScale": {
+          "name": "xScale",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "[T[\"x\"]] extends [never] ? ContinuousScale : CartesianScale<T[\"x\"]>"
+          },
+          "table": {
+            "type": {
+              "summary": "[T[\"x\"]] extends [never] ? ContinuousScale : CartesianScale<T[\"x\"]>"
+            }
+          }
+        },
+        "yScale": {
+          "name": "yScale",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "[T[\"y\"]] extends [never] ? ContinuousScale : CartesianScale<T[\"y\"]>"
+          },
+          "table": {
+            "type": {
+              "summary": "[T[\"y\"]] extends [never] ? ContinuousScale : CartesianScale<T[\"y\"]>"
             }
           }
         },
@@ -447,34 +474,6 @@
           "table": {
             "type": {
               "summary": "number"
-            }
-          }
-        },
-        "xScale": {
-          "name": "xScale",
-          "description": "",
-          "type": {
-            "required": false,
-            "name": "other",
-            "value": "ContinuousScale | undefined"
-          },
-          "table": {
-            "type": {
-              "summary": "ContinuousScale | undefined"
-            }
-          }
-        },
-        "yScale": {
-          "name": "yScale",
-          "description": "",
-          "type": {
-            "required": false,
-            "name": "other",
-            "value": "ContinuousScale | undefined"
-          },
-          "table": {
-            "type": {
-              "summary": "ContinuousScale | undefined"
             }
           }
         },

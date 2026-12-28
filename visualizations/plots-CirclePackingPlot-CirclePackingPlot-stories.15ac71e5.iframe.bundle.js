@@ -1,0 +1,36 @@
+"use strict";(self.rspackChunkreact_visualizations=self.rspackChunkreact_visualizations||[]).push([["y"],{"./src/plots/CirclePackingPlot/CirclePackingPlot.stories.tsx"(e,r,i){i.r(r),i.d(r,{EqualFileSizes:()=>y,FilesBySize:()=>m,MediaFolders:()=>f,__namedExportsOrder:()=>k,default:()=>h});var a=i("storybook/actions"),t=i("./node_modules/.pnpm/react@19.3.1/node_modules/react/jsx-runtime.js"),s=i("./src/hooks/useWeightedHierarchy/index.ts"),n=i("./src/shapes/Circle/index.ts"),o=i("./src/types/events/events.ts"),d=i("./node_modules/.pnpm/d3-hierarchy@3.1.3/node_modules/d3-hierarchy/dist/d3-hierarchy.mjs");function layout({root:e,indexOf:r,valueOf:i,contentLeft:a,contentTop:t,contentWidth:n,contentHeight:o,paddingInner:l}){return e.sort((e,a)=>i(a.data)-i(e.data)||r(e.data)-r(a.data)),d.q().size([n,o]).padding(l)(e).descendants().map(e=>({...s.i(e,{indexOf:r,valueOf:i}),x:a+e.x,y:t+e.y,r:e.r,isLeaf:!e.children}))}function useCirclePackingLayout_useCirclePackingLayout(e){return s.o(e,e.config?.paddingInner??0,layout)}function CirclePackingMarks({nodes:e,config:r,left:i=0,top:a=0,className:d}){let l=o.G(r,r=>e[r]);return(0,t.jsx)("g",{className:d,transform:`translate(${i}, ${a})`,children:e.map((e,i)=>(0,t.jsx)(n.A,{left:e.x-e.r,top:e.y-e.r,width:2*e.r,height:2*e.r,...s.B(e.datum.style,r,{fillColor:e.isLeaf?"#246c80":"#d8e9ef",strokeWidth:0}),...o.h(l,i)},`${typeof e.datum.id}:${e.datum.id}`))})}function CirclePackingPlot(e){return(0,t.jsx)(CirclePackingMarks,{...e,nodes:useCirclePackingLayout_useCirclePackingLayout(e)})}function getCirclePackingLabels(e,r){return s.p(e,r,e=>e,(e,r,i)=>e.isLeaf&&Math.hypot(r,i)<=2*e.r)}var l=i("./src/stories/index.ts"),c=i("./src/frames/Plot/index.ts"),g=i("./src/helpers/prepareHierarchy/prepareHierarchy.ts"),u=i("./src/shapes/Label/index.ts");let p={id:"folder",name:"Project",style:{fillColor:"#d8e9ef"},children:[{id:"notes",name:"Notes",value:1,labelSize:{width:48,height:20}},{id:"empty",name:"Empty",value:0},{id:"diagram",name:"Diagram",value:4,labelSize:{width:70,height:20},style:{fillColor:"#396987",strokeWidth:0}}]};function Diagram(e){let r=useCirclePackingLayout_useCirclePackingLayout(e),i=getCirclePackingLabels(r,e);return(0,t.jsxs)(t.Fragment,{children:[(0,t.jsx)(CirclePackingMarks,{...e,nodes:r}),(0,t.jsx)("g",{pointerEvents:"none","aria-hidden":"true",children:i.map(({datum:e,index:r,labelProps:i})=>(0,t.jsx)(u.A,{...i,text:e.name??String(e.id),fillColor:"white",fontSize:14,fontFamily:"Arial"},r))})]})}var h={title:"Plots/CirclePackingPlot",component:CirclePackingPlot,parameters:{layout:"centered"},tags:["autodocs"]};let m={render:function Files({width:e=320,data:r=p,config:i}){let a=g.z(r).root.sum(e=>e.children?.length?0:e.value??0).descendants(),s=a.map(({data:e,value:r})=>`${e.name??e.id} \xb7 ${r} MB`);return(0,t.jsxs)("figure",{style:{margin:0,width:e,fontFamily:"Arial, sans-serif",color:"#203942"},children:[(0,t.jsx)("figcaption",{children:"Project file sizes in MB"}),(0,t.jsx)("div",{role:"img","aria-label":"Project file sizes in MB",children:(0,t.jsx)(c.A,{width:e,height:320,padding:[6,12,8,10],children:(0,t.jsx)(Diagram,{data:r,padding:[4,8,6,10],config:i,className:"files"})})}),i?.onClick?(0,t.jsx)(l.r,{label:"Select a node",items:s,onSelect:(e,r)=>{let t=a[e];i.onClick?.({datum:t.data,value:t.value,depth:t.depth,index:e,event:r})}}):(0,t.jsx)("ul",{children:a.map(({data:e},r)=>(0,t.jsx)("li",{children:s[r]},`${typeof e.id}:${e.id}`))})]})},args:{width:320,config:{onClick:(0,a.action)("Selected MB")}},argTypes:{width:{control:{type:"range",min:140,max:600,step:10}}}},f={...m,args:{...m.args,width:420,config:{...m.args?.config,paddingInner:3},data:l.U("Media","#edf3f6",[l.U("Photos","#a6cbe5",[l.U("Lake","#346087",8),l.U("Pier","#277386",6),l.U("Bay","#484f91",4)]),l.U("Audio","#b8d9c2",[l.U("Birds","#186752",6),l.U("Rain","#54722d",5),l.U("Surf","#386954",4)])])}},y={...m,args:{...m.args,width:420,config:{...m.args?.config,paddingInner:6},data:l.U("Photos","#e1ebf0",[l.U("Lake","#346087",5),l.U("Pier","#277386",5),l.U("Bay","#484f91",5)])}},k=["FilesBySize","MediaFolders","EqualFileSizes"];m.parameters={...m.parameters,docs:{...m.parameters?.docs,source:{originalSource:`{
+  render: Files,
+  args: { width: 320, config: { onClick: action('Selected MB') } },
+  argTypes: { width: { control: { type: 'range', min: 140, max: 600, step: 10 } } },
+}`,...m.parameters?.docs?.source}}},f.parameters={...f.parameters,docs:{...f.parameters?.docs,source:{originalSource:`{
+  ...FilesBySize,
+  args: {
+    ...FilesBySize.args,
+    width: 420,
+    config: { ...FilesBySize.args?.config, paddingInner: 3 },
+    data: weightedNode('Media', '#edf3f6', [
+      weightedNode('Photos', '#a6cbe5', [
+        weightedNode('Lake', '#346087', 8),
+        weightedNode('Pier', '#277386', 6),
+        weightedNode('Bay', '#484f91', 4),
+      ]),
+      weightedNode('Audio', '#b8d9c2', [
+        weightedNode('Birds', '#186752', 6),
+        weightedNode('Rain', '#54722d', 5),
+        weightedNode('Surf', '#386954', 4),
+      ]),
+    ]),
+  },
+}`,...f.parameters?.docs?.source},description:{story:"Weights roll up from the leaves to their parent groups.",...f.parameters?.docs?.description}}},y.parameters={...y.parameters,docs:{...y.parameters?.docs,source:{originalSource:`{
+  ...FilesBySize,
+  args: {
+    ...FilesBySize.args,
+    width: 420,
+    config: { ...FilesBySize.args?.config, paddingInner: 6 },
+    data: weightedNode('Photos', '#e1ebf0', [
+      weightedNode('Lake', '#346087', 5),
+      weightedNode('Pier', '#277386', 5),
+      weightedNode('Bay', '#484f91', 5),
+    ]),
+  },
+}`,...y.parameters?.docs?.source},description:{story:"Compare equal weights with a wider gap between siblings.",...y.parameters?.docs?.description}}}},"./src/components/ShapeMark/index.ts"(e,r,i){i.d(r,{A:()=>o});var a=i("./node_modules/.pnpm/react@19.3.1/node_modules/react/jsx-runtime.js"),t=i("./node_modules/.pnpm/react@19.3.1/node_modules/react/index.js"),s=i("./src/components/SvgShape/index.ts"),n=i("./src/components/Tooltip/index.ts"),o=(0,t.forwardRef)(function RenderShapeMark({fillColor:e,strokeColor:r,strokeDasharray:i,tooltipContent:o,isTooltipActive:d,tooltipStyle:l,...c},g){let[u,p]=(0,t.useState)(null),h=null!=o&&!1!==o,m=(0,t.useCallback)(e=>{if(p(e),"function"==typeof g)return g(e);g&&Object.assign(g,{current:e})},[g]);return(0,a.jsxs)(a.Fragment,{children:[(0,a.jsx)(s.A,{...c,as:"points"in c?"polygon":"path",ref:h?m:g,fill:e,stroke:r,strokeDasharray:i?.toString()}),h&&(0,a.jsx)(n.m,{active:d,anchor:u,tooltipStyle:l,children:o})]})})},"./src/shapes/Circle/index.ts"(e,r,i){i.d(r,{A:()=>n});var a=i("./node_modules/.pnpm/react@19.3.1/node_modules/react/jsx-runtime.js"),t=i("./node_modules/.pnpm/react@19.3.1/node_modules/react/index.js"),s=i("./src/components/ShapeMark/index.ts"),n=(0,t.forwardRef)(function RenderCircle({top:e=0,left:r=0,width:i=100,height:t=100,fillColor:n="#000",strokeColor:o="none",strokeWidth:d=0,...l},c){let g,u=Math.min(i,t)/2-d/2;u<0&&(u=0);let p=r+i/2,h=e+t/2;return(0,a.jsx)(s.A,{...l,ref:c,d:(g=p+u,`M ${g} ${h} A ${u} ${u} 0 0 0 ${p-u} ${h} A ${u} ${u} 0 0 0 ${g} ${h} Z`),fillColor:n,strokeColor:o,strokeWidth:d})})}}]);

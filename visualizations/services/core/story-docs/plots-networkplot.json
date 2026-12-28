@@ -1,0 +1,154 @@
+{
+  "components": {
+    "plots-networkplot": {
+      "id": "plots-networkplot",
+      "name": "NetworkPlot",
+      "path": "./src/plots/NetworkPlot/NetworkPlot.stories.tsx",
+      "import": "import { NetworkPlot } from 'react-visualizations';\nimport { team, collaborations } from './stories';",
+      "stories": {
+        "plots-networkplot--project-team": {
+          "id": "plots-networkplot--project-team",
+          "name": "Project Team",
+          "snippet": "const ProjectTeam = () => (\n  <NetworkPlot nodes={team} links={collaborations} width={480} height={270} />\n);",
+          "template": [
+            "const ProjectTeam = () => (\n  <NetworkPlot",
+            {
+              "kind": "attr",
+              "arg": "nodes",
+              "text": " nodes={team}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "links",
+              "text": " links={collaborations}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": " width={480}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": " height={270}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "nodes",
+                "links",
+                "width",
+                "height"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "plots-networkplot--team-lead": {
+          "id": "plots-networkplot--team-lead",
+          "name": "Team Lead",
+          "snippet": "const TeamLead = () => (\n  <NetworkPlot\n    nodes={[...team, { id: 'E', name: 'Eli' }, { id: 'F', name: 'Fran' }]}\n    links={group.slice(1).map(({ id }) => ({ source: 'A', target: id }))}\n    width={480}\n    height={270}\n  />\n);",
+          "template": [
+            "const TeamLead = () => (\n  <NetworkPlot",
+            {
+              "kind": "attr",
+              "arg": "nodes",
+              "text": "\n    nodes={[...team, { id: 'E', name: 'Eli' }, { id: 'F', name: 'Fran' }]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "links",
+              "text": "\n    links={group.slice(1).map(({ id }) => ({ source: 'A', target: id }))}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={480}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={270}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "nodes",
+                "links",
+                "width",
+                "height"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Ava works with every other member.",
+          "warning": "Incomplete snippet: `group` could not be resolved statically."
+        },
+        "plots-networkplot--bridged-teams": {
+          "id": "plots-networkplot--bridged-teams",
+          "name": "Bridged Teams",
+          "snippet": "const BridgedTeams = () => (\n  <NetworkPlot\n    nodes={[...team, { id: 'E', name: 'Eli' }, { id: 'F', name: 'Fran' }]}\n    links={[\n      ...collaborations,\n      { source: 'D', target: 'E' },\n      { source: 'E', target: 'F' },\n      { source: 'F', target: 'D' },\n      { source: 'C', target: 'D' },\n    ]}\n    width={480}\n    height={270}\n  />\n);",
+          "template": [
+            "const BridgedTeams = () => (\n  <NetworkPlot",
+            {
+              "kind": "attr",
+              "arg": "nodes",
+              "text": "\n    nodes={[...team, { id: 'E', name: 'Eli' }, { id: 'F', name: 'Fran' }]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "links",
+              "text": "\n    links={[\n      ...collaborations,\n      { source: 'D', target: 'E' },\n      { source: 'E', target: 'F' },\n      { source: 'F', target: 'D' },\n      { source: 'C', target: 'D' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={480}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={270}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "nodes",
+                "links",
+                "width",
+                "height"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Casey and Dev connect two groups of three."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,117 @@
+{
+  "components": {
+    "plots-voronoiplot": {
+      "id": "plots-voronoiplot",
+      "name": "VoronoiPlot",
+      "path": "./src/plots/VoronoiPlot/VoronoiPlot.stories.tsx",
+      "import": "import { VoronoiPlot } from 'react-visualizations';",
+      "stories": {
+        "plots-voronoiplot--shared-site": {
+          "id": "plots-voronoiplot--shared-site",
+          "name": "Shared Site",
+          "snippet": "const SharedSite = () => <VoronoiPlot size={100} showCells />;",
+          "template": [
+            "const SharedSite = () => <VoronoiPlot",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size={100}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "showCells",
+              "text": " showCells",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "size",
+                "showCells"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "plots-voronoiplot--scatter-targets": {
+          "id": "plots-voronoiplot--scatter-targets",
+          "name": "Scatter Targets",
+          "snippet": "const ScatterTargets = () => <VoronoiPlot size={240} showCells={false} />;",
+          "template": [
+            "const ScatterTargets = () => <VoronoiPlot",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size={240}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "showCells",
+              "text": " showCells={false}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "size",
+                "showCells"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "plots-voronoiplot--service-regions": {
+          "id": "plots-voronoiplot--service-regions",
+          "name": "Service Regions",
+          "snippet": "const ServiceRegions = () => (\n  <VoronoiPlot\n    size={320}\n    showCells\n    data={[\n      { name: 'Oak', x: 15, y: 23 },\n      { name: 'Elm', x: 20, y: 74 },\n      { name: 'Pine', x: 73, y: 86 },\n      { name: 'Ash', x: 85, y: 30 },\n      { name: 'Fir', x: 45, y: 45 },\n    ]}\n  />\n);",
+          "template": [
+            "const ServiceRegions = () => (\n  <VoronoiPlot",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size={320}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showCells",
+              "text": "\n    showCells",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[\n      { name: 'Oak', x: 15, y: 23 },\n      { name: 'Elm', x: 20, y: 74 },\n      { name: 'Pine', x: 73, y: 86 },\n      { name: 'Ash', x: 85, y: 30 },\n      { name: 'Fir', x: 45, y: 45 },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "size",
+                "showCells",
+                "data"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Five distinct sites create an enclosed central region."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -10,28 +10,6 @@
         "exportName": "default",
         "filePath": "src/plots/Heatmap/index.ts",
         "props": {
-          "data": {
-            "name": "data",
-            "required": true,
-            "type": {
-              "name": "readonly T[]",
-              "element": {
-                "name": "HeatmapItem"
-              }
-            },
-            "description": "",
-            "defaultValue": null,
-            "parent": {
-              "name": "HeatmapProps",
-              "fileName": "src/plots/Heatmap/Heatmap.tsx"
-            },
-            "declarations": [
-              {
-                "name": "HeatmapProps",
-                "fileName": "src/plots/Heatmap/Heatmap.tsx"
-              }
-            ]
-          },
           "config": {
             "name": "config",
             "required": false,
@@ -51,22 +29,101 @@
               }
             ]
           },
+          "data": {
+            "name": "data",
+            "required": true,
+            "type": {
+              "name": "readonly T[]",
+              "element": {
+                "name": "HeatmapItem<CategoryKey, CategoryKey>"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeatmapGrid",
+              "fileName": "src/plots/Heatmap/useHeatmapRects/useHeatmapRects.ts"
+            },
+            "declarations": [
+              {
+                "name": "HeatmapGrid",
+                "fileName": "src/plots/Heatmap/useHeatmapRects/useHeatmapRects.ts"
+              }
+            ]
+          },
+          "xScale": {
+            "name": "xScale",
+            "required": false,
+            "type": {
+              "name": "Extract<[T[\"col\"]] extends [never] ? ContinuousScale : CartesianScale<T[\"col\"]>, ScaleBand<T[\"col\"]>>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeatmapGrid",
+              "fileName": "src/plots/Heatmap/useHeatmapRects/useHeatmapRects.ts"
+            },
+            "declarations": [
+              {
+                "name": "HeatmapGrid",
+                "fileName": "src/plots/Heatmap/useHeatmapRects/useHeatmapRects.ts"
+              }
+            ]
+          },
+          "yScale": {
+            "name": "yScale",
+            "required": false,
+            "type": {
+              "name": "Extract<[T[\"row\"]] extends [never] ? ContinuousScale : CartesianScale<T[\"row\"]>, ScaleBand<T[\"row\"]>>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeatmapGrid",
+              "fileName": "src/plots/Heatmap/useHeatmapRects/useHeatmapRects.ts"
+            },
+            "declarations": [
+              {
+                "name": "HeatmapGrid",
+                "fileName": "src/plots/Heatmap/useHeatmapRects/useHeatmapRects.ts"
+              }
+            ]
+          },
+          "invertYAxis": {
+            "name": "invertYAxis",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeatmapGrid",
+              "fileName": "src/plots/Heatmap/useHeatmapRects/useHeatmapRects.ts"
+            },
+            "declarations": [
+              {
+                "name": "HeatmapGrid",
+                "fileName": "src/plots/Heatmap/useHeatmapRects/useHeatmapRects.ts"
+              }
+            ]
+          },
           "rows": {
             "name": "rows",
             "required": false,
             "type": {
               "name": "number"
             },
-            "description": "Positive safe integer row count. Defaults to the highest row index plus one.",
+            "description": "Positive safe integer row count for an unscaled Y axis. Defaults to the highest visible row index plus one.",
             "defaultValue": null,
             "parent": {
-              "name": "HeatmapProps",
-              "fileName": "src/plots/Heatmap/Heatmap.tsx"
+              "name": "HeatmapGrid",
+              "fileName": "src/plots/Heatmap/useHeatmapRects/useHeatmapRects.ts"
             },
             "declarations": [
               {
-                "name": "HeatmapProps",
-                "fileName": "src/plots/Heatmap/Heatmap.tsx"
+                "name": "HeatmapGrid",
+                "fileName": "src/plots/Heatmap/useHeatmapRects/useHeatmapRects.ts"
               }
             ]
           },
@@ -76,16 +133,16 @@
             "type": {
               "name": "number"
             },
-            "description": "Positive safe integer column count. Defaults to the highest column index plus one.",
+            "description": "Positive safe integer column count for an unscaled X axis. Defaults to the highest visible column index plus one.",
             "defaultValue": null,
             "parent": {
-              "name": "HeatmapProps",
-              "fileName": "src/plots/Heatmap/Heatmap.tsx"
+              "name": "HeatmapGrid",
+              "fileName": "src/plots/Heatmap/useHeatmapRects/useHeatmapRects.ts"
             },
             "declarations": [
               {
-                "name": "HeatmapProps",
-                "fileName": "src/plots/Heatmap/Heatmap.tsx"
+                "name": "HeatmapGrid",
+                "fileName": "src/plots/Heatmap/useHeatmapRects/useHeatmapRects.ts"
               }
             ]
           },
@@ -225,24 +282,6 @@
         }
       },
       "argTypes": {
-        "data": {
-          "name": "data",
-          "description": "",
-          "type": {
-            "required": true,
-            "raw": "readonly T[]",
-            "name": "array",
-            "value": {
-              "name": "other",
-              "value": "HeatmapItem"
-            }
-          },
-          "table": {
-            "type": {
-              "summary": "readonly T[]"
-            }
-          }
-        },
         "config": {
           "name": "config",
           "description": "",
@@ -257,9 +296,68 @@
             }
           }
         },
+        "data": {
+          "name": "data",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "readonly T[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "HeatmapItem<CategoryKey, CategoryKey>"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "readonly T[]"
+            }
+          }
+        },
+        "xScale": {
+          "name": "xScale",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Extract<[T[\"col\"]] extends [never] ? ContinuousScale : CartesianScale<T[\"col\"]>, ScaleBand<T[\"col\"]>>"
+          },
+          "table": {
+            "type": {
+              "summary": "Extract<[T[\"col\"]] extends [never] ? ContinuousScale : CartesianScale<T[\"col\"]>, ScaleBand<T[\"col\"]>>"
+            }
+          }
+        },
+        "yScale": {
+          "name": "yScale",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Extract<[T[\"row\"]] extends [never] ? ContinuousScale : CartesianScale<T[\"row\"]>, ScaleBand<T[\"row\"]>>"
+          },
+          "table": {
+            "type": {
+              "summary": "Extract<[T[\"row\"]] extends [never] ? ContinuousScale : CartesianScale<T[\"row\"]>, ScaleBand<T[\"row\"]>>"
+            }
+          }
+        },
+        "invertYAxis": {
+          "name": "invertYAxis",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
         "rows": {
           "name": "rows",
-          "description": "Positive safe integer row count. Defaults to the highest row index plus one.",
+          "description": "Positive safe integer row count for an unscaled Y axis. Defaults to the highest visible row index plus one.",
           "type": {
             "required": false,
             "name": "number"
@@ -272,7 +370,7 @@
         },
         "columns": {
           "name": "columns",
-          "description": "Positive safe integer column count. Defaults to the highest column index plus one.",
+          "description": "Positive safe integer column count for an unscaled X axis. Defaults to the highest visible column index plus one.",
           "type": {
             "required": false,
             "name": "number"

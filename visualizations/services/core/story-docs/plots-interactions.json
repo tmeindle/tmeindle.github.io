@@ -1,0 +1,38 @@
+{
+  "components": {
+    "plots-interactions": {
+      "id": "plots-interactions",
+      "name": "LinkedPanels",
+      "path": "./src/plots/InteractionExamples.stories.tsx",
+      "import": "import { LinkedPanels } from 'react-visualizations';",
+      "stories": {
+        "plots-interactions--linked-branch-scores": {
+          "id": "plots-interactions--linked-branch-scores",
+          "name": "Linked Branch Scores",
+          "snippet": "const LinkedBranchScores = () => <LinkedPanels width={320} />;",
+          "template": [
+            "const LinkedBranchScores = () => <LinkedPanels",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": " width={320}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -10,25 +10,6 @@
         "exportName": "default",
         "filePath": "src/shapes/Star/index.ts",
         "props": {
-          "id": {
-            "name": "id",
-            "required": false,
-            "type": {
-              "name": "string"
-            },
-            "description": "",
-            "defaultValue": null,
-            "parent": {
-              "name": "StarProps",
-              "fileName": "src/shapes/Star/Star.tsx"
-            },
-            "declarations": [
-              {
-                "name": "StarProps",
-                "fileName": "src/shapes/Star/Star.tsx"
-              }
-            ]
-          },
           "cx": {
             "name": "cx",
             "required": false,
@@ -134,69 +115,8 @@
               }
             ]
           },
-          "fillColor": {
-            "name": "fillColor",
-            "required": false,
-            "type": {
-              "name": "string"
-            },
-            "description": "",
-            "defaultValue": {
-              "value": "'#000'"
-            },
-            "parent": {
-              "name": "StarProps",
-              "fileName": "src/shapes/Star/Star.tsx"
-            },
-            "declarations": [
-              {
-                "name": "StarProps",
-                "fileName": "src/shapes/Star/Star.tsx"
-              }
-            ]
-          },
-          "fillOpacity": {
-            "name": "fillOpacity",
-            "required": false,
-            "type": {
-              "name": "number"
-            },
-            "description": "",
-            "defaultValue": null,
-            "parent": {
-              "name": "StarProps",
-              "fileName": "src/shapes/Star/Star.tsx"
-            },
-            "declarations": [
-              {
-                "name": "StarProps",
-                "fileName": "src/shapes/Star/Star.tsx"
-              }
-            ]
-          },
-          "strokeColor": {
-            "name": "strokeColor",
-            "required": false,
-            "type": {
-              "name": "string"
-            },
-            "description": "",
-            "defaultValue": {
-              "value": "'none'"
-            },
-            "parent": {
-              "name": "StarProps",
-              "fileName": "src/shapes/Star/Star.tsx"
-            },
-            "declarations": [
-              {
-                "name": "StarProps",
-                "fileName": "src/shapes/Star/Star.tsx"
-              }
-            ]
-          },
-          "strokeWidth": {
-            "name": "strokeWidth",
+          "rotation": {
+            "name": "rotation",
             "required": false,
             "type": {
               "name": "number"
@@ -216,8 +136,46 @@
               }
             ]
           },
-          "strokeOpacity": {
-            "name": "strokeOpacity",
+          "id": {
+            "name": "id",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ShapeMarkProps",
+              "fileName": "src/components/ShapeMark/ShapeMark.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ShapeMarkProps",
+                "fileName": "src/components/ShapeMark/ShapeMark.tsx"
+              }
+            ]
+          },
+          "role": {
+            "name": "role",
+            "required": false,
+            "type": {
+              "name": "AriaRole | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ShapeMarkProps",
+              "fileName": "src/components/ShapeMark/ShapeMark.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ShapeMarkProps",
+                "fileName": "src/components/ShapeMark/ShapeMark.tsx"
+              }
+            ]
+          },
+          "tabIndex": {
+            "name": "tabIndex",
             "required": false,
             "type": {
               "name": "number"
@@ -225,89 +183,32 @@
             "description": "",
             "defaultValue": null,
             "parent": {
-              "name": "StarProps",
-              "fileName": "src/shapes/Star/Star.tsx"
+              "name": "ShapeMarkProps",
+              "fileName": "src/components/ShapeMark/ShapeMark.tsx"
             },
             "declarations": [
               {
-                "name": "StarProps",
-                "fileName": "src/shapes/Star/Star.tsx"
+                "name": "ShapeMarkProps",
+                "fileName": "src/components/ShapeMark/ShapeMark.tsx"
               }
             ]
           },
-          "opacity": {
-            "name": "opacity",
+          "style": {
+            "name": "style",
             "required": false,
             "type": {
-              "name": "number"
+              "name": "CSSProperties"
             },
             "description": "",
             "defaultValue": null,
             "parent": {
-              "name": "StarProps",
-              "fileName": "src/shapes/Star/Star.tsx"
+              "name": "ShapeMarkProps",
+              "fileName": "src/components/ShapeMark/ShapeMark.tsx"
             },
             "declarations": [
               {
-                "name": "StarProps",
-                "fileName": "src/shapes/Star/Star.tsx"
-              }
-            ]
-          },
-          "strokeDasharray": {
-            "name": "strokeDasharray",
-            "required": false,
-            "type": {
-              "name": "string"
-            },
-            "description": "",
-            "defaultValue": null,
-            "parent": {
-              "name": "StarProps",
-              "fileName": "src/shapes/Star/Star.tsx"
-            },
-            "declarations": [
-              {
-                "name": "StarProps",
-                "fileName": "src/shapes/Star/Star.tsx"
-              }
-            ]
-          },
-          "css": {
-            "name": "css",
-            "required": false,
-            "type": {
-              "name": "string"
-            },
-            "description": "",
-            "defaultValue": null,
-            "parent": {
-              "name": "StarProps",
-              "fileName": "src/shapes/Star/Star.tsx"
-            },
-            "declarations": [
-              {
-                "name": "StarProps",
-                "fileName": "src/shapes/Star/Star.tsx"
-              }
-            ]
-          },
-          "className": {
-            "name": "className",
-            "required": false,
-            "type": {
-              "name": "string"
-            },
-            "description": "",
-            "defaultValue": null,
-            "parent": {
-              "name": "StarProps",
-              "fileName": "src/shapes/Star/Star.tsx"
-            },
-            "declarations": [
-              {
-                "name": "StarProps",
-                "fileName": "src/shapes/Star/Star.tsx"
+                "name": "ShapeMarkProps",
+                "fileName": "src/components/ShapeMark/ShapeMark.tsx"
               }
             ]
           },
@@ -320,13 +221,13 @@
             "description": "",
             "defaultValue": null,
             "parent": {
-              "name": "StarProps",
-              "fileName": "src/shapes/Star/Star.tsx"
+              "name": "ShapeMarkProps",
+              "fileName": "src/components/ShapeMark/ShapeMark.tsx"
             },
             "declarations": [
               {
-                "name": "StarProps",
-                "fileName": "src/shapes/Star/Star.tsx"
+                "name": "ShapeMarkProps",
+                "fileName": "src/components/ShapeMark/ShapeMark.tsx"
               }
             ]
           },
@@ -339,13 +240,13 @@
             "description": "",
             "defaultValue": null,
             "parent": {
-              "name": "StarProps",
-              "fileName": "src/shapes/Star/Star.tsx"
+              "name": "ShapeMarkProps",
+              "fileName": "src/components/ShapeMark/ShapeMark.tsx"
             },
             "declarations": [
               {
-                "name": "StarProps",
-                "fileName": "src/shapes/Star/Star.tsx"
+                "name": "ShapeMarkProps",
+                "fileName": "src/components/ShapeMark/ShapeMark.tsx"
               }
             ]
           },
@@ -356,264 +257,179 @@
               "name": "TooltipStyle"
             },
             "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ShapeMarkProps",
+              "fileName": "src/components/ShapeMark/ShapeMark.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ShapeMarkProps",
+                "fileName": "src/components/ShapeMark/ShapeMark.tsx"
+              }
+            ]
+          },
+          "fillColor": {
+            "name": "fillColor",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
             "defaultValue": {
-              "value": "{}"
+              "value": "'#000'"
             },
             "parent": {
-              "name": "StarProps",
-              "fileName": "src/shapes/Star/Star.tsx"
+              "name": "ShapeStyle",
+              "fileName": "src/types/style/style.ts"
             },
             "declarations": [
               {
-                "name": "StarProps",
-                "fileName": "src/shapes/Star/Star.tsx"
+                "name": "ShapeStyle",
+                "fileName": "src/types/style/style.ts"
               }
             ]
           },
-          "onClick": {
-            "name": "onClick",
+          "fillOpacity": {
+            "name": "fillOpacity",
             "required": false,
             "type": {
-              "name": "MouseEventHandler"
+              "name": "number"
             },
             "description": "",
             "defaultValue": null,
             "parent": {
-              "name": "StarProps",
-              "fileName": "src/shapes/Star/Star.tsx"
+              "name": "ShapeStyle",
+              "fileName": "src/types/style/style.ts"
             },
             "declarations": [
               {
-                "name": "StarProps",
-                "fileName": "src/shapes/Star/Star.tsx"
+                "name": "ShapeStyle",
+                "fileName": "src/types/style/style.ts"
               }
             ]
           },
-          "onContextMenu": {
-            "name": "onContextMenu",
+          "strokeColor": {
+            "name": "strokeColor",
             "required": false,
             "type": {
-              "name": "MouseEventHandler"
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'none'"
+            },
+            "parent": {
+              "name": "ShapeStyle",
+              "fileName": "src/types/style/style.ts"
+            },
+            "declarations": [
+              {
+                "name": "ShapeStyle",
+                "fileName": "src/types/style/style.ts"
+              }
+            ]
+          },
+          "strokeWidth": {
+            "name": "strokeWidth",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "0"
+            },
+            "parent": {
+              "name": "ShapeStyle",
+              "fileName": "src/types/style/style.ts"
+            },
+            "declarations": [
+              {
+                "name": "ShapeStyle",
+                "fileName": "src/types/style/style.ts"
+              }
+            ]
+          },
+          "strokeOpacity": {
+            "name": "strokeOpacity",
+            "required": false,
+            "type": {
+              "name": "number"
             },
             "description": "",
             "defaultValue": null,
             "parent": {
-              "name": "StarProps",
-              "fileName": "src/shapes/Star/Star.tsx"
+              "name": "ShapeStyle",
+              "fileName": "src/types/style/style.ts"
             },
             "declarations": [
               {
-                "name": "StarProps",
-                "fileName": "src/shapes/Star/Star.tsx"
+                "name": "ShapeStyle",
+                "fileName": "src/types/style/style.ts"
               }
             ]
           },
-          "onDoubleClick": {
-            "name": "onDoubleClick",
+          "strokeDasharray": {
+            "name": "strokeDasharray",
             "required": false,
             "type": {
-              "name": "MouseEventHandler"
+              "name": "string | number[] | undefined"
             },
             "description": "",
             "defaultValue": null,
             "parent": {
-              "name": "StarProps",
-              "fileName": "src/shapes/Star/Star.tsx"
+              "name": "ShapeStyle",
+              "fileName": "src/types/style/style.ts"
             },
             "declarations": [
               {
-                "name": "StarProps",
-                "fileName": "src/shapes/Star/Star.tsx"
+                "name": "ShapeStyle",
+                "fileName": "src/types/style/style.ts"
               }
             ]
           },
-          "onMouseDown": {
-            "name": "onMouseDown",
+          "opacity": {
+            "name": "opacity",
             "required": false,
             "type": {
-              "name": "MouseEventHandler"
+              "name": "number"
             },
             "description": "",
             "defaultValue": null,
             "parent": {
-              "name": "StarProps",
-              "fileName": "src/shapes/Star/Star.tsx"
+              "name": "ShapeStyle",
+              "fileName": "src/types/style/style.ts"
             },
             "declarations": [
               {
-                "name": "StarProps",
-                "fileName": "src/shapes/Star/Star.tsx"
+                "name": "ShapeStyle",
+                "fileName": "src/types/style/style.ts"
               }
             ]
           },
-          "onMouseUp": {
-            "name": "onMouseUp",
+          "className": {
+            "name": "className",
             "required": false,
             "type": {
-              "name": "MouseEventHandler"
+              "name": "string"
             },
             "description": "",
             "defaultValue": null,
             "parent": {
-              "name": "StarProps",
-              "fileName": "src/shapes/Star/Star.tsx"
+              "name": "ShapeStyle",
+              "fileName": "src/types/style/style.ts"
             },
             "declarations": [
               {
-                "name": "StarProps",
-                "fileName": "src/shapes/Star/Star.tsx"
-              }
-            ]
-          },
-          "onMouseEnter": {
-            "name": "onMouseEnter",
-            "required": false,
-            "type": {
-              "name": "MouseEventHandler"
-            },
-            "description": "",
-            "defaultValue": null,
-            "parent": {
-              "name": "StarProps",
-              "fileName": "src/shapes/Star/Star.tsx"
-            },
-            "declarations": [
-              {
-                "name": "StarProps",
-                "fileName": "src/shapes/Star/Star.tsx"
-              }
-            ]
-          },
-          "onMouseLeave": {
-            "name": "onMouseLeave",
-            "required": false,
-            "type": {
-              "name": "MouseEventHandler"
-            },
-            "description": "",
-            "defaultValue": null,
-            "parent": {
-              "name": "StarProps",
-              "fileName": "src/shapes/Star/Star.tsx"
-            },
-            "declarations": [
-              {
-                "name": "StarProps",
-                "fileName": "src/shapes/Star/Star.tsx"
-              }
-            ]
-          },
-          "onMouseMove": {
-            "name": "onMouseMove",
-            "required": false,
-            "type": {
-              "name": "MouseEventHandler"
-            },
-            "description": "",
-            "defaultValue": null,
-            "parent": {
-              "name": "StarProps",
-              "fileName": "src/shapes/Star/Star.tsx"
-            },
-            "declarations": [
-              {
-                "name": "StarProps",
-                "fileName": "src/shapes/Star/Star.tsx"
-              }
-            ]
-          },
-          "onMouseOver": {
-            "name": "onMouseOver",
-            "required": false,
-            "type": {
-              "name": "MouseEventHandler"
-            },
-            "description": "",
-            "defaultValue": null,
-            "parent": {
-              "name": "StarProps",
-              "fileName": "src/shapes/Star/Star.tsx"
-            },
-            "declarations": [
-              {
-                "name": "StarProps",
-                "fileName": "src/shapes/Star/Star.tsx"
-              }
-            ]
-          },
-          "onMouseOut": {
-            "name": "onMouseOut",
-            "required": false,
-            "type": {
-              "name": "MouseEventHandler"
-            },
-            "description": "",
-            "defaultValue": null,
-            "parent": {
-              "name": "StarProps",
-              "fileName": "src/shapes/Star/Star.tsx"
-            },
-            "declarations": [
-              {
-                "name": "StarProps",
-                "fileName": "src/shapes/Star/Star.tsx"
-              }
-            ]
-          },
-          "onFocus": {
-            "name": "onFocus",
-            "required": false,
-            "type": {
-              "name": "FocusEventHandler"
-            },
-            "description": "",
-            "defaultValue": null,
-            "parent": {
-              "name": "StarProps",
-              "fileName": "src/shapes/Star/Star.tsx"
-            },
-            "declarations": [
-              {
-                "name": "StarProps",
-                "fileName": "src/shapes/Star/Star.tsx"
-              }
-            ]
-          },
-          "onBlur": {
-            "name": "onBlur",
-            "required": false,
-            "type": {
-              "name": "FocusEventHandler"
-            },
-            "description": "",
-            "defaultValue": null,
-            "parent": {
-              "name": "StarProps",
-              "fileName": "src/shapes/Star/Star.tsx"
-            },
-            "declarations": [
-              {
-                "name": "StarProps",
-                "fileName": "src/shapes/Star/Star.tsx"
+                "name": "ShapeStyle",
+                "fileName": "src/types/style/style.ts"
               }
             ]
           }
         }
       },
       "argTypes": {
-        "id": {
-          "name": "id",
-          "description": "",
-          "type": {
-            "required": false,
-            "name": "string"
-          },
-          "table": {
-            "type": {
-              "summary": "string"
-            }
-          }
-        },
         "cx": {
           "name": "cx",
           "description": "",
@@ -694,6 +510,117 @@
             }
           }
         },
+        "rotation": {
+          "name": "rotation",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "0"
+            }
+          }
+        },
+        "id": {
+          "name": "id",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "role": {
+          "name": "role",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "AriaRole | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "AriaRole | undefined"
+            }
+          }
+        },
+        "tabIndex": {
+          "name": "tabIndex",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "isTooltipActive": {
+          "name": "isTooltipActive",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "tooltipContent": {
+          "name": "tooltipContent",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "tooltipStyle": {
+          "name": "tooltipStyle",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "TooltipStyle"
+          },
+          "table": {
+            "type": {
+              "summary": "TooltipStyle"
+            }
+          }
+        },
         "fillColor": {
           "name": "fillColor",
           "description": "",
@@ -768,6 +695,20 @@
             }
           }
         },
+        "strokeDasharray": {
+          "name": "strokeDasharray",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "string | number[] | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "string | number[] | undefined"
+            }
+          }
+        },
         "opacity": {
           "name": "opacity",
           "description": "",
@@ -781,32 +722,6 @@
             }
           }
         },
-        "strokeDasharray": {
-          "name": "strokeDasharray",
-          "description": "",
-          "type": {
-            "required": false,
-            "name": "string"
-          },
-          "table": {
-            "type": {
-              "summary": "string"
-            }
-          }
-        },
-        "css": {
-          "name": "css",
-          "description": "",
-          "type": {
-            "required": false,
-            "name": "string"
-          },
-          "table": {
-            "type": {
-              "summary": "string"
-            }
-          }
-        },
         "className": {
           "name": "className",
           "description": "",
@@ -817,218 +732,6 @@
           "table": {
             "type": {
               "summary": "string"
-            }
-          }
-        },
-        "isTooltipActive": {
-          "name": "isTooltipActive",
-          "description": "",
-          "type": {
-            "required": false,
-            "name": "boolean"
-          },
-          "table": {
-            "type": {
-              "summary": "boolean"
-            }
-          }
-        },
-        "tooltipContent": {
-          "name": "tooltipContent",
-          "description": "",
-          "type": {
-            "required": false,
-            "name": "other",
-            "value": "ReactNode"
-          },
-          "table": {
-            "type": {
-              "summary": "ReactNode"
-            }
-          }
-        },
-        "tooltipStyle": {
-          "name": "tooltipStyle",
-          "description": "",
-          "type": {
-            "required": false,
-            "name": "other",
-            "value": "TooltipStyle"
-          },
-          "table": {
-            "type": {
-              "summary": "TooltipStyle"
-            },
-            "defaultValue": {
-              "summary": "{  }"
-            }
-          }
-        },
-        "onClick": {
-          "name": "onClick",
-          "description": "",
-          "type": {
-            "required": false,
-            "name": "other",
-            "value": "MouseEventHandler"
-          },
-          "table": {
-            "type": {
-              "summary": "MouseEventHandler"
-            }
-          }
-        },
-        "onContextMenu": {
-          "name": "onContextMenu",
-          "description": "",
-          "type": {
-            "required": false,
-            "name": "other",
-            "value": "MouseEventHandler"
-          },
-          "table": {
-            "type": {
-              "summary": "MouseEventHandler"
-            }
-          }
-        },
-        "onDoubleClick": {
-          "name": "onDoubleClick",
-          "description": "",
-          "type": {
-            "required": false,
-            "name": "other",
-            "value": "MouseEventHandler"
-          },
-          "table": {
-            "type": {
-              "summary": "MouseEventHandler"
-            }
-          }
-        },
-        "onMouseDown": {
-          "name": "onMouseDown",
-          "description": "",
-          "type": {
-            "required": false,
-            "name": "other",
-            "value": "MouseEventHandler"
-          },
-          "table": {
-            "type": {
-              "summary": "MouseEventHandler"
-            }
-          }
-        },
-        "onMouseUp": {
-          "name": "onMouseUp",
-          "description": "",
-          "type": {
-            "required": false,
-            "name": "other",
-            "value": "MouseEventHandler"
-          },
-          "table": {
-            "type": {
-              "summary": "MouseEventHandler"
-            }
-          }
-        },
-        "onMouseEnter": {
-          "name": "onMouseEnter",
-          "description": "",
-          "type": {
-            "required": false,
-            "name": "other",
-            "value": "MouseEventHandler"
-          },
-          "table": {
-            "type": {
-              "summary": "MouseEventHandler"
-            }
-          }
-        },
-        "onMouseLeave": {
-          "name": "onMouseLeave",
-          "description": "",
-          "type": {
-            "required": false,
-            "name": "other",
-            "value": "MouseEventHandler"
-          },
-          "table": {
-            "type": {
-              "summary": "MouseEventHandler"
-            }
-          }
-        },
-        "onMouseMove": {
-          "name": "onMouseMove",
-          "description": "",
-          "type": {
-            "required": false,
-            "name": "other",
-            "value": "MouseEventHandler"
-          },
-          "table": {
-            "type": {
-              "summary": "MouseEventHandler"
-            }
-          }
-        },
-        "onMouseOver": {
-          "name": "onMouseOver",
-          "description": "",
-          "type": {
-            "required": false,
-            "name": "other",
-            "value": "MouseEventHandler"
-          },
-          "table": {
-            "type": {
-              "summary": "MouseEventHandler"
-            }
-          }
-        },
-        "onMouseOut": {
-          "name": "onMouseOut",
-          "description": "",
-          "type": {
-            "required": false,
-            "name": "other",
-            "value": "MouseEventHandler"
-          },
-          "table": {
-            "type": {
-              "summary": "MouseEventHandler"
-            }
-          }
-        },
-        "onFocus": {
-          "name": "onFocus",
-          "description": "",
-          "type": {
-            "required": false,
-            "name": "other",
-            "value": "FocusEventHandler"
-          },
-          "table": {
-            "type": {
-              "summary": "FocusEventHandler"
-            }
-          }
-        },
-        "onBlur": {
-          "name": "onBlur",
-          "description": "",
-          "type": {
-            "required": false,
-            "name": "other",
-            "value": "FocusEventHandler"
-          },
-          "table": {
-            "type": {
-              "summary": "FocusEventHandler"
             }
           }
         }

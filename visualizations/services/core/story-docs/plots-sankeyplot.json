@@ -1,0 +1,172 @@
+{
+  "components": {
+    "plots-sankeyplot": {
+      "id": "plots-sankeyplot",
+      "name": "SankeyPlot",
+      "path": "./src/plots/SankeyPlot/SankeyPlot.stories.tsx",
+      "import": "import { SankeyPlot } from 'react-visualizations';\nimport { depots, shipments } from './stories';",
+      "stories": {
+        "plots-sankeyplot--split-and-rejoin": {
+          "id": "plots-sankeyplot--split-and-rejoin",
+          "name": "Split And Rejoin",
+          "snippet": "const SplitAndRejoin = () => (\n  <SankeyPlot nodes={depots} links={shipments} width={560} height={240} />\n);",
+          "template": [
+            "const SplitAndRejoin = () => (\n  <SankeyPlot",
+            {
+              "kind": "attr",
+              "arg": "nodes",
+              "text": " nodes={depots}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "links",
+              "text": " links={shipments}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": " width={560}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": " height={240}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "nodes",
+                "links",
+                "width",
+                "height"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "plots-sankeyplot--traffic-sources": {
+          "id": "plots-sankeyplot--traffic-sources",
+          "name": "Traffic Sources",
+          "snippet": "const TrafficSources = () => <SankeyPlot scenario=\"traffic\" width={720} />;",
+          "template": [
+            "const TrafficSources = () => <SankeyPlot",
+            {
+              "kind": "attr",
+              "arg": "scenario",
+              "text": " scenario=\"traffic\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": " width={720}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "scenario",
+                "width"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "Gradients connect each acquisition channel to the outcome of the visit."
+        },
+        "plots-sankeyplot--job-applications": {
+          "id": "plots-sankeyplot--job-applications",
+          "name": "Job Applications",
+          "snippet": "const JobApplications = () => (\n  <SankeyPlot scenario=\"applications\" width={800} nodeAlign=\"left\" />\n);",
+          "template": [
+            "const JobApplications = () => (\n  <SankeyPlot",
+            {
+              "kind": "attr",
+              "arg": "scenario",
+              "text": " scenario=\"applications\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": " width={800}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "nodeAlign",
+              "text": " nodeAlign=\"left\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "scenario",
+                "width",
+                "nodeAlign"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "description": "Left alignment ends each branch at its own stage so early exits stay clear of later interviews and offers."
+        },
+        "plots-sankeyplot--justified-job-applications": {
+          "id": "plots-sankeyplot--justified-job-applications",
+          "name": "Justified Job Applications",
+          "snippet": "const JustifiedJobApplications = () => (\n  <SankeyPlot scenario=\"applications\" width={800} nodeAlign=\"justify\" />\n);",
+          "template": [
+            "const JustifiedJobApplications = () => (\n  <SankeyPlot",
+            {
+              "kind": "attr",
+              "arg": "scenario",
+              "text": " scenario=\"applications\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": " width={800}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "nodeAlign",
+              "text": " nodeAlign=\"justify\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "scenario",
+                "width",
+                "nodeAlign"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "description": "All outcomes share the final column. Early exits pass below the interview and offer stages."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

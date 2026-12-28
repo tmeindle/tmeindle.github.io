@@ -1,0 +1,153 @@
+{
+  "components": {
+    "plots-densityplot": {
+      "id": "plots-densityplot",
+      "name": "DensityPlot",
+      "path": "./src/plots/DensityPlot/DensityPlot.stories.tsx",
+      "import": "import { DensityPlot } from 'react-visualizations';\nimport { observations } from './stories';",
+      "stories": {
+        "plots-densityplot--histogram-overlay": {
+          "id": "plots-densityplot--histogram-overlay",
+          "name": "Histogram Overlay",
+          "snippet": "const HistogramOverlay = () => (\n  <DensityPlot data={observations} bandwidth={1} width={560} height={260} />\n);",
+          "template": [
+            "const HistogramOverlay = () => (\n  <DensityPlot",
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": " data={observations}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "bandwidth",
+              "text": " bandwidth={1}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": " width={560}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": " height={260}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data",
+                "bandwidth",
+                "width",
+                "height"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "plots-densityplot--fast-and-slow": {
+          "id": "plots-densityplot--fast-and-slow",
+          "name": "Fast And Slow",
+          "snippet": "const FastAndSlow = () => (\n  <DensityPlot\n    data={[{ id: 'Requests', values: [0.3, 0.4, 0.4, 0.6, 0.7, 3, 3.1, 3.3, 3.4, 3.6] }]}\n    bandwidth={0.55}\n    width={560}\n    height={260}\n  />\n);",
+          "template": [
+            "const FastAndSlow = () => (\n  <DensityPlot",
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[{ id: 'Requests', values: [0.3, 0.4, 0.4, 0.6, 0.7, 3, 3.1, 3.3, 3.4, 3.6] }]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "bandwidth",
+              "text": "\n    bandwidth={0.55}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={560}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={260}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data",
+                "bandwidth",
+                "width",
+                "height"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Two clusters of requests produce two distinct peaks."
+        },
+        "plots-densityplot--long-tail": {
+          "id": "plots-densityplot--long-tail",
+          "name": "Long Tail",
+          "snippet": "const LongTail = () => (\n  <DensityPlot\n    data={[{ id: 'Requests', values: [0.2, 0.3, 0.3, 0.4, 0.5, 0.6, 0.9, 1.2, 1.6, 2, 2.7, 3.8] }]}\n    bandwidth={0.8}\n    width={560}\n    height={260}\n  />\n);",
+          "template": [
+            "const LongTail = () => (\n  <DensityPlot",
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[{ id: 'Requests', values: [0.2, 0.3, 0.3, 0.4, 0.5, 0.6, 0.9, 1.2, 1.6, 2, 2.7, 3.8] }]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "bandwidth",
+              "text": "\n    bandwidth={0.8}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={560}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={260}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data",
+                "bandwidth",
+                "width",
+                "height"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "A few unusually slow requests extend the right side of the distribution."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

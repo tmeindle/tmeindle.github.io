@@ -6,68 +6,52 @@
       "name": "BarGraph",
       "jsDocTags": {},
       "reactComponentMeta": {
-        "displayName": "BarGraphComponent",
+        "displayName": "BarGraph",
         "exportName": "default",
         "filePath": "src/plots/BarGraph/index.ts",
         "props": {
-          "data": {
-            "name": "data",
-            "required": true,
+          "xScale": {
+            "name": "xScale",
+            "required": false,
             "type": {
-              "name": "BarData[]",
-              "element": {
-                "name": "BarData"
-              }
+              "name": "((ScaleLinear<number, number, never> | ScaleLogarithmic<number, number, never> | ScaleTime<number, number, never> | ScalePower<number, number, never> | ... 4 more ... | ScalePoint<...>) & ScaleLinear<...>) | ... 7 more ... | undefined"
             },
             "description": "",
             "defaultValue": null,
             "parent": {
-              "name": "BarGraphProps",
-              "fileName": "src/plots/BarGraph/BarGraph.tsx"
+              "name": "CartesianPlotLayoutProps",
+              "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
             },
             "declarations": [
               {
-                "name": "BarGraphProps",
+                "name": "CartesianPlotLayoutProps",
+                "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
+              },
+              {
+                "name": "TypeLiteral",
                 "fileName": "src/plots/BarGraph/BarGraph.tsx"
               }
             ]
           },
-          "config": {
-            "name": "config",
+          "yScale": {
+            "name": "yScale",
             "required": false,
             "type": {
-              "name": "BarConfig"
+              "name": "((ScaleLinear<number, number, never> | ScaleLogarithmic<number, number, never> | ScaleTime<number, number, never> | ScalePower<number, number, never> | ... 4 more ... | ScalePoint<...>) & ScaleLinear<...>) | ... 7 more ... | undefined"
             },
             "description": "",
             "defaultValue": null,
             "parent": {
-              "name": "BarGraphProps",
-              "fileName": "src/plots/BarGraph/BarGraph.tsx"
+              "name": "CartesianPlotLayoutProps",
+              "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
             },
             "declarations": [
               {
-                "name": "BarGraphProps",
-                "fileName": "src/plots/BarGraph/BarGraph.tsx"
-              }
-            ]
-          },
-          "vertical": {
-            "name": "vertical",
-            "required": false,
-            "type": {
-              "name": "boolean"
-            },
-            "description": "",
-            "defaultValue": {
-              "value": "true"
-            },
-            "parent": {
-              "name": "BarGraphProps",
-              "fileName": "src/plots/BarGraph/BarGraph.tsx"
-            },
-            "declarations": [
+                "name": "CartesianPlotLayoutProps",
+                "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
+              },
               {
-                "name": "BarGraphProps",
+                "name": "TypeLiteral",
                 "fileName": "src/plots/BarGraph/BarGraph.tsx"
               }
             ]
@@ -205,44 +189,6 @@
               }
             ]
           },
-          "xScale": {
-            "name": "xScale",
-            "required": false,
-            "type": {
-              "name": "ContinuousScale | undefined"
-            },
-            "description": "",
-            "defaultValue": null,
-            "parent": {
-              "name": "AxisProps",
-              "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
-            },
-            "declarations": [
-              {
-                "name": "AxisProps",
-                "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
-              }
-            ]
-          },
-          "yScale": {
-            "name": "yScale",
-            "required": false,
-            "type": {
-              "name": "ContinuousScale | undefined"
-            },
-            "description": "",
-            "defaultValue": null,
-            "parent": {
-              "name": "AxisProps",
-              "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
-            },
-            "declarations": [
-              {
-                "name": "AxisProps",
-                "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
-              }
-            ]
-          },
           "xMin": {
             "name": "xMin",
             "required": false,
@@ -337,55 +283,94 @@
                 "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
               }
             ]
+          },
+          "config": {
+            "name": "config",
+            "required": false,
+            "type": {
+              "name": "BarConfig"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BarGraphProps",
+              "fileName": "src/plots/BarGraph/BarGraph.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/plots/BarGraph/BarGraph.tsx"
+              }
+            ]
+          },
+          "vertical": {
+            "name": "vertical",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "BarGraphProps",
+              "fileName": "src/plots/BarGraph/BarGraph.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/plots/BarGraph/BarGraph.tsx"
+              }
+            ]
+          },
+          "data": {
+            "name": "data",
+            "required": true,
+            "type": {
+              "name": "readonly VerticalBar<K>[] | readonly HorizontalBar<K>[]"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BarGraphProps",
+              "fileName": "src/plots/BarGraph/BarGraph.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/plots/BarGraph/BarGraph.tsx"
+              }
+            ]
           }
         }
       },
       "argTypes": {
-        "data": {
-          "name": "data",
-          "description": "",
-          "type": {
-            "required": true,
-            "raw": "BarData[]",
-            "name": "array",
-            "value": {
-              "name": "other",
-              "value": "BarData"
-            }
-          },
-          "table": {
-            "type": {
-              "summary": "BarData[]"
-            }
-          }
-        },
-        "config": {
-          "name": "config",
+        "xScale": {
+          "name": "xScale",
           "description": "",
           "type": {
             "required": false,
             "name": "other",
-            "value": "BarConfig"
+            "value": "((ScaleLinear<number, number, never> | ScaleLogarithmic<number, number, never> | ScaleTime<number, number, never> | ScalePower<number, number, never> | ... 4 more ... | ScalePoint<...>) & ScaleLinear<...>) | ... 7 more ... | undefined"
           },
           "table": {
             "type": {
-              "summary": "BarConfig"
+              "summary": "((ScaleLinear<number, number, never> | ScaleLogarithmic<number, number, never> | ScaleTime<number, number, never> | ScalePower<number, number, never> | ... 4 more ... | ScalePoint<...>) & ScaleLinear<...>) | ... 7 more ... | undefined"
             }
           }
         },
-        "vertical": {
-          "name": "vertical",
+        "yScale": {
+          "name": "yScale",
           "description": "",
           "type": {
             "required": false,
-            "name": "boolean"
+            "name": "other",
+            "value": "((ScaleLinear<number, number, never> | ScaleLogarithmic<number, number, never> | ScaleTime<number, number, never> | ScalePower<number, number, never> | ... 4 more ... | ScalePoint<...>) & ScaleLinear<...>) | ... 7 more ... | undefined"
           },
           "table": {
             "type": {
-              "summary": "boolean"
-            },
-            "defaultValue": {
-              "summary": "true"
+              "summary": "((ScaleLinear<number, number, never> | ScaleLogarithmic<number, number, never> | ScaleTime<number, number, never> | ScalePower<number, number, never> | ... 4 more ... | ScalePoint<...>) & ScaleLinear<...>) | ... 7 more ... | undefined"
             }
           }
         },
@@ -481,34 +466,6 @@
             }
           }
         },
-        "xScale": {
-          "name": "xScale",
-          "description": "",
-          "type": {
-            "required": false,
-            "name": "other",
-            "value": "ContinuousScale | undefined"
-          },
-          "table": {
-            "type": {
-              "summary": "ContinuousScale | undefined"
-            }
-          }
-        },
-        "yScale": {
-          "name": "yScale",
-          "description": "",
-          "type": {
-            "required": false,
-            "name": "other",
-            "value": "ContinuousScale | undefined"
-          },
-          "table": {
-            "type": {
-              "summary": "ContinuousScale | undefined"
-            }
-          }
-        },
         "xMin": {
           "name": "xMin",
           "description": "",
@@ -571,6 +528,50 @@
           "table": {
             "type": {
               "summary": "boolean"
+            }
+          }
+        },
+        "config": {
+          "name": "config",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "BarConfig"
+          },
+          "table": {
+            "type": {
+              "summary": "BarConfig"
+            }
+          }
+        },
+        "vertical": {
+          "name": "vertical",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "data": {
+          "name": "data",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "readonly VerticalBar<K>[] | readonly HorizontalBar<K>[]"
+          },
+          "table": {
+            "type": {
+              "summary": "readonly VerticalBar<K>[] | readonly HorizontalBar<K>[]"
             }
           }
         }

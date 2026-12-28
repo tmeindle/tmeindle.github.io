@@ -1,0 +1,127 @@
+{
+  "components": {
+    "shapes-symbol": {
+      "id": "shapes-symbol",
+      "name": "Symbol",
+      "path": "./src/shapes/Symbol/Symbol.stories.tsx",
+      "import": "import { MarkerExamples, Symbol } from 'react-visualizations';\nimport { symbolDiamond } from 'd3-shape';",
+      "stories": {
+        "shapes-symbol--diamond": {
+          "id": "shapes-symbol--diamond",
+          "name": "Diamond",
+          "snippet": "const Diamond = (args) => <svg width={180} height={120} role=\"img\" aria-label={`Marker with area ${args.area} square units`}>\n  <Symbol cx={90} cy={60} area={900} fillColor=\"#18568d\" type={symbolDiamond} />\n</svg>;",
+          "template": [
+            "const Diamond = (args) => <svg width={180} height={120} role=\"img\" aria-label={`Marker with area ${args.area} square units`}>\n  <Symbol",
+            {
+              "kind": "attr",
+              "arg": "cx",
+              "text": " cx={90}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "cy",
+              "text": " cy={60}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "area",
+              "text": " area={900}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "fillColor",
+              "text": " fillColor=\"#18568d\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "type",
+              "text": " type={symbolDiamond}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "cx",
+                "cy",
+                "area",
+                "fillColor",
+                "type"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n</svg>;"
+          ]
+        },
+        "shapes-symbol--custom": {
+          "id": "shapes-symbol--custom",
+          "name": "Custom",
+          "snippet": "const Custom = (args) => <svg width={180} height={120} role=\"img\" aria-label={`Marker with area ${args.area} square units`}>\n  <Symbol\n    cx={90}\n    cy={60}\n    area={900}\n    fillColor=\"#18568d\"\n    type={{\n      draw(context, area) {\n        const height = Math.sqrt(area / 2);\n        context.rect(-height, -height / 2, 2 * height, height);\n      },\n    }}\n  />\n</svg>;",
+          "template": [
+            "const Custom = (args) => <svg width={180} height={120} role=\"img\" aria-label={`Marker with area ${args.area} square units`}>\n  <Symbol",
+            {
+              "kind": "attr",
+              "arg": "cx",
+              "text": "\n    cx={90}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "cy",
+              "text": "\n    cy={60}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "area",
+              "text": "\n    area={900}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fillColor",
+              "text": "\n    fillColor=\"#18568d\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "type",
+              "text": "\n    type={{\n      draw(context, area) {\n        const height = Math.sqrt(area / 2);\n        context.rect(-height, -height / 2, 2 * height, height);\n      },\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "cx",
+                "cy",
+                "area",
+                "fillColor",
+                "type"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</svg>;"
+          ]
+        },
+        "shapes-symbol--marker-and-sample": {
+          "id": "shapes-symbol--marker-and-sample",
+          "name": "Marker And Sample",
+          "snippet": "const MarkerAndSample = () => <MarkerExamples />;",
+          "template": [
+            "const MarkerAndSample = () => <MarkerExamples />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

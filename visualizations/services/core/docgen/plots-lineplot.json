@@ -6,7 +6,7 @@
       "name": "LinePlot",
       "jsDocTags": {},
       "reactComponentMeta": {
-        "displayName": "LinePlotComponent",
+        "displayName": "LinePlot",
         "exportName": "default",
         "filePath": "src/plots/LinePlot/index.ts",
         "props": {
@@ -14,9 +14,9 @@
             "name": "data",
             "required": true,
             "type": {
-              "name": "LineData[]",
+              "name": "readonly LineData<CategoryKey, CategoryKey>[]",
               "element": {
-                "name": "LineData"
+                "name": "LineData<CategoryKey, CategoryKey>"
               }
             },
             "description": "",
@@ -48,6 +48,44 @@
               {
                 "name": "LinePlotProps",
                 "fileName": "src/plots/LinePlot/LinePlot.tsx"
+              }
+            ]
+          },
+          "xScale": {
+            "name": "xScale",
+            "required": false,
+            "type": {
+              "name": "CartesianScale<CategoryKey> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CartesianPlotLayoutProps",
+              "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CartesianPlotLayoutProps",
+                "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
+              }
+            ]
+          },
+          "yScale": {
+            "name": "yScale",
+            "required": false,
+            "type": {
+              "name": "CartesianScale<CategoryKey> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CartesianPlotLayoutProps",
+              "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CartesianPlotLayoutProps",
+                "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
               }
             ]
           },
@@ -184,44 +222,6 @@
               }
             ]
           },
-          "xScale": {
-            "name": "xScale",
-            "required": false,
-            "type": {
-              "name": "ContinuousScale | undefined"
-            },
-            "description": "",
-            "defaultValue": null,
-            "parent": {
-              "name": "AxisProps",
-              "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
-            },
-            "declarations": [
-              {
-                "name": "AxisProps",
-                "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
-              }
-            ]
-          },
-          "yScale": {
-            "name": "yScale",
-            "required": false,
-            "type": {
-              "name": "ContinuousScale | undefined"
-            },
-            "description": "",
-            "defaultValue": null,
-            "parent": {
-              "name": "AxisProps",
-              "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
-            },
-            "declarations": [
-              {
-                "name": "AxisProps",
-                "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
-              }
-            ]
-          },
           "xMin": {
             "name": "xMin",
             "required": false,
@@ -325,16 +325,16 @@
           "description": "",
           "type": {
             "required": true,
-            "raw": "LineData[]",
+            "raw": "readonly LineData<CategoryKey, CategoryKey>[]",
             "name": "array",
             "value": {
               "name": "other",
-              "value": "LineData"
+              "value": "LineData<CategoryKey, CategoryKey>"
             }
           },
           "table": {
             "type": {
-              "summary": "LineData[]"
+              "summary": "readonly LineData<CategoryKey, CategoryKey>[]"
             }
           }
         },
@@ -349,6 +349,34 @@
           "table": {
             "type": {
               "summary": "LineConfig"
+            }
+          }
+        },
+        "xScale": {
+          "name": "xScale",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CartesianScale<CategoryKey> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "CartesianScale<CategoryKey> | undefined"
+            }
+          }
+        },
+        "yScale": {
+          "name": "yScale",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CartesianScale<CategoryKey> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "CartesianScale<CategoryKey> | undefined"
             }
           }
         },
@@ -441,34 +469,6 @@
           "table": {
             "type": {
               "summary": "number"
-            }
-          }
-        },
-        "xScale": {
-          "name": "xScale",
-          "description": "",
-          "type": {
-            "required": false,
-            "name": "other",
-            "value": "ContinuousScale | undefined"
-          },
-          "table": {
-            "type": {
-              "summary": "ContinuousScale | undefined"
-            }
-          }
-        },
-        "yScale": {
-          "name": "yScale",
-          "description": "",
-          "type": {
-            "required": false,
-            "name": "other",
-            "value": "ContinuousScale | undefined"
-          },
-          "table": {
-            "type": {
-              "summary": "ContinuousScale | undefined"
             }
           }
         },

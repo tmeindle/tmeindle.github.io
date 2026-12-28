@@ -1,0 +1,174 @@
+{
+  "components": {
+    "plots-polarlineplot": {
+      "id": "plots-polarlineplot",
+      "name": "PolarLinePlot",
+      "path": "./src/plots/PolarLinePlot/PolarLinePlot.stories.tsx",
+      "import": "import { PolarLinePlot } from 'react-visualizations';\nimport { readings } from './stories';\nimport { action } from 'storybook/actions';",
+      "stories": {
+        "plots-polarlineplot--across-midnight": {
+          "id": "plots-polarlineplot--across-midnight",
+          "name": "Across Midnight",
+          "snippet": "const AcrossMidnight = () => (\n  <PolarLinePlot\n    data={readings}\n    width={360}\n    height={300}\n    closed={false}\n    config={{ onClick: action('Select demand series') }}\n  />\n);",
+          "template": [
+            "const AcrossMidnight = () => (\n  <PolarLinePlot",
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={readings}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={360}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "closed",
+              "text": "\n    closed={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{ onClick: action('Select demand series') }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data",
+                "width",
+                "height",
+                "closed",
+                "config"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-polarlineplot--full-day": {
+          "id": "plots-polarlineplot--full-day",
+          "name": "Full Day",
+          "snippet": "const FullDay = () => (\n  <PolarLinePlot\n    data={[{ id: 'Weekday', points: [38, 32, 51, 79, 65, 60, 93, 71].map((radius, i) => ({ angle: i * 3, radius })) }]}\n    width={420}\n    height={380}\n    closed\n    config={{ onClick: action('Select demand series') }}\n  />\n);",
+          "template": [
+            "const FullDay = () => (\n  <PolarLinePlot",
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[{ id: 'Weekday', points: [38, 32, 51, 79, 65, 60, 93, 71].map((radius, i) => ({ angle: i * 3, radius })) }]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={420}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={380}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "closed",
+              "text": "\n    closed",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{ onClick: action('Select demand series') }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data",
+                "width",
+                "height",
+                "closed",
+                "config"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Close the line between the final reading and midnight."
+        },
+        "plots-polarlineplot--night-shifts": {
+          "id": "plots-polarlineplot--night-shifts",
+          "name": "Night Shifts",
+          "snippet": "const NightShifts = () => (\n  <PolarLinePlot\n    data={[\n      { id: 'Weekday', points: readings[0].points.slice(0, 5) },\n      {\n        id: 'Weekend',\n        style: { strokeColor: '#c05924' },\n        points: [\n          { angle: 21, radius: 34 },\n          { angle: 0, radius: 26 },\n          { angle: 3, radius: 40 },\n          { angle: 6, radius: 22 },\n        ],\n      },\n    ]}\n    width={440}\n    height={420}\n    closed={false}\n    config={{ onClick: action('Select demand series') }}\n  />\n);",
+          "template": [
+            "const NightShifts = () => (\n  <PolarLinePlot",
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[\n      { id: 'Weekday', points: readings[0].points.slice(0, 5) },\n      {\n        id: 'Weekend',\n        style: { strokeColor: '#c05924' },\n        points: [\n          { angle: 21, radius: 34 },\n          { angle: 0, radius: 26 },\n          { angle: 3, radius: 40 },\n          { angle: 6, radius: 22 },\n        ],\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={440}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={420}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "closed",
+              "text": "\n    closed={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{ onClick: action('Select demand series') }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data",
+                "width",
+                "height",
+                "closed",
+                "config"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Compare weekday and weekend loads across midnight."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,423 @@
+{
+  "components": {
+    "plots-chordplot": {
+      "id": "plots-chordplot",
+      "path": "./src/plots/ChordPlot/ChordPlot.stories.tsx",
+      "name": "ChordPlot",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "ChordPlot",
+        "exportName": "default",
+        "filePath": "src/plots/ChordPlot/index.ts",
+        "props": {
+          "nodes": {
+            "name": "nodes",
+            "required": true,
+            "type": {
+              "name": "readonly N[]",
+              "element": {
+                "name": "ChordNode"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ChordPlotProps",
+              "fileName": "src/plots/ChordPlot/ChordPlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ChordPlotProps",
+                "fileName": "src/plots/ChordPlot/ChordPlot.tsx"
+              }
+            ]
+          },
+          "links": {
+            "name": "links",
+            "required": true,
+            "type": {
+              "name": "readonly L[]",
+              "element": {
+                "name": "FlowLink"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ChordPlotProps",
+              "fileName": "src/plots/ChordPlot/ChordPlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ChordPlotProps",
+                "fileName": "src/plots/ChordPlot/ChordPlot.tsx"
+              }
+            ]
+          },
+          "nodeConfig": {
+            "name": "nodeConfig",
+            "required": false,
+            "type": {
+              "name": "ShapeStyle"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ChordPlotProps",
+              "fileName": "src/plots/ChordPlot/ChordPlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ChordPlotProps",
+                "fileName": "src/plots/ChordPlot/ChordPlot.tsx"
+              }
+            ]
+          },
+          "linkConfig": {
+            "name": "linkConfig",
+            "required": false,
+            "type": {
+              "name": "ShapeStyle"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ChordPlotProps",
+              "fileName": "src/plots/ChordPlot/ChordPlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ChordPlotProps",
+                "fileName": "src/plots/ChordPlot/ChordPlot.tsx"
+              }
+            ]
+          },
+          "config": {
+            "name": "config",
+            "required": false,
+            "type": {
+              "name": "GraphEventHandlers<N, ChordRibbon<L>>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ChordPlotProps",
+              "fileName": "src/plots/ChordPlot/ChordPlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ChordPlotProps",
+                "fileName": "src/plots/ChordPlot/ChordPlot.tsx"
+              }
+            ]
+          },
+          "top": {
+            "name": "top",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/frames/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/frames/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "left": {
+            "name": "left",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/frames/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/frames/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "width": {
+            "name": "width",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/frames/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/frames/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "height": {
+            "name": "height",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/frames/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/frames/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "padding": {
+            "name": "padding",
+            "required": false,
+            "type": {
+              "name": "number | number[] | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/frames/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/frames/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/frames/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/frames/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "zIndex": {
+            "name": "zIndex",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/frames/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/frames/Plot/Plot.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "nodes": {
+          "name": "nodes",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "readonly N[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "ChordNode"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "readonly N[]"
+            }
+          }
+        },
+        "links": {
+          "name": "links",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "readonly L[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "FlowLink"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "readonly L[]"
+            }
+          }
+        },
+        "nodeConfig": {
+          "name": "nodeConfig",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ShapeStyle"
+          },
+          "table": {
+            "type": {
+              "summary": "ShapeStyle"
+            }
+          }
+        },
+        "linkConfig": {
+          "name": "linkConfig",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ShapeStyle"
+          },
+          "table": {
+            "type": {
+              "summary": "ShapeStyle"
+            }
+          }
+        },
+        "config": {
+          "name": "config",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "GraphEventHandlers<N, ChordRibbon<L>>"
+          },
+          "table": {
+            "type": {
+              "summary": "GraphEventHandlers<N, ChordRibbon<L>>"
+            }
+          }
+        },
+        "top": {
+          "name": "top",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "left": {
+          "name": "left",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "width": {
+          "name": "width",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "height": {
+          "name": "height",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "padding": {
+          "name": "padding",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "number | number[] | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "number | number[] | undefined"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "zIndex": {
+          "name": "zIndex",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        }
+      }
+    }
+  }
+}

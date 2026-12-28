@@ -1,6 +1,16 @@
 {
   "v": 1,
   "components": {
+    "components-legend": {
+      "id": "components-legend",
+      "name": "Legend",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-legend.json#/components/components-legend"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-legend.json#/components/components-legend"
+      }
+    },
     "components-popup": {
       "id": "components-popup",
       "name": "Popup",
@@ -71,6 +81,17 @@
         "$ref": "../services/core/story-docs/frames-plot.json#/components/frames-plot"
       }
     },
+    "frames-polarplot": {
+      "id": "frames-polarplot",
+      "name": "PolarPlot",
+      "description": "Share one polar viewport across layers. The frame never derives domains from child data.",
+      "docgen": {
+        "$ref": "../services/core/docgen/frames-polarplot.json#/components/frames-polarplot"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/frames-polarplot.json#/components/frames-polarplot"
+      }
+    },
     "layouts-flexlayout": {
       "id": "layouts-flexlayout",
       "name": "FlexLayout",
@@ -111,6 +132,16 @@
         "$ref": "../services/core/story-docs/plots-axesplot.json#/components/plots-axesplot"
       }
     },
+    "plots-bandplot": {
+      "id": "plots-bandplot",
+      "name": "BandPlot",
+      "docgen": {
+        "$ref": "../services/core/docgen/plots-bandplot.json#/components/plots-bandplot"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/plots-bandplot.json#/components/plots-bandplot"
+      }
+    },
     "plots-bargraph": {
       "id": "plots-bargraph",
       "name": "BarGraph",
@@ -119,6 +150,16 @@
       },
       "stories": {
         "$ref": "../services/core/story-docs/plots-bargraph.json#/components/plots-bargraph"
+      }
+    },
+    "plots-beeswarmplot": {
+      "id": "plots-beeswarmplot",
+      "name": "BeeswarmPlot",
+      "docgen": {
+        "$ref": "../services/core/docgen/plots-beeswarmplot.json#/components/plots-beeswarmplot"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/plots-beeswarmplot.json#/components/plots-beeswarmplot"
       }
     },
     "plots-boxplot": {
@@ -141,6 +182,87 @@
         "$ref": "../services/core/story-docs/plots-bulletgraph.json#/components/plots-bulletgraph"
       }
     },
+    "plots-candlestickplot": {
+      "id": "plots-candlestickplot",
+      "name": "CandlestickPlot",
+      "docgen": {
+        "$ref": "../services/core/docgen/plots-candlestickplot.json#/components/plots-candlestickplot"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/plots-candlestickplot.json#/components/plots-candlestickplot"
+      }
+    },
+    "plots-chordplot": {
+      "id": "plots-chordplot",
+      "name": "ChordPlot",
+      "docgen": {
+        "$ref": "../services/core/docgen/plots-chordplot.json#/components/plots-chordplot"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/plots-chordplot.json#/components/plots-chordplot"
+      }
+    },
+    "plots-circlepackingplot": {
+      "id": "plots-circlepackingplot",
+      "name": "CirclePackingPlot",
+      "docgen": {
+        "$ref": "../services/core/docgen/plots-circlepackingplot.json#/components/plots-circlepackingplot"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/plots-circlepackingplot.json#/components/plots-circlepackingplot"
+      }
+    },
+    "plots-contourplot": {
+      "id": "plots-contourplot",
+      "name": "ContourPlot",
+      "docgen": {
+        "$ref": "../services/core/docgen/plots-contourplot.json#/components/plots-contourplot"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/plots-contourplot.json#/components/plots-contourplot"
+      }
+    },
+    "plots-crosshairplot": {
+      "id": "plots-crosshairplot",
+      "name": "CrosshairPlot",
+      "description": "Draw through an already projected center without applying the parent scales again.",
+      "docgen": {
+        "$ref": "../services/core/docgen/plots-crosshairplot.json#/components/plots-crosshairplot"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/plots-crosshairplot.json#/components/plots-crosshairplot"
+      }
+    },
+    "plots-dendrogramplot": {
+      "id": "plots-dendrogramplot",
+      "name": "DendrogramPlot",
+      "docgen": {
+        "$ref": "../services/core/docgen/plots-dendrogramplot.json#/components/plots-dendrogramplot"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/plots-dendrogramplot.json#/components/plots-dendrogramplot"
+      }
+    },
+    "plots-densitycontourplot": {
+      "id": "plots-densitycontourplot",
+      "name": "DensityContourPlot",
+      "docgen": {
+        "$ref": "../services/core/docgen/plots-densitycontourplot.json#/components/plots-densitycontourplot"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/plots-densitycontourplot.json#/components/plots-densitycontourplot"
+      }
+    },
+    "plots-densityplot": {
+      "id": "plots-densityplot",
+      "name": "DensityPlot",
+      "docgen": {
+        "$ref": "../services/core/docgen/plots-densityplot.json#/components/plots-densityplot"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/plots-densityplot.json#/components/plots-densityplot"
+      }
+    },
     "plots-dumbbellgraph": {
       "id": "plots-dumbbellgraph",
       "name": "DumbbellGraph",
@@ -149,6 +271,27 @@
       },
       "stories": {
         "$ref": "../services/core/story-docs/plots-dumbbellgraph.json#/components/plots-dumbbellgraph"
+      }
+    },
+    "plots-errorbarplot": {
+      "id": "plots-errorbarplot",
+      "name": "ErrorBarPlot",
+      "docgen": {
+        "$ref": "../services/core/docgen/plots-errorbarplot.json#/components/plots-errorbarplot"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/plots-errorbarplot.json#/components/plots-errorbarplot"
+      }
+    },
+    "plots-funnelplot": {
+      "id": "plots-funnelplot",
+      "name": "FunnelPlot",
+      "description": "Each stage starts at its own proportional width and ends at the next stage's width.",
+      "docgen": {
+        "$ref": "../services/core/docgen/plots-funnelplot.json#/components/plots-funnelplot"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/plots-funnelplot.json#/components/plots-funnelplot"
       }
     },
     "plots-geoprojection": {
@@ -161,6 +304,16 @@
         "$ref": "../services/core/story-docs/plots-geoprojection.json#/components/plots-geoprojection"
       }
     },
+    "plots-groupedbargraph": {
+      "id": "plots-groupedbargraph",
+      "name": "GroupedBarGraph",
+      "docgen": {
+        "$ref": "../services/core/docgen/plots-groupedbargraph.json#/components/plots-groupedbargraph"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/plots-groupedbargraph.json#/components/plots-groupedbargraph"
+      }
+    },
     "plots-heatmap": {
       "id": "plots-heatmap",
       "name": "Heatmap",
@@ -169,6 +322,36 @@
       },
       "stories": {
         "$ref": "../services/core/story-docs/plots-heatmap.json#/components/plots-heatmap"
+      }
+    },
+    "plots-histogram": {
+      "id": "plots-histogram",
+      "name": "Histogram",
+      "docgen": {
+        "$ref": "../services/core/docgen/plots-histogram.json#/components/plots-histogram"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/plots-histogram.json#/components/plots-histogram"
+      }
+    },
+    "plots-icicleplot": {
+      "id": "plots-icicleplot",
+      "name": "IciclePlot",
+      "docgen": {
+        "$ref": "../services/core/docgen/plots-icicleplot.json#/components/plots-icicleplot"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/plots-icicleplot.json#/components/plots-icicleplot"
+      }
+    },
+    "plots-interactions": {
+      "id": "plots-interactions",
+      "name": "LinkedPanels",
+      "docgen": {
+        "$ref": "../services/core/docgen/plots-interactions.json#/components/plots-interactions"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/plots-interactions.json#/components/plots-interactions"
       }
     },
     "plots-labelplot": {
@@ -189,6 +372,100 @@
       },
       "stories": {
         "$ref": "../services/core/story-docs/plots-lineplot.json#/components/plots-lineplot"
+      }
+    },
+    "plots-networkplot": {
+      "id": "plots-networkplot",
+      "name": "NetworkPlot",
+      "docgen": {
+        "$ref": "../services/core/docgen/plots-networkplot.json#/components/plots-networkplot"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/plots-networkplot.json#/components/plots-networkplot"
+      }
+    },
+    "plots-ohlcplot": {
+      "id": "plots-ohlcplot",
+      "name": "OHLCPlot",
+      "docgen": {
+        "$ref": "../services/core/docgen/plots-ohlcplot.json#/components/plots-ohlcplot"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/plots-ohlcplot.json#/components/plots-ohlcplot"
+      }
+    },
+    "plots-polarareaplot": {
+      "id": "plots-polarareaplot",
+      "name": "PolarAreaPlot",
+      "description": "Shade the distance from the baseline to each ordered series.",
+      "docgen": {
+        "$ref": "../services/core/docgen/plots-polarareaplot.json#/components/plots-polarareaplot"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/plots-polarareaplot.json#/components/plots-polarareaplot"
+      }
+    },
+    "frames-polarplot-guides": {
+      "id": "frames-polarplot-guides",
+      "name": "Guides",
+      "docgen": {
+        "$ref": "../services/core/docgen/frames-polarplot-guides.json#/components/frames-polarplot-guides"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/frames-polarplot-guides.json#/components/frames-polarplot-guides"
+      }
+    },
+    "plots-polarlineplot": {
+      "id": "plots-polarlineplot",
+      "name": "PolarLinePlot",
+      "docgen": {
+        "$ref": "../services/core/docgen/plots-polarlineplot.json#/components/plots-polarlineplot"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/plots-polarlineplot.json#/components/plots-polarlineplot"
+      }
+    },
+    "plots-polarrangeplot": {
+      "id": "plots-polarrangeplot",
+      "name": "PolarRangePlot",
+      "description": "Shade independently projected intervals in the frame's radial domain.",
+      "docgen": {
+        "$ref": "../services/core/docgen/plots-polarrangeplot.json#/components/plots-polarrangeplot"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/plots-polarrangeplot.json#/components/plots-polarrangeplot"
+      }
+    },
+    "plots-polarscatterplot": {
+      "id": "plots-polarscatterplot",
+      "name": "PolarScatterPlot",
+      "docgen": {
+        "$ref": "../services/core/docgen/plots-polarscatterplot.json#/components/plots-polarscatterplot"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/plots-polarscatterplot.json#/components/plots-polarscatterplot"
+      }
+    },
+    "plots-radarplot": {
+      "id": "plots-radarplot",
+      "name": "RadarPlot",
+      "description": "Draw one closed profile per series on the shared ordered spokes and unit radius domain.",
+      "docgen": {
+        "$ref": "../services/core/docgen/plots-radarplot.json#/components/plots-radarplot"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/plots-radarplot.json#/components/plots-radarplot"
+      }
+    },
+    "plots-radialbarplot": {
+      "id": "plots-radialbarplot",
+      "name": "RadialBarPlot",
+      "description": "Compare values by distance from the inner radius on an ordered, zero-based polar frame.",
+      "docgen": {
+        "$ref": "../services/core/docgen/plots-radialbarplot.json#/components/plots-radialbarplot"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/plots-radialbarplot.json#/components/plots-radialbarplot"
       }
     },
     "plots-radiallabelplot": {
@@ -213,6 +490,16 @@
         "$ref": "../services/core/story-docs/plots-radiallineplot.json#/components/plots-radiallineplot"
       }
     },
+    "plots-radialtreeplot": {
+      "id": "plots-radialtreeplot",
+      "name": "RadialTreePlot",
+      "docgen": {
+        "$ref": "../services/core/docgen/plots-radialtreeplot.json#/components/plots-radialtreeplot"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/plots-radialtreeplot.json#/components/plots-radialtreeplot"
+      }
+    },
     "plots-rangebargraph": {
       "id": "plots-rangebargraph",
       "name": "RangeBarGraph",
@@ -233,6 +520,37 @@
         "$ref": "../services/core/story-docs/plots-rectplot.json#/components/plots-rectplot"
       }
     },
+    "plots-roseplot": {
+      "id": "plots-roseplot",
+      "name": "RosePlot",
+      "description": "Compare counts by equal-angle sector area. Supply scaleRadial on the zero-based polar frame.",
+      "docgen": {
+        "$ref": "../services/core/docgen/plots-roseplot.json#/components/plots-roseplot"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/plots-roseplot.json#/components/plots-roseplot"
+      }
+    },
+    "plots-ruleplot": {
+      "id": "plots-ruleplot",
+      "name": "RulePlot",
+      "docgen": {
+        "$ref": "../services/core/docgen/plots-ruleplot.json#/components/plots-ruleplot"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/plots-ruleplot.json#/components/plots-ruleplot"
+      }
+    },
+    "plots-sankeyplot": {
+      "id": "plots-sankeyplot",
+      "name": "SankeyPlot",
+      "docgen": {
+        "$ref": "../services/core/docgen/plots-sankeyplot.json#/components/plots-sankeyplot"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/plots-sankeyplot.json#/components/plots-sankeyplot"
+      }
+    },
     "plots-scatterplot": {
       "id": "plots-scatterplot",
       "name": "ScatterPlot",
@@ -243,6 +561,26 @@
         "$ref": "../services/core/story-docs/plots-scatterplot.json#/components/plots-scatterplot"
       }
     },
+    "plots-segmentplot": {
+      "id": "plots-segmentplot",
+      "name": "SegmentPlot",
+      "docgen": {
+        "$ref": "../services/core/docgen/plots-segmentplot.json#/components/plots-segmentplot"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/plots-segmentplot.json#/components/plots-segmentplot"
+      }
+    },
+    "plots-stackedareaplot": {
+      "id": "plots-stackedareaplot",
+      "name": "StackedAreaPlot",
+      "docgen": {
+        "$ref": "../services/core/docgen/plots-stackedareaplot.json#/components/plots-stackedareaplot"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/plots-stackedareaplot.json#/components/plots-stackedareaplot"
+      }
+    },
     "plots-stackedbargraph": {
       "id": "plots-stackedbargraph",
       "name": "StackedBarGraph",
@@ -251,6 +589,16 @@
       },
       "stories": {
         "$ref": "../services/core/story-docs/plots-stackedbargraph.json#/components/plots-stackedbargraph"
+      }
+    },
+    "plots-streamgraph": {
+      "id": "plots-streamgraph",
+      "name": "Streamgraph",
+      "docgen": {
+        "$ref": "../services/core/docgen/plots-streamgraph.json#/components/plots-streamgraph"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/plots-streamgraph.json#/components/plots-streamgraph"
       }
     },
     "plots-sunburstplot": {
@@ -272,6 +620,47 @@
       },
       "stories": {
         "$ref": "../services/core/story-docs/plots-treemap.json#/components/plots-treemap"
+      }
+    },
+    "plots-treeplot": {
+      "id": "plots-treeplot",
+      "name": "TreePlot",
+      "docgen": {
+        "$ref": "../services/core/docgen/plots-treeplot.json#/components/plots-treeplot"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/plots-treeplot.json#/components/plots-treeplot"
+      }
+    },
+    "plots-violinplot": {
+      "id": "plots-violinplot",
+      "name": "ViolinPlot",
+      "docgen": {
+        "$ref": "../services/core/docgen/plots-violinplot.json#/components/plots-violinplot"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/plots-violinplot.json#/components/plots-violinplot"
+      }
+    },
+    "plots-voronoiplot": {
+      "id": "plots-voronoiplot",
+      "name": "VoronoiPlot",
+      "description": "Draw bounded polygons in layer-local SVG units, using the same sites as nearest-point lookup.",
+      "docgen": {
+        "$ref": "../services/core/docgen/plots-voronoiplot.json#/components/plots-voronoiplot"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/plots-voronoiplot.json#/components/plots-voronoiplot"
+      }
+    },
+    "plots-waterfallgraph": {
+      "id": "plots-waterfallgraph",
+      "name": "WaterfallGraph",
+      "docgen": {
+        "$ref": "../services/core/docgen/plots-waterfallgraph.json#/components/plots-waterfallgraph"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/plots-waterfallgraph.json#/components/plots-waterfallgraph"
       }
     },
     "shapes-arc": {
@@ -336,6 +725,17 @@
         "$ref": "../services/core/story-docs/shapes-bullet.json#/components/shapes-bullet"
       }
     },
+    "shapes-candlestick": {
+      "id": "shapes-candlestick",
+      "name": "Candlestick",
+      "description": "All four values are SVG Y positions. The high can be above or below the low.",
+      "docgen": {
+        "$ref": "../services/core/docgen/shapes-candlestick.json#/components/shapes-candlestick"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/shapes-candlestick.json#/components/shapes-candlestick"
+      }
+    },
     "shapes-circle": {
       "id": "shapes-circle",
       "name": "Circle",
@@ -354,6 +754,17 @@
       },
       "stories": {
         "$ref": "../services/core/story-docs/shapes-dumbbell.json#/components/shapes-dumbbell"
+      }
+    },
+    "shapes-errorbar": {
+      "id": "shapes-errorbar",
+      "name": "ErrorBar",
+      "description": "Draw in SVG units. Endpoints can run in either direction. Coincident endpoints share one cap.",
+      "docgen": {
+        "$ref": "../services/core/docgen/shapes-errorbar.json#/components/shapes-errorbar"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/shapes-errorbar.json#/components/shapes-errorbar"
       }
     },
     "shapes-gridlines": {
@@ -384,6 +795,17 @@
       },
       "stories": {
         "$ref": "../services/core/story-docs/shapes-line.json#/components/shapes-line"
+      }
+    },
+    "shapes-ohlcbar": {
+      "id": "shapes-ohlcbar",
+      "name": "OHLCBar",
+      "description": "All four prices are SVG Y positions. Open extends left and close extends right in either Y direction.",
+      "docgen": {
+        "$ref": "../services/core/docgen/shapes-ohlcbar.json#/components/shapes-ohlcbar"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/shapes-ohlcbar.json#/components/shapes-ohlcbar"
       }
     },
     "shapes-polygon": {
@@ -424,6 +846,16 @@
       },
       "stories": {
         "$ref": "../services/core/story-docs/shapes-star.json#/components/shapes-star"
+      }
+    },
+    "shapes-symbol": {
+      "id": "shapes-symbol",
+      "name": "Symbol",
+      "docgen": {
+        "$ref": "../services/core/docgen/shapes-symbol.json#/components/shapes-symbol"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/shapes-symbol.json#/components/shapes-symbol"
       }
     }
   },

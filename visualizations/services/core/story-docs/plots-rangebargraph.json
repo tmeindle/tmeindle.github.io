@@ -4,7 +4,7 @@
       "id": "plots-rangebargraph",
       "name": "RangeBarGraph",
       "path": "./src/plots/RangeBarGraph/RangeBarGraph.stories.tsx",
-      "import": "import { RangeBarGraph } from 'react-visualizations';\nimport { scaleLinear } from 'd3-scale';",
+      "import": "import { RangeBarGraph } from 'react-visualizations';\nimport { scaleLinear, scaleBand } from 'd3-scale';",
       "stories": {
         "plots-rangebargraph--vertical-range-bars": {
           "id": "plots-rangebargraph--vertical-range-bars",
@@ -379,7 +379,7 @@
         "plots-rangebargraph--with-label-layer": {
           "id": "plots-rangebargraph--with-label-layer",
           "name": "With Label Layer",
-          "snippet": "const WithLabelLayer = () => (\n  <RangeBarGraph\n    width={440}\n    height={240}\n    padding={[12, 14, 10, 22]}\n    xMin={0}\n    yMin={0}\n    xMax={3}\n    yMax={25}\n    data={[\n      { x1: 0, y1: 7, y2: 15 },\n      { x1: 1, y1: 5, y2: 16 },\n      { x1: 2, y1: 8, y2: 22 },\n    ]}\n    config={{ strokeWidth: 0, fillColor: '#375aa1', barWidth: 0.86 }}\n  />\n);",
+          "snippet": "const WithLabelLayer = () => (\n  <RangeBarGraph\n    width={440}\n    height={240}\n    padding={[12, 14, 10, 22]}\n    xScale={scaleBand<CategoryKey>().domain(['Mon', 'Tue', 'Wed']).padding(0.12)}\n    yMin={0}\n    yMax={25}\n    data={[\n      { x1: 'Mon', y1: 7, y2: 15 },\n      { x1: 'Tue', y1: 5, y2: 16 },\n      { x1: 'Wed', y1: 8, y2: 22 },\n    ]}\n    config={{ strokeWidth: 0, fillColor: '#375aa1', barWidth: 90 }}\n  />\n);",
           "template": [
             "const WithLabelLayer = () => (\n  <RangeBarGraph",
             {
@@ -402,20 +402,14 @@
             },
             {
               "kind": "attr",
-              "arg": "xMin",
-              "text": "\n    xMin={0}",
+              "arg": "xScale",
+              "text": "\n    xScale={scaleBand<CategoryKey>().domain(['Mon', 'Tue', 'Wed']).padding(0.12)}",
               "space": "\n    "
             },
             {
               "kind": "attr",
               "arg": "yMin",
               "text": "\n    yMin={0}",
-              "space": "\n    "
-            },
-            {
-              "kind": "attr",
-              "arg": "xMax",
-              "text": "\n    xMax={3}",
               "space": "\n    "
             },
             {
@@ -427,13 +421,13 @@
             {
               "kind": "attr",
               "arg": "data",
-              "text": "\n    data={[\n      { x1: 0, y1: 7, y2: 15 },\n      { x1: 1, y1: 5, y2: 16 },\n      { x1: 2, y1: 8, y2: 22 },\n    ]}",
+              "text": "\n    data={[\n      { x1: 'Mon', y1: 7, y2: 15 },\n      { x1: 'Tue', y1: 5, y2: 16 },\n      { x1: 'Wed', y1: 8, y2: 22 },\n    ]}",
               "space": "\n    "
             },
             {
               "kind": "attr",
               "arg": "config",
-              "text": "\n    config={{ strokeWidth: 0, fillColor: '#375aa1', barWidth: 0.86 }}",
+              "text": "\n    config={{ strokeWidth: 0, fillColor: '#375aa1', barWidth: 90 }}",
               "space": "\n    "
             },
             {
@@ -443,9 +437,8 @@
                 "width",
                 "height",
                 "padding",
-                "xMin",
+                "xScale",
                 "yMin",
-                "xMax",
                 "yMax",
                 "data",
                 "config"
@@ -455,7 +448,8 @@
               "space": "\n    "
             },
             "\n  />\n);"
-          ]
+          ],
+          "warning": "Incomplete snippet: `CategoryKey` could not be resolved statically."
         }
       }
     }

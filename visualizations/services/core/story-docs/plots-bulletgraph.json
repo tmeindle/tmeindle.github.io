@@ -489,6 +489,38 @@
             },
             "\n  />\n);"
           ]
+        },
+        "plots-bulletgraph--missing-region": {
+          "id": "plots-bulletgraph--missing-region",
+          "name": "Missing Region",
+          "snippet": "const MissingRegion = () => (\n  <BulletGraph width={540} config={{ onClick: action('Selected region') }} />\n);",
+          "template": [
+            "const MissingRegion = () => (\n  <BulletGraph",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": " width={540}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": " config={{ onClick: action('Selected region') }}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "config"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
         }
       }
     }

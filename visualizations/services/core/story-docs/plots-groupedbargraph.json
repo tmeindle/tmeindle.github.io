@@ -1,0 +1,116 @@
+{
+  "components": {
+    "plots-groupedbargraph": {
+      "id": "plots-groupedbargraph",
+      "name": "GroupedBarGraph",
+      "path": "./src/plots/GroupedBarGraph/GroupedBarGraph.stories.tsx",
+      "import": "import { GroupedBarGraph } from 'react-visualizations';",
+      "stories": {
+        "plots-groupedbargraph--with-label-layer": {
+          "id": "plots-groupedbargraph--with-label-layer",
+          "name": "With Label Layer",
+          "snippet": "const WithLabelLayer = () => <GroupedBarGraph width={640} vertical />;",
+          "template": [
+            "const WithLabelLayer = () => <GroupedBarGraph",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": " width={640}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "vertical",
+              "text": " vertical",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "vertical"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "plots-groupedbargraph--horizontal": {
+          "id": "plots-groupedbargraph--horizontal",
+          "name": "Horizontal",
+          "snippet": "const Horizontal = () => <GroupedBarGraph width={640} vertical={false} />;",
+          "template": [
+            "const Horizontal = () => <GroupedBarGraph",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": " width={640}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "vertical",
+              "text": " vertical={false}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "vertical"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "plots-groupedbargraph--missing-members": {
+          "id": "plots-groupedbargraph--missing-members",
+          "name": "Missing Members",
+          "snippet": "const MissingMembers = () => (\n  <GroupedBarGraph width={640} vertical missingMembers />\n);",
+          "template": [
+            "const MissingMembers = () => (\n  <GroupedBarGraph",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": " width={640}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "vertical",
+              "text": " vertical",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "missingMembers",
+              "text": " missingMembers",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "vertical",
+                "missingMembers"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

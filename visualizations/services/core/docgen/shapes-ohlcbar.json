@@ -1,0 +1,658 @@
+{
+  "components": {
+    "shapes-ohlcbar": {
+      "id": "shapes-ohlcbar",
+      "path": "./src/shapes/OHLCBar/OHLCBar.stories.tsx",
+      "name": "OHLCBar",
+      "description": "All four prices are SVG Y positions. Open extends left and close extends right in either Y direction.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "OHLCBar",
+        "exportName": "default",
+        "filePath": "src/shapes/OHLCBar/index.ts",
+        "props": {
+          "id": {
+            "name": "id",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "OHLCBarProps",
+              "fileName": "src/shapes/OHLCBar/OHLCBar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "OHLCBarProps",
+                "fileName": "src/shapes/OHLCBar/OHLCBar.tsx"
+              }
+            ]
+          },
+          "role": {
+            "name": "role",
+            "required": false,
+            "type": {
+              "name": "AriaRole | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "OHLCBarProps",
+              "fileName": "src/shapes/OHLCBar/OHLCBar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "OHLCBarProps",
+                "fileName": "src/shapes/OHLCBar/OHLCBar.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "OHLCBarProps",
+              "fileName": "src/shapes/OHLCBar/OHLCBar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "OHLCBarProps",
+                "fileName": "src/shapes/OHLCBar/OHLCBar.tsx"
+              }
+            ]
+          },
+          "tabIndex": {
+            "name": "tabIndex",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "OHLCBarProps",
+              "fileName": "src/shapes/OHLCBar/OHLCBar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "OHLCBarProps",
+                "fileName": "src/shapes/OHLCBar/OHLCBar.tsx"
+              }
+            ]
+          },
+          "x": {
+            "name": "x",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "X coordinate of the vertical stem.",
+            "defaultValue": null,
+            "parent": {
+              "name": "OHLCBarProps",
+              "fileName": "src/shapes/OHLCBar/OHLCBar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "OHLCBarProps",
+                "fileName": "src/shapes/OHLCBar/OHLCBar.tsx"
+              }
+            ]
+          },
+          "width": {
+            "name": "width",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "Full horizontal span in SVG units. Each tick spans half the width.",
+            "defaultValue": null,
+            "parent": {
+              "name": "OHLCBarProps",
+              "fileName": "src/shapes/OHLCBar/OHLCBar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "OHLCBarProps",
+                "fileName": "src/shapes/OHLCBar/OHLCBar.tsx"
+              }
+            ]
+          },
+          "direction": {
+            "name": "direction",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"up\" | \"down\" | \"flat\"",
+              "value": [
+                {
+                  "value": "\"up\""
+                },
+                {
+                  "value": "\"down\""
+                },
+                {
+                  "value": "\"flat\""
+                }
+              ]
+            },
+            "description": "Original price movement. Omit to infer it from the projected positions.",
+            "defaultValue": {
+              "value": "getOHLCDirection({ open, high, low, close })"
+            },
+            "parent": {
+              "name": "OHLCBarProps",
+              "fileName": "src/shapes/OHLCBar/OHLCBar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "OHLCBarProps",
+                "fileName": "src/shapes/OHLCBar/OHLCBar.tsx"
+              }
+            ]
+          },
+          "open": {
+            "name": "open",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "OHLCValues",
+              "fileName": "src/types/ohlc/ohlc.ts"
+            },
+            "declarations": [
+              {
+                "name": "OHLCValues",
+                "fileName": "src/types/ohlc/ohlc.ts"
+              }
+            ]
+          },
+          "high": {
+            "name": "high",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "OHLCValues",
+              "fileName": "src/types/ohlc/ohlc.ts"
+            },
+            "declarations": [
+              {
+                "name": "OHLCValues",
+                "fileName": "src/types/ohlc/ohlc.ts"
+              }
+            ]
+          },
+          "low": {
+            "name": "low",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "OHLCValues",
+              "fileName": "src/types/ohlc/ohlc.ts"
+            },
+            "declarations": [
+              {
+                "name": "OHLCValues",
+                "fileName": "src/types/ohlc/ohlc.ts"
+              }
+            ]
+          },
+          "close": {
+            "name": "close",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "OHLCValues",
+              "fileName": "src/types/ohlc/ohlc.ts"
+            },
+            "declarations": [
+              {
+                "name": "OHLCValues",
+                "fileName": "src/types/ohlc/ohlc.ts"
+              }
+            ]
+          },
+          "upColor": {
+            "name": "upColor",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "OHLCColors",
+              "fileName": "src/types/ohlc/ohlc.ts"
+            },
+            "declarations": [
+              {
+                "name": "OHLCColors",
+                "fileName": "src/types/ohlc/ohlc.ts"
+              }
+            ]
+          },
+          "downColor": {
+            "name": "downColor",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "OHLCColors",
+              "fileName": "src/types/ohlc/ohlc.ts"
+            },
+            "declarations": [
+              {
+                "name": "OHLCColors",
+                "fileName": "src/types/ohlc/ohlc.ts"
+              }
+            ]
+          },
+          "flatColor": {
+            "name": "flatColor",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "OHLCColors",
+              "fileName": "src/types/ohlc/ohlc.ts"
+            },
+            "declarations": [
+              {
+                "name": "OHLCColors",
+                "fileName": "src/types/ohlc/ohlc.ts"
+              }
+            ]
+          },
+          "strokeColor": {
+            "name": "strokeColor",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ShapeStyle",
+              "fileName": "src/types/style/style.ts"
+            },
+            "declarations": [
+              {
+                "name": "ShapeStyle",
+                "fileName": "src/types/style/style.ts"
+              }
+            ]
+          },
+          "strokeWidth": {
+            "name": "strokeWidth",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "2"
+            },
+            "parent": {
+              "name": "ShapeStyle",
+              "fileName": "src/types/style/style.ts"
+            },
+            "declarations": [
+              {
+                "name": "ShapeStyle",
+                "fileName": "src/types/style/style.ts"
+              }
+            ]
+          },
+          "strokeOpacity": {
+            "name": "strokeOpacity",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ShapeStyle",
+              "fileName": "src/types/style/style.ts"
+            },
+            "declarations": [
+              {
+                "name": "ShapeStyle",
+                "fileName": "src/types/style/style.ts"
+              }
+            ]
+          },
+          "opacity": {
+            "name": "opacity",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ShapeStyle",
+              "fileName": "src/types/style/style.ts"
+            },
+            "declarations": [
+              {
+                "name": "ShapeStyle",
+                "fileName": "src/types/style/style.ts"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ShapeStyle",
+              "fileName": "src/types/style/style.ts"
+            },
+            "declarations": [
+              {
+                "name": "ShapeStyle",
+                "fileName": "src/types/style/style.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "id": {
+          "name": "id",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "role": {
+          "name": "role",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "AriaRole | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "AriaRole | undefined"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "tabIndex": {
+          "name": "tabIndex",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "x": {
+          "name": "x",
+          "description": "X coordinate of the vertical stem.",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "width": {
+          "name": "width",
+          "description": "Full horizontal span in SVG units. Each tick spans half the width.",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "direction": {
+          "name": "direction",
+          "description": "Original price movement. Omit to infer it from the projected positions.",
+          "type": {
+            "required": false,
+            "raw": "\"up\" | \"down\" | \"flat\"",
+            "name": "enum",
+            "value": [
+              "up",
+              "down",
+              "flat"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"up\" | \"down\" | \"flat\""
+            },
+            "defaultValue": {
+              "summary": "getOHLCDirection({ open, high, low, close })"
+            }
+          }
+        },
+        "open": {
+          "name": "open",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "high": {
+          "name": "high",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "low": {
+          "name": "low",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "close": {
+          "name": "close",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "upColor": {
+          "name": "upColor",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "downColor": {
+          "name": "downColor",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "flatColor": {
+          "name": "flatColor",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "strokeColor": {
+          "name": "strokeColor",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "strokeWidth": {
+          "name": "strokeWidth",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "2"
+            }
+          }
+        },
+        "strokeOpacity": {
+          "name": "strokeOpacity",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "opacity": {
+          "name": "opacity",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

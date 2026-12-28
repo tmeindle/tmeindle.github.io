@@ -10,28 +10,6 @@
         "exportName": "default",
         "filePath": "src/plots/RangeBarGraph/index.ts",
         "props": {
-          "data": {
-            "name": "data",
-            "required": true,
-            "type": {
-              "name": "RangeBarData[]",
-              "element": {
-                "name": "RangeBarData"
-              }
-            },
-            "description": "",
-            "defaultValue": null,
-            "parent": {
-              "name": "RangeBarGraphProps",
-              "fileName": "src/plots/RangeBarGraph/RangeBarGraph.tsx"
-            },
-            "declarations": [
-              {
-                "name": "RangeBarGraphProps",
-                "fileName": "src/plots/RangeBarGraph/RangeBarGraph.tsx"
-              }
-            ]
-          },
           "config": {
             "name": "config",
             "required": false,
@@ -46,26 +24,53 @@
             },
             "declarations": [
               {
-                "name": "RangeBarGraphProps",
+                "name": "TypeLiteral",
                 "fileName": "src/plots/RangeBarGraph/RangeBarGraph.tsx"
               }
             ]
           },
-          "vertical": {
-            "name": "vertical",
+          "xScale": {
+            "name": "xScale",
             "required": false,
             "type": {
-              "name": "boolean"
+              "name": "((ScaleLinear<number, number, never> | ScaleLogarithmic<number, number, never> | ScaleTime<number, number, never> | ScalePower<number, number, never> | ... 4 more ... | ScalePoint<...>) & ScaleLinear<...>) | ... 7 more ... | undefined"
             },
             "description": "",
             "defaultValue": null,
             "parent": {
-              "name": "RangeBarGraphProps",
-              "fileName": "src/plots/RangeBarGraph/RangeBarGraph.tsx"
+              "name": "CartesianPlotLayoutProps",
+              "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
             },
             "declarations": [
               {
-                "name": "RangeBarGraphProps",
+                "name": "CartesianPlotLayoutProps",
+                "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
+              },
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/plots/RangeBarGraph/RangeBarGraph.tsx"
+              }
+            ]
+          },
+          "yScale": {
+            "name": "yScale",
+            "required": false,
+            "type": {
+              "name": "((ScaleLinear<number, number, never> | ScaleLogarithmic<number, number, never> | ScaleTime<number, number, never> | ScalePower<number, number, never> | ... 4 more ... | ScalePoint<...>) & ScaleLinear<...>) | ... 7 more ... | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CartesianPlotLayoutProps",
+              "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CartesianPlotLayoutProps",
+                "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
+              },
+              {
+                "name": "TypeLiteral",
                 "fileName": "src/plots/RangeBarGraph/RangeBarGraph.tsx"
               }
             ]
@@ -203,44 +208,6 @@
               }
             ]
           },
-          "xScale": {
-            "name": "xScale",
-            "required": false,
-            "type": {
-              "name": "ContinuousScale | undefined"
-            },
-            "description": "",
-            "defaultValue": null,
-            "parent": {
-              "name": "AxisProps",
-              "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
-            },
-            "declarations": [
-              {
-                "name": "AxisProps",
-                "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
-              }
-            ]
-          },
-          "yScale": {
-            "name": "yScale",
-            "required": false,
-            "type": {
-              "name": "ContinuousScale | undefined"
-            },
-            "description": "",
-            "defaultValue": null,
-            "parent": {
-              "name": "AxisProps",
-              "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
-            },
-            "declarations": [
-              {
-                "name": "AxisProps",
-                "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
-              }
-            ]
-          },
           "xMin": {
             "name": "xMin",
             "required": false,
@@ -335,28 +302,48 @@
                 "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
               }
             ]
+          },
+          "vertical": {
+            "name": "vertical",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "RangeBarGraphProps",
+              "fileName": "src/plots/RangeBarGraph/RangeBarGraph.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/plots/RangeBarGraph/RangeBarGraph.tsx"
+              }
+            ]
+          },
+          "data": {
+            "name": "data",
+            "required": true,
+            "type": {
+              "name": "readonly VerticalRange<K>[] | readonly HorizontalRange<K>[]"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "RangeBarGraphProps",
+              "fileName": "src/plots/RangeBarGraph/RangeBarGraph.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/plots/RangeBarGraph/RangeBarGraph.tsx"
+              }
+            ]
           }
         }
       },
       "argTypes": {
-        "data": {
-          "name": "data",
-          "description": "",
-          "type": {
-            "required": true,
-            "raw": "RangeBarData[]",
-            "name": "array",
-            "value": {
-              "name": "other",
-              "value": "RangeBarData"
-            }
-          },
-          "table": {
-            "type": {
-              "summary": "RangeBarData[]"
-            }
-          }
-        },
         "config": {
           "name": "config",
           "description": "",
@@ -371,16 +358,31 @@
             }
           }
         },
-        "vertical": {
-          "name": "vertical",
+        "xScale": {
+          "name": "xScale",
           "description": "",
           "type": {
             "required": false,
-            "name": "boolean"
+            "name": "other",
+            "value": "((ScaleLinear<number, number, never> | ScaleLogarithmic<number, number, never> | ScaleTime<number, number, never> | ScalePower<number, number, never> | ... 4 more ... | ScalePoint<...>) & ScaleLinear<...>) | ... 7 more ... | undefined"
           },
           "table": {
             "type": {
-              "summary": "boolean"
+              "summary": "((ScaleLinear<number, number, never> | ScaleLogarithmic<number, number, never> | ScaleTime<number, number, never> | ScalePower<number, number, never> | ... 4 more ... | ScalePoint<...>) & ScaleLinear<...>) | ... 7 more ... | undefined"
+            }
+          }
+        },
+        "yScale": {
+          "name": "yScale",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "((ScaleLinear<number, number, never> | ScaleLogarithmic<number, number, never> | ScaleTime<number, number, never> | ScalePower<number, number, never> | ... 4 more ... | ScalePoint<...>) & ScaleLinear<...>) | ... 7 more ... | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "((ScaleLinear<number, number, never> | ScaleLogarithmic<number, number, never> | ScaleTime<number, number, never> | ScalePower<number, number, never> | ... 4 more ... | ScalePoint<...>) & ScaleLinear<...>) | ... 7 more ... | undefined"
             }
           }
         },
@@ -476,34 +478,6 @@
             }
           }
         },
-        "xScale": {
-          "name": "xScale",
-          "description": "",
-          "type": {
-            "required": false,
-            "name": "other",
-            "value": "ContinuousScale | undefined"
-          },
-          "table": {
-            "type": {
-              "summary": "ContinuousScale | undefined"
-            }
-          }
-        },
-        "yScale": {
-          "name": "yScale",
-          "description": "",
-          "type": {
-            "required": false,
-            "name": "other",
-            "value": "ContinuousScale | undefined"
-          },
-          "table": {
-            "type": {
-              "summary": "ContinuousScale | undefined"
-            }
-          }
-        },
         "xMin": {
           "name": "xMin",
           "description": "",
@@ -566,6 +540,33 @@
           "table": {
             "type": {
               "summary": "boolean"
+            }
+          }
+        },
+        "vertical": {
+          "name": "vertical",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "data": {
+          "name": "data",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "readonly VerticalRange<K>[] | readonly HorizontalRange<K>[]"
+          },
+          "table": {
+            "type": {
+              "summary": "readonly VerticalRange<K>[] | readonly HorizontalRange<K>[]"
             }
           }
         }

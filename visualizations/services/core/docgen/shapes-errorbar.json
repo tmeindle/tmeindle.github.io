@@ -1,0 +1,499 @@
+{
+  "components": {
+    "shapes-errorbar": {
+      "id": "shapes-errorbar",
+      "path": "./src/shapes/ErrorBar/ErrorBar.stories.tsx",
+      "name": "ErrorBar",
+      "description": "Draw in SVG units. Endpoints can run in either direction. Coincident endpoints share one cap.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "ErrorBar",
+        "exportName": "default",
+        "filePath": "src/shapes/ErrorBar/index.ts",
+        "props": {
+          "id": {
+            "name": "id",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ErrorBarProps",
+              "fileName": "src/shapes/ErrorBar/ErrorBar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ErrorBarProps",
+                "fileName": "src/shapes/ErrorBar/ErrorBar.tsx"
+              }
+            ]
+          },
+          "role": {
+            "name": "role",
+            "required": false,
+            "type": {
+              "name": "AriaRole | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ErrorBarProps",
+              "fileName": "src/shapes/ErrorBar/ErrorBar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ErrorBarProps",
+                "fileName": "src/shapes/ErrorBar/ErrorBar.tsx"
+              }
+            ]
+          },
+          "tabIndex": {
+            "name": "tabIndex",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ErrorBarProps",
+              "fileName": "src/shapes/ErrorBar/ErrorBar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ErrorBarProps",
+                "fileName": "src/shapes/ErrorBar/ErrorBar.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ErrorBarProps",
+              "fileName": "src/shapes/ErrorBar/ErrorBar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ErrorBarProps",
+                "fileName": "src/shapes/ErrorBar/ErrorBar.tsx"
+              }
+            ]
+          },
+          "axis": {
+            "name": "axis",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"x\" | \"y\"",
+              "value": [
+                {
+                  "value": "\"x\""
+                },
+                {
+                  "value": "\"y\""
+                }
+              ]
+            },
+            "description": "The axis along the interval. Defaults to Y for a vertical error bar.",
+            "defaultValue": {
+              "value": "'y'"
+            },
+            "parent": {
+              "name": "ErrorBarValues",
+              "fileName": "src/shapes/ErrorBar/ErrorBar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ErrorBarValues",
+                "fileName": "src/shapes/ErrorBar/ErrorBar.tsx"
+              }
+            ]
+          },
+          "position": {
+            "name": "position",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "Coordinate on the perpendicular axis.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ErrorBarValues",
+              "fileName": "src/shapes/ErrorBar/ErrorBar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ErrorBarValues",
+                "fileName": "src/shapes/ErrorBar/ErrorBar.tsx"
+              }
+            ]
+          },
+          "low": {
+            "name": "low",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ErrorBarValues",
+              "fileName": "src/shapes/ErrorBar/ErrorBar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ErrorBarValues",
+                "fileName": "src/shapes/ErrorBar/ErrorBar.tsx"
+              }
+            ]
+          },
+          "high": {
+            "name": "high",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ErrorBarValues",
+              "fileName": "src/shapes/ErrorBar/ErrorBar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ErrorBarValues",
+                "fileName": "src/shapes/ErrorBar/ErrorBar.tsx"
+              }
+            ]
+          },
+          "capSize": {
+            "name": "capSize",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Full length of each perpendicular cap in SVG units. Defaults to 10. Zero removes the caps.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ErrorBarStyle",
+              "fileName": "src/shapes/ErrorBar/ErrorBar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ErrorBarStyle",
+                "fileName": "src/shapes/ErrorBar/ErrorBar.tsx"
+              }
+            ]
+          },
+          "strokeColor": {
+            "name": "strokeColor",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'black'"
+            },
+            "parent": {
+              "name": "ShapeStyle",
+              "fileName": "src/types/style/style.ts"
+            },
+            "declarations": [
+              {
+                "name": "ShapeStyle",
+                "fileName": "src/types/style/style.ts"
+              }
+            ]
+          },
+          "strokeWidth": {
+            "name": "strokeWidth",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "1.5"
+            },
+            "parent": {
+              "name": "ShapeStyle",
+              "fileName": "src/types/style/style.ts"
+            },
+            "declarations": [
+              {
+                "name": "ShapeStyle",
+                "fileName": "src/types/style/style.ts"
+              }
+            ]
+          },
+          "strokeOpacity": {
+            "name": "strokeOpacity",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ShapeStyle",
+              "fileName": "src/types/style/style.ts"
+            },
+            "declarations": [
+              {
+                "name": "ShapeStyle",
+                "fileName": "src/types/style/style.ts"
+              }
+            ]
+          },
+          "opacity": {
+            "name": "opacity",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ShapeStyle",
+              "fileName": "src/types/style/style.ts"
+            },
+            "declarations": [
+              {
+                "name": "ShapeStyle",
+                "fileName": "src/types/style/style.ts"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ShapeStyle",
+              "fileName": "src/types/style/style.ts"
+            },
+            "declarations": [
+              {
+                "name": "ShapeStyle",
+                "fileName": "src/types/style/style.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "id": {
+          "name": "id",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "role": {
+          "name": "role",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "AriaRole | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "AriaRole | undefined"
+            }
+          }
+        },
+        "tabIndex": {
+          "name": "tabIndex",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "axis": {
+          "name": "axis",
+          "description": "The axis along the interval. Defaults to Y for a vertical error bar.",
+          "type": {
+            "required": false,
+            "raw": "\"x\" | \"y\"",
+            "name": "enum",
+            "value": [
+              "x",
+              "y"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"x\" | \"y\""
+            },
+            "defaultValue": {
+              "summary": "'y'"
+            }
+          }
+        },
+        "position": {
+          "name": "position",
+          "description": "Coordinate on the perpendicular axis.",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "low": {
+          "name": "low",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "high": {
+          "name": "high",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "capSize": {
+          "name": "capSize",
+          "description": "Full length of each perpendicular cap in SVG units. Defaults to 10. Zero removes the caps.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "strokeColor": {
+          "name": "strokeColor",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'black'"
+            }
+          }
+        },
+        "strokeWidth": {
+          "name": "strokeWidth",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "1.5"
+            }
+          }
+        },
+        "strokeOpacity": {
+          "name": "strokeOpacity",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "opacity": {
+          "name": "opacity",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

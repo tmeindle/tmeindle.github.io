@@ -1,0 +1,195 @@
+{
+  "components": {
+    "plots-polarareaplot": {
+      "id": "plots-polarareaplot",
+      "name": "PolarAreaPlot",
+      "path": "./src/plots/PolarAreaPlot/PolarAreaPlot.stories.tsx",
+      "import": "import { PolarAreaPlot } from 'react-visualizations';\nimport { demand } from './stories';\nimport { action } from 'storybook/actions';",
+      "stories": {
+        "plots-polarareaplot--daily-demand": {
+          "id": "plots-polarareaplot--daily-demand",
+          "name": "Daily Demand",
+          "snippet": "const DailyDemand = () => (\n  <PolarAreaPlot\n    data={demand}\n    baseline={20}\n    closed\n    width={400}\n    height={360}\n    config={{ onClick: action('Select demand series') }}\n  />\n);",
+          "template": [
+            "const DailyDemand = () => (\n  <PolarAreaPlot",
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={demand}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "baseline",
+              "text": "\n    baseline={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "closed",
+              "text": "\n    closed",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={400}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={360}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{ onClick: action('Select demand series') }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data",
+                "baseline",
+                "closed",
+                "width",
+                "height",
+                "config"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-polarareaplot--evening": {
+          "id": "plots-polarareaplot--evening",
+          "name": "Evening",
+          "snippet": "const Evening = () => (\n  <PolarAreaPlot\n    data={[{ id: 'Workshop', points: demand[0].points.slice(4) }]}\n    baseline={20}\n    closed={false}\n    width={400}\n    height={360}\n    config={{ onClick: action('Select demand series') }}\n  />\n);",
+          "template": [
+            "const Evening = () => (\n  <PolarAreaPlot",
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[{ id: 'Workshop', points: demand[0].points.slice(4) }]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "baseline",
+              "text": "\n    baseline={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "closed",
+              "text": "\n    closed={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={400}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={360}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{ onClick: action('Select demand series') }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data",
+                "baseline",
+                "closed",
+                "width",
+                "height",
+                "config"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-polarareaplot--morning-shift": {
+          "id": "plots-polarareaplot--morning-shift",
+          "name": "Morning Shift",
+          "snippet": "const MorningShift = () => (\n  <PolarAreaPlot\n    data={[{ id: 'Workshop', points: demand[0].points.slice(1, 5) }]}\n    baseline={40}\n    closed={false}\n    width={400}\n    height={360}\n    config={{ ...DailyDemand.args?.config, fillColor: '#da782a', fillOpacity: 0.65 }}\n  />\n);",
+          "template": [
+            "const MorningShift = () => (\n  <PolarAreaPlot",
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[{ id: 'Workshop', points: demand[0].points.slice(1, 5) }]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "baseline",
+              "text": "\n    baseline={40}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "closed",
+              "text": "\n    closed={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={400}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={360}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{ ...DailyDemand.args?.config, fillColor: '#da782a', fillOpacity: 0.65 }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data",
+                "baseline",
+                "closed",
+                "width",
+                "height",
+                "config"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Show only the load above 40 kW between 3 AM and noon.",
+          "warning": "Incomplete snippet: `...DailyDemand.args?.config`, `DailyDemand` could not be resolved statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

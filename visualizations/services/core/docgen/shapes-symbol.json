@@ -1,0 +1,840 @@
+{
+  "components": {
+    "shapes-symbol": {
+      "id": "shapes-symbol",
+      "path": "./src/shapes/Symbol/Symbol.stories.tsx",
+      "name": "Symbol",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Symbol",
+        "exportName": "default",
+        "filePath": "src/shapes/Symbol/index.ts",
+        "props": {
+          "id": {
+            "name": "id",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ShapeMarkProps",
+              "fileName": "src/components/ShapeMark/ShapeMark.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ShapeMarkProps",
+                "fileName": "src/components/ShapeMark/ShapeMark.tsx"
+              }
+            ]
+          },
+          "role": {
+            "name": "role",
+            "required": false,
+            "type": {
+              "name": "AriaRole | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ShapeMarkProps",
+              "fileName": "src/components/ShapeMark/ShapeMark.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ShapeMarkProps",
+                "fileName": "src/components/ShapeMark/ShapeMark.tsx"
+              }
+            ]
+          },
+          "tabIndex": {
+            "name": "tabIndex",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ShapeMarkProps",
+              "fileName": "src/components/ShapeMark/ShapeMark.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ShapeMarkProps",
+                "fileName": "src/components/ShapeMark/ShapeMark.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ShapeMarkProps",
+              "fileName": "src/components/ShapeMark/ShapeMark.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ShapeMarkProps",
+                "fileName": "src/components/ShapeMark/ShapeMark.tsx"
+              }
+            ]
+          },
+          "isTooltipActive": {
+            "name": "isTooltipActive",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ShapeMarkProps",
+              "fileName": "src/components/ShapeMark/ShapeMark.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ShapeMarkProps",
+                "fileName": "src/components/ShapeMark/ShapeMark.tsx"
+              }
+            ]
+          },
+          "tooltipContent": {
+            "name": "tooltipContent",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ShapeMarkProps",
+              "fileName": "src/components/ShapeMark/ShapeMark.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ShapeMarkProps",
+                "fileName": "src/components/ShapeMark/ShapeMark.tsx"
+              }
+            ]
+          },
+          "tooltipStyle": {
+            "name": "tooltipStyle",
+            "required": false,
+            "type": {
+              "name": "TooltipStyle"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ShapeMarkProps",
+              "fileName": "src/components/ShapeMark/ShapeMark.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ShapeMarkProps",
+                "fileName": "src/components/ShapeMark/ShapeMark.tsx"
+              }
+            ]
+          },
+          "fillColor": {
+            "name": "fillColor",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'#000'"
+            },
+            "parent": {
+              "name": "ShapeStyle",
+              "fileName": "src/types/style/style.ts"
+            },
+            "declarations": [
+              {
+                "name": "ShapeStyle",
+                "fileName": "src/types/style/style.ts"
+              }
+            ]
+          },
+          "fillOpacity": {
+            "name": "fillOpacity",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ShapeStyle",
+              "fileName": "src/types/style/style.ts"
+            },
+            "declarations": [
+              {
+                "name": "ShapeStyle",
+                "fileName": "src/types/style/style.ts"
+              }
+            ]
+          },
+          "strokeColor": {
+            "name": "strokeColor",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'none'"
+            },
+            "parent": {
+              "name": "ShapeStyle",
+              "fileName": "src/types/style/style.ts"
+            },
+            "declarations": [
+              {
+                "name": "ShapeStyle",
+                "fileName": "src/types/style/style.ts"
+              }
+            ]
+          },
+          "strokeWidth": {
+            "name": "strokeWidth",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "0"
+            },
+            "parent": {
+              "name": "ShapeStyle",
+              "fileName": "src/types/style/style.ts"
+            },
+            "declarations": [
+              {
+                "name": "ShapeStyle",
+                "fileName": "src/types/style/style.ts"
+              }
+            ]
+          },
+          "strokeOpacity": {
+            "name": "strokeOpacity",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ShapeStyle",
+              "fileName": "src/types/style/style.ts"
+            },
+            "declarations": [
+              {
+                "name": "ShapeStyle",
+                "fileName": "src/types/style/style.ts"
+              }
+            ]
+          },
+          "strokeDasharray": {
+            "name": "strokeDasharray",
+            "required": false,
+            "type": {
+              "name": "string | number[] | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ShapeStyle",
+              "fileName": "src/types/style/style.ts"
+            },
+            "declarations": [
+              {
+                "name": "ShapeStyle",
+                "fileName": "src/types/style/style.ts"
+              }
+            ]
+          },
+          "opacity": {
+            "name": "opacity",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ShapeStyle",
+              "fileName": "src/types/style/style.ts"
+            },
+            "declarations": [
+              {
+                "name": "ShapeStyle",
+                "fileName": "src/types/style/style.ts"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ShapeStyle",
+              "fileName": "src/types/style/style.ts"
+            },
+            "declarations": [
+              {
+                "name": "ShapeStyle",
+                "fileName": "src/types/style/style.ts"
+              }
+            ]
+          },
+          "sides": {
+            "name": "sides",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Polygon sides, star points or asterisk arms. Defaults to six.",
+            "defaultValue": {
+              "value": "6"
+            },
+            "parent": {
+              "name": "SymbolStyle",
+              "fileName": "src/types/symbol/symbol.ts"
+            },
+            "declarations": [
+              {
+                "name": "SymbolStyle",
+                "fileName": "src/types/symbol/symbol.ts"
+              }
+            ]
+          },
+          "rotation": {
+            "name": "rotation",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Clockwise degrees for polygons, stars and asterisks.",
+            "defaultValue": {
+              "value": "0"
+            },
+            "parent": {
+              "name": "SymbolStyle",
+              "fileName": "src/types/symbol/symbol.ts"
+            },
+            "declarations": [
+              {
+                "name": "SymbolStyle",
+                "fileName": "src/types/symbol/symbol.ts"
+              }
+            ]
+          },
+          "innerRadius": {
+            "name": "innerRadius",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Fraction of the outer radius for rings, stars and asterisks.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SymbolStyle",
+              "fileName": "src/types/symbol/symbol.ts"
+            },
+            "declarations": [
+              {
+                "name": "SymbolStyle",
+                "fileName": "src/types/symbol/symbol.ts"
+              }
+            ]
+          },
+          "armWidth": {
+            "name": "armWidth",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Asterisk arm width in SVG units.",
+            "defaultValue": {
+              "value": "4"
+            },
+            "parent": {
+              "name": "SymbolStyle",
+              "fileName": "src/types/symbol/symbol.ts"
+            },
+            "declarations": [
+              {
+                "name": "SymbolStyle",
+                "fileName": "src/types/symbol/symbol.ts"
+              }
+            ]
+          },
+          "radius": {
+            "name": "radius",
+            "required": false,
+            "type": {
+              "name": "number | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SymbolSize",
+              "fileName": "src/shapes/Symbol/Symbol.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/shapes/Symbol/Symbol.tsx"
+              }
+            ]
+          },
+          "area": {
+            "name": "area",
+            "required": false,
+            "type": {
+              "name": "number | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SymbolSize",
+              "fileName": "src/shapes/Symbol/Symbol.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/shapes/Symbol/Symbol.tsx"
+              }
+            ]
+          },
+          "type": {
+            "name": "type",
+            "required": false,
+            "type": {
+              "name": "SymbolType | undefined"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'circle'"
+            },
+            "parent": {
+              "name": "SymbolProps",
+              "fileName": "src/shapes/Symbol/Symbol.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/shapes/Symbol/Symbol.tsx"
+              }
+            ]
+          },
+          "cx": {
+            "name": "cx",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Center in the current SVG coordinate system. Defaults to the origin.",
+            "defaultValue": {
+              "value": "0"
+            },
+            "parent": {
+              "name": "SymbolProps",
+              "fileName": "src/shapes/Symbol/Symbol.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/shapes/Symbol/Symbol.tsx"
+              }
+            ]
+          },
+          "cy": {
+            "name": "cy",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "0"
+            },
+            "parent": {
+              "name": "SymbolProps",
+              "fileName": "src/shapes/Symbol/Symbol.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/shapes/Symbol/Symbol.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "id": {
+          "name": "id",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "role": {
+          "name": "role",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "AriaRole | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "AriaRole | undefined"
+            }
+          }
+        },
+        "tabIndex": {
+          "name": "tabIndex",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "isTooltipActive": {
+          "name": "isTooltipActive",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "tooltipContent": {
+          "name": "tooltipContent",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "tooltipStyle": {
+          "name": "tooltipStyle",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "TooltipStyle"
+          },
+          "table": {
+            "type": {
+              "summary": "TooltipStyle"
+            }
+          }
+        },
+        "fillColor": {
+          "name": "fillColor",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'#000'"
+            }
+          }
+        },
+        "fillOpacity": {
+          "name": "fillOpacity",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "strokeColor": {
+          "name": "strokeColor",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'none'"
+            }
+          }
+        },
+        "strokeWidth": {
+          "name": "strokeWidth",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "0"
+            }
+          }
+        },
+        "strokeOpacity": {
+          "name": "strokeOpacity",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "strokeDasharray": {
+          "name": "strokeDasharray",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "string | number[] | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "string | number[] | undefined"
+            }
+          }
+        },
+        "opacity": {
+          "name": "opacity",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "sides": {
+          "name": "sides",
+          "description": "Polygon sides, star points or asterisk arms. Defaults to six.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "6"
+            }
+          }
+        },
+        "rotation": {
+          "name": "rotation",
+          "description": "Clockwise degrees for polygons, stars and asterisks.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "0"
+            }
+          }
+        },
+        "innerRadius": {
+          "name": "innerRadius",
+          "description": "Fraction of the outer radius for rings, stars and asterisks.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "armWidth": {
+          "name": "armWidth",
+          "description": "Asterisk arm width in SVG units.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "4"
+            }
+          }
+        },
+        "radius": {
+          "name": "radius",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "number | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "number | undefined"
+            }
+          }
+        },
+        "area": {
+          "name": "area",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "number | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "number | undefined"
+            }
+          }
+        },
+        "type": {
+          "name": "type",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "SymbolType | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "SymbolType | undefined"
+            },
+            "defaultValue": {
+              "summary": "'circle'"
+            }
+          }
+        },
+        "cx": {
+          "name": "cx",
+          "description": "Center in the current SVG coordinate system. Defaults to the origin.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "0"
+            }
+          }
+        },
+        "cy": {
+          "name": "cy",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "0"
+            }
+          }
+        }
+      }
+    }
+  }
+}

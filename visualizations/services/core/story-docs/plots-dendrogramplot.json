@@ -1,0 +1,139 @@
+{
+  "components": {
+    "plots-dendrogramplot": {
+      "id": "plots-dendrogramplot",
+      "name": "DendrogramPlot",
+      "path": "./src/plots/DendrogramPlot/DendrogramPlot.stories.tsx",
+      "import": "import { DendrogramPlot } from 'react-visualizations';\nimport { library, routes } from './stories';",
+      "stories": {
+        "plots-dendrogramplot--by-branch": {
+          "id": "plots-dendrogramplot--by-branch",
+          "name": "By Branch",
+          "snippet": "const ByBranch = () => <DendrogramPlot width={580} />;",
+          "template": [
+            "const ByBranch = () => <DendrogramPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": " width={580}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "plots-dendrogramplot--library-sections": {
+          "id": "plots-dendrogramplot--library-sections",
+          "name": "Library Sections",
+          "snippet": "const LibrarySections = () => (\n  <DendrogramPlot\n    width={580}\n    data={library}\n    title=\"Library sections\"\n    height={290}\n  />\n);",
+          "template": [
+            "const LibrarySections = () => (\n  <DendrogramPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={580}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={library}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Library sections\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={290}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "data",
+                "title",
+                "height"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Two equal branches use separate colors for fiction and nonfiction."
+        },
+        "plots-dendrogramplot--transit-routes": {
+          "id": "plots-dendrogramplot--transit-routes",
+          "name": "Transit Routes",
+          "snippet": "const TransitRoutes = () => (\n  <DendrogramPlot\n    width={580}\n    data={routes}\n    title=\"Routes from Central\"\n    height={290}\n    config={{ radius: 5 }}\n  />\n);",
+          "template": [
+            "const TransitRoutes = () => (\n  <DendrogramPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={580}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={routes}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Routes from Central\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={290}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{ radius: 5 }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "data",
+                "title",
+                "height",
+                "config"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Market is one stop from Central. The airport terminals are four stops away."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

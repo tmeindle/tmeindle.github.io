@@ -125,6 +125,38 @@
             "\n  />\n);"
           ],
           "description": "With 1.5 IQR fences, the score of 120 in Class A appears as an outlier."
+        },
+        "plots-boxplot--missing-class": {
+          "id": "plots-boxplot--missing-class",
+          "name": "Missing Class",
+          "snippet": "const MissingClass = () => (\n  <BoxPlot width={540} config={{ onClick: action('Selected class') }} />\n);",
+          "template": [
+            "const MissingClass = () => (\n  <BoxPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": " width={540}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": " config={{ onClick: action('Selected class') }}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "config"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
         }
       }
     }

@@ -4,7 +4,7 @@
       "id": "plots-stackedbargraph",
       "name": "StackedBarGraph",
       "path": "./src/plots/StackedBarGraph/StackedBarGraph.stories.tsx",
-      "import": "import { StackedBarGraph } from 'react-visualizations';\nimport { scaleLinear } from 'd3-scale';\nimport { action } from 'storybook/actions';",
+      "import": "import { StackedBarGraph } from 'react-visualizations';\nimport { scaleLinear, scaleBand } from 'd3-scale';\nimport { action } from 'storybook/actions';\nimport { createColorScale } from '../../helpers/createColorScale';",
       "stories": {
         "plots-stackedbargraph--simple-vertical-stacked-bar-graph": {
           "id": "plots-stackedbargraph--simple-vertical-stacked-bar-graph",
@@ -823,7 +823,7 @@
         "plots-stackedbargraph--with-label-layer": {
           "id": "plots-stackedbargraph--with-label-layer",
           "name": "With Label Layer",
-          "snippet": "const WithLabelLayer = () => (\n  <StackedBarGraph\n    width={440}\n    height={240}\n    padding={[12, 14, 10, 22]}\n    xMin={0}\n    yMin={0}\n    vertical\n    xMax={3}\n    yMax={80}\n    data={[\n      { x: 0, y: [32, 13, 25] },\n      { x: 1, y: [20, 30, 15] },\n      { x: 2, y: [10, 27, 40] },\n    ]}\n    config={{ strokeWidth: 0, defaultBarWidth: 0.84, gap: 1, colorScale: ['#183a61', '#0c706a', '#92431e'] }}\n  />\n);",
+          "snippet": "const WithLabelLayer = () => (\n  <StackedBarGraph\n    width={440}\n    height={240}\n    padding={[12, 14, 10, 22]}\n    xScale={scaleBand<CategoryKey>().domain(['North', 'South', 'West']).padding(0.16)}\n    yMin={0}\n    vertical\n    yMax={80}\n    data={[\n      { x: 'North', y: [32, 13, 25] },\n      { x: 'South', y: [20, 30, 15] },\n      { x: 'West', y: [10, 27, 40] },\n    ]}\n    config={{\n      strokeWidth: 0,\n      gap: 1,\n      seriesKeys: ['Design', 'Build', 'Review'],\n      colorScale: createColorScale({\n        kind: 'categorical',\n        domain: ['Design', 'Build', 'Review'],\n        palette: ['#183a61', '#0c706a', '#92431e'],\n        unknown: '#758393',\n      }),\n    }}\n  />\n);",
           "template": [
             "const WithLabelLayer = () => (\n  <StackedBarGraph",
             {
@@ -846,8 +846,8 @@
             },
             {
               "kind": "attr",
-              "arg": "xMin",
-              "text": "\n    xMin={0}",
+              "arg": "xScale",
+              "text": "\n    xScale={scaleBand<CategoryKey>().domain(['North', 'South', 'West']).padding(0.16)}",
               "space": "\n    "
             },
             {
@@ -864,12 +864,6 @@
             },
             {
               "kind": "attr",
-              "arg": "xMax",
-              "text": "\n    xMax={3}",
-              "space": "\n    "
-            },
-            {
-              "kind": "attr",
               "arg": "yMax",
               "text": "\n    yMax={80}",
               "space": "\n    "
@@ -877,13 +871,13 @@
             {
               "kind": "attr",
               "arg": "data",
-              "text": "\n    data={[\n      { x: 0, y: [32, 13, 25] },\n      { x: 1, y: [20, 30, 15] },\n      { x: 2, y: [10, 27, 40] },\n    ]}",
+              "text": "\n    data={[\n      { x: 'North', y: [32, 13, 25] },\n      { x: 'South', y: [20, 30, 15] },\n      { x: 'West', y: [10, 27, 40] },\n    ]}",
               "space": "\n    "
             },
             {
               "kind": "attr",
               "arg": "config",
-              "text": "\n    config={{ strokeWidth: 0, defaultBarWidth: 0.84, gap: 1, colorScale: ['#183a61', '#0c706a', '#92431e'] }}",
+              "text": "\n    config={{\n      strokeWidth: 0,\n      gap: 1,\n      seriesKeys: ['Design', 'Build', 'Review'],\n      colorScale: createColorScale({\n        kind: 'categorical',\n        domain: ['Design', 'Build', 'Review'],\n        palette: ['#183a61', '#0c706a', '#92431e'],\n        unknown: '#758393',\n      }),\n    }}",
               "space": "\n    "
             },
             {
@@ -893,10 +887,9 @@
                 "width",
                 "height",
                 "padding",
-                "xMin",
+                "xScale",
                 "yMin",
                 "vertical",
-                "xMax",
                 "yMax",
                 "data",
                 "config"
@@ -906,7 +899,8 @@
               "space": "\n    "
             },
             "\n  />\n);"
-          ]
+          ],
+          "warning": "Incomplete snippet: `CategoryKey` could not be resolved statically."
         }
       }
     }

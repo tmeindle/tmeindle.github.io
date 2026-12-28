@@ -4,8 +4,76 @@
       "id": "plots-lineplot",
       "name": "LinePlot",
       "path": "./src/plots/LinePlot/LinePlot.stories.tsx",
-      "import": "import { LinePlot } from 'react-visualizations';\nimport { generateSineWaveData } from './stories';\nimport { scaleLinear, scaleTime, scaleLog, scalePow, scaleSymlog } from 'd3-scale';\nimport styles from './stories/styles.module.scss';\nimport { action } from 'storybook/actions';",
+      "import": "import { LinePlot } from 'react-visualizations';\nimport { scaleBand, scaleLinear, scaleTime, scaleLog, scalePow, scaleSymlog } from 'd3-scale';\nimport { generateSineWaveData } from './stories';\nimport styles from './stories/styles.module.scss';\nimport { action } from 'storybook/actions';",
       "stories": {
+        "plots-lineplot--quarterly-orders": {
+          "id": "plots-lineplot--quarterly-orders",
+          "name": "Quarterly Orders",
+          "snippet": "const QuarterlyOrders = () => (\n  <LinePlot\n    width={480}\n    height={200}\n    padding={24}\n    xScale={scaleBand<CategoryKey>().domain(['Q1', 'Q2', 'Q3', 'Q4'])}\n    yMin={0}\n    yMax={100}\n    data={[\n      {\n        points: [\n          { x: 'Q1', y: 45 },\n          { x: 'Q2', y: 65 },\n          { x: 'Excluded', y: 30 },\n          { x: 'Q3', y: 50 },\n          { x: 'Q4', y: 90 },\n        ],\n        style: { strokeColor: '#176c82', strokeWidth: 3 },\n      },\n    ]}\n  />\n);",
+          "template": [
+            "const QuarterlyOrders = () => (\n  <LinePlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={480}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={200}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={24}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xScale",
+              "text": "\n    xScale={scaleBand<CategoryKey>().domain(['Q1', 'Q2', 'Q3', 'Q4'])}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yMin",
+              "text": "\n    yMin={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yMax",
+              "text": "\n    yMax={100}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[\n      {\n        points: [\n          { x: 'Q1', y: 45 },\n          { x: 'Q2', y: 65 },\n          { x: 'Excluded', y: 30 },\n          { x: 'Q3', y: 50 },\n          { x: 'Q4', y: 90 },\n        ],\n        style: { strokeColor: '#176c82', strokeWidth: 3 },\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "xScale",
+                "yMin",
+                "yMax",
+                "data"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `CategoryKey` could not be resolved statically."
+        },
         "plots-lineplot--basic-line-plot": {
           "id": "plots-lineplot--basic-line-plot",
           "name": "Basic Line Plot",

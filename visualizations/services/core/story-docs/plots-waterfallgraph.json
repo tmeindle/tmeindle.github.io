@@ -1,0 +1,132 @@
+{
+  "components": {
+    "plots-waterfallgraph": {
+      "id": "plots-waterfallgraph",
+      "name": "WaterfallGraph",
+      "path": "./src/plots/WaterfallGraph/WaterfallGraph.stories.tsx",
+      "import": "import { WaterfallGraph } from 'react-visualizations';\nimport { ledger } from './stories';\nimport { action } from 'storybook/actions';",
+      "stories": {
+        "plots-waterfallgraph--with-label-layer": {
+          "id": "plots-waterfallgraph--with-label-layer",
+          "name": "With Label Layer",
+          "snippet": "const WithLabelLayer = () => (\n  <WaterfallGraph\n    width={720}\n    data={ledger}\n    config={{ onClick: action('Selected step') }}\n  />\n);",
+          "template": [
+            "const WithLabelLayer = () => (\n  <WaterfallGraph",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={720}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={ledger}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{ onClick: action('Selected step') }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "data",
+                "config"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-waterfallgraph--without-connectors": {
+          "id": "plots-waterfallgraph--without-connectors",
+          "name": "Without Connectors",
+          "snippet": "const WithoutConnectors = () => (\n  <WaterfallGraph width={720} data={ledger} config={{ connector: false }} />\n);",
+          "template": [
+            "const WithoutConnectors = () => (\n  <WaterfallGraph",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": " width={720}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": " data={ledger}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": " config={{ connector: false }}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "data",
+                "config"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "plots-waterfallgraph--operating-loss": {
+          "id": "plots-waterfallgraph--operating-loss",
+          "name": "Operating Loss",
+          "snippet": "const OperatingLoss = () => (\n  <WaterfallGraph\n    width={720}\n    data={[\n      { name: 'Opening', x: 'Opening', kind: 'total' },\n      { name: 'Orders', x: 'Orders', y: 20 },\n      { name: 'Supplies', x: 'Supplies', y: -35 },\n      { name: 'Wages', x: 'Wages', y: -30 },\n      { name: 'Closing', x: 'Closing', kind: 'total' },\n    ]}\n    config={{ ...WithLabelLayer.args?.config, startValue: 70 }}\n  />\n);",
+          "template": [
+            "const OperatingLoss = () => (\n  <WaterfallGraph",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={720}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[\n      { name: 'Opening', x: 'Opening', kind: 'total' },\n      { name: 'Orders', x: 'Orders', y: 20 },\n      { name: 'Supplies', x: 'Supplies', y: -35 },\n      { name: 'Wages', x: 'Wages', y: -30 },\n      { name: 'Closing', x: 'Closing', kind: 'total' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{ ...WithLabelLayer.args?.config, startValue: 70 }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "data",
+                "config"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "The balance falls from $70k to $25k despite $20k in orders.",
+          "warning": "Incomplete snippet: `...WithLabelLayer.args?.config`, `WithLabelLayer` could not be resolved statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,810 @@
+{
+  "components": {
+    "components-legend": {
+      "id": "components-legend",
+      "path": "./src/components/Legend/Legend.stories.tsx",
+      "name": "Legend",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Legend",
+        "exportName": "default",
+        "filePath": "src/components/Legend/index.ts",
+        "props": {
+          "direction": {
+            "name": "direction",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"row\" | \"column\"",
+              "value": [
+                {
+                  "value": "\"row\""
+                },
+                {
+                  "value": "\"column\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CommonProps",
+              "fileName": "src/components/Legend/Legend.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CommonProps",
+                "fileName": "src/components/Legend/Legend.tsx"
+              }
+            ]
+          },
+          "gap": {
+            "name": "gap",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CommonProps",
+              "fileName": "src/components/Legend/Legend.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CommonProps",
+                "fileName": "src/components/Legend/Legend.tsx"
+              }
+            ]
+          },
+          "sampleGap": {
+            "name": "sampleGap",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CommonProps",
+              "fileName": "src/components/Legend/Legend.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CommonProps",
+                "fileName": "src/components/Legend/Legend.tsx"
+              }
+            ]
+          },
+          "labelStyle": {
+            "name": "labelStyle",
+            "required": false,
+            "type": {
+              "name": "Pick<LabelLayoutOptions, \"fontFamily\" | \"fontWeight\" | \"fontStyle\" | \"fontSize\" | \"lineHeight\" | \"fillColor\">"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CommonProps",
+              "fileName": "src/components/Legend/Legend.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CommonProps",
+                "fileName": "src/components/Legend/Legend.tsx"
+              }
+            ]
+          },
+          "aria-label": {
+            "name": "aria-label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CommonProps",
+              "fileName": "src/components/Legend/Legend.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CommonProps",
+                "fileName": "src/components/Legend/Legend.tsx"
+              }
+            ]
+          },
+          "onExtentChange": {
+            "name": "onExtentChange",
+            "required": false,
+            "type": {
+              "name": "(extent: LegendExtent) => void"
+            },
+            "description": "Required box including padding, reported after measurement and reflow.",
+            "defaultValue": null,
+            "parent": {
+              "name": "CommonProps",
+              "fileName": "src/components/Legend/Legend.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CommonProps",
+                "fileName": "src/components/Legend/Legend.tsx"
+              }
+            ]
+          },
+          "top": {
+            "name": "top",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "0"
+            },
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/frames/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/frames/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "left": {
+            "name": "left",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "0"
+            },
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/frames/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/frames/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "width": {
+            "name": "width",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/frames/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/frames/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "height": {
+            "name": "height",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/frames/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/frames/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "padding": {
+            "name": "padding",
+            "required": false,
+            "type": {
+              "name": "number | number[] | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/frames/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/frames/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/frames/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/frames/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "zIndex": {
+            "name": "zIndex",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/frames/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/frames/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "items": {
+            "name": "items",
+            "required": false,
+            "type": {
+              "name": "readonly LegendItem[] | undefined",
+              "element": {
+                "name": "LegendItem"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ItemProps",
+              "fileName": "src/components/Legend/Legend.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ItemProps",
+                "fileName": "src/components/Legend/Legend.tsx"
+              }
+            ]
+          },
+          "hiddenIds": {
+            "name": "hiddenIds",
+            "required": false,
+            "type": {
+              "name": "readonly Id[]",
+              "element": {
+                "name": "Id"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ItemProps",
+              "fileName": "src/components/Legend/Legend.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ItemProps",
+                "fileName": "src/components/Legend/Legend.tsx"
+              }
+            ]
+          },
+          "highlightedId": {
+            "name": "highlightedId",
+            "required": false,
+            "type": {
+              "name": "Id | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ItemProps",
+              "fileName": "src/components/Legend/Legend.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ItemProps",
+                "fileName": "src/components/Legend/Legend.tsx"
+              }
+            ]
+          },
+          "onToggle": {
+            "name": "onToggle",
+            "required": false,
+            "type": {
+              "name": "(id: Id) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ItemProps",
+              "fileName": "src/components/Legend/Legend.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ItemProps",
+                "fileName": "src/components/Legend/Legend.tsx"
+              }
+            ]
+          },
+          "onHighlight": {
+            "name": "onHighlight",
+            "required": false,
+            "type": {
+              "name": "(id: Id | undefined) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ItemProps",
+              "fileName": "src/components/Legend/Legend.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ItemProps",
+                "fileName": "src/components/Legend/Legend.tsx"
+              }
+            ]
+          },
+          "scale": {
+            "name": "scale",
+            "required": false,
+            "type": {
+              "name": "NumericColorScale | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ScaleProps",
+              "fileName": "src/components/Legend/Legend.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ScaleProps",
+                "fileName": "src/components/Legend/Legend.tsx"
+              }
+            ]
+          },
+          "ticks": {
+            "name": "ticks",
+            "required": false,
+            "type": {
+              "name": "readonly number[]",
+              "element": {
+                "name": "number"
+              }
+            },
+            "description": "Additional in-domain values. Endpoints and the diverging midpoint are always shown.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ScaleProps",
+              "fileName": "src/components/Legend/Legend.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ScaleProps",
+                "fileName": "src/components/Legend/Legend.tsx"
+              }
+            ]
+          },
+          "formatTick": {
+            "name": "formatTick",
+            "required": false,
+            "type": {
+              "name": "(value: number) => string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ScaleProps",
+              "fileName": "src/components/Legend/Legend.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ScaleProps",
+                "fileName": "src/components/Legend/Legend.tsx"
+              }
+            ]
+          },
+          "units": {
+            "name": "units",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ScaleProps",
+              "fileName": "src/components/Legend/Legend.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ScaleProps",
+                "fileName": "src/components/Legend/Legend.tsx"
+              }
+            ]
+          },
+          "missingLabel": {
+            "name": "missingLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Show a separate swatch using the scale's unknown color.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ScaleProps",
+              "fileName": "src/components/Legend/Legend.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ScaleProps",
+                "fileName": "src/components/Legend/Legend.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "direction": {
+          "name": "direction",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"row\" | \"column\"",
+            "name": "enum",
+            "value": [
+              "row",
+              "column"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"row\" | \"column\""
+            }
+          }
+        },
+        "gap": {
+          "name": "gap",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "sampleGap": {
+          "name": "sampleGap",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "labelStyle": {
+          "name": "labelStyle",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Pick<LabelLayoutOptions, \"fontFamily\" | \"fontWeight\" | \"fontStyle\" | \"fontSize\" | \"lineHeight\" | \"fillColor\">"
+          },
+          "table": {
+            "type": {
+              "summary": "Pick<LabelLayoutOptions, \"fontFamily\" | \"fontWeight\" | \"fontStyle\" | \"fontSize\" | \"lineHeight\" | \"fillColor\">"
+            }
+          }
+        },
+        "aria-label": {
+          "name": "aria-label",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "onExtentChange": {
+          "name": "onExtentChange",
+          "description": "Required box including padding, reported after measurement and reflow.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(extent: LegendExtent) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(extent: LegendExtent) => void"
+            }
+          }
+        },
+        "top": {
+          "name": "top",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "0"
+            }
+          }
+        },
+        "left": {
+          "name": "left",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "0"
+            }
+          }
+        },
+        "width": {
+          "name": "width",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "height": {
+          "name": "height",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "padding": {
+          "name": "padding",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "number | number[] | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "number | number[] | undefined"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "zIndex": {
+          "name": "zIndex",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "items": {
+          "name": "items",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "readonly LegendItem[] | undefined",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "LegendItem"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "readonly LegendItem[] | undefined"
+            }
+          }
+        },
+        "hiddenIds": {
+          "name": "hiddenIds",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "readonly Id[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "Id"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "readonly Id[]"
+            }
+          }
+        },
+        "highlightedId": {
+          "name": "highlightedId",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Id | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Id | undefined"
+            }
+          }
+        },
+        "onToggle": {
+          "name": "onToggle",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(id: Id) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(id: Id) => void"
+            }
+          }
+        },
+        "onHighlight": {
+          "name": "onHighlight",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(id: Id | undefined) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(id: Id | undefined) => void"
+            }
+          }
+        },
+        "scale": {
+          "name": "scale",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "NumericColorScale | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "NumericColorScale | undefined"
+            }
+          }
+        },
+        "ticks": {
+          "name": "ticks",
+          "description": "Additional in-domain values. Endpoints and the diverging midpoint are always shown.",
+          "type": {
+            "required": false,
+            "raw": "readonly number[]",
+            "name": "array",
+            "value": {
+              "name": "number"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "readonly number[]"
+            }
+          }
+        },
+        "formatTick": {
+          "name": "formatTick",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(value: number) => string"
+          },
+          "table": {
+            "type": {
+              "summary": "(value: number) => string"
+            }
+          }
+        },
+        "units": {
+          "name": "units",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "missingLabel": {
+          "name": "missingLabel",
+          "description": "Show a separate swatch using the scale's unknown color.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

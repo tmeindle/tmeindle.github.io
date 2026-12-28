@@ -1,0 +1,455 @@
+{
+  "components": {
+    "plots-networkplot": {
+      "id": "plots-networkplot",
+      "path": "./src/plots/NetworkPlot/NetworkPlot.stories.tsx",
+      "name": "NetworkPlot",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "NetworkPlot",
+        "exportName": "default",
+        "filePath": "src/plots/NetworkPlot/index.ts",
+        "props": {
+          "nodes": {
+            "name": "nodes",
+            "required": true,
+            "type": {
+              "name": "readonly N[]",
+              "element": {
+                "name": "NetworkNode"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "NetworkPlotProps",
+              "fileName": "src/plots/NetworkPlot/NetworkPlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "NetworkPlotProps",
+                "fileName": "src/plots/NetworkPlot/NetworkPlot.tsx"
+              }
+            ]
+          },
+          "links": {
+            "name": "links",
+            "required": true,
+            "type": {
+              "name": "readonly L[]",
+              "element": {
+                "name": "NetworkLink"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "NetworkPlotProps",
+              "fileName": "src/plots/NetworkPlot/NetworkPlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "NetworkPlotProps",
+                "fileName": "src/plots/NetworkPlot/NetworkPlot.tsx"
+              }
+            ]
+          },
+          "nodeRadius": {
+            "name": "nodeRadius",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Outer radius, including the stroke, in SVG units. Defaults to 12.",
+            "defaultValue": null,
+            "parent": {
+              "name": "NetworkPlotProps",
+              "fileName": "src/plots/NetworkPlot/NetworkPlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "NetworkPlotProps",
+                "fileName": "src/plots/NetworkPlot/NetworkPlot.tsx"
+              }
+            ]
+          },
+          "nodeConfig": {
+            "name": "nodeConfig",
+            "required": false,
+            "type": {
+              "name": "SymbolConfig"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "NetworkPlotProps",
+              "fileName": "src/plots/NetworkPlot/NetworkPlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "NetworkPlotProps",
+                "fileName": "src/plots/NetworkPlot/NetworkPlot.tsx"
+              }
+            ]
+          },
+          "linkConfig": {
+            "name": "linkConfig",
+            "required": false,
+            "type": {
+              "name": "StraightLineStyle"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "NetworkPlotProps",
+              "fileName": "src/plots/NetworkPlot/NetworkPlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "NetworkPlotProps",
+                "fileName": "src/plots/NetworkPlot/NetworkPlot.tsx"
+              }
+            ]
+          },
+          "config": {
+            "name": "config",
+            "required": false,
+            "type": {
+              "name": "GraphEventHandlers<N, L>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "NetworkPlotProps",
+              "fileName": "src/plots/NetworkPlot/NetworkPlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "NetworkPlotProps",
+                "fileName": "src/plots/NetworkPlot/NetworkPlot.tsx"
+              }
+            ]
+          },
+          "top": {
+            "name": "top",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/frames/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/frames/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "left": {
+            "name": "left",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/frames/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/frames/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "width": {
+            "name": "width",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/frames/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/frames/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "height": {
+            "name": "height",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/frames/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/frames/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "padding": {
+            "name": "padding",
+            "required": false,
+            "type": {
+              "name": "number | number[] | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/frames/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/frames/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/frames/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/frames/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "zIndex": {
+            "name": "zIndex",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/frames/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/frames/Plot/Plot.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "nodes": {
+          "name": "nodes",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "readonly N[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "NetworkNode"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "readonly N[]"
+            }
+          }
+        },
+        "links": {
+          "name": "links",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "readonly L[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "NetworkLink"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "readonly L[]"
+            }
+          }
+        },
+        "nodeRadius": {
+          "name": "nodeRadius",
+          "description": "Outer radius, including the stroke, in SVG units. Defaults to 12.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "nodeConfig": {
+          "name": "nodeConfig",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "SymbolConfig"
+          },
+          "table": {
+            "type": {
+              "summary": "SymbolConfig"
+            }
+          }
+        },
+        "linkConfig": {
+          "name": "linkConfig",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "StraightLineStyle"
+          },
+          "table": {
+            "type": {
+              "summary": "StraightLineStyle"
+            }
+          }
+        },
+        "config": {
+          "name": "config",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "GraphEventHandlers<N, L>"
+          },
+          "table": {
+            "type": {
+              "summary": "GraphEventHandlers<N, L>"
+            }
+          }
+        },
+        "top": {
+          "name": "top",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "left": {
+          "name": "left",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "width": {
+          "name": "width",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "height": {
+          "name": "height",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "padding": {
+          "name": "padding",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "number | number[] | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "number | number[] | undefined"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "zIndex": {
+          "name": "zIndex",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        }
+      }
+    }
+  }
+}

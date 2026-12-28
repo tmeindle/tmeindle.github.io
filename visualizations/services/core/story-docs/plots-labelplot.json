@@ -4,8 +4,83 @@
       "id": "plots-labelplot",
       "name": "LabelPlot",
       "path": "./src/plots/LabelPlot/LabelPlot.stories.tsx",
-      "import": "import { LabelPlot, StoryActions } from 'react-visualizations';\nimport { scaleLinear, scaleTime } from 'd3-scale';\nimport styles from './stories/styles.module.scss';\nimport { action } from 'storybook/actions';",
+      "import": "import { LabelPlot, StoryActions } from 'react-visualizations';\nimport { scaleBand, scalePoint, scaleLinear, scaleTime } from 'd3-scale';\nimport styles from './stories/styles.module.scss';\nimport { action } from 'storybook/actions';",
       "stories": {
+        "plots-labelplot--meeting-schedule": {
+          "id": "plots-labelplot--meeting-schedule",
+          "name": "Meeting Schedule",
+          "snippet": "const MeetingSchedule = () => (\n  <LabelPlot\n    width={380}\n    height={150}\n    padding={24}\n    xScale={scaleBand<CategoryKey>().domain(['Mon', 'Tue', 'Wed'])}\n    yScale={scalePoint<CategoryKey>().domain(['Morning', 'Afternoon'])}\n    invertYAxis\n    data={[\n      { x: 'Mon', y: 'Morning', label: 'Planning' },\n      { x: 'Tue', y: 'Afternoon', label: 'Review' },\n      { x: 'Wed', y: 'Morning', label: 'Workshop' },\n    ]}\n    config={{ backgroundColor: '#e3eff5', padding: 8, borderRadius: 4 }}\n  />\n);",
+          "template": [
+            "const MeetingSchedule = () => (\n  <LabelPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={380}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={150}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={24}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xScale",
+              "text": "\n    xScale={scaleBand<CategoryKey>().domain(['Mon', 'Tue', 'Wed'])}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yScale",
+              "text": "\n    yScale={scalePoint<CategoryKey>().domain(['Morning', 'Afternoon'])}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "invertYAxis",
+              "text": "\n    invertYAxis",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[\n      { x: 'Mon', y: 'Morning', label: 'Planning' },\n      { x: 'Tue', y: 'Afternoon', label: 'Review' },\n      { x: 'Wed', y: 'Morning', label: 'Workshop' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{ backgroundColor: '#e3eff5', padding: 8, borderRadius: 4 }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "xScale",
+                "yScale",
+                "invertYAxis",
+                "data",
+                "config"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `CategoryKey` could not be resolved statically."
+        },
         "plots-labelplot--basic-labels": {
           "id": "plots-labelplot--basic-labels",
           "name": "Basic Labels",

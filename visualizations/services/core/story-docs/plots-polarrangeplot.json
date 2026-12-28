@@ -1,0 +1,195 @@
+{
+  "components": {
+    "plots-polarrangeplot": {
+      "id": "plots-polarrangeplot",
+      "name": "PolarRangePlot",
+      "path": "./src/plots/PolarRangePlot/PolarRangePlot.stories.tsx",
+      "import": "import { PolarRangePlot } from 'react-visualizations';\nimport { temperatures } from './stories';\nimport { action } from 'storybook/actions';",
+      "stories": {
+        "plots-polarrangeplot--monthly-temperatures": {
+          "id": "plots-polarrangeplot--monthly-temperatures",
+          "name": "Monthly Temperatures",
+          "snippet": "const MonthlyTemperatures = () => (\n  <PolarRangePlot\n    data={temperatures}\n    radiusDomain={[-10, 30]}\n    closed\n    width={400}\n    height={360}\n    config={{ onClick: action('Select site') }}\n  />\n);",
+          "template": [
+            "const MonthlyTemperatures = () => (\n  <PolarRangePlot",
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={temperatures}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "radiusDomain",
+              "text": "\n    radiusDomain={[-10, 30]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "closed",
+              "text": "\n    closed",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={400}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={360}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{ onClick: action('Select site') }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data",
+                "radiusDomain",
+                "closed",
+                "width",
+                "height",
+                "config"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-polarrangeplot--reversed-domain": {
+          "id": "plots-polarrangeplot--reversed-domain",
+          "name": "Reversed Domain",
+          "snippet": "const ReversedDomain = () => (\n  <PolarRangePlot\n    data={temperatures}\n    radiusDomain={[30, -10]}\n    closed\n    width={400}\n    height={360}\n    config={{ onClick: action('Select site') }}\n  />\n);",
+          "template": [
+            "const ReversedDomain = () => (\n  <PolarRangePlot",
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={temperatures}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "radiusDomain",
+              "text": "\n    radiusDomain={[30, -10]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "closed",
+              "text": "\n    closed",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={400}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={360}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{ onClick: action('Select site') }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data",
+                "radiusDomain",
+                "closed",
+                "width",
+                "height",
+                "config"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-polarrangeplot--growing-season": {
+          "id": "plots-polarrangeplot--growing-season",
+          "name": "Growing Season",
+          "snippet": "const GrowingSeason = () => (\n  <PolarRangePlot\n    data={[{ id: 'Lakeside', points: temperatures[0].points.slice(3, 10) }]}\n    radiusDomain={[-10, 30]}\n    closed={false}\n    width={400}\n    height={360}\n    config={{ ...MonthlyTemperatures.args?.config, fillColor: '#3a9b72', strokeColor: '#176245' }}\n  />\n);",
+          "template": [
+            "const GrowingSeason = () => (\n  <PolarRangePlot",
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[{ id: 'Lakeside', points: temperatures[0].points.slice(3, 10) }]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "radiusDomain",
+              "text": "\n    radiusDomain={[-10, 30]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "closed",
+              "text": "\n    closed={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={400}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={360}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{ ...MonthlyTemperatures.args?.config, fillColor: '#3a9b72', strokeColor: '#176245' }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data",
+                "radiusDomain",
+                "closed",
+                "width",
+                "height",
+                "config"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Leave the interval from October to April open.",
+          "warning": "Incomplete snippet: `...MonthlyTemperatures.args?.config`, `MonthlyTemperatures` could not be resolved statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

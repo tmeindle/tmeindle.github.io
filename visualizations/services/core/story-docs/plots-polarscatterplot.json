@@ -1,0 +1,154 @@
+{
+  "components": {
+    "plots-polarscatterplot": {
+      "id": "plots-polarscatterplot",
+      "name": "PolarScatterPlot",
+      "path": "./src/plots/PolarScatterPlot/PolarScatterPlot.stories.tsx",
+      "import": "import { PolarScatterPlot } from 'react-visualizations';\nimport { observations } from './stories';\nimport { action } from 'storybook/actions';",
+      "stories": {
+        "plots-polarscatterplot--midnight-readings": {
+          "id": "plots-polarscatterplot--midnight-readings",
+          "name": "Midnight Readings",
+          "snippet": "const MidnightReadings = () => (\n  <PolarScatterPlot\n    data={observations}\n    width={360}\n    height={320}\n    config={{ defaultSize: 4, onClick: action('Select observation') }}\n  />\n);",
+          "template": [
+            "const MidnightReadings = () => (\n  <PolarScatterPlot",
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={observations}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={360}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={320}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{ defaultSize: 4, onClick: action('Select observation') }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data",
+                "width",
+                "height",
+                "config"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-polarscatterplot--peak-demand": {
+          "id": "plots-polarscatterplot--peak-demand",
+          "name": "Peak Demand",
+          "snippet": "const PeakDemand = () => (\n  <PolarScatterPlot\n    data={observations.map((point) =>\n      point.radius >= 75 ? { ...point, shape: 'star', size: 10, style: { fillColor: '#bc4524' } } : point,\n    )}\n    width={400}\n    height={380}\n    config={{ defaultSize: 4, onClick: action('Select observation') }}\n  />\n);",
+          "template": [
+            "const PeakDemand = () => (\n  <PolarScatterPlot",
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={observations.map((point) =>\n      point.radius >= 75 ? { ...point, shape: 'star', size: 10, style: { fillColor: '#bc4524' } } : point,\n    )}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={400}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={380}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{ defaultSize: 4, onClick: action('Select observation') }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data",
+                "width",
+                "height",
+                "config"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Stars highlight readings at or above 75 kW."
+        },
+        "plots-polarscatterplot--three-hour-readings": {
+          "id": "plots-polarscatterplot--three-hour-readings",
+          "name": "Three Hour Readings",
+          "snippet": "const ThreeHourReadings = () => (\n  <PolarScatterPlot\n    data={[45, 27, 54, 80, 69, 55, 84, 58].map((radius, i) => ({ id: i, angle: i * 3, radius }))}\n    width={400}\n    height={380}\n    config={{ ...MidnightReadings.args?.config, defaultShape: 'ring', defaultSize: 7 }}\n  />\n);",
+          "template": [
+            "const ThreeHourReadings = () => (\n  <PolarScatterPlot",
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[45, 27, 54, 80, 69, 55, 84, 58].map((radius, i) => ({ id: i, angle: i * 3, radius }))}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={400}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={380}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{ ...MidnightReadings.args?.config, defaultShape: 'ring', defaultSize: 7 }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data",
+                "width",
+                "height",
+                "config"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Eight evenly spaced readings start at midnight.",
+          "warning": "Incomplete snippet: `...MidnightReadings.args?.config`, `MidnightReadings` could not be resolved statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

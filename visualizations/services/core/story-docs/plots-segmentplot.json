@@ -1,0 +1,103 @@
+{
+  "components": {
+    "plots-segmentplot": {
+      "id": "plots-segmentplot",
+      "name": "SegmentPlot",
+      "path": "./src/plots/SegmentPlot/SegmentPlot.stories.tsx",
+      "import": "import { SegmentPlot } from 'react-visualizations';",
+      "stories": {
+        "plots-segmentplot--before-and-after": {
+          "id": "plots-segmentplot--before-and-after",
+          "name": "Before And After",
+          "snippet": "const BeforeAndAfter = () => <SegmentPlot width={680} />;",
+          "template": [
+            "const BeforeAndAfter = () => <SegmentPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": " width={680}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "plots-segmentplot--wind-vectors": {
+          "id": "plots-segmentplot--wind-vectors",
+          "name": "Wind Vectors",
+          "snippet": "const WindVectors = () => <SegmentPlot width={520} pattern=\"east\" />;",
+          "template": [
+            "const WindVectors = () => <SegmentPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": " width={520}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "pattern",
+              "text": " pattern=\"east\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "pattern"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "plots-segmentplot--rotating-wind": {
+          "id": "plots-segmentplot--rotating-wind",
+          "name": "Rotating Wind",
+          "snippet": "const RotatingWind = () => <SegmentPlot width={520} pattern=\"rotation\" />;",
+          "template": [
+            "const RotatingWind = () => <SegmentPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": " width={520}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "pattern",
+              "text": " pattern=\"rotation\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "pattern"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "The horizontal and vertical components both depend on the observation site."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,701 @@
+{
+  "components": {
+    "frames-polarplot": {
+      "id": "frames-polarplot",
+      "path": "./src/frames/PolarPlot/PolarPlot.stories.tsx",
+      "name": "PolarPlot",
+      "description": "Share one polar viewport across layers. The frame never derives domains from child data.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "PolarPlot",
+        "exportName": "default",
+        "filePath": "src/frames/PolarPlot/index.ts",
+        "props": {
+          "role": {
+            "name": "role",
+            "required": false,
+            "type": {
+              "name": "AriaRole | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PolarPlotProps",
+              "fileName": "src/frames/PolarPlot/PolarPlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PolarPlotProps",
+                "fileName": "src/frames/PolarPlot/PolarPlot.tsx"
+              }
+            ]
+          },
+          "axes": {
+            "name": "axes",
+            "required": false,
+            "type": {
+              "name": "PolarAxes"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PolarPlotProps",
+              "fileName": "src/frames/PolarPlot/PolarPlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PolarPlotProps",
+                "fileName": "src/frames/PolarPlot/PolarPlot.tsx"
+              }
+            ]
+          },
+          "id": {
+            "name": "id",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotProps",
+              "fileName": "src/frames/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotProps",
+                "fileName": "src/frames/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "allowOverflow": {
+            "name": "allowOverflow",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotProps",
+              "fileName": "src/frames/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotProps",
+                "fileName": "src/frames/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "opacity": {
+            "name": "opacity",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotProps",
+              "fileName": "src/frames/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotProps",
+                "fileName": "src/frames/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "isTooltipActive": {
+            "name": "isTooltipActive",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotProps",
+              "fileName": "src/frames/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotProps",
+                "fileName": "src/frames/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "tooltipContent": {
+            "name": "tooltipContent",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotProps",
+              "fileName": "src/frames/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotProps",
+                "fileName": "src/frames/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "tooltipStyle": {
+            "name": "tooltipStyle",
+            "required": false,
+            "type": {
+              "name": "TooltipStyle"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotProps",
+              "fileName": "src/frames/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotProps",
+                "fileName": "src/frames/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "top": {
+            "name": "top",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/frames/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/frames/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "left": {
+            "name": "left",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/frames/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/frames/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "width": {
+            "name": "width",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/frames/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/frames/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "height": {
+            "name": "height",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/frames/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/frames/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "padding": {
+            "name": "padding",
+            "required": false,
+            "type": {
+              "name": "number | number[] | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/frames/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/frames/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/frames/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/frames/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "zIndex": {
+            "name": "zIndex",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/frames/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/frames/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "angleDomain": {
+            "name": "angleDomain",
+            "required": false,
+            "type": {
+              "name": "PolarAngleDomain | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PolarPlotLayoutProps",
+              "fileName": "src/frames/PolarPlot/usePolarContent/usePolarContent.ts"
+            },
+            "declarations": [
+              {
+                "name": "PolarPlotLayoutProps",
+                "fileName": "src/frames/PolarPlot/usePolarContent/usePolarContent.ts"
+              }
+            ]
+          },
+          "radiusDomain": {
+            "name": "radiusDomain",
+            "required": false,
+            "type": {
+              "name": "Interval"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PolarPlotLayoutProps",
+              "fileName": "src/frames/PolarPlot/usePolarContent/usePolarContent.ts"
+            },
+            "declarations": [
+              {
+                "name": "PolarPlotLayoutProps",
+                "fileName": "src/frames/PolarPlot/usePolarContent/usePolarContent.ts"
+              }
+            ]
+          },
+          "angleScale": {
+            "name": "angleScale",
+            "required": false,
+            "type": {
+              "name": "ContinuousScale | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PolarPlotLayoutProps",
+              "fileName": "src/frames/PolarPlot/usePolarContent/usePolarContent.ts"
+            },
+            "declarations": [
+              {
+                "name": "PolarPlotLayoutProps",
+                "fileName": "src/frames/PolarPlot/usePolarContent/usePolarContent.ts"
+              }
+            ]
+          },
+          "radiusScale": {
+            "name": "radiusScale",
+            "required": false,
+            "type": {
+              "name": "ContinuousScale | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PolarPlotLayoutProps",
+              "fileName": "src/frames/PolarPlot/usePolarContent/usePolarContent.ts"
+            },
+            "declarations": [
+              {
+                "name": "PolarPlotLayoutProps",
+                "fileName": "src/frames/PolarPlot/usePolarContent/usePolarContent.ts"
+              }
+            ]
+          },
+          "innerRadius": {
+            "name": "innerRadius",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PolarPlotLayoutProps",
+              "fileName": "src/frames/PolarPlot/usePolarContent/usePolarContent.ts"
+            },
+            "declarations": [
+              {
+                "name": "PolarPlotLayoutProps",
+                "fileName": "src/frames/PolarPlot/usePolarContent/usePolarContent.ts"
+              }
+            ]
+          },
+          "outerRadius": {
+            "name": "outerRadius",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PolarPlotLayoutProps",
+              "fileName": "src/frames/PolarPlot/usePolarContent/usePolarContent.ts"
+            },
+            "declarations": [
+              {
+                "name": "PolarPlotLayoutProps",
+                "fileName": "src/frames/PolarPlot/usePolarContent/usePolarContent.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "role": {
+          "name": "role",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "AriaRole | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "AriaRole | undefined"
+            }
+          }
+        },
+        "axes": {
+          "name": "axes",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "PolarAxes"
+          },
+          "table": {
+            "type": {
+              "summary": "PolarAxes"
+            }
+          }
+        },
+        "id": {
+          "name": "id",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "allowOverflow": {
+          "name": "allowOverflow",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "opacity": {
+          "name": "opacity",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "isTooltipActive": {
+          "name": "isTooltipActive",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "tooltipContent": {
+          "name": "tooltipContent",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "tooltipStyle": {
+          "name": "tooltipStyle",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "TooltipStyle"
+          },
+          "table": {
+            "type": {
+              "summary": "TooltipStyle"
+            }
+          }
+        },
+        "top": {
+          "name": "top",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "left": {
+          "name": "left",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "width": {
+          "name": "width",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "height": {
+          "name": "height",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "padding": {
+          "name": "padding",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "number | number[] | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "number | number[] | undefined"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "zIndex": {
+          "name": "zIndex",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "angleDomain": {
+          "name": "angleDomain",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "PolarAngleDomain | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "PolarAngleDomain | undefined"
+            }
+          }
+        },
+        "radiusDomain": {
+          "name": "radiusDomain",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Interval"
+          },
+          "table": {
+            "type": {
+              "summary": "Interval"
+            }
+          }
+        },
+        "angleScale": {
+          "name": "angleScale",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ContinuousScale | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "ContinuousScale | undefined"
+            }
+          }
+        },
+        "radiusScale": {
+          "name": "radiusScale",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ContinuousScale | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "ContinuousScale | undefined"
+            }
+          }
+        },
+        "innerRadius": {
+          "name": "innerRadius",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "outerRadius": {
+          "name": "outerRadius",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        }
+      }
+    }
+  }
+}

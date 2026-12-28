@@ -1,0 +1,139 @@
+{
+  "components": {
+    "plots-treeplot": {
+      "id": "plots-treeplot",
+      "name": "TreePlot",
+      "path": "./src/plots/TreePlot/TreePlot.stories.tsx",
+      "import": "import { TreePlot } from 'react-visualizations';\nimport { library, routes } from './stories';",
+      "stories": {
+        "plots-treeplot--by-depth": {
+          "id": "plots-treeplot--by-depth",
+          "name": "By Depth",
+          "snippet": "const ByDepth = () => <TreePlot width={580} />;",
+          "template": [
+            "const ByDepth = () => <TreePlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": " width={580}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "plots-treeplot--library-sections": {
+          "id": "plots-treeplot--library-sections",
+          "name": "Library Sections",
+          "snippet": "const LibrarySections = () => (\n  <TreePlot width={580} data={library} title=\"Library sections\" height={290} />\n);",
+          "template": [
+            "const LibrarySections = () => (\n  <TreePlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": " width={580}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": " data={library}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": " title=\"Library sections\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": " height={290}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "data",
+                "title",
+                "height"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "description": "Two equal branches use separate colors for fiction and nonfiction."
+        },
+        "plots-treeplot--transit-routes": {
+          "id": "plots-treeplot--transit-routes",
+          "name": "Transit Routes",
+          "snippet": "const TransitRoutes = () => (\n  <TreePlot\n    width={580}\n    data={routes}\n    title=\"Routes from Central\"\n    height={290}\n    config={{ radius: 5 }}\n  />\n);",
+          "template": [
+            "const TransitRoutes = () => (\n  <TreePlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={580}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={routes}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Routes from Central\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={290}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{ radius: 5 }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "data",
+                "title",
+                "height",
+                "config"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Market is one stop from Central. The airport terminals are four stops away."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

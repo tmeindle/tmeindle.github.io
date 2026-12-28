@@ -1,0 +1,111 @@
+{
+  "components": {
+    "plots-crosshairplot": {
+      "id": "plots-crosshairplot",
+      "name": "CrosshairPlot",
+      "path": "./src/plots/CrosshairPlot/CrosshairPlot.stories.tsx",
+      "import": "import { CrosshairPlot } from 'react-visualizations';",
+      "stories": {
+        "plots-crosshairplot--irregular-sessions": {
+          "id": "plots-crosshairplot--irregular-sessions",
+          "name": "Irregular Sessions",
+          "snippet": "const IrregularSessions = () => <CrosshairPlot width={680} />;",
+          "template": [
+            "const IrregularSessions = () => <CrosshairPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": " width={680}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "plots-crosshairplot--session-highs": {
+          "id": "plots-crosshairplot--session-highs",
+          "name": "Session Highs",
+          "snippet": "const SessionHighs = () => <CrosshairPlot width={680} price=\"high\" />;",
+          "template": [
+            "const SessionHighs = () => <CrosshairPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": " width={680}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "price",
+              "text": " price=\"high\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "price"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "Inspect the top of each trading range with the arrow keys."
+        },
+        "plots-crosshairplot--session-lows": {
+          "id": "plots-crosshairplot--session-lows",
+          "name": "Session Lows",
+          "snippet": "const SessionLows = () => (\n  <CrosshairPlot\n    width={680}\n    price=\"low\"\n    data={[\n      { x: 6, open: 105, high: 112, low: 99, close: 110 },\n      { x: 7, open: 110, high: 113, low: 103, close: 104 },\n      { x: 8, open: 104, high: 106, low: 96, close: 98 },\n      { x: 9, open: 99, high: 105, low: 97, close: 101 },\n      { x: 10, open: 101, high: 109, low: 100, close: 106 },\n    ]}\n  />\n);",
+          "template": [
+            "const SessionLows = () => (\n  <CrosshairPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={680}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "price",
+              "text": "\n    price=\"low\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[\n      { x: 6, open: 105, high: 112, low: 99, close: 110 },\n      { x: 7, open: 110, high: 113, low: 103, close: 104 },\n      { x: 8, open: 104, high: 106, low: 96, close: 98 },\n      { x: 9, open: 99, high: 105, low: 97, close: 101 },\n      { x: 10, open: 101, high: 109, low: 100, close: 106 },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "price",
+                "data"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Follow daily lows over five consecutive sessions."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

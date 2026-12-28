@@ -1,0 +1,303 @@
+{
+  "components": {
+    "shapes-candlestick": {
+      "id": "shapes-candlestick",
+      "name": "Candlestick",
+      "path": "./src/shapes/Candlestick/Candlestick.stories.tsx",
+      "import": "import { Candlestick } from 'react-visualizations';",
+      "stories": {
+        "shapes-candlestick--rising": {
+          "id": "shapes-candlestick--rising",
+          "name": "Rising",
+          "snippet": "const Rising = (args) => <svg\n  width={140}\n  height={240}\n  role=\"img\"\n  aria-label={`Candle in SVG coordinates. Open ${args.open}, high ${args.high}, low ${args.low}, close ${args.close}.`}\n>\n  <Candlestick\n    x={70}\n    width={60}\n    open={165}\n    high={20}\n    low={220}\n    close={64}\n    wickWidth={2}\n  />\n</svg>;",
+          "template": [
+            "const Rising = (args) => <svg\n  width={140}\n  height={240}\n  role=\"img\"\n  aria-label={`Candle in SVG coordinates. Open ${args.open}, high ${args.high}, low ${args.low}, close ${args.close}.`}\n>\n  <Candlestick",
+            {
+              "kind": "attr",
+              "arg": "x",
+              "text": "\n    x={70}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={60}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "open",
+              "text": "\n    open={165}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "high",
+              "text": "\n    high={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "low",
+              "text": "\n    low={220}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "close",
+              "text": "\n    close={64}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "wickWidth",
+              "text": "\n    wickWidth={2}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "x",
+                "width",
+                "open",
+                "high",
+                "low",
+                "close",
+                "wickWidth"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</svg>;"
+          ],
+          "description": "Higher prices are nearer the top of this SVG. A rising session has a smaller Y at the close."
+        },
+        "shapes-candlestick--falling": {
+          "id": "shapes-candlestick--falling",
+          "name": "Falling",
+          "snippet": "const Falling = (args) => <svg\n  width={140}\n  height={240}\n  role=\"img\"\n  aria-label={`Candle in SVG coordinates. Open ${args.open}, high ${args.high}, low ${args.low}, close ${args.close}.`}\n>\n  <Candlestick\n    x={70}\n    width={60}\n    open={64}\n    high={20}\n    low={220}\n    close={165}\n    wickWidth={2}\n  />\n</svg>;",
+          "template": [
+            "const Falling = (args) => <svg\n  width={140}\n  height={240}\n  role=\"img\"\n  aria-label={`Candle in SVG coordinates. Open ${args.open}, high ${args.high}, low ${args.low}, close ${args.close}.`}\n>\n  <Candlestick",
+            {
+              "kind": "attr",
+              "arg": "x",
+              "text": "\n    x={70}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={60}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "open",
+              "text": "\n    open={64}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "high",
+              "text": "\n    high={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "low",
+              "text": "\n    low={220}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "close",
+              "text": "\n    close={165}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "wickWidth",
+              "text": "\n    wickWidth={2}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "x",
+                "width",
+                "open",
+                "high",
+                "low",
+                "close",
+                "wickWidth"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</svg>;"
+          ]
+        },
+        "shapes-candlestick--hollow": {
+          "id": "shapes-candlestick--hollow",
+          "name": "Hollow",
+          "snippet": "const Hollow = (args) => <svg\n  width={140}\n  height={240}\n  role=\"img\"\n  aria-label={`Candle in SVG coordinates. Open ${args.open}, high ${args.high}, low ${args.low}, close ${args.close}.`}\n>\n  <Candlestick\n    x={70}\n    width={60}\n    open={165}\n    high={20}\n    low={220}\n    close={64}\n    wickWidth={2}\n    fillOpacity={0}\n    strokeWidth={2}\n  />\n</svg>;",
+          "template": [
+            "const Hollow = (args) => <svg\n  width={140}\n  height={240}\n  role=\"img\"\n  aria-label={`Candle in SVG coordinates. Open ${args.open}, high ${args.high}, low ${args.low}, close ${args.close}.`}\n>\n  <Candlestick",
+            {
+              "kind": "attr",
+              "arg": "x",
+              "text": "\n    x={70}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={60}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "open",
+              "text": "\n    open={165}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "high",
+              "text": "\n    high={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "low",
+              "text": "\n    low={220}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "close",
+              "text": "\n    close={64}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "wickWidth",
+              "text": "\n    wickWidth={2}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fillOpacity",
+              "text": "\n    fillOpacity={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeWidth",
+              "text": "\n    strokeWidth={2}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "x",
+                "width",
+                "open",
+                "high",
+                "low",
+                "close",
+                "wickWidth",
+                "fillOpacity",
+                "strokeWidth"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</svg>;"
+          ]
+        },
+        "shapes-candlestick--doji": {
+          "id": "shapes-candlestick--doji",
+          "name": "Doji",
+          "snippet": "const Doji = (args) => <svg\n  width={140}\n  height={240}\n  role=\"img\"\n  aria-label={`Candle in SVG coordinates. Open ${args.open}, high ${args.high}, low ${args.low}, close ${args.close}.`}\n>\n  <Candlestick\n    x={70}\n    width={60}\n    open={112}\n    high={20}\n    low={220}\n    close={112}\n    wickWidth={2}\n    strokeWidth={2}\n  />\n</svg>;",
+          "template": [
+            "const Doji = (args) => <svg\n  width={140}\n  height={240}\n  role=\"img\"\n  aria-label={`Candle in SVG coordinates. Open ${args.open}, high ${args.high}, low ${args.low}, close ${args.close}.`}\n>\n  <Candlestick",
+            {
+              "kind": "attr",
+              "arg": "x",
+              "text": "\n    x={70}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={60}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "open",
+              "text": "\n    open={112}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "high",
+              "text": "\n    high={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "low",
+              "text": "\n    low={220}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "close",
+              "text": "\n    close={112}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "wickWidth",
+              "text": "\n    wickWidth={2}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeWidth",
+              "text": "\n    strokeWidth={2}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "x",
+                "width",
+                "open",
+                "high",
+                "low",
+                "close",
+                "wickWidth",
+                "strokeWidth"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</svg>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

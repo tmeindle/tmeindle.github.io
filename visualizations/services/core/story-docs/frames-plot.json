@@ -13,6 +13,72 @@
           "template": [
             "const ContentBox = () => <ContentBoxExample />;"
           ]
+        },
+        "frames-plot--paint-order": {
+          "id": "frames-plot--paint-order",
+          "name": "Paint Order",
+          "snippet": "const PaintOrder = () => <Plot allowOverflow zIndex={1} />;",
+          "template": [
+            "const PaintOrder = () => <Plot",
+            {
+              "kind": "attr",
+              "arg": "allowOverflow",
+              "text": " allowOverflow",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "zIndex",
+              "text": " zIndex={1}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "allowOverflow",
+                "zIndex"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "The orange dot is declared first. Its higher z-index keeps it visible."
+        },
+        "frames-plot--clipped-viewport": {
+          "id": "frames-plot--clipped-viewport",
+          "name": "Clipped Viewport",
+          "snippet": "const ClippedViewport = () => <Plot allowOverflow={false} zIndex={1} />;",
+          "template": [
+            "const ClippedViewport = () => <Plot",
+            {
+              "kind": "attr",
+              "arg": "allowOverflow",
+              "text": " allowOverflow={false}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "zIndex",
+              "text": " zIndex={1}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "allowOverflow",
+                "zIndex"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "The inner viewport clips the circle along the right edge."
         }
       }
     }

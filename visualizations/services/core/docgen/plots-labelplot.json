@@ -6,7 +6,7 @@
       "name": "LabelPlot",
       "jsDocTags": {},
       "reactComponentMeta": {
-        "displayName": "LabelPlotComponent",
+        "displayName": "LabelPlot",
         "exportName": "default",
         "filePath": "src/plots/LabelPlot/index.ts",
         "props": {
@@ -14,9 +14,9 @@
             "name": "data",
             "required": true,
             "type": {
-              "name": "LabelData[]",
+              "name": "readonly LabelData<CategoryKey, CategoryKey>[]",
               "element": {
-                "name": "LabelData"
+                "name": "LabelData<CategoryKey, CategoryKey>"
               }
             },
             "description": "",
@@ -48,6 +48,44 @@
               {
                 "name": "LabelPlotProps",
                 "fileName": "src/plots/LabelPlot/LabelPlot.tsx"
+              }
+            ]
+          },
+          "xScale": {
+            "name": "xScale",
+            "required": false,
+            "type": {
+              "name": "CartesianScale<CategoryKey> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CartesianPlotLayoutProps",
+              "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CartesianPlotLayoutProps",
+                "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
+              }
+            ]
+          },
+          "yScale": {
+            "name": "yScale",
+            "required": false,
+            "type": {
+              "name": "CartesianScale<CategoryKey> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CartesianPlotLayoutProps",
+              "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CartesianPlotLayoutProps",
+                "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
               }
             ]
           },
@@ -184,44 +222,6 @@
               }
             ]
           },
-          "xScale": {
-            "name": "xScale",
-            "required": false,
-            "type": {
-              "name": "ContinuousScale | undefined"
-            },
-            "description": "",
-            "defaultValue": null,
-            "parent": {
-              "name": "AxisProps",
-              "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
-            },
-            "declarations": [
-              {
-                "name": "AxisProps",
-                "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
-              }
-            ]
-          },
-          "yScale": {
-            "name": "yScale",
-            "required": false,
-            "type": {
-              "name": "ContinuousScale | undefined"
-            },
-            "description": "",
-            "defaultValue": null,
-            "parent": {
-              "name": "AxisProps",
-              "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
-            },
-            "declarations": [
-              {
-                "name": "AxisProps",
-                "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
-              }
-            ]
-          },
           "xMin": {
             "name": "xMin",
             "required": false,
@@ -325,16 +325,16 @@
           "description": "",
           "type": {
             "required": true,
-            "raw": "LabelData[]",
+            "raw": "readonly LabelData<CategoryKey, CategoryKey>[]",
             "name": "array",
             "value": {
               "name": "other",
-              "value": "LabelData"
+              "value": "LabelData<CategoryKey, CategoryKey>"
             }
           },
           "table": {
             "type": {
-              "summary": "LabelData[]"
+              "summary": "readonly LabelData<CategoryKey, CategoryKey>[]"
             }
           }
         },
@@ -349,6 +349,34 @@
           "table": {
             "type": {
               "summary": "LabelConfig"
+            }
+          }
+        },
+        "xScale": {
+          "name": "xScale",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CartesianScale<CategoryKey> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "CartesianScale<CategoryKey> | undefined"
+            }
+          }
+        },
+        "yScale": {
+          "name": "yScale",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CartesianScale<CategoryKey> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "CartesianScale<CategoryKey> | undefined"
             }
           }
         },
@@ -441,34 +469,6 @@
           "table": {
             "type": {
               "summary": "number"
-            }
-          }
-        },
-        "xScale": {
-          "name": "xScale",
-          "description": "",
-          "type": {
-            "required": false,
-            "name": "other",
-            "value": "ContinuousScale | undefined"
-          },
-          "table": {
-            "type": {
-              "summary": "ContinuousScale | undefined"
-            }
-          }
-        },
-        "yScale": {
-          "name": "yScale",
-          "description": "",
-          "type": {
-            "required": false,
-            "name": "other",
-            "value": "ContinuousScale | undefined"
-          },
-          "table": {
-            "type": {
-              "summary": "ContinuousScale | undefined"
             }
           }
         },

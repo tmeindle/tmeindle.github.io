@@ -1,0 +1,173 @@
+{
+  "components": {
+    "plots-violinplot": {
+      "id": "plots-violinplot",
+      "name": "ViolinPlot",
+      "path": "./src/plots/ViolinPlot/ViolinPlot.stories.tsx",
+      "import": "import { ViolinPlot } from 'react-visualizations';\nimport { action } from 'storybook/actions';",
+      "stories": {
+        "plots-violinplot--compare-classes": {
+          "id": "plots-violinplot--compare-classes",
+          "name": "Compare Classes",
+          "snippet": "const CompareClasses = () => (\n  <ViolinPlot\n    width={440}\n    bandwidth={9}\n    invertYAxis={false}\n    showDots={false}\n    config={{ onClick: action('Selected class') }}\n  />\n);",
+          "template": [
+            "const CompareClasses = () => (\n  <ViolinPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={440}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "bandwidth",
+              "text": "\n    bandwidth={9}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "invertYAxis",
+              "text": "\n    invertYAxis={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showDots",
+              "text": "\n    showDots={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{ onClick: action('Selected class') }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "bandwidth",
+                "invertYAxis",
+                "showDots",
+                "config"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-violinplot--individual-scores": {
+          "id": "plots-violinplot--individual-scores",
+          "name": "Individual Scores",
+          "snippet": "const IndividualScores = () => (\n  <ViolinPlot\n    width={440}\n    bandwidth={9}\n    invertYAxis\n    showDots\n    config={{ onClick: action('Selected class') }}\n  />\n);",
+          "template": [
+            "const IndividualScores = () => (\n  <ViolinPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={440}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "bandwidth",
+              "text": "\n    bandwidth={9}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "invertYAxis",
+              "text": "\n    invertYAxis",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showDots",
+              "text": "\n    showDots",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{ onClick: action('Selected class') }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "bandwidth",
+                "invertYAxis",
+                "showDots",
+                "config"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-violinplot--narrow-bandwidth": {
+          "id": "plots-violinplot--narrow-bandwidth",
+          "name": "Narrow Bandwidth",
+          "snippet": "const NarrowBandwidth = () => (\n  <ViolinPlot\n    width={440}\n    bandwidth={3}\n    invertYAxis={false}\n    showDots\n    config={{ onClick: action('Selected class') }}\n  />\n);",
+          "template": [
+            "const NarrowBandwidth = () => (\n  <ViolinPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={440}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "bandwidth",
+              "text": "\n    bandwidth={3}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "invertYAxis",
+              "text": "\n    invertYAxis={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showDots",
+              "text": "\n    showDots",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{ onClick: action('Selected class') }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "bandwidth",
+                "invertYAxis",
+                "showDots",
+                "config"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Compare local peaks with the original scores using a three-point bandwidth."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

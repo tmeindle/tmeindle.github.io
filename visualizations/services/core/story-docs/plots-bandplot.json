@@ -1,0 +1,103 @@
+{
+  "components": {
+    "plots-bandplot": {
+      "id": "plots-bandplot",
+      "name": "BandPlot",
+      "path": "./src/plots/BandPlot/BandPlot.stories.tsx",
+      "import": "import { BandPlot } from 'react-visualizations';",
+      "stories": {
+        "plots-bandplot--vertical-bands": {
+          "id": "plots-bandplot--vertical-bands",
+          "name": "Vertical Bands",
+          "snippet": "const VerticalBands = () => <BandPlot width={680} axis=\"x\" />;",
+          "template": [
+            "const VerticalBands = () => <BandPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": " width={680}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "axis",
+              "text": " axis=\"x\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "axis"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "plots-bandplot--horizontal-bands": {
+          "id": "plots-bandplot--horizontal-bands",
+          "name": "Horizontal Bands",
+          "snippet": "const HorizontalBands = () => <BandPlot width={680} axis=\"y\" />;",
+          "template": [
+            "const HorizontalBands = () => <BandPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": " width={680}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "axis",
+              "text": " axis=\"y\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "axis"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "plots-bandplot--maintenance-windows": {
+          "id": "plots-bandplot--maintenance-windows",
+          "name": "Maintenance Windows",
+          "snippet": "const MaintenanceWindows = () => <BandPlot width={620} />;",
+          "template": [
+            "const MaintenanceWindows = () => <BandPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": " width={620}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "Vertical maintenance windows share a time axis with the latency series."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

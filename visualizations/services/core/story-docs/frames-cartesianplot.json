@@ -148,6 +148,14 @@
             },
             "\n>\n  <LinePlot\n    data={[\n      {\n        points: [\n          { x: 0, y: 1 },\n          { x: 2, y: 3 },\n          { x: 4, y: 2 },\n        ],\n      },\n    ]}\n  />\n  <ScatterPlot data={[{ x: 2, y: 3 }]} />\n  <LabelPlot data={[{ x: 2, y: 3, label: 'Peak' }]} config={{ anchor: 'topLeft' }} />\n</CartesianPlot>;"
           ]
+        },
+        "frames-cartesianplot--categorical-axes": {
+          "id": "frames-cartesianplot--categorical-axes",
+          "name": "Categorical Axes",
+          "snippet": "const CategoricalAxes = ({ width, height, padding, invertYAxis }) => (\n  <div role=\"img\" aria-label=\"Training sessions on a January morning and a March afternoon. No February sessions.\">\n    <CartesianPlot\n      width={width}\n      height={height}\n      padding={padding}\n      invertYAxis={invertYAxis}\n      xScale={months}\n      yScale={shifts}\n      axes={[\n        { position: 'bottom', tickLabelSpace: 24, renderGridLines: true, gridStyle: { strokeColor: '#ddd' } },\n        { position: 'left', tickLabelSpace: 76, renderGridLines: true, gridStyle: { strokeColor: '#ddd' } },\n      ]}\n    >\n      <ScatterPlot\n        data={[\n          { x: 'Jan', y: 'Morning' },\n          { x: 'Mar', y: 'Afternoon' },\n        ]}\n        config={{ defaultSize: 6 }}\n      />\n    </CartesianPlot>\n  </div>\n);",
+          "template": [
+            "const CategoricalAxes = ({ width, height, padding, invertYAxis }) => (\n  <div role=\"img\" aria-label=\"Training sessions on a January morning and a March afternoon. No February sessions.\">\n    <CartesianPlot\n      width={width}\n      height={height}\n      padding={padding}\n      invertYAxis={invertYAxis}\n      xScale={months}\n      yScale={shifts}\n      axes={[\n        { position: 'bottom', tickLabelSpace: 24, renderGridLines: true, gridStyle: { strokeColor: '#ddd' } },\n        { position: 'left', tickLabelSpace: 76, renderGridLines: true, gridStyle: { strokeColor: '#ddd' } },\n      ]}\n    >\n      <ScatterPlot\n        data={[\n          { x: 'Jan', y: 'Morning' },\n          { x: 'Mar', y: 'Afternoon' },\n        ]}\n        config={{ defaultSize: 6 }}\n      />\n    </CartesianPlot>\n  </div>\n);"
+          ]
         }
       }
     }

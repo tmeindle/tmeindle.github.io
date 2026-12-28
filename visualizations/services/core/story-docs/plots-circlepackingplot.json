@@ -1,0 +1,127 @@
+{
+  "components": {
+    "plots-circlepackingplot": {
+      "id": "plots-circlepackingplot",
+      "name": "CirclePackingPlot",
+      "path": "./src/plots/CirclePackingPlot/CirclePackingPlot.stories.tsx",
+      "import": "import { CirclePackingPlot } from 'react-visualizations';\nimport { action } from 'storybook/actions';\nimport { weightedNode } from '../../stories';",
+      "stories": {
+        "plots-circlepackingplot--files-by-size": {
+          "id": "plots-circlepackingplot--files-by-size",
+          "name": "Files By Size",
+          "snippet": "const FilesBySize = () => (\n  <CirclePackingPlot width={320} config={{ onClick: action('Selected MB') }} />\n);",
+          "template": [
+            "const FilesBySize = () => (\n  <CirclePackingPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": " width={320}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": " config={{ onClick: action('Selected MB') }}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "config"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "plots-circlepackingplot--media-folders": {
+          "id": "plots-circlepackingplot--media-folders",
+          "name": "Media Folders",
+          "snippet": "const MediaFolders = () => (\n  <CirclePackingPlot\n    width={420}\n    config={{ ...FilesBySize.args?.config, paddingInner: 3 }}\n    data={weightedNode('Media', '#edf3f6', [\n      weightedNode('Photos', '#a6cbe5', [\n        weightedNode('Lake', '#346087', 8),\n        weightedNode('Pier', '#277386', 6),\n        weightedNode('Bay', '#484f91', 4),\n      ]),\n      weightedNode('Audio', '#b8d9c2', [\n        weightedNode('Birds', '#186752', 6),\n        weightedNode('Rain', '#54722d', 5),\n        weightedNode('Surf', '#386954', 4),\n      ]),\n    ])}\n  />\n);",
+          "template": [
+            "const MediaFolders = () => (\n  <CirclePackingPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={420}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{ ...FilesBySize.args?.config, paddingInner: 3 }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={weightedNode('Media', '#edf3f6', [\n      weightedNode('Photos', '#a6cbe5', [\n        weightedNode('Lake', '#346087', 8),\n        weightedNode('Pier', '#277386', 6),\n        weightedNode('Bay', '#484f91', 4),\n      ]),\n      weightedNode('Audio', '#b8d9c2', [\n        weightedNode('Birds', '#186752', 6),\n        weightedNode('Rain', '#54722d', 5),\n        weightedNode('Surf', '#386954', 4),\n      ]),\n    ])}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "config",
+                "data"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Weights roll up from the leaves to their parent groups.",
+          "warning": "Incomplete snippet: `...FilesBySize.args?.config`, `FilesBySize` could not be resolved statically."
+        },
+        "plots-circlepackingplot--equal-file-sizes": {
+          "id": "plots-circlepackingplot--equal-file-sizes",
+          "name": "Equal File Sizes",
+          "snippet": "const EqualFileSizes = () => (\n  <CirclePackingPlot\n    width={420}\n    config={{ ...FilesBySize.args?.config, paddingInner: 6 }}\n    data={weightedNode('Photos', '#e1ebf0', [\n      weightedNode('Lake', '#346087', 5),\n      weightedNode('Pier', '#277386', 5),\n      weightedNode('Bay', '#484f91', 5),\n    ])}\n  />\n);",
+          "template": [
+            "const EqualFileSizes = () => (\n  <CirclePackingPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={420}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{ ...FilesBySize.args?.config, paddingInner: 6 }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={weightedNode('Photos', '#e1ebf0', [\n      weightedNode('Lake', '#346087', 5),\n      weightedNode('Pier', '#277386', 5),\n      weightedNode('Bay', '#484f91', 5),\n    ])}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "config",
+                "data"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Compare equal weights with a wider gap between siblings.",
+          "warning": "Incomplete snippet: `...FilesBySize.args?.config`, `FilesBySize` could not be resolved statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

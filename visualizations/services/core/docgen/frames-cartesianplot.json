@@ -14,9 +14,9 @@
             "name": "axes",
             "required": false,
             "type": {
-              "name": "readonly CartesianAxis[]",
+              "name": "readonly CartesianAxis<CategoryKey, CategoryKey>[]",
               "element": {
-                "name": "CartesianAxis"
+                "name": "CartesianAxis<CategoryKey, CategoryKey>"
               }
             },
             "description": "",
@@ -285,17 +285,17 @@
             "name": "xScale",
             "required": false,
             "type": {
-              "name": "ContinuousScale | undefined"
+              "name": "CartesianScale<CategoryKey> | undefined"
             },
             "description": "",
             "defaultValue": null,
             "parent": {
-              "name": "AxisProps",
+              "name": "LayerAxes",
               "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
             },
             "declarations": [
               {
-                "name": "AxisProps",
+                "name": "LayerAxes",
                 "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
               }
             ]
@@ -304,17 +304,17 @@
             "name": "yScale",
             "required": false,
             "type": {
-              "name": "ContinuousScale | undefined"
+              "name": "CartesianScale<CategoryKey> | undefined"
             },
             "description": "",
             "defaultValue": null,
             "parent": {
-              "name": "AxisProps",
+              "name": "LayerAxes",
               "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
             },
             "declarations": [
               {
-                "name": "AxisProps",
+                "name": "LayerAxes",
                 "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
               }
             ]
@@ -424,16 +424,16 @@
           "description": "",
           "type": {
             "required": false,
-            "raw": "readonly CartesianAxis[]",
+            "raw": "readonly CartesianAxis<CategoryKey, CategoryKey>[]",
             "name": "array",
             "value": {
               "name": "other",
-              "value": "CartesianAxis"
+              "value": "CartesianAxis<CategoryKey, CategoryKey>"
             }
           },
           "table": {
             "type": {
-              "summary": "readonly CartesianAxis[]"
+              "summary": "readonly CartesianAxis<CategoryKey, CategoryKey>[]"
             },
             "defaultValue": {
               "summary": "[]"
@@ -618,11 +618,11 @@
           "type": {
             "required": false,
             "name": "other",
-            "value": "ContinuousScale | undefined"
+            "value": "CartesianScale<CategoryKey> | undefined"
           },
           "table": {
             "type": {
-              "summary": "ContinuousScale | undefined"
+              "summary": "CartesianScale<CategoryKey> | undefined"
             }
           }
         },
@@ -632,11 +632,11 @@
           "type": {
             "required": false,
             "name": "other",
-            "value": "ContinuousScale | undefined"
+            "value": "CartesianScale<CategoryKey> | undefined"
           },
           "table": {
             "type": {
-              "summary": "ContinuousScale | undefined"
+              "summary": "CartesianScale<CategoryKey> | undefined"
             }
           }
         },

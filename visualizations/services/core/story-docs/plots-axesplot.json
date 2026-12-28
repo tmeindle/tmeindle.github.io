@@ -4,8 +4,47 @@
       "id": "plots-axesplot",
       "name": "AxesPlot",
       "path": "./src/plots/AxesPlot/AxesPlot.stories.tsx",
-      "import": "import { AxesPlot, DynamicDataDrivenAxesExample } from 'react-visualizations';",
+      "import": "import { AxesPlot, CategoryGuidesExample, DynamicDataDrivenAxesExample } from 'react-visualizations';",
       "stories": {
+        "plots-axesplot--category-guides": {
+          "id": "plots-axesplot--category-guides",
+          "name": "Category Guides",
+          "snippet": "const CategoryGuides = () => <CategoryGuidesExample\n  width={480}\n  height={260}\n  padding={[8, 20, 12, 16]}\n/>;",
+          "template": [
+            "const CategoryGuides = () => <CategoryGuidesExample",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n  width={480}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n  height={260}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n  padding={[8, 20, 12, 16]}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
         "plots-axesplot--all-axes": {
           "id": "plots-axesplot--all-axes",
           "name": "All Axes",

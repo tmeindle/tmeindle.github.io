@@ -1,0 +1,214 @@
+{
+  "components": {
+    "shapes-errorbar": {
+      "id": "shapes-errorbar",
+      "name": "ErrorBar",
+      "path": "./src/shapes/ErrorBar/ErrorBar.stories.tsx",
+      "import": "import { ErrorBar } from 'react-visualizations';",
+      "stories": {
+        "shapes-errorbar--vertical": {
+          "id": "shapes-errorbar--vertical",
+          "name": "Vertical",
+          "snippet": "const Vertical = (args) => <svg\n  width={240}\n  height={240}\n  role=\"img\"\n  aria-label={`Interval on ${args.axis} from ${args.low} to ${args.high} at ${args.position}.`}\n>\n  <ErrorBar\n    axis=\"y\"\n    low={200}\n    high={40}\n    position={120}\n    capSize={44}\n    strokeWidth={3}\n    strokeColor=\"#18568d\"\n  />\n</svg>;",
+          "template": [
+            "const Vertical = (args) => <svg\n  width={240}\n  height={240}\n  role=\"img\"\n  aria-label={`Interval on ${args.axis} from ${args.low} to ${args.high} at ${args.position}.`}\n>\n  <ErrorBar",
+            {
+              "kind": "attr",
+              "arg": "axis",
+              "text": "\n    axis=\"y\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "low",
+              "text": "\n    low={200}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "high",
+              "text": "\n    high={40}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "position",
+              "text": "\n    position={120}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "capSize",
+              "text": "\n    capSize={44}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeWidth",
+              "text": "\n    strokeWidth={3}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeColor",
+              "text": "\n    strokeColor=\"#18568d\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "axis",
+                "low",
+                "high",
+                "position",
+                "capSize",
+                "strokeWidth",
+                "strokeColor"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</svg>;"
+          ]
+        },
+        "shapes-errorbar--horizontal": {
+          "id": "shapes-errorbar--horizontal",
+          "name": "Horizontal",
+          "snippet": "const Horizontal = (args) => <svg\n  width={240}\n  height={240}\n  role=\"img\"\n  aria-label={`Interval on ${args.axis} from ${args.low} to ${args.high} at ${args.position}.`}\n>\n  <ErrorBar\n    axis=\"x\"\n    low={40}\n    high={200}\n    position={120}\n    capSize={44}\n    strokeWidth={3}\n    strokeColor=\"#18568d\"\n  />\n</svg>;",
+          "template": [
+            "const Horizontal = (args) => <svg\n  width={240}\n  height={240}\n  role=\"img\"\n  aria-label={`Interval on ${args.axis} from ${args.low} to ${args.high} at ${args.position}.`}\n>\n  <ErrorBar",
+            {
+              "kind": "attr",
+              "arg": "axis",
+              "text": "\n    axis=\"x\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "low",
+              "text": "\n    low={40}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "high",
+              "text": "\n    high={200}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "position",
+              "text": "\n    position={120}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "capSize",
+              "text": "\n    capSize={44}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeWidth",
+              "text": "\n    strokeWidth={3}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeColor",
+              "text": "\n    strokeColor=\"#18568d\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "axis",
+                "low",
+                "high",
+                "position",
+                "capSize",
+                "strokeWidth",
+                "strokeColor"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</svg>;"
+          ]
+        },
+        "shapes-errorbar--uncapped": {
+          "id": "shapes-errorbar--uncapped",
+          "name": "Uncapped",
+          "snippet": "const Uncapped = (args) => <svg\n  width={240}\n  height={240}\n  role=\"img\"\n  aria-label={`Interval on ${args.axis} from ${args.low} to ${args.high} at ${args.position}.`}\n>\n  <ErrorBar\n    axis=\"y\"\n    low={200}\n    high={40}\n    position={120}\n    capSize={0}\n    strokeWidth={3}\n    strokeColor=\"#18568d\"\n  />\n</svg>;",
+          "template": [
+            "const Uncapped = (args) => <svg\n  width={240}\n  height={240}\n  role=\"img\"\n  aria-label={`Interval on ${args.axis} from ${args.low} to ${args.high} at ${args.position}.`}\n>\n  <ErrorBar",
+            {
+              "kind": "attr",
+              "arg": "axis",
+              "text": "\n    axis=\"y\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "low",
+              "text": "\n    low={200}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "high",
+              "text": "\n    high={40}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "position",
+              "text": "\n    position={120}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "capSize",
+              "text": "\n    capSize={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeWidth",
+              "text": "\n    strokeWidth={3}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeColor",
+              "text": "\n    strokeColor=\"#18568d\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "axis",
+                "low",
+                "high",
+                "position",
+                "capSize",
+                "strokeWidth",
+                "strokeColor"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</svg>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,125 @@
+{
+  "components": {
+    "plots-radialbarplot": {
+      "id": "plots-radialbarplot",
+      "name": "RadialBarPlot",
+      "path": "./src/plots/RadialBarPlot/RadialBarPlot.stories.tsx",
+      "import": "import { RadialBarPlot } from 'react-visualizations';",
+      "stories": {
+        "plots-radialbarplot--depot-capacity": {
+          "id": "plots-radialbarplot--depot-capacity",
+          "name": "Depot Capacity",
+          "snippet": "const DepotCapacity = () => <RadialBarPlot width={380} angularPadding={0} />;",
+          "template": [
+            "const DepotCapacity = () => <RadialBarPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": " width={380}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "angularPadding",
+              "text": " angularPadding={0}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "angularPadding"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "plots-radialbarplot--regional-depots": {
+          "id": "plots-radialbarplot--regional-depots",
+          "name": "Regional Depots",
+          "snippet": "const RegionalDepots = () => (\n  <RadialBarPlot\n    width={380}\n    angularPadding={0.16}\n    data={['N', 'NE', 'SE', 'S', 'SW', 'NW'].map((id, i) => ({ id, value: [65, 45, 98, 84, 55, 72][i] }))}\n  />\n);",
+          "template": [
+            "const RegionalDepots = () => (\n  <RadialBarPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={380}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "angularPadding",
+              "text": "\n    angularPadding={0.16}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={['N', 'NE', 'SE', 'S', 'SW', 'NW'].map((id, i) => ({ id, value: [65, 45, 98, 84, 55, 72][i] }))}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "angularPadding",
+                "data"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Compare six depots with space between the bars."
+        },
+        "plots-radialbarplot--capacity-warnings": {
+          "id": "plots-radialbarplot--capacity-warnings",
+          "name": "Capacity Warnings",
+          "snippet": "const CapacityWarnings = () => (\n  <RadialBarPlot\n    width={380}\n    angularPadding={0.06}\n    data={[\n      { id: 'North', value: 76 },\n      { id: 'East', value: 96, style: { fillColor: '#bc4524' } },\n      { id: 'South', value: 58 },\n      { id: 'West', value: 92, style: { fillColor: '#bc4524' } },\n    ]}\n  />\n);",
+          "template": [
+            "const CapacityWarnings = () => (\n  <RadialBarPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={380}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "angularPadding",
+              "text": "\n    angularPadding={0.06}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[\n      { id: 'North', value: 76 },\n      { id: 'East', value: 96, style: { fillColor: '#bc4524' } },\n      { id: 'South', value: 58 },\n      { id: 'West', value: 92, style: { fillColor: '#bc4524' } },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "angularPadding",
+                "data"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Orange marks depots above 90% capacity."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

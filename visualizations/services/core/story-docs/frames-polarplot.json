@@ -1,0 +1,195 @@
+{
+  "components": {
+    "frames-polarplot": {
+      "id": "frames-polarplot",
+      "name": "PolarPlot",
+      "path": "./src/frames/PolarPlot/PolarPlot.stories.tsx",
+      "import": "import { PolarPlot } from 'react-visualizations';",
+      "stories": {
+        "frames-polarplot--shared-angles": {
+          "id": "frames-polarplot--shared-angles",
+          "name": "Shared Angles",
+          "snippet": "const SharedAngles = () => (\n  <PolarPlot\n    width={270}\n    height={190}\n    padding={[10, 10, 20, 20]}\n    angleDomain={[0, 24]}\n    radiusDomain={[0, 100]}\n  />\n);",
+          "template": [
+            "const SharedAngles = () => (\n  <PolarPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={270}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={190}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={[10, 10, 20, 20]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "angleDomain",
+              "text": "\n    angleDomain={[0, 24]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "radiusDomain",
+              "text": "\n    radiusDomain={[0, 100]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "angleDomain",
+                "radiusDomain"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "frames-polarplot--clockwise-hours": {
+          "id": "frames-polarplot--clockwise-hours",
+          "name": "Clockwise Hours",
+          "snippet": "const ClockwiseHours = () => (\n  <PolarPlot\n    width={390}\n    height={320}\n    padding={[10, 10, 20, 20]}\n    angleDomain={[0, 24]}\n    radiusDomain={[0, 100]}\n    axes={{\n      angleTicks: [0, 6, 12, 18],\n      radiusTicks: [],\n      labelInset: 26,\n      formatAngle: (hour: string | number) => `${hour}:00`,\n    }}\n    innerRadius={32}\n  />\n);",
+          "template": [
+            "const ClockwiseHours = () => (\n  <PolarPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={390}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={320}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={[10, 10, 20, 20]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "angleDomain",
+              "text": "\n    angleDomain={[0, 24]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "radiusDomain",
+              "text": "\n    radiusDomain={[0, 100]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "axes",
+              "text": "\n    axes={{\n      angleTicks: [0, 6, 12, 18],\n      radiusTicks: [],\n      labelInset: 26,\n      formatAngle: (hour: string | number) => `${hour}:00`,\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "innerRadius",
+              "text": "\n    innerRadius={32}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "angleDomain",
+                "radiusDomain",
+                "axes",
+                "innerRadius"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "The inner radius reserves the center of the clock."
+        },
+        "frames-polarplot--counterclockwise-hours": {
+          "id": "frames-polarplot--counterclockwise-hours",
+          "name": "Counterclockwise Hours",
+          "snippet": "const CounterclockwiseHours = () => (\n  <PolarPlot\n    width={390}\n    height={320}\n    padding={[10, 10, 20, 20]}\n    angleDomain={[24, 0]}\n    radiusDomain={[0, 100]}\n    axes={{\n      angleTicks: [0, 6, 12, 18],\n      radiusTicks: [],\n      labelInset: 26,\n      formatAngle: (hour: string | number) => `${hour}:00`,\n    }}\n  />\n);",
+          "template": [
+            "const CounterclockwiseHours = () => (\n  <PolarPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={390}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={320}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding={[10, 10, 20, 20]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "angleDomain",
+              "text": "\n    angleDomain={[24, 0]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "radiusDomain",
+              "text": "\n    radiusDomain={[0, 100]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "axes",
+              "text": "\n    axes={{\n      angleTicks: [0, 6, 12, 18],\n      radiusTicks: [],\n      labelInset: 26,\n      formatAngle: (hour: string | number) => `${hour}:00`,\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "angleDomain",
+                "radiusDomain",
+                "axes"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Reverse time for both readings by switching the frame domain endpoints."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

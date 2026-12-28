@@ -1,0 +1,160 @@
+{
+  "components": {
+    "plots-radialtreeplot": {
+      "id": "plots-radialtreeplot",
+      "name": "RadialTreePlot",
+      "path": "./src/plots/RadialTreePlot/RadialTreePlot.stories.tsx",
+      "import": "import { RadialTreePlot } from 'react-visualizations';\nimport { library, routes } from './stories';",
+      "stories": {
+        "plots-radialtreeplot--by-depth": {
+          "id": "plots-radialtreeplot--by-depth",
+          "name": "By Depth",
+          "snippet": "const ByDepth = () => <RadialTreePlot width={580} startAngle={35} />;",
+          "template": [
+            "const ByDepth = () => <RadialTreePlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": " width={580}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "startAngle",
+              "text": " startAngle={35}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "startAngle"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "plots-radialtreeplot--library-sections": {
+          "id": "plots-radialtreeplot--library-sections",
+          "name": "Library Sections",
+          "snippet": "const LibrarySections = () => (\n  <RadialTreePlot\n    width={520}\n    startAngle={35}\n    data={library}\n    title=\"Library sections\"\n    labelGutter={100}\n  />\n);",
+          "template": [
+            "const LibrarySections = () => (\n  <RadialTreePlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={520}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "startAngle",
+              "text": "\n    startAngle={35}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={library}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Library sections\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "labelGutter",
+              "text": "\n    labelGutter={100}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "startAngle",
+                "data",
+                "title",
+                "labelGutter"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Two equal branches use separate colors for fiction and nonfiction."
+        },
+        "plots-radialtreeplot--transit-routes": {
+          "id": "plots-radialtreeplot--transit-routes",
+          "name": "Transit Routes",
+          "snippet": "const TransitRoutes = () => (\n  <RadialTreePlot\n    width={520}\n    startAngle={35}\n    data={routes}\n    title=\"Routes from Central\"\n    labelGutter={100}\n    config={{ radius: 5 }}\n  />\n);",
+          "template": [
+            "const TransitRoutes = () => (\n  <RadialTreePlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={520}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "startAngle",
+              "text": "\n    startAngle={35}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={routes}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Routes from Central\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "labelGutter",
+              "text": "\n    labelGutter={100}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{ radius: 5 }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "startAngle",
+                "data",
+                "title",
+                "labelGutter",
+                "config"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Market is one stop from Central. The airport terminals are four stops away."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

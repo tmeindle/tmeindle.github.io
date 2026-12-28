@@ -1,0 +1,533 @@
+{
+  "components": {
+    "plots-sankeyplot": {
+      "id": "plots-sankeyplot",
+      "path": "./src/plots/SankeyPlot/SankeyPlot.stories.tsx",
+      "name": "SankeyPlot",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "SankeyPlot",
+        "exportName": "default",
+        "filePath": "src/plots/SankeyPlot/index.ts",
+        "props": {
+          "nodes": {
+            "name": "nodes",
+            "required": true,
+            "type": {
+              "name": "readonly N[]",
+              "element": {
+                "name": "SankeyNode"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SankeyPlotProps",
+              "fileName": "src/plots/SankeyPlot/SankeyPlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SankeyPlotProps",
+                "fileName": "src/plots/SankeyPlot/SankeyPlot.tsx"
+              }
+            ]
+          },
+          "links": {
+            "name": "links",
+            "required": true,
+            "type": {
+              "name": "readonly L[]",
+              "element": {
+                "name": "SankeyLink"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SankeyPlotProps",
+              "fileName": "src/plots/SankeyPlot/SankeyPlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SankeyPlotProps",
+                "fileName": "src/plots/SankeyPlot/SankeyPlot.tsx"
+              }
+            ]
+          },
+          "nodeAlign": {
+            "name": "nodeAlign",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"justify\" | \"left\"",
+              "value": [
+                {
+                  "value": "\"justify\""
+                },
+                {
+                  "value": "\"left\""
+                }
+              ]
+            },
+            "description": "'justify' moves terminal nodes to the last column. 'left' keeps each at its longest incoming path depth.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SankeyPlotProps",
+              "fileName": "src/plots/SankeyPlot/SankeyPlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SankeyPlotProps",
+                "fileName": "src/plots/SankeyPlot/SankeyPlot.tsx"
+              }
+            ]
+          },
+          "nodeWidth": {
+            "name": "nodeWidth",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Rectangle width in SVG units. Defaults to 16.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SankeyPlotProps",
+              "fileName": "src/plots/SankeyPlot/SankeyPlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SankeyPlotProps",
+                "fileName": "src/plots/SankeyPlot/SankeyPlot.tsx"
+              }
+            ]
+          },
+          "nodePadding": {
+            "name": "nodePadding",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Minimum vertical gap between nodes and passing bands in a column. Defaults to 12.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SankeyPlotProps",
+              "fileName": "src/plots/SankeyPlot/SankeyPlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SankeyPlotProps",
+                "fileName": "src/plots/SankeyPlot/SankeyPlot.tsx"
+              }
+            ]
+          },
+          "nodeConfig": {
+            "name": "nodeConfig",
+            "required": false,
+            "type": {
+              "name": "ShapeStyle"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SankeyPlotProps",
+              "fileName": "src/plots/SankeyPlot/SankeyPlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SankeyPlotProps",
+                "fileName": "src/plots/SankeyPlot/SankeyPlot.tsx"
+              }
+            ]
+          },
+          "linkConfig": {
+            "name": "linkConfig",
+            "required": false,
+            "type": {
+              "name": "Pick<ShapeStyle, \"className\" | \"opacity\" | \"strokeOpacity\" | \"strokeColor\">"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SankeyPlotProps",
+              "fileName": "src/plots/SankeyPlot/SankeyPlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SankeyPlotProps",
+                "fileName": "src/plots/SankeyPlot/SankeyPlot.tsx"
+              }
+            ]
+          },
+          "config": {
+            "name": "config",
+            "required": false,
+            "type": {
+              "name": "GraphEventHandlers<N, L>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SankeyPlotProps",
+              "fileName": "src/plots/SankeyPlot/SankeyPlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SankeyPlotProps",
+                "fileName": "src/plots/SankeyPlot/SankeyPlot.tsx"
+              }
+            ]
+          },
+          "top": {
+            "name": "top",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/frames/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/frames/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "left": {
+            "name": "left",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/frames/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/frames/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "width": {
+            "name": "width",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/frames/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/frames/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "height": {
+            "name": "height",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/frames/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/frames/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "padding": {
+            "name": "padding",
+            "required": false,
+            "type": {
+              "name": "number | number[] | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/frames/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/frames/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/frames/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/frames/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "zIndex": {
+            "name": "zIndex",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/frames/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/frames/Plot/Plot.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "nodes": {
+          "name": "nodes",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "readonly N[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "SankeyNode"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "readonly N[]"
+            }
+          }
+        },
+        "links": {
+          "name": "links",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "readonly L[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "SankeyLink"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "readonly L[]"
+            }
+          }
+        },
+        "nodeAlign": {
+          "name": "nodeAlign",
+          "description": "'justify' moves terminal nodes to the last column. 'left' keeps each at its longest incoming path depth.",
+          "type": {
+            "required": false,
+            "raw": "\"justify\" | \"left\"",
+            "name": "enum",
+            "value": [
+              "justify",
+              "left"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"justify\" | \"left\""
+            }
+          }
+        },
+        "nodeWidth": {
+          "name": "nodeWidth",
+          "description": "Rectangle width in SVG units. Defaults to 16.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "nodePadding": {
+          "name": "nodePadding",
+          "description": "Minimum vertical gap between nodes and passing bands in a column. Defaults to 12.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "nodeConfig": {
+          "name": "nodeConfig",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ShapeStyle"
+          },
+          "table": {
+            "type": {
+              "summary": "ShapeStyle"
+            }
+          }
+        },
+        "linkConfig": {
+          "name": "linkConfig",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Pick<ShapeStyle, \"className\" | \"opacity\" | \"strokeOpacity\" | \"strokeColor\">"
+          },
+          "table": {
+            "type": {
+              "summary": "Pick<ShapeStyle, \"className\" | \"opacity\" | \"strokeOpacity\" | \"strokeColor\">"
+            }
+          }
+        },
+        "config": {
+          "name": "config",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "GraphEventHandlers<N, L>"
+          },
+          "table": {
+            "type": {
+              "summary": "GraphEventHandlers<N, L>"
+            }
+          }
+        },
+        "top": {
+          "name": "top",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "left": {
+          "name": "left",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "width": {
+          "name": "width",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "height": {
+          "name": "height",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "padding": {
+          "name": "padding",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "number | number[] | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "number | number[] | undefined"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "zIndex": {
+          "name": "zIndex",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        }
+      }
+    }
+  }
+}
