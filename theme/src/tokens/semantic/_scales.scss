@@ -1,0 +1,35 @@
+@use '../base/core';
+@use '../base/typography';
+
+// Semantic values independent of density and color scheme.
+$Scales: (
+  radius-sm: core.$BorderRadius4,
+  radius-base: core.$BorderRadius6,
+  radius-md: core.$BorderRadius8,
+  radius-lg: core.$BorderRadius12,
+  radius-xl: core.$BorderRadius16,
+  radius-full: core.$BorderRadiusFull,
+  border-width: core.$BorderWidth1,
+  focus-width: core.$BorderWidth2,
+  focus-offset: core.$Sizing2,
+  duration-immediate: core.$Duration0,
+  duration-feedback: core.$Duration100,
+  duration-interaction: core.$Duration150,
+  duration-expand: core.$Duration200,
+  duration-enter: core.$Duration250,
+  duration-exit: core.$Duration180,
+  duration-slow: core.$Duration300,
+  ease-interaction: core.$EaseInOut,
+  ease-enter: core.$EaseOut,
+  ease-exit: core.$EaseIn,
+  opacity-muted: core.$Opacity50,
+
+  font-family-body: typography.$FontFamilySans,
+  font-family-code: typography.$FontFamilyMono,
+  font-weight-body: typography.$FontWeightRegular,
+  font-weight-label: typography.$FontWeightMedium,
+  font-weight-action: typography.$FontWeightSemiBold,
+  font-weight-heading: typography.$FontWeightSemiBold,
+  font-weight-strong: typography.$FontWeightBold,
+  letter-spacing-uppercase: typography.$LetterSpacingWider,
+);

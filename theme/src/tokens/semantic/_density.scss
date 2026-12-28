@@ -1,0 +1,46 @@
+@use '../base/core';
+
+// Each row selects immutable values for condensed, standard and spacious.
+$Density: (
+  spacing-5xs: core.$Spacing1 core.$Spacing1 core.$Spacing1,
+  spacing-4xs: core.$Spacing1 core.$Spacing2 core.$Spacing4,
+  spacing-3xs: core.$Spacing2 core.$Spacing4 core.$Spacing6,
+  spacing-2xs: core.$Spacing4 core.$Spacing6 core.$Spacing8,
+  spacing-xs: core.$Spacing4 core.$Spacing8 core.$Spacing12,
+  spacing-sm: core.$Spacing8 core.$Spacing12 core.$Spacing16,
+  spacing-md: core.$Spacing12 core.$Spacing16 core.$Spacing24,
+  spacing-lg: core.$Spacing16 core.$Spacing20 core.$Spacing24,
+  spacing-xl: core.$Spacing16 core.$Spacing24 core.$Spacing32,
+  spacing-2xl: core.$Spacing24 core.$Spacing32 core.$Spacing40,
+  spacing-3xl: core.$Spacing32 core.$Spacing40 core.$Spacing48,
+  spacing-4xl: core.$Spacing32 core.$Spacing48 core.$Spacing64,
+  spacing-5xl: core.$Spacing48 core.$Spacing64 core.$Spacing80,
+
+  // Content insets sit midway between xs and sm at each density.
+  spacing-inset: core.$Spacing6 core.$Spacing10 core.$Spacing14,
+  // Inline content needs a little more room at the small end and less growth at the large end.
+  spacing-inline-sm: core.$Spacing6 core.$Spacing8 core.$Spacing12,
+  spacing-inline-lg: core.$Spacing12 core.$Spacing16 core.$Spacing20,
+
+  height-xs: core.$Sizing24 core.$Sizing28 core.$Sizing32,
+  height-sm: core.$Sizing28 core.$Sizing32 core.$Sizing36,
+  height-md: core.$Sizing32 core.$Sizing36 core.$Sizing44,
+  height-lg: core.$Sizing36 core.$Sizing44 core.$Sizing48,
+  height-xl: core.$Sizing44 core.$Sizing48 core.$Sizing56,
+
+  // Sizes and control heights follow a 0.25rem grid. Fine details can use 0.0625rem or 0.125rem.
+  // Both scales share the 5xs floor with 4xs in condensed density.
+  size-5xs: core.$Sizing1 core.$Sizing1 core.$Sizing1,
+  size-4xs: core.$Sizing1 core.$Sizing2 core.$Sizing4,
+  size-3xs: core.$Sizing2 core.$Sizing4 core.$Sizing8,
+  size-2xs: core.$Sizing4 core.$Sizing8 core.$Sizing12,
+  size-xs: core.$Sizing8 core.$Sizing12 core.$Sizing16,
+  size-sm: core.$Sizing12 core.$Sizing16 core.$Sizing20,
+  size-md: core.$Sizing20 core.$Sizing24 core.$Sizing28,
+  size-lg: core.$Sizing28 core.$Sizing32 core.$Sizing36,
+  size-xl: core.$Sizing36 core.$Sizing40 core.$Sizing48,
+  size-2xl: core.$Sizing48 core.$Sizing56 core.$Sizing64,
+  size-3xl: core.$Sizing64 core.$Sizing80 core.$Sizing96,
+  size-4xl: core.$Sizing96 core.$Sizing128 core.$Sizing160,
+  size-5xl: core.$Sizing128 core.$Sizing160 core.$Sizing192,
+);

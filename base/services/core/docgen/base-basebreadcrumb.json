@@ -83,9 +83,9 @@
             "name": "linkComponent",
             "required": false,
             "type": {
-              "name": "ComponentType<BreadcrumbLinkProps> | undefined"
+              "name": "JSXElementConstructor<BreadcrumbLinkProps> | undefined"
             },
-            "description": "Custom link renderer. It receives `href`, `children`, `className`, and `aria-current`.\nRouter components that require `to` need an adapter that maps `href` to `to` and\nforwards `children`, `className`, and `aria-current` to the router's real link.",
+            "description": "Custom link renderer. It receives `href`, `children`, `className`, and `aria-current`.\nRouter components that require `to` need an adapter that maps `href` to `to` and\nforwards `children`, `className`, and `aria-current` to the router's real link.\nA router factory can use BaseRouterLink as its anchor host.",
             "defaultValue": {
               "value": "DefaultLink"
             },
@@ -228,15 +228,15 @@
         },
         "linkComponent": {
           "name": "linkComponent",
-          "description": "Custom link renderer. It receives `href`, `children`, `className`, and `aria-current`.\nRouter components that require `to` need an adapter that maps `href` to `to` and\nforwards `children`, `className`, and `aria-current` to the router's real link.",
+          "description": "Custom link renderer. It receives `href`, `children`, `className`, and `aria-current`.\nRouter components that require `to` need an adapter that maps `href` to `to` and\nforwards `children`, `className`, and `aria-current` to the router's real link.\nA router factory can use BaseRouterLink as its anchor host.",
           "type": {
             "required": false,
             "name": "other",
-            "value": "ComponentType<BreadcrumbLinkProps> | undefined"
+            "value": "JSXElementConstructor<BreadcrumbLinkProps> | undefined"
           },
           "table": {
             "type": {
-              "summary": "ComponentType<BreadcrumbLinkProps> | undefined"
+              "summary": "JSXElementConstructor<BreadcrumbLinkProps> | undefined"
             },
             "defaultValue": {
               "summary": "DefaultLink"

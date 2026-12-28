@@ -4,7 +4,7 @@
       "id": "base-basecombobox",
       "name": "BaseCombobox",
       "path": "./src/components/BaseCombobox/stories/BaseCombobox.stories.tsx",
-      "import": "import { BaseCombobox } from 'ui-base';",
+      "import": "import { BaseButton, BaseCombobox } from 'ui-base';",
       "stories": {
         "base-basecombobox--default": {
           "id": "base-basecombobox--default",
@@ -127,6 +127,31 @@
               "space": "\n  "
             },
             "\n  items={createFruitItems()}\n  defaultValue=\"banana\"\n/>;"
+          ]
+        },
+        "base-basecombobox--selected-before-load": {
+          "id": "base-basecombobox--selected-before-load",
+          "name": "Selected before options load",
+          "snippet": "const SelectedBeforeLoad = () => <DeferredOptions aria-label=\"Choose a fruit\" />;",
+          "template": [
+            "const SelectedBeforeLoad = () => <DeferredOptions",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Choose a fruit\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
           ]
         },
         "base-basecombobox--grouped": {

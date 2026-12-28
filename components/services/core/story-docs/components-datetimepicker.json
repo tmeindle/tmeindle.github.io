@@ -148,7 +148,7 @@
         "components-datetimepicker--booking-window": {
           "id": "components-datetimepicker--booking-window",
           "name": "Booking Window",
-          "snippet": "const BookingWindow = () => (\n  <DateTimePicker\n    aria-label=\"Meeting starts\"\n    defaultValue=\"2026-03-15T09:30\"\n    step={900}\n    min=\"2026-03-15T09:30\"\n    max=\"2026-03-19T17:00\"\n    isDateDisabled={(date) => date === '2026-03-17'}\n    popupDescription={() => 'Choose a 15-minute slot. March 17 is fully booked.'}\n  />\n);",
+          "snippet": "const BookingWindow = () => (\n  <DateTimePicker\n    aria-label=\"Meeting starts\"\n    defaultValue=\"2026-03-15T09:30\"\n    step={900}\n    min=\"2026-03-15T09:30\"\n    max=\"2026-03-19T17:00\"\n    hourCycle={24}\n    isDateDisabled={(date) => date === '2026-03-17'}\n    isTimeDisabled={(time, date) => date === '2026-03-16' && time.startsWith('12:')}\n    popupDescription={() => 'March 17 is fully booked. On March 16, the noon hour is unavailable.'}\n  />\n);",
           "template": [
             "const BookingWindow = () => (\n  <DateTimePicker",
             {
@@ -183,14 +183,26 @@
             },
             {
               "kind": "attr",
+              "arg": "hourCycle",
+              "text": "\n    hourCycle={24}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
               "arg": "isDateDisabled",
               "text": "\n    isDateDisabled={(date) => date === '2026-03-17'}",
               "space": "\n    "
             },
             {
               "kind": "attr",
+              "arg": "isTimeDisabled",
+              "text": "\n    isTimeDisabled={(time, date) => date === '2026-03-16' && time.startsWith('12:')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
               "arg": "popupDescription",
-              "text": "\n    popupDescription={() => 'Choose a 15-minute slot. March 17 is fully booked.'}",
+              "text": "\n    popupDescription={() => 'March 17 is fully booked. On March 16, the noon hour is unavailable.'}",
               "space": "\n    "
             },
             {
@@ -202,7 +214,9 @@
                 "step",
                 "min",
                 "max",
+                "hourCycle",
                 "isDateDisabled",
+                "isTimeDisabled",
                 "popupDescription"
               ],
               "separator": "\n    ",

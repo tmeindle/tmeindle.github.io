@@ -1,0 +1,153 @@
+@use '../base/palette';
+
+// Semantic color values. Each pair lists light, then dark.
+// prettier-ignore
+$ColorValues: (
+  // Surfaces and backgrounds
+  background: (palette.$PaletteNeutral100, palette.$PaletteNeutral900),
+  surface: (palette.$PaletteNeutralWhite, palette.$PaletteNeutral850),
+  surface-elevated: (palette.$PaletteNeutralWhite, palette.$PaletteNeutral750),
+  surface-sunken: (palette.$PaletteNeutral150, palette.$PaletteNeutral950),
+  surface-hover: (palette.$PaletteNeutral200, palette.$PaletteNeutral700),
+  surface-active: (palette.$PaletteNeutral300, palette.$PaletteNeutral600),
+  surface-selected: (palette.$PaletteSky50, palette.$PaletteSky850),
+  surface-disabled: (palette.$PaletteNeutral150, palette.$PaletteNeutral800),
+  overlay: (rgba(palette.$PaletteNeutral900, 0.5), rgba(palette.$PaletteNeutralBlack, 0.6)),
+
+  // Explicit light surfaces keep the same defaults in either scheme.
+  fixed-light-surface: (palette.$PaletteNeutralWhite, palette.$PaletteNeutralWhite),
+  fixed-light-border: (palette.$PaletteNeutral200, palette.$PaletteNeutral200),
+  fixed-light-foreground: (palette.$PaletteNeutral900, palette.$PaletteNeutral900),
+
+  // Typography
+  text-heading: (palette.$PaletteNeutral900, palette.$PaletteNeutral50),
+  text-primary: (palette.$PaletteNeutral800, palette.$PaletteNeutral100),
+  text-secondary: (palette.$PaletteNeutral600, palette.$PaletteNeutral300),
+  text-placeholder: (palette.$PaletteNeutral600, palette.$PaletteNeutral300),
+  text-disabled: (palette.$PaletteNeutral400, palette.$PaletteNeutral500),
+  text-inverse: (palette.$PaletteNeutralWhite, palette.$PaletteNeutral950),
+  text-link: (palette.$PaletteSky800, palette.$PaletteSky200),
+  text-link-hover: (palette.$PaletteSky850, palette.$PaletteSky100),
+
+  // Borders and dividers
+  border: (palette.$PaletteNeutral200, palette.$PaletteNeutral700),
+  border-subtle: (palette.$PaletteNeutral150, palette.$PaletteNeutral800),
+  border-strong: (palette.$PaletteNeutral500, palette.$PaletteNeutral400),
+  border-disabled: (palette.$PaletteNeutral200, palette.$PaletteNeutral700),
+  divider: (palette.$PaletteNeutral200, palette.$PaletteNeutral800),
+
+  // Form controls
+  input-background: (palette.$PaletteNeutral50, palette.$PaletteNeutral900),
+  input-background-hover: (palette.$PaletteNeutralWhite, palette.$PaletteNeutral850),
+  input-background-focus: (palette.$PaletteNeutralWhite, palette.$PaletteNeutral900),
+  input-background-disabled: (palette.$PaletteNeutral150, palette.$PaletteNeutral800),
+  input-text: (palette.$PaletteNeutral800, palette.$PaletteNeutral100),
+  input-placeholder: (palette.$PaletteNeutral600, palette.$PaletteNeutral400),
+  input-border: (palette.$PaletteNeutral500, palette.$PaletteNeutral400),
+  input-border-hover: (palette.$PaletteNeutral600, palette.$PaletteNeutral300),
+  input-border-focus: (palette.$PaletteSky700, palette.$PaletteSky400),
+  input-border-error: (palette.$PaletteRed600, palette.$PaletteRed400),
+
+  // Interaction and shared button colors
+  focus-ring: (palette.$PaletteSky700, palette.$PaletteSky400),
+  disabled-background: (palette.$PaletteNeutral150, palette.$PaletteNeutral800),
+  disabled-foreground: (palette.$PaletteNeutral400, palette.$PaletteNeutral500),
+  disabled-border: (palette.$PaletteNeutral200, palette.$PaletteNeutral700),
+  selection-background: (palette.$PaletteSky150, palette.$PaletteSky800),
+  selection-foreground: (palette.$PaletteSky800, palette.$PaletteSky100),
+  on-solid: (palette.$PaletteNeutralWhite, palette.$PaletteNeutral950),
+
+  // Supporting UI
+  tooltip-background: (palette.$PaletteNeutral800, palette.$PaletteNeutral100),
+  tooltip-foreground: (palette.$PaletteNeutralWhite, palette.$PaletteNeutral950),
+  skeleton: (palette.$PaletteNeutral200, palette.$PaletteNeutral800),
+  skeleton-highlight: (palette.$PaletteNeutral100, palette.$PaletteNeutral700),
+  scrollbar-track: (palette.$PaletteNeutral100, palette.$PaletteNeutral900),
+  scrollbar-thumb: (palette.$PaletteNeutral300, palette.$PaletteNeutral600),
+  scrollbar-hover: (palette.$PaletteNeutral400, palette.$PaletteNeutral500),
+
+  // Primary
+  primary: (palette.$PaletteSky700, palette.$PaletteSky500),
+  primary-hover: (palette.$PaletteSky800, palette.$PaletteSky400),
+  primary-active: (palette.$PaletteSky850, palette.$PaletteSky600),
+  primary-subtle: (palette.$PaletteSky50, palette.$PaletteSky850),
+  primary-subtle-hover: (palette.$PaletteSky100, palette.$PaletteSky800),
+  primary-subtle-active: (palette.$PaletteSky150, palette.$PaletteSky700),
+  primary-on-subtle: (palette.$PaletteSky800, palette.$PaletteSky150),
+
+  // Secondary
+  secondary: (palette.$PaletteSlate600, palette.$PaletteSlate400),
+  secondary-hover: (palette.$PaletteSlate700, palette.$PaletteSlate300),
+  secondary-active: (palette.$PaletteSlate800, palette.$PaletteSlate500),
+  secondary-subtle: (palette.$PaletteSlate50, palette.$PaletteSlate850),
+  secondary-subtle-hover: (palette.$PaletteSlate100, palette.$PaletteSlate800),
+  secondary-subtle-active: (palette.$PaletteSlate150, palette.$PaletteSlate700),
+  secondary-on-subtle: (palette.$PaletteSlate800, palette.$PaletteSlate200),
+
+  // Tertiary
+  tertiary: (palette.$PaletteNeutral500, palette.$PaletteNeutral300),
+  tertiary-hover: (palette.$PaletteNeutral600, palette.$PaletteNeutral200),
+  tertiary-active: (palette.$PaletteNeutral700, palette.$PaletteNeutral400),
+  tertiary-subtle: (palette.$PaletteNeutral50, palette.$PaletteNeutral800),
+  tertiary-subtle-hover: (palette.$PaletteNeutral100, palette.$PaletteNeutral750),
+  tertiary-subtle-active: (palette.$PaletteNeutral150, palette.$PaletteNeutral700),
+  tertiary-on-subtle: (palette.$PaletteNeutral700, palette.$PaletteNeutral200),
+
+  // Success
+  success: (palette.$PaletteGreen700, palette.$PaletteGreen500),
+  success-hover: (palette.$PaletteGreen800, palette.$PaletteGreen400),
+  success-active: (palette.$PaletteGreen850, palette.$PaletteGreen600),
+  success-subtle: (palette.$PaletteGreen50, palette.$PaletteGreen850),
+  success-subtle-hover: (palette.$PaletteGreen100, palette.$PaletteGreen800),
+  success-subtle-active: (palette.$PaletteGreen150, palette.$PaletteGreen700),
+  success-on-subtle: (palette.$PaletteGreen800, palette.$PaletteGreen100),
+
+  // Coral 600 provides at least 4.5:1 with white text. Amber tints carry the warning hue on larger surfaces.
+  warning: (palette.$PaletteCoral600, palette.$PaletteAmber400),
+  warning-hover: (palette.$PaletteCoral700, palette.$PaletteAmber300),
+  warning-active: (palette.$PaletteCoral800, palette.$PaletteAmber500),
+  warning-subtle: (palette.$PaletteAmber50, palette.$PaletteAmber850),
+  warning-subtle-hover: (palette.$PaletteAmber100, palette.$PaletteAmber800),
+  warning-subtle-active: (palette.$PaletteAmber150, palette.$PaletteAmber700),
+  warning-on-subtle: (palette.$PaletteCoral800, palette.$PaletteAmber200),
+
+  // Error
+  error: (palette.$PaletteRed600, palette.$PaletteRed400),
+  error-hover: (palette.$PaletteRed700, palette.$PaletteRed300),
+  error-active: (palette.$PaletteRed800, palette.$PaletteRed500),
+  error-subtle: (palette.$PaletteRed50, palette.$PaletteRed850),
+  error-subtle-hover: (palette.$PaletteRed100, palette.$PaletteRed800),
+  error-subtle-active: (palette.$PaletteRed150, palette.$PaletteRed700),
+  error-on-subtle: (palette.$PaletteRed800, palette.$PaletteRed200),
+
+  // Information
+  info: (palette.$PaletteIndigo700, palette.$PaletteIndigo500),
+  info-hover: (palette.$PaletteIndigo800, palette.$PaletteIndigo400),
+  info-active: (palette.$PaletteIndigo850, palette.$PaletteIndigo600),
+  info-subtle: (palette.$PaletteIndigo50, palette.$PaletteIndigo850),
+  info-subtle-hover: (palette.$PaletteIndigo100, palette.$PaletteIndigo800),
+  info-subtle-active: (palette.$PaletteIndigo150, palette.$PaletteIndigo700),
+  info-on-subtle: (palette.$PaletteIndigo800, palette.$PaletteIndigo150),
+
+  // Status borders
+  success-border: (palette.$PaletteGreen300, palette.$PaletteGreen600),
+  warning-border: (palette.$PaletteAmber300, palette.$PaletteAmber600),
+  error-border: (palette.$PaletteRed300, palette.$PaletteRed600),
+  info-border: (palette.$PaletteIndigo300, palette.$PaletteIndigo600),
+
+  // Readable status copy, indicators and interactive surfaces
+  success-text: (palette.$PaletteGreen800, palette.$PaletteGreen200),
+  warning-text: (palette.$PaletteCoral700, palette.$PaletteAmber200),
+  error-text: (palette.$PaletteRed700, palette.$PaletteRed200),
+  info-text: (palette.$PaletteIndigo800, palette.$PaletteIndigo200),
+  success-accent: (palette.$PaletteGreen700, palette.$PaletteGreen500),
+  warning-accent: (palette.$PaletteCoral600, palette.$PaletteAmber400),
+  error-accent: (palette.$PaletteRed600, palette.$PaletteRed400),
+  info-accent: (palette.$PaletteIndigo700, palette.$PaletteIndigo500),
+  choice-border: (palette.$PaletteNeutral600, palette.$PaletteNeutral400),
+  choice-background: (palette.$PaletteNeutral100, palette.$PaletteNeutral850),
+  shadow: (palette.$PaletteNeutralBlack, palette.$PaletteNeutralBlack),
+  highlight: (palette.$PaletteNeutralWhite, palette.$PaletteNeutralWhite),
+  contrast-hover: (rgba(palette.$PaletteNeutralBlack, 0.1), rgba(palette.$PaletteNeutralWhite, 0.1)),
+  floating-hover: (palette.$PaletteNeutral150, palette.$PaletteNeutral700),
+);

@@ -231,6 +231,44 @@
               }
             ]
           },
+          "required": {
+            "name": "required",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Requires a selection in the native radio group. Applies to each descendant BaseRadio.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseRadioGroupProps",
+              "fileName": "../ui-base/src/components/BaseRadioGroup/BaseRadioGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseRadioGroupProps",
+                "fileName": "../ui-base/src/components/BaseRadioGroup/BaseRadioGroup.tsx"
+              }
+            ]
+          },
+          "form": {
+            "name": "form",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Associates the fieldset and its BaseRadio descendants with a form by ID.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseRadioGroupProps",
+              "fileName": "../ui-base/src/components/BaseRadioGroup/BaseRadioGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseRadioGroupProps",
+                "fileName": "../ui-base/src/components/BaseRadioGroup/BaseRadioGroup.tsx"
+              }
+            ]
+          },
           "readOnly": {
             "name": "readOnly",
             "required": false,
@@ -574,6 +612,32 @@
             },
             "defaultValue": {
               "summary": "false"
+            }
+          }
+        },
+        "required": {
+          "name": "required",
+          "description": "Requires a selection in the native radio group. Applies to each descendant BaseRadio.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "form": {
+          "name": "form",
+          "description": "Associates the fieldset and its BaseRadio descendants with a form by ID.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
             }
           }
         },

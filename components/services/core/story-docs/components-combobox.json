@@ -76,6 +76,38 @@
             "\n  items={createItems()}\n  variant=\"bordered\"\n  placeholder=\"Select a fruit…\"\n/>;"
           ]
         },
+        "components-combobox--selected-before-load": {
+          "id": "components-combobox--selected-before-load",
+          "name": "Selected before options load",
+          "snippet": "const SelectedBeforeLoad = () => <DeferredOptions\n  aria-label=\"Choose fruits\"\n  multiSelect\n/>;",
+          "template": [
+            "const SelectedBeforeLoad = () => <DeferredOptions",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Choose fruits\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "multiSelect",
+              "text": "\n  multiSelect",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "multiSelect"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
         "components-combobox--multi-select": {
           "id": "components-combobox--multi-select",
           "name": "Filter and select several",
@@ -333,7 +365,7 @@
           "name": "Light Mode",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected render to be an arrow function or function expression\nsrc/components/Combobox/stories/Combobox.stories.tsx: (349:10)\n> 349 |   render: Default.render,\n      |           ^"
+            "message": "Expected render to be an arrow function or function expression\nsrc/components/Combobox/stories/Combobox.stories.tsx: (377:10)\n> 377 |   render: Default.render,\n      |           ^"
           }
         },
         "components-combobox--dark-mode": {
@@ -341,7 +373,7 @@
           "name": "Dark Mode",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected render to be an arrow function or function expression\nsrc/components/Combobox/stories/Combobox.stories.tsx: (364:10)\n> 364 |   render: Default.render,\n      |           ^"
+            "message": "Expected render to be an arrow function or function expression\nsrc/components/Combobox/stories/Combobox.stories.tsx: (392:10)\n> 392 |   render: Default.render,\n      |           ^"
           }
         }
       }

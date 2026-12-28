@@ -325,6 +325,43 @@
           ],
           "description": "Column sizing with initial widths and resize callback."
         },
+        "base-basegrid--server-window": {
+          "id": "base-basegrid--server-window",
+          "name": "Server page",
+          "snippet": "const ServerWindow = () => <BaseGrid\n  scrollable={{ x: true }}\n  aria-label=\"Employees\"\n  columns={sampleColumns}\n  rows={makeSampleRows()}\n  rowOffset={10}\n  aria-rowcount={101}\n/>;",
+          "template": [
+            "const ServerWindow = () => <BaseGrid",
+            {
+              "kind": "attr",
+              "arg": "scrollable",
+              "text": "\n  scrollable={{ x: true }}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Employees\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "columns",
+                "rows",
+                "rowOffset",
+                "aria-rowcount",
+                "scrollable",
+                "aria-label"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n  columns={sampleColumns}\n  rows={makeSampleRows()}\n  rowOffset={10}\n  aria-rowcount={101}\n/>;"
+          ],
+          "description": "The third page starts at body position 11. The heading occupies the first ARIA row."
+        },
         "base-basegrid--column-order-story": {
           "id": "base-basegrid--column-order-story",
           "name": "Column order",

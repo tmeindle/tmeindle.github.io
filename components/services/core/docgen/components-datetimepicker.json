@@ -175,6 +175,55 @@
               }
             ]
           },
+          "hourCycle": {
+            "name": "hourCycle",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "12 | 24",
+              "value": [
+                {
+                  "value": "12"
+                },
+                {
+                  "value": "24"
+                }
+              ]
+            },
+            "description": "Hour display in the chooser. The input always uses 24-hour ISO text.",
+            "defaultValue": {
+              "value": "12"
+            },
+            "parent": {
+              "name": "BaseDateTimePickerProps",
+              "fileName": "../ui-base/src/components/BaseDateTimePicker/BaseDateTimePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDateTimePickerProps",
+                "fileName": "../ui-base/src/components/BaseDateTimePicker/BaseDateTimePicker.tsx"
+              }
+            ]
+          },
+          "isTimeDisabled": {
+            "name": "isTimeDisabled",
+            "required": false,
+            "type": {
+              "name": "(time: string, date: string) => boolean"
+            },
+            "description": "Excludes an ISO time slot on the given Gregorian date (YYYY-MM-DD).",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDateTimePickerProps",
+              "fileName": "../ui-base/src/components/BaseDateTimePicker/BaseDateTimePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDateTimePickerProps",
+                "fileName": "../ui-base/src/components/BaseDateTimePicker/BaseDateTimePicker.tsx"
+              }
+            ]
+          },
           "locale": {
             "name": "locale",
             "required": false,
@@ -953,6 +1002,41 @@
           "table": {
             "type": {
               "summary": "number"
+            }
+          }
+        },
+        "hourCycle": {
+          "name": "hourCycle",
+          "description": "Hour display in the chooser. The input always uses 24-hour ISO text.",
+          "type": {
+            "required": false,
+            "raw": "12 | 24",
+            "name": "enum",
+            "value": [
+              12,
+              24
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "12 | 24"
+            },
+            "defaultValue": {
+              "summary": "12"
+            }
+          }
+        },
+        "isTimeDisabled": {
+          "name": "isTimeDisabled",
+          "description": "Excludes an ISO time slot on the given Gregorian date (YYYY-MM-DD).",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(time: string, date: string) => boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "(time: string, date: string) => boolean"
             }
           }
         },

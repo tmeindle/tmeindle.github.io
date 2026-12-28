@@ -1,0 +1,34 @@
+@use 'sass:list';
+@use '../tokens/semantic/density';
+@use '../tokens/semantic/typography';
+@use '../tokens/controls/layout';
+
+@mixin apply-density($preset) {
+  $column: list.index((condensed, standard, spacious), $preset);
+
+  @each $name, $steps in density.$Density {
+    --ui-#{$name}: #{list.nth($steps, $column)};
+  }
+
+  @include typography.apply-type($column);
+
+  // CSS resolves var() where the alias is declared, before descendants inherit it.
+  @each $role, $value in layout.$Layout {
+    --ui-#{$role}: #{$value};
+  }
+}
+
+@layer ui-base.tokens.theme {
+  :root,
+  [data-density='standard'] {
+    @include apply-density(standard);
+  }
+
+  [data-density='condensed'] {
+    @include apply-density(condensed);
+  }
+
+  [data-density='spacious'] {
+    @include apply-density(spacious);
+  }
+}

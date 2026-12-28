@@ -313,6 +313,87 @@
           "template": [
             "const LiveChooserValidation = () => <ChooserValidationExample />;"
           ]
+        },
+        "components-timerangepicker--available-slots": {
+          "id": "components-timerangepicker--available-slots",
+          "name": "24-hour clock with unavailable slots",
+          "snippet": "const AvailableSlots = () => (\n  <TimeRangePicker\n    aria-label=\"Shift hours\"\n    defaultStartTime=\"11:30\"\n    defaultEndTime=\"15:00\"\n    hourCycle={24}\n    min=\"09:00\"\n    max=\"17:00\"\n    step={1800}\n    isTimeDisabled={(time) => time.startsWith('12:')}\n    popupDescription={() => 'The noon hour is unavailable.'}\n  />\n);",
+          "template": [
+            "const AvailableSlots = () => (\n  <TimeRangePicker",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Shift hours\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultStartTime",
+              "text": "\n    defaultStartTime=\"11:30\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultEndTime",
+              "text": "\n    defaultEndTime=\"15:00\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "hourCycle",
+              "text": "\n    hourCycle={24}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "min",
+              "text": "\n    min=\"09:00\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": "\n    max=\"17:00\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "step",
+              "text": "\n    step={1800}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isTimeDisabled",
+              "text": "\n    isTimeDisabled={(time) => time.startsWith('12:')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "popupDescription",
+              "text": "\n    popupDescription={() => 'The noon hour is unavailable.'}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "defaultStartTime",
+                "defaultEndTime",
+                "hourCycle",
+                "min",
+                "max",
+                "step",
+                "isTimeDisabled",
+                "popupDescription"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
         }
       }
     }

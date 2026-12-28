@@ -469,6 +469,25 @@
               }
             ]
           },
+          "getSelectedLabel": {
+            "name": "getSelectedLabel",
+            "required": false,
+            "type": {
+              "name": "(key: string) => string | undefined"
+            },
+            "description": "Synchronously resolves the display label for a selected key absent from items.\nReturn undefined when unknown. Loaded options supply their own content and text.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseComboboxProps",
+              "fileName": "src/components/BaseCombobox/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseComboboxProps",
+                "fileName": "src/components/BaseCombobox/types.ts"
+              }
+            ]
+          },
           "onActivate": {
             "name": "onActivate",
             "required": false,
@@ -743,7 +762,7 @@
             "type": {
               "name": "string"
             },
-            "description": "Placeholder for empty editable text or a select-only trigger without a selected option.",
+            "description": "Placeholder for empty editable text or a select-only trigger without selected content.",
             "defaultValue": null,
             "parent": {
               "name": "BaseComboboxProps",
@@ -1125,6 +1144,20 @@
             }
           }
         },
+        "getSelectedLabel": {
+          "name": "getSelectedLabel",
+          "description": "Synchronously resolves the display label for a selected key absent from items.\nReturn undefined when unknown. Loaded options supply their own content and text.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(key: string) => string | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "(key: string) => string | undefined"
+            }
+          }
+        },
         "onActivate": {
           "name": "onActivate",
           "description": "",
@@ -1318,7 +1351,7 @@
         },
         "placeholder": {
           "name": "placeholder",
-          "description": "Placeholder for empty editable text or a select-only trigger without a selected option.",
+          "description": "Placeholder for empty editable text or a select-only trigger without selected content.",
           "type": {
             "required": false,
             "name": "string"

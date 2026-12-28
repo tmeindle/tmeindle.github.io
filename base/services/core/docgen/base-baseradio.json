@@ -70,6 +70,27 @@
               }
             ]
           },
+          "required": {
+            "name": "required",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Requires a selection in this radio's native group.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "BaseRadioProps",
+              "fileName": "src/components/BaseRadio/BaseRadio.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseRadioProps",
+                "fileName": "src/components/BaseRadio/BaseRadio.tsx"
+              }
+            ]
+          },
           "readOnly": {
             "name": "readOnly",
             "required": false,
@@ -537,6 +558,22 @@
         "disabled": {
           "name": "disabled",
           "description": "Disables the radio.\nSets both the native `disabled` attribute and `aria-disabled`.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "required": {
+          "name": "required",
+          "description": "Requires a selection in this radio's native group.",
           "type": {
             "required": false,
             "name": "boolean"

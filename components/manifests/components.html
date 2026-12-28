@@ -620,7 +620,7 @@
 <header>
   <div class="wrap">
     <h1>Manifest Debugger</h1>
-    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><a class="filter-pill err" data-k="errors" href="#filter-errors">5/91 API errors</a><a class="filter-pill info" data-k="infos" href="#filter-infos">6/91 infos</a><a class="filter-pill err" data-k="story-errors" href="#filter-story-errors">32/926 story errors</a><a class="filter-pill info" data-k="story-warnings" href="#filter-story-warnings">7/926 incomplete snippets</a></div>
+    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><a class="filter-pill err" data-k="errors" href="#filter-errors">5/91 API errors</a><a class="filter-pill info" data-k="infos" href="#filter-infos">6/91 infos</a><a class="filter-pill err" data-k="story-errors" href="#filter-story-errors">32/935 story errors</a><a class="filter-pill info" data-k="story-warnings" href="#filter-story-warnings">7/935 incomplete snippets</a></div>
   </div>
 </header>
 <main>
@@ -2526,8 +2526,9 @@ key?: Key | null | undefined
  * Custom link renderer. It receives `href`, `children`, `className`, and `aria-current`.
  * Router components that require `to` need an adapter that maps `href` to `to` and
  * forwards `children`, `className`, and `aria-current` to the router&#39;s real link.
+ * A router factory can use BaseRouterLink as its anchor host.
  */
-linkComponent?: ComponentType&lt;BreadcrumbLinkProps&gt; | undefined = native `&lt;a&gt;` element
+linkComponent?: JSXElementConstructor&lt;BreadcrumbLinkProps&gt; | undefined = native `&lt;a&gt;` element
 
 ref?: Ref&lt;HTMLElement&gt; | undefined
 
@@ -7006,9 +7007,9 @@ value?: string</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-err"></span> Combobox</h2>
       <div class="badges">
-        <label for="c-17-components-combobox-props" class="badge ok as-toggle">40 prop types</label>
+        <label for="c-17-components-combobox-props" class="badge ok as-toggle">41 prop types</label>
         
-        <label for="c-17-components-combobox-stories" class="badge err as-toggle">2/15 story errors</label>
+        <label for="c-17-components-combobox-stories" class="badge err as-toggle">2/16 story errors</label>
         
         
       </div>
@@ -7048,7 +7049,7 @@ The trigger is an editable text input by default. Set `editable={false}` for sel
           <div class="note ok">
             <div class="row">
               <span class="ex-name">Prop types <small>(react-component-meta)</small></span>
-              <span class="badge ok">40 prop types</span>
+              <span class="badge ok">41 prop types</span>
             </div>
             <pre><code>Component: src\components\Combobox\Combobox.tsx::Combobox</code></pre>
             <pre><code>Props:</code></pre>
@@ -7093,6 +7094,12 @@ disabled?: boolean
  * Renders an editable text input. Set to false for a select-only button.
  */
 editable?: boolean = true
+
+/**
+ * Synchronously resolves the display label for a selected key absent from items.
+ * Return undefined when unknown. Loaded options supply their own content and text.
+ */
+getSelectedLabel?: (key: string) =&gt; string | undefined
 
 /**
  * ID of the focusable combobox trigger.
@@ -7158,7 +7165,7 @@ optionClassName?: string
 orientation?: &quot;horizontal&quot; | &quot;vertical&quot;
 
 /**
- * Placeholder for empty editable text or a select-only trigger without a selected option.
+ * Placeholder for empty editable text or a select-only trigger without selected content.
  */
 placeholder?: string
 
@@ -7224,8 +7231,8 @@ virtualization?: VirtualCollectionOptions</code></pre>
               
               
               <pre><code>Expected render to be an arrow function or function expression
-src/components/Combobox/stories/Combobox.stories.tsx: (349:10)
-&gt; 349 |   render: Default.render,
+src/components/Combobox/stories/Combobox.stories.tsx: (377:10)
+&gt; 377 |   render: Default.render,
       |           ^</code></pre>
             </div>
             <div class="note err">
@@ -7239,8 +7246,8 @@ src/components/Combobox/stories/Combobox.stories.tsx: (349:10)
               
               
               <pre><code>Expected render to be an arrow function or function expression
-src/components/Combobox/stories/Combobox.stories.tsx: (364:10)
-&gt; 364 |   render: Default.render,
+src/components/Combobox/stories/Combobox.stories.tsx: (392:10)
+&gt; 392 |   render: Default.render,
       |           ^</code></pre>
             </div>
           
@@ -7306,6 +7313,19 @@ src/components/Combobox/stories/Combobox.stories.tsx: (364:10)
   items={createItems()}
   variant=&quot;bordered&quot;
   placeholder=&quot;Select a fruit…&quot;
+/&gt;;</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Selected before options load</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const SelectedBeforeLoad = () =&gt; &lt;DeferredOptions
+  aria-label=&quot;Choose fruits&quot;
+  multiSelect
 /&gt;;</code></pre>
               
             </div>
@@ -9248,7 +9268,7 @@ weekStartsOn?: number = 0</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> DateTimePicker</h2>
       <div class="badges">
-        <label for="c-23-components-datetimepicker-props" class="badge ok as-toggle">43 prop types</label>
+        <label for="c-23-components-datetimepicker-props" class="badge ok as-toggle">45 prop types</label>
         
         <label for="c-23-components-datetimepicker-stories" class="badge ok as-toggle">6 stories</label>
         
@@ -9277,7 +9297,7 @@ weekStartsOn?: number = 0</code></pre>
           <div class="note ok">
             <div class="row">
               <span class="ex-name">Prop types <small>(react-component-meta)</small></span>
-              <span class="badge ok">43 prop types</span>
+              <span class="badge ok">45 prop types</span>
             </div>
             <pre><code>Component: src\components\DateTimePicker\index.ts::DateTimePicker</code></pre>
             <pre><code>Props:</code></pre>
@@ -9354,6 +9374,11 @@ formResetRoot?: ShadowRoot | Document | undefined
 fullWidth?: boolean
 
 /**
+ * Hour display in the chooser. The input always uses 24-hour ISO text.
+ */
+hourCycle?: 12 | 24 = 12
+
+/**
  * Base id.
  */
 id?: string
@@ -9366,6 +9391,11 @@ inputWrapperClassName?: string
  * Function to determine if a specific date is disabled.
  */
 isDateDisabled?: (date: string) =&gt; boolean
+
+/**
+ * Excludes an ISO time slot on the given Gregorian date (YYYY-MM-DD).
+ */
+isTimeDisabled?: (time: string, date: string) =&gt; boolean
 
 key?: Key | null | undefined
 
@@ -9568,8 +9598,10 @@ weekStartsOn?: number = 0</code></pre>
     step={900}
     min=&quot;2026-03-15T09:30&quot;
     max=&quot;2026-03-19T17:00&quot;
+    hourCycle={24}
     isDateDisabled={(date) =&gt; date === &#39;2026-03-17&#39;}
-    popupDescription={() =&gt; &#39;Choose a 15-minute slot. March 17 is fully booked.&#39;}
+    isTimeDisabled={(time, date) =&gt; date === &#39;2026-03-16&#39; &amp;&amp; time.startsWith(&#39;12:&#39;)}
+    popupDescription={() =&gt; &#39;March 17 is fully booked. On March 16, the noon hour is unavailable.&#39;}
   /&gt;
 );</code></pre>
               
@@ -12392,9 +12424,9 @@ import {
     <div class="title">
       <h2><span class="status-dot dot-err"></span> Grid</h2>
       <div class="badges">
-        <label for="c-34-components-grid-props" class="badge ok as-toggle">51 prop types</label>
+        <label for="c-34-components-grid-props" class="badge ok as-toggle">52 prop types</label>
         
-        <label for="c-34-components-grid-stories" class="badge err as-toggle">2/26 story errors</label>
+        <label for="c-34-components-grid-stories" class="badge err as-toggle">2/27 story errors</label>
         
         
       </div>
@@ -12457,7 +12489,7 @@ const rows = [
           <div class="note ok">
             <div class="row">
               <span class="ex-name">Prop types <small>(react-component-meta)</small></span>
-              <span class="badge ok">51 prop types</span>
+              <span class="badge ok">52 prop types</span>
             </div>
             <pre><code>Component: src\components\Grid\Grid.tsx::Grid</code></pre>
             <pre><code>Props:</code></pre>
@@ -12472,7 +12504,7 @@ aria-label?: string
 aria-labelledby?: string
 
 /**
- * Total row count metadata. By default it includes all header rows and all supplied canonical rows.
+ * Total including headers, or -1 if unknown. Defaults to the end of the supplied window.
  */
 aria-rowcount?: number
 
@@ -12657,6 +12689,11 @@ ref?: Ref&lt;HTMLDivElement&gt; | undefined
 rovingFocus?: boolean = true
 
 /**
+ * Number of canonical body rows preceding this server window. Excludes headers. Defaults to zero.
+ */
+rowOffset?: number
+
+/**
  * Controlled row pinning state; proposals notify without changing internal state.
  */
 rowPinning?: RowPinning
@@ -12718,8 +12755,8 @@ virtualization?: VirtualCollectionOptions</code></pre>
               
               
               <pre><code>Expected render to be an arrow function or function expression
-src/components/Grid/stories/Grid.stories.tsx: (985:10)
-&gt; 985 |   render: Default.render,
+src/components/Grid/stories/Grid.stories.tsx: (987:10)
+&gt; 987 |   render: Default.render,
       |           ^</code></pre>
             </div>
             <div class="note err">
@@ -12733,8 +12770,8 @@ src/components/Grid/stories/Grid.stories.tsx: (985:10)
               
               
               <pre><code>Expected render to be an arrow function or function expression
-src/components/Grid/stories/Grid.stories.tsx: (1000:10)
-&gt; 1000 |   render: Default.render,
+src/components/Grid/stories/Grid.stories.tsx: (1002:10)
+&gt; 1002 |   render: Default.render,
        |           ^</code></pre>
             </div>
           
@@ -13110,6 +13147,23 @@ and fires `onSelectionChange` on user interactions.</div>
             </div>
             <div class="note ok">
               <div class="row">
+                <span class="ex-name">Server page</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const ServerWindow = () =&gt; &lt;Grid
+  scrollable={{ x: true }}
+  aria-label=&quot;Employees&quot;
+  columns={sampleColumns}
+  rows={makeSampleRows()}
+  rowOffset={10}
+  aria-rowcount={101}
+/&gt;;</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
                 <span class="ex-name">Controlled filters, visibility and saved views</span>
                 <span class="badge ok">story ok</span>
               </div>
@@ -13208,7 +13262,7 @@ and fires `onSelectionChange` on user interactions.</div>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> Grid</h2>
       <div class="badges">
-        <label for="c-35-components-grid-strategies-props" class="badge ok as-toggle">51 prop types</label>
+        <label for="c-35-components-grid-strategies-props" class="badge ok as-toggle">52 prop types</label>
         
         <label for="c-35-components-grid-strategies-stories" class="badge ok as-toggle">10 stories</label>
         
@@ -13273,7 +13327,7 @@ const rows = [
           <div class="note ok">
             <div class="row">
               <span class="ex-name">Prop types <small>(react-component-meta)</small></span>
-              <span class="badge ok">51 prop types</span>
+              <span class="badge ok">52 prop types</span>
             </div>
             <pre><code>Component: src\components\Grid\index.ts::Grid</code></pre>
             <pre><code>Props:</code></pre>
@@ -13288,7 +13342,7 @@ aria-label?: string
 aria-labelledby?: string
 
 /**
- * Total row count metadata. By default it includes all header rows and all supplied canonical rows.
+ * Total including headers, or -1 if unknown. Defaults to the end of the supplied window.
  */
 aria-rowcount?: number
 
@@ -13471,6 +13525,11 @@ ref?: Ref&lt;HTMLDivElement&gt; | undefined
  * Enable roving focus (single tabindex=&quot;0&quot;).
  */
 rovingFocus?: boolean = true
+
+/**
+ * Number of canonical body rows preceding this server window. Excludes headers. Defaults to zero.
+ */
+rowOffset?: number
 
 /**
  * Controlled row pinning state; proposals notify without changing internal state.
@@ -14755,7 +14814,7 @@ style?: CSSProperties</code></pre>
             </div>
             <pre><code>Component: src\components\Link\Link.tsx::Link</code></pre>
             <pre><code>Props:</code></pre>
-            <pre><code>aria-current?: boolean | &quot;true&quot; | &quot;false&quot; | &quot;step&quot; | &quot;page&quot; | &quot;location&quot; | &quot;date&quot; | &quot;time&quot; | undefined
+            <pre><code>aria-current?: boolean | &quot;true&quot; | &quot;false&quot; | &quot;page&quot; | &quot;step&quot; | &quot;location&quot; | &quot;date&quot; | &quot;time&quot; | undefined
 
 aria-describedby?: string
 
@@ -16690,7 +16749,7 @@ tabIndex?: number = -1</code></pre>
       <div class="badges">
         <label for="c-46-components-menu-props" class="badge ok as-toggle">21 prop types</label>
         
-        <label for="c-46-components-menu-stories" class="badge err as-toggle">2/18 story errors</label>
+        <label for="c-46-components-menu-stories" class="badge err as-toggle">2/19 story errors</label>
         
         
       </div>
@@ -16873,8 +16932,8 @@ strategy?: MenuInteractionStrategy</code></pre>
               
               
               <pre><code>Expected render to be an arrow function or function expression
-src/components/Menu/stories/Menu.stories.tsx: (509:10)
-&gt; 509 |   render: Default.render,
+src/components/Menu/stories/Menu.stories.tsx: (532:10)
+&gt; 532 |   render: Default.render,
       |           ^</code></pre>
             </div>
             <div class="note err">
@@ -16888,8 +16947,8 @@ src/components/Menu/stories/Menu.stories.tsx: (509:10)
               
               
               <pre><code>Expected render to be an arrow function or function expression
-src/components/Menu/stories/Menu.stories.tsx: (524:10)
-&gt; 524 |   render: Default.render,
+src/components/Menu/stories/Menu.stories.tsx: (547:10)
+&gt; 547 |   render: Default.render,
       |           ^</code></pre>
             </div>
           
@@ -16902,6 +16961,16 @@ src/components/Menu/stories/Menu.stories.tsx: (524:10)
               </div>
           
           
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Router Navigation</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const RouterNavigation = () =&gt; &lt;RoutedMenu /&gt;;</code></pre>
+              
+            </div>
             <div class="note ok">
               <div class="row">
                 <span class="ex-name">Editor commands</span>
@@ -19501,7 +19570,7 @@ variant?: &quot;default&quot; | &quot;dark&quot; | &quot;light&quot; = &#39;defa
       <div class="badges">
         <label for="c-55-components-popup-props" class="badge ok as-toggle">33 prop types</label>
         
-        <label for="c-55-components-popup-stories" class="badge ok as-toggle">11 stories</label>
+        <label for="c-55-components-popup-stories" class="badge ok as-toggle">12 stories</label>
         
         
       </div>
@@ -19539,7 +19608,7 @@ When you need full styling control use `BasePopup` directly.</div>
               <span class="ex-name">Prop types <small>(react-component-meta)</small></span>
               <span class="badge ok">33 prop types</span>
             </div>
-            <pre><code>Component: src\components\Popup\Popup.tsx::Popup</code></pre>
+            <pre><code>Component: src\components\Popup\index.ts::Popup</code></pre>
             <pre><code>Props:</code></pre>
             <pre><code>/**
  * Optional positioning point in the anchor document&#39;s viewport, in client coordinates.
@@ -19632,7 +19701,9 @@ onKeyDown?: KeyboardEventHandler&lt;HTMLDivElement&gt;
 onKeyUp?: KeyboardEventHandler&lt;HTMLDivElement&gt;
 
 /**
- * Controlled dismissal request. The owner decides when to commit the close.
+ * Reports dismissal as (false, reason) for Escape, an outside press, focus
+ * leaving a configured boundary or a backdrop press. The owner commits the
+ * close by setting open to false. Setting open directly does not notify.
  */
 onOpenChange: (open: boolean, reason: PopupDismissReason) =&gt; void
 
@@ -19712,7 +19783,7 @@ variant?: &quot;default&quot; | &quot;dark&quot; | &quot;light&quot; = &#39;defa
                 <div class="row">
                   <span class="ex-name">Imports</span>
                 </div>
-                <pre><code>import { Button, Example, ExampleGrid, Popup, Tooltip as TooltipComponent } from 'ui-components';</code></pre>
+                <pre><code>import { Button, Example, ExampleGrid, FlexLayout, Popup, Tooltip as TooltipComponent } from 'ui-components';</code></pre>
               </div>
           
           
@@ -19749,6 +19820,16 @@ variant?: &quot;default&quot; | &quot;dark&quot; | &quot;light&quot; = &#39;defa
               
               
               <pre><code>const Default = () =&gt; &lt;PopupDemo&gt;This is a popup card with some content inside.&lt;/PopupDemo&gt;;</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Dismissal Reasons</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const DismissalReasons = () =&gt; &lt;DismissalDemo /&gt;;</code></pre>
               
             </div>
             <div class="note ok">
@@ -20306,9 +20387,9 @@ variant?: &quot;primary&quot; | &quot;success&quot; | &quot;warning&quot; | &quo
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> RadioGroup</h2>
       <div class="badges">
-        <label for="c-57-components-radiogroup-props" class="badge ok as-toggle">20 prop types</label>
+        <label for="c-57-components-radiogroup-props" class="badge ok as-toggle">22 prop types</label>
         
-        <label for="c-57-components-radiogroup-stories" class="badge ok as-toggle">15 stories</label>
+        <label for="c-57-components-radiogroup-stories" class="badge ok as-toggle">16 stories</label>
         
         
       </div>
@@ -20338,7 +20419,7 @@ BaseRadioGroup supplies the group semantics. BaseRadio supplies native options.<
           <div class="note ok">
             <div class="row">
               <span class="ex-name">Prop types <small>(react-component-meta)</small></span>
-              <span class="badge ok">20 prop types</span>
+              <span class="badge ok">22 prop types</span>
             </div>
             <pre><code>Component: src\components\RadioGroup\RadioGroup.tsx::RadioGroup</code></pre>
             <pre><code>Props:</code></pre>
@@ -20366,6 +20447,11 @@ defaultValue?: string
  * Native fieldset disablement; controls in its first legend remain available.
  */
 disabled?: boolean = false
+
+/**
+ * Associates the fieldset and its BaseRadio descendants with a form by ID.
+ */
+form?: string
 
 /**
  * Native tree for reset capture before the first ref in hidden Activity. Defaults to the current document.
@@ -20412,6 +20498,11 @@ readOnly?: boolean
 ref?: Ref&lt;HTMLFieldSetElement&gt; | undefined
 
 /**
+ * Requires a selection in the native radio group. Applies to each descendant BaseRadio.
+ */
+required?: boolean
+
+/**
  * Size of each radio.
  */
 size?: &quot;sm&quot; | &quot;md&quot; | &quot;lg&quot; = &#39;md&#39;
@@ -20431,7 +20522,7 @@ value?: string</code></pre>
                 <div class="row">
                   <span class="ex-name">Imports</span>
                 </div>
-                <pre><code>import { ExampleMatrix, FormField, RadioGroup } from 'ui-components';</code></pre>
+                <pre><code>import { Button, ExampleMatrix, FlexLayout, Form, FormField, RadioGroup } from 'ui-components';</code></pre>
               </div>
           
           
@@ -20479,6 +20570,24 @@ value?: string</code></pre>
     { value: &#39;green&#39;, label: () =&gt; &#39;Green&#39; },
     { value: &#39;blue&#39;, label: () =&gt; &#39;Blue&#39; },
   ]}
+/&gt;;</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Required selection with an external form</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const RequiredExternalForm = () =&gt; &lt;ExternalFormExample
+  name=&quot;required-color&quot;
+  options={[
+    { value: &#39;red&#39;, label: () =&gt; &#39;Red&#39; },
+    { value: &#39;green&#39;, label: () =&gt; &#39;Green&#39; },
+    { value: &#39;blue&#39;, label: () =&gt; &#39;Blue&#39; },
+  ]}
+  required
 /&gt;;</code></pre>
               
             </div>
@@ -20784,9 +20893,9 @@ follows that value. The native radios retain browser-managed keyboard navigation
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> Rating</h2>
       <div class="badges">
-        <label for="c-58-components-rating-props" class="badge ok as-toggle">21 prop types</label>
+        <label for="c-58-components-rating-props" class="badge ok as-toggle">24 prop types</label>
         
-        <label for="c-58-components-rating-stories" class="badge ok as-toggle">14 stories</label>
+        <label for="c-58-components-rating-stories" class="badge ok as-toggle">15 stories</label>
         
         
       </div>
@@ -20822,7 +20931,7 @@ Wraps `BaseRating` with themed visual design and size variants.</div>
           <div class="note ok">
             <div class="row">
               <span class="ex-name">Prop types <small>(react-component-meta)</small></span>
-              <span class="badge ok">21 prop types</span>
+              <span class="badge ok">24 prop types</span>
             </div>
             <pre><code>Component: src\components\Rating\Rating.tsx::Rating</code></pre>
             <pre><code>Props:</code></pre>
@@ -20870,6 +20979,16 @@ dir?: &quot;ltr&quot; | &quot;rtl&quot; | &quot;auto&quot;
 disabled?: boolean = false
 
 /**
+ * ID of the associated form. Defaults to the enclosing form.
+ */
+form?: string
+
+/**
+ * Native tree for reset before the first ref attachment. Defaults to the current document.
+ */
+formResetRoot?: ShadowRoot | Document | undefined
+
+/**
  * HTML id attribute.
  */
 id?: string
@@ -20887,6 +21006,11 @@ key?: Key | null | undefined
  * Maximum rating value from 0 through 100. Other values resolve to 5.
  */
 max?: number = 5
+
+/**
+ * Form field name for the displayed numeric score.
+ */
+name?: string
 
 /**
  * Called when the value changes.
@@ -20939,7 +21063,7 @@ value?: number</code></pre>
                 <div class="row">
                   <span class="ex-name">Imports</span>
                 </div>
-                <pre><code>import { Example, ExampleGrid, GridLayout, Rating } from 'ui-components';</code></pre>
+                <pre><code>import { Button, Example, ExampleGrid, Form, GridLayout, Rating } from 'ui-components';</code></pre>
               </div>
           
           
@@ -21095,6 +21219,16 @@ value?: number</code></pre>
               
               
               <pre><code>const FieldComposition = () =&gt; &lt;FieldCompositionTemplate /&gt;;</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Form Submission</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const FormSubmission = () =&gt; &lt;ReviewForm /&gt;;</code></pre>
               
             </div>
             <div class="note ok">
@@ -21447,7 +21581,7 @@ variant?: &quot;card&quot; | &quot;flush&quot; = &#39;card&#39;</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> RouterLink</h2>
       <div class="badges">
-        <label for="c-60-components-routerlink-props" class="badge ok as-toggle">34 prop types</label>
+        <label for="c-60-components-routerlink-props" class="badge ok as-toggle">35 prop types</label>
         
         <label for="c-60-components-routerlink-stories" class="badge ok as-toggle">4 stories</label>
         
@@ -21476,11 +21610,11 @@ variant?: &quot;card&quot; | &quot;flush&quot; = &#39;card&#39;</code></pre>
           <div class="note ok">
             <div class="row">
               <span class="ex-name">Prop types <small>(react-component-meta)</small></span>
-              <span class="badge ok">34 prop types</span>
+              <span class="badge ok">35 prop types</span>
             </div>
             <pre><code>Component: src\components\RouterLink\index.ts::RouterLink</code></pre>
             <pre><code>Props:</code></pre>
-            <pre><code>aria-current?: boolean | &quot;true&quot; | &quot;false&quot; | &quot;step&quot; | &quot;page&quot; | &quot;location&quot; | &quot;date&quot; | &quot;time&quot; | undefined
+            <pre><code>aria-current?: boolean | &quot;true&quot; | &quot;false&quot; | &quot;page&quot; | &quot;step&quot; | &quot;location&quot; | &quot;date&quot; | &quot;time&quot; | undefined
 
 aria-describedby?: string
 
@@ -21540,6 +21674,11 @@ iconEnd?: () =&gt; ReactNode
 id?: string
 
 key?: Key | null | undefined
+
+/**
+ * Interaction props supplied by the menu link renderer for its single native anchor.
+ */
+menuItem?: MenuAnchorProps
 
 onBlur?: FocusEventHandler&lt;HTMLAnchorElement&gt;
 
@@ -29638,9 +29777,9 @@ type?: &quot;text&quot; | &quot;email&quot; | &quot;tel&quot; | &quot;url&quot; 
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> TimePicker</h2>
       <div class="badges">
-        <label for="c-81-components-timepicker-props" class="badge ok as-toggle">28 prop types</label>
+        <label for="c-81-components-timepicker-props" class="badge ok as-toggle">30 prop types</label>
         
-        <label for="c-81-components-timepicker-stories" class="badge ok as-toggle">11 stories</label>
+        <label for="c-81-components-timepicker-stories" class="badge ok as-toggle">12 stories</label>
         
         
       </div>
@@ -29667,7 +29806,7 @@ type?: &quot;text&quot; | &quot;email&quot; | &quot;tel&quot; | &quot;url&quot; 
           <div class="note ok">
             <div class="row">
               <span class="ex-name">Prop types <small>(react-component-meta)</small></span>
-              <span class="badge ok">28 prop types</span>
+              <span class="badge ok">30 prop types</span>
             </div>
             <pre><code>Component: src\components\TimePicker\TimePicker.tsx::TimePicker</code></pre>
             <pre><code>Props:</code></pre>
@@ -29717,9 +29856,19 @@ formResetRoot?: ShadowRoot | Document | undefined
 fullWidth?: boolean = false
 
 /**
+ * Hour display in the chooser. The input always uses 24-hour ISO text.
+ */
+hourCycle?: 12 | 24 = 12
+
+/**
  * HTML `id` attribute.
  */
 id?: string
+
+/**
+ * Excludes a complete ISO time slot from the chooser and typed input.
+ */
+isTimeDisabled?: (time: string) =&gt; boolean
 
 key?: Key | null | undefined
 
@@ -29968,6 +30117,27 @@ value?: string</code></pre>
 );</code></pre>
               
             </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">24-hour clock with unavailable slots</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const AvailableSlots = () =&gt; (
+  &lt;TimePicker
+    aria-label=&quot;Appointment time&quot;
+    defaultValue=&quot;13:30&quot;
+    hourCycle={24}
+    min=&quot;09:00&quot;
+    max=&quot;17:00&quot;
+    step={1800}
+    isTimeDisabled={(time) =&gt; time.startsWith(&#39;12:&#39;)}
+    popupDescription={() =&gt; &#39;The noon hour is unavailable.&#39;}
+  /&gt;
+);</code></pre>
+              
+            </div>
         </div>
     
     
@@ -29988,9 +30158,9 @@ value?: string</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> TimeRangePicker</h2>
       <div class="badges">
-        <label for="c-82-components-timerangepicker-props" class="badge ok as-toggle">29 prop types</label>
+        <label for="c-82-components-timerangepicker-props" class="badge ok as-toggle">31 prop types</label>
         
-        <label for="c-82-components-timerangepicker-stories" class="badge ok as-toggle">10 stories</label>
+        <label for="c-82-components-timerangepicker-stories" class="badge ok as-toggle">11 stories</label>
         
         
       </div>
@@ -30017,7 +30187,7 @@ value?: string</code></pre>
           <div class="note ok">
             <div class="row">
               <span class="ex-name">Prop types <small>(react-component-meta)</small></span>
-              <span class="badge ok">29 prop types</span>
+              <span class="badge ok">31 prop types</span>
             </div>
             <pre><code>Component: src\components\TimeRangePicker\TimeRangePicker.tsx::TimeRangePicker</code></pre>
             <pre><code>Props:</code></pre>
@@ -30087,6 +30257,11 @@ formResetRoot?: ShadowRoot | Document | undefined
 fullWidth?: boolean = false
 
 /**
+ * Hour display in the chooser. The input always uses 24-hour ISO text.
+ */
+hourCycle?: 12 | 24 = 12
+
+/**
  * HTML `id` attribute.
  */
 id?: string
@@ -30095,6 +30270,11 @@ id?: string
  * CSS class applied to input elements.
  */
 inputClassName?: string
+
+/**
+ * Excludes a complete ISO time slot from the chooser and typed input at both endpoints.
+ */
+isTimeDisabled?: (time: string) =&gt; boolean
 
 key?: Key | null | undefined
 
@@ -30355,6 +30535,28 @@ style?: CSSProperties</code></pre>
               
               
               <pre><code>const LiveChooserValidation = () =&gt; &lt;ChooserValidationExample /&gt;;</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">24-hour clock with unavailable slots</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const AvailableSlots = () =&gt; (
+  &lt;TimeRangePicker
+    aria-label=&quot;Shift hours&quot;
+    defaultStartTime=&quot;11:30&quot;
+    defaultEndTime=&quot;15:00&quot;
+    hourCycle={24}
+    min=&quot;09:00&quot;
+    max=&quot;17:00&quot;
+    step={1800}
+    isTimeDisabled={(time) =&gt; time.startsWith(&#39;12:&#39;)}
+    popupDescription={() =&gt; &#39;The noon hour is unavailable.&#39;}
+  /&gt;
+);</code></pre>
               
             </div>
         </div>
@@ -32389,9 +32591,9 @@ src/components/Tree/stories/Tree.stories.tsx: (446:10)
     <div class="title">
       <h2><span class="status-dot dot-err"></span> TreeGrid</h2>
       <div class="badges">
-        <label for="c-89-components-treegrid-props" class="badge ok as-toggle">55 prop types</label>
+        <label for="c-89-components-treegrid-props" class="badge ok as-toggle">56 prop types</label>
         
-        <label for="c-89-components-treegrid-stories" class="badge err as-toggle">2/30 story errors</label>
+        <label for="c-89-components-treegrid-stories" class="badge err as-toggle">2/31 story errors</label>
         
         
       </div>
@@ -32457,7 +32659,7 @@ export function FileBrowser() {
           <div class="note ok">
             <div class="row">
               <span class="ex-name">Prop types <small>(react-component-meta)</small></span>
-              <span class="badge ok">55 prop types</span>
+              <span class="badge ok">56 prop types</span>
             </div>
             <pre><code>Component: src\components\TreeGrid\TreeGrid.tsx::TreeGrid</code></pre>
             <pre><code>Props:</code></pre>
@@ -32472,7 +32674,7 @@ aria-label?: string
 aria-labelledby?: string
 
 /**
- * ARIA row-count override, including all header rows when the total is known.
+ * Total including headers, or -1 if unknown. Defaults to the end of the supplied window.
  */
 aria-rowcount?: number
 
@@ -32679,6 +32881,11 @@ ref?: Ref&lt;HTMLDivElement&gt; | undefined
 rovingFocus?: boolean = true
 
 /**
+ * Number of canonical body rows preceding this server window. Excludes headers. Defaults to zero.
+ */
+rowOffset?: number
+
+/**
  * Controlled row pinning state (overrides internal state when provided).
  */
 rowPinning?: RowPinning
@@ -32737,8 +32944,8 @@ virtualization?: VirtualCollectionOptions</code></pre>
               
               
               <pre><code>Expected render to be an arrow function or function expression
-src/components/TreeGrid/stories/TreeGrid.stories.tsx: (1196:10)
-&gt; 1196 |   render: Default.render,
+src/components/TreeGrid/stories/TreeGrid.stories.tsx: (1198:10)
+&gt; 1198 |   render: Default.render,
        |           ^</code></pre>
             </div>
             <div class="note err">
@@ -32752,8 +32959,8 @@ src/components/TreeGrid/stories/TreeGrid.stories.tsx: (1196:10)
               
               
               <pre><code>Expected render to be an arrow function or function expression
-src/components/TreeGrid/stories/TreeGrid.stories.tsx: (1211:10)
-&gt; 1211 |   render: Default.render,
+src/components/TreeGrid/stories/TreeGrid.stories.tsx: (1213:10)
+&gt; 1213 |   render: Default.render,
        |           ^</code></pre>
             </div>
           
@@ -33250,6 +33457,23 @@ Ctrl/Cmd+A to select all visible enabled rows. Selected keys are displayed below
             </div>
             <div class="note ok">
               <div class="row">
+                <span class="ex-name">Server page</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const ServerWindow = () =&gt; &lt;TreeGrid
+  scrollable={{ x: true }}
+  aria-label=&quot;File browser&quot;
+  columns={fileColumns}
+  rows={createFileTreeRows()}
+  rowOffset={20}
+  aria-rowcount={-1}
+/&gt;;</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
                 <span class="ex-name">Controlled filters, visibility and saved views</span>
                 <span class="badge ok">story ok</span>
               </div>
@@ -33348,7 +33572,7 @@ Ctrl/Cmd+A to select all visible enabled rows. Selected keys are displayed below
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> TreeGrid</h2>
       <div class="badges">
-        <label for="c-90-components-treegrid-strategies-props" class="badge ok as-toggle">55 prop types</label>
+        <label for="c-90-components-treegrid-strategies-props" class="badge ok as-toggle">56 prop types</label>
         
         <label for="c-90-components-treegrid-strategies-stories" class="badge ok as-toggle">11 stories</label>
         
@@ -33416,7 +33640,7 @@ export function FileBrowser() {
           <div class="note ok">
             <div class="row">
               <span class="ex-name">Prop types <small>(react-component-meta)</small></span>
-              <span class="badge ok">55 prop types</span>
+              <span class="badge ok">56 prop types</span>
             </div>
             <pre><code>Component: src\components\TreeGrid\index.ts::TreeGrid</code></pre>
             <pre><code>Props:</code></pre>
@@ -33431,7 +33655,7 @@ aria-label?: string
 aria-labelledby?: string
 
 /**
- * ARIA row-count override, including all header rows when the total is known.
+ * Total including headers, or -1 if unknown. Defaults to the end of the supplied window.
  */
 aria-rowcount?: number
 
@@ -33636,6 +33860,11 @@ ref?: Ref&lt;HTMLDivElement&gt; | undefined
  * Enable roving focus (single tabindex=&quot;0&quot;).
  */
 rovingFocus?: boolean = true
+
+/**
+ * Number of canonical body rows preceding this server window. Excludes headers. Defaults to zero.
+ */
+rowOffset?: number
 
 /**
  * Controlled row pinning state (overrides internal state when provided).

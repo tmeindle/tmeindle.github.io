@@ -338,13 +338,34 @@
               }
             ]
           },
+          "rowOffset": {
+            "name": "rowOffset",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Number of canonical body rows preceding this server window. Excludes headers. Defaults to zero.",
+            "defaultValue": {
+              "value": "0"
+            },
+            "parent": {
+              "name": "BaseGridProps",
+              "fileName": "src/components/BaseGrid/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseGridProps",
+                "fileName": "src/components/BaseGrid/types.ts"
+              }
+            ]
+          },
           "aria-rowcount": {
             "name": "aria-rowcount",
             "required": false,
             "type": {
               "name": "number"
             },
-            "description": "Total row count metadata. By default it includes all header rows and all supplied canonical rows.",
+            "description": "Total including headers, or -1 if unknown. Defaults to the end of the supplied window.",
             "defaultValue": null,
             "parent": {
               "name": "BaseGridProps",
@@ -1265,9 +1286,25 @@
             }
           }
         },
+        "rowOffset": {
+          "name": "rowOffset",
+          "description": "Number of canonical body rows preceding this server window. Excludes headers. Defaults to zero.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "0"
+            }
+          }
+        },
         "aria-rowcount": {
           "name": "aria-rowcount",
-          "description": "Total row count metadata. By default it includes all header rows and all supplied canonical rows.",
+          "description": "Total including headers, or -1 if unknown. Defaults to the end of the supplied window.",
           "type": {
             "required": false,
             "name": "number"

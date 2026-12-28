@@ -4,7 +4,7 @@
       "id": "components-radiogroup",
       "name": "RadioGroup",
       "path": "./src/components/RadioGroup/stories/RadioGroup.stories.tsx",
-      "import": "import { ExampleMatrix, FormField, RadioGroup } from 'ui-components';",
+      "import": "import { Button, ExampleMatrix, FlexLayout, Form, FormField, RadioGroup } from 'ui-components';",
       "stories": {
         "components-radiogroup--showcase": {
           "id": "components-radiogroup--showcase",
@@ -38,6 +38,45 @@
               "except": [
                 "name",
                 "options"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "components-radiogroup--required-external-form": {
+          "id": "components-radiogroup--required-external-form",
+          "name": "Required selection with an external form",
+          "snippet": "const RequiredExternalForm = () => <ExternalFormExample\n  name=\"required-color\"\n  options={[\n    { value: 'red', label: () => 'Red' },\n    { value: 'green', label: () => 'Green' },\n    { value: 'blue', label: () => 'Blue' },\n  ]}\n  required\n/>;",
+          "template": [
+            "const RequiredExternalForm = () => <ExternalFormExample",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n  name=\"required-color\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "options",
+              "text": "\n  options={[\n    { value: 'red', label: () => 'Red' },\n    { value: 'green', label: () => 'Green' },\n    { value: 'blue', label: () => 'Blue' },\n  ]}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "required",
+              "text": "\n  required",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "options",
+                "required"
               ],
               "separator": "\n  ",
               "text": "",

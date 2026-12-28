@@ -11,6 +11,25 @@
         "exportName": "RouterLink",
         "filePath": "src/components/RouterLink/index.ts",
         "props": {
+          "menuItem": {
+            "name": "menuItem",
+            "required": false,
+            "type": {
+              "name": "MenuAnchorProps"
+            },
+            "description": "Interaction props supplied by the menu link renderer for its single native anchor.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseRouterLinkProps",
+              "fileName": "../ui-base/src/components/BaseRouterLink/BaseRouterLink.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseRouterLinkProps",
+                "fileName": "../ui-base/src/components/BaseRouterLink/BaseRouterLink.tsx"
+              }
+            ]
+          },
           "href": {
             "name": "href",
             "required": true,
@@ -262,7 +281,7 @@
             "name": "aria-current",
             "required": false,
             "type": {
-              "name": "boolean | \"true\" | \"false\" | \"step\" | \"page\" | \"location\" | \"date\" | \"time\" | undefined"
+              "name": "boolean | \"true\" | \"false\" | \"page\" | \"step\" | \"location\" | \"date\" | \"time\" | undefined"
             },
             "description": "",
             "defaultValue": null,
@@ -687,6 +706,20 @@
         }
       },
       "argTypes": {
+        "menuItem": {
+          "name": "menuItem",
+          "description": "Interaction props supplied by the menu link renderer for its single native anchor.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "MenuAnchorProps"
+          },
+          "table": {
+            "type": {
+              "summary": "MenuAnchorProps"
+            }
+          }
+        },
         "href": {
           "name": "href",
           "description": "URL destination.",
@@ -864,11 +897,11 @@
           "type": {
             "required": false,
             "name": "other",
-            "value": "boolean | \"true\" | \"false\" | \"step\" | \"page\" | \"location\" | \"date\" | \"time\" | undefined"
+            "value": "boolean | \"true\" | \"false\" | \"page\" | \"step\" | \"location\" | \"date\" | \"time\" | undefined"
           },
           "table": {
             "type": {
-              "summary": "boolean | \"true\" | \"false\" | \"step\" | \"page\" | \"location\" | \"date\" | \"time\" | undefined"
+              "summary": "boolean | \"true\" | \"false\" | \"page\" | \"step\" | \"location\" | \"date\" | \"time\" | undefined"
             }
           }
         },

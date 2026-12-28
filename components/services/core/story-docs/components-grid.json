@@ -482,7 +482,7 @@
           "name": "Light Mode",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected render to be an arrow function or function expression\nsrc/components/Grid/stories/Grid.stories.tsx: (985:10)\n> 985 |   render: Default.render,\n      |           ^"
+            "message": "Expected render to be an arrow function or function expression\nsrc/components/Grid/stories/Grid.stories.tsx: (987:10)\n> 987 |   render: Default.render,\n      |           ^"
           }
         },
         "components-grid--dark-mode": {
@@ -490,7 +490,7 @@
           "name": "Dark Mode",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected render to be an arrow function or function expression\nsrc/components/Grid/stories/Grid.stories.tsx: (1000:10)\n> 1000 |   render: Default.render,\n       |           ^"
+            "message": "Expected render to be an arrow function or function expression\nsrc/components/Grid/stories/Grid.stories.tsx: (1002:10)\n> 1002 |   render: Default.render,\n       |           ^"
           }
         },
         "components-grid--grouped-headers": {
@@ -523,6 +523,42 @@
               "space": "\n  "
             },
             "\n/>;"
+          ]
+        },
+        "components-grid--server-window": {
+          "id": "components-grid--server-window",
+          "name": "Server page",
+          "snippet": "const ServerWindow = () => <Grid\n  scrollable={{ x: true }}\n  aria-label=\"Employees\"\n  columns={sampleColumns}\n  rows={makeSampleRows()}\n  rowOffset={10}\n  aria-rowcount={101}\n/>;",
+          "template": [
+            "const ServerWindow = () => <Grid",
+            {
+              "kind": "attr",
+              "arg": "scrollable",
+              "text": "\n  scrollable={{ x: true }}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Employees\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "columns",
+                "rows",
+                "rowOffset",
+                "aria-rowcount",
+                "scrollable",
+                "aria-label"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n  columns={sampleColumns}\n  rows={makeSampleRows()}\n  rowOffset={10}\n  aria-rowcount={101}\n/>;"
           ]
         },
         "components-grid--saved-view": {

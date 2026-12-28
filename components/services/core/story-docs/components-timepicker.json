@@ -324,6 +324,80 @@
             },
             "\n  />\n);"
           ]
+        },
+        "components-timepicker--available-slots": {
+          "id": "components-timepicker--available-slots",
+          "name": "24-hour clock with unavailable slots",
+          "snippet": "const AvailableSlots = () => (\n  <TimePicker\n    aria-label=\"Appointment time\"\n    defaultValue=\"13:30\"\n    hourCycle={24}\n    min=\"09:00\"\n    max=\"17:00\"\n    step={1800}\n    isTimeDisabled={(time) => time.startsWith('12:')}\n    popupDescription={() => 'The noon hour is unavailable.'}\n  />\n);",
+          "template": [
+            "const AvailableSlots = () => (\n  <TimePicker",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Appointment time\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue=\"13:30\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "hourCycle",
+              "text": "\n    hourCycle={24}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "min",
+              "text": "\n    min=\"09:00\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": "\n    max=\"17:00\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "step",
+              "text": "\n    step={1800}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isTimeDisabled",
+              "text": "\n    isTimeDisabled={(time) => time.startsWith('12:')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "popupDescription",
+              "text": "\n    popupDescription={() => 'The noon hour is unavailable.'}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "defaultValue",
+                "hourCycle",
+                "min",
+                "max",
+                "step",
+                "isTimeDisabled",
+                "popupDescription"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
         }
       }
     }

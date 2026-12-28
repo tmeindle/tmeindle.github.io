@@ -620,7 +620,7 @@
 <header>
   <div class="wrap">
     <h1>Manifest Debugger</h1>
-    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><a class="filter-pill err" data-k="errors" href="#filter-errors">4/81 API errors</a><a class="filter-pill info" data-k="infos" href="#filter-infos">8/81 infos</a><a class="filter-pill err" data-k="story-errors" href="#filter-story-errors">2/450 story errors</a><a class="filter-pill info" data-k="story-warnings" href="#filter-story-warnings">2/450 incomplete snippets</a></div>
+    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><a class="filter-pill err" data-k="errors" href="#filter-errors">4/81 API errors</a><a class="filter-pill info" data-k="infos" href="#filter-infos">8/81 infos</a><a class="filter-pill err" data-k="story-errors" href="#filter-story-errors">2/466 story errors</a><a class="filter-pill info" data-k="story-warnings" href="#filter-story-warnings">2/466 incomplete snippets</a></div>
   </div>
 </header>
 <main>
@@ -1320,7 +1320,7 @@ Use when the information is already conveyed by surrounding text.</div>
       <div class="badges">
         <label for="c-3-base-basebreadcrumb-props" class="badge ok as-toggle">8 prop types</label>
         
-        <label for="c-3-base-basebreadcrumb-stories" class="badge ok as-toggle">6 stories</label>
+        <label for="c-3-base-basebreadcrumb-stories" class="badge ok as-toggle">7 stories</label>
         
         
       </div>
@@ -1389,8 +1389,9 @@ key?: Key | null | undefined
  * Custom link renderer. It receives `href`, `children`, `className`, and `aria-current`.
  * Router components that require `to` need an adapter that maps `href` to `to` and
  * forwards `children`, `className`, and `aria-current` to the router&#39;s real link.
+ * A router factory can use BaseRouterLink as its anchor host.
  */
-linkComponent?: ComponentType&lt;BreadcrumbLinkProps&gt; | undefined = DefaultLink
+linkComponent?: JSXElementConstructor&lt;BreadcrumbLinkProps&gt; | undefined = DefaultLink
 
 ref?: Ref&lt;HTMLElement&gt; | undefined
 
@@ -1429,6 +1430,16 @@ separator?: () =&gt; ReactNode = () =&gt; &#39;/&#39;</code></pre>
     ]}
   /&gt;
 );</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Router Navigation</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const RouterNavigation = () =&gt; &lt;RoutedTrail /&gt;;</code></pre>
               
             </div>
             <div class="note ok">
@@ -3790,9 +3801,9 @@ value?: string</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> BaseCombobox</h2>
       <div class="badges">
-        <label for="c-12-base-basecombobox-props" class="badge ok as-toggle">39 prop types</label>
+        <label for="c-12-base-basecombobox-props" class="badge ok as-toggle">40 prop types</label>
         
-        <label for="c-12-base-basecombobox-stories" class="badge ok as-toggle">9 stories</label>
+        <label for="c-12-base-basecombobox-stories" class="badge ok as-toggle">10 stories</label>
         
         
       </div>
@@ -3832,7 +3843,7 @@ Handles:
           <div class="note ok">
             <div class="row">
               <span class="ex-name">Prop types <small>(react-component-meta)</small></span>
-              <span class="badge ok">39 prop types</span>
+              <span class="badge ok">40 prop types</span>
             </div>
             <pre><code>Component: src\components\BaseCombobox\BaseCombobox.tsx::BaseCombobox</code></pre>
             <pre><code>Props:</code></pre>
@@ -3879,6 +3890,12 @@ disabled?: boolean = false
  * Renders an editable text input. Set to false for a select-only button.
  */
 editable?: boolean = true
+
+/**
+ * Synchronously resolves the display label for a selected key absent from items.
+ * Return undefined when unknown. Loaded options supply their own content and text.
+ */
+getSelectedLabel?: (key: string) =&gt; string | undefined
 
 /**
  * ID of the focusable combobox trigger.
@@ -3944,7 +3961,7 @@ optionClassName?: string
 orientation?: &quot;horizontal&quot; | &quot;vertical&quot; = &#39;vertical&#39;
 
 /**
- * Placeholder for empty editable text or a select-only trigger without a selected option.
+ * Placeholder for empty editable text or a select-only trigger without selected content.
  */
 placeholder?: string
 
@@ -3993,7 +4010,7 @@ virtualization?: VirtualCollectionOptions</code></pre>
                 <div class="row">
                   <span class="ex-name">Imports</span>
                 </div>
-                <pre><code>import { BaseCombobox } from 'ui-base';</code></pre>
+                <pre><code>import { BaseButton, BaseCombobox } from 'ui-base';</code></pre>
               </div>
           
           
@@ -4053,6 +4070,16 @@ virtualization?: VirtualCollectionOptions</code></pre>
   items={createFruitItems()}
   defaultValue=&quot;banana&quot;
 /&gt;;</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Selected before options load</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const SelectedBeforeLoad = () =&gt; &lt;DeferredOptions aria-label=&quot;Choose a fruit&quot; /&gt;;</code></pre>
               
             </div>
             <div class="note ok">
@@ -5094,9 +5121,9 @@ weekStartsOn?: number = 0</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> BaseDateTimePicker</h2>
       <div class="badges">
-        <label for="c-16-base-basedatetimepicker-props" class="badge ok as-toggle">41 prop types</label>
+        <label for="c-16-base-basedatetimepicker-props" class="badge ok as-toggle">43 prop types</label>
         
-        <label for="c-16-base-basedatetimepicker-stories" class="badge ok as-toggle">3 stories</label>
+        <label for="c-16-base-basedatetimepicker-stories" class="badge ok as-toggle">4 stories</label>
         
         
       </div>
@@ -5123,7 +5150,7 @@ weekStartsOn?: number = 0</code></pre>
           <div class="note ok">
             <div class="row">
               <span class="ex-name">Prop types <small>(react-component-meta)</small></span>
-              <span class="badge ok">41 prop types</span>
+              <span class="badge ok">43 prop types</span>
             </div>
             <pre><code>Component: src\components\BaseDateTimePicker\index.ts::BaseDateTimePicker</code></pre>
             <pre><code>Props:</code></pre>
@@ -5198,6 +5225,11 @@ doneButtonLabel?: string
 formResetRoot?: Document | ShadowRoot | undefined
 
 /**
+ * Hour display in the chooser. The input always uses 24-hour ISO text.
+ */
+hourCycle?: 12 | 24 = 12
+
+/**
  * Base id.
  */
 id?: string
@@ -5210,6 +5242,11 @@ inputWrapperClassName?: string
  * Function to determine if a specific date is disabled.
  */
 isDateDisabled?: (date: string) =&gt; boolean
+
+/**
+ * Excludes an ISO time slot on the given Gregorian date (YYYY-MM-DD).
+ */
+isTimeDisabled?: (time: string, date: string) =&gt; boolean
 
 key?: Key | null | undefined
 
@@ -5361,6 +5398,25 @@ weekStartsOn?: number = 0</code></pre>
     step={900}
     isDateDisabled={() =&gt; true}
     popupDescription={() =&gt; &#39;No appointments are available.&#39;}
+  /&gt;
+);</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Booking Window</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const BookingWindow = () =&gt; (
+  &lt;BaseDateTimePicker
+    aria-label=&quot;Meeting starts&quot;
+    defaultValue=&quot;2026-03-15T09:30&quot;
+    step={900}
+    hourCycle={24}
+    isTimeDisabled={(time, date) =&gt; date === &#39;2026-03-15&#39; &amp;&amp; time.startsWith(&#39;12:&#39;)}
+    popupDescription={() =&gt; &#39;On March 15, the noon hour is unavailable.&#39;}
   /&gt;
 );</code></pre>
               
@@ -7179,7 +7235,7 @@ key?: Key | null | undefined
 
 labelMode?: &quot;native&quot; | &quot;aria&quot; = &#39;native&#39;
 
-order?: readonly (&quot;status&quot; | &quot;description&quot; | &quot;title&quot; | &quot;control&quot; | &quot;helper&quot;)[] = [&#39;title&#39;, &#39;description&#39;, &#39;control&#39;, &#39;helper&#39;, &#39;status&#39;] as const
+order?: readonly (&quot;status&quot; | &quot;title&quot; | &quot;description&quot; | &quot;control&quot; | &quot;helper&quot;)[] = [&#39;title&#39;, &#39;description&#39;, &#39;control&#39;, &#39;helper&#39;, &#39;status&#39;] as const
 
 readOnly?: boolean = false
 
@@ -7354,9 +7410,9 @@ title?: (context: { required: boolean; }) =&gt; ReactNode</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> BaseGrid</h2>
       <div class="badges">
-        <label for="c-26-base-basegrid-props" class="badge ok as-toggle">51 prop types</label>
+        <label for="c-26-base-basegrid-props" class="badge ok as-toggle">52 prop types</label>
         
-        <label for="c-26-base-basegrid-stories" class="badge ok as-toggle">22 stories</label>
+        <label for="c-26-base-basegrid-stories" class="badge ok as-toggle">23 stories</label>
         
         
       </div>
@@ -7404,7 +7460,7 @@ directly for fully custom styling.</div>
           <div class="note ok">
             <div class="row">
               <span class="ex-name">Prop types <small>(react-component-meta)</small></span>
-              <span class="badge ok">51 prop types</span>
+              <span class="badge ok">52 prop types</span>
             </div>
             <pre><code>Component: src\components\BaseGrid\BaseGrid.tsx::BaseGrid</code></pre>
             <pre><code>Props:</code></pre>
@@ -7419,7 +7475,7 @@ aria-label?: string
 aria-labelledby?: string
 
 /**
- * Total row count metadata. By default it includes all header rows and all supplied canonical rows.
+ * Total including headers, or -1 if unknown. Defaults to the end of the supplied window.
  */
 aria-rowcount?: number
 
@@ -7602,6 +7658,11 @@ ref?: Ref&lt;HTMLDivElement&gt; | undefined
  * Enable roving focus (single tabindex=&quot;0&quot;).
  */
 rovingFocus?: boolean = true
+
+/**
+ * Number of canonical body rows preceding this server window. Excludes headers. Defaults to zero.
+ */
+rowOffset?: number = 0
 
 /**
  * Controlled row pinning state; proposals notify without changing internal state.
@@ -7892,6 +7953,23 @@ virtualization?: VirtualCollectionOptions</code></pre>
             </div>
             <div class="note ok">
               <div class="row">
+                <span class="ex-name">Server page</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              <div class="hint">The third page starts at body position 11. The heading occupies the first ARIA row.</div>
+              <pre><code>const ServerWindow = () =&gt; &lt;BaseGrid
+  scrollable={{ x: true }}
+  aria-label=&quot;Employees&quot;
+  columns={sampleColumns}
+  rows={makeSampleRows()}
+  rowOffset={10}
+  aria-rowcount={101}
+/&gt;;</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
                 <span class="ex-name">Column order</span>
                 <span class="badge ok">story ok</span>
               </div>
@@ -8042,7 +8120,7 @@ virtualization?: VirtualCollectionOptions</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> BaseGrid</h2>
       <div class="badges">
-        <label for="c-27-base-basegrid-strategies-props" class="badge ok as-toggle">51 prop types</label>
+        <label for="c-27-base-basegrid-strategies-props" class="badge ok as-toggle">52 prop types</label>
         
         <label for="c-27-base-basegrid-strategies-stories" class="badge ok as-toggle">10 stories</label>
         
@@ -8092,7 +8170,7 @@ directly for fully custom styling.</div>
           <div class="note ok">
             <div class="row">
               <span class="ex-name">Prop types <small>(react-component-meta)</small></span>
-              <span class="badge ok">51 prop types</span>
+              <span class="badge ok">52 prop types</span>
             </div>
             <pre><code>Component: src\components\BaseGrid\index.ts::BaseGrid</code></pre>
             <pre><code>Props:</code></pre>
@@ -8107,7 +8185,7 @@ aria-label?: string
 aria-labelledby?: string
 
 /**
- * Total row count metadata. By default it includes all header rows and all supplied canonical rows.
+ * Total including headers, or -1 if unknown. Defaults to the end of the supplied window.
  */
 aria-rowcount?: number
 
@@ -8290,6 +8368,11 @@ ref?: Ref&lt;HTMLDivElement&gt; | undefined
  * Enable roving focus (single tabindex=&quot;0&quot;).
  */
 rovingFocus?: boolean = true
+
+/**
+ * Number of canonical body rows preceding this server window. Excludes headers. Defaults to zero.
+ */
+rowOffset?: number = 0
 
 /**
  * Controlled row pinning state; proposals notify without changing internal state.
@@ -9236,7 +9319,7 @@ style?: CSSProperties</code></pre>
             </div>
             <pre><code>Component: src\components\BaseLink\BaseLink.tsx::BaseLink</code></pre>
             <pre><code>Props:</code></pre>
-            <pre><code>aria-current?: boolean | &quot;true&quot; | &quot;false&quot; | &quot;step&quot; | &quot;page&quot; | &quot;location&quot; | &quot;date&quot; | &quot;time&quot; | undefined
+            <pre><code>aria-current?: boolean | &quot;true&quot; | &quot;false&quot; | &quot;page&quot; | &quot;step&quot; | &quot;location&quot; | &quot;date&quot; | &quot;time&quot; | undefined
 
 aria-describedby?: string
 
@@ -9957,7 +10040,7 @@ tabIndex?: number = -1</code></pre>
       <div class="badges">
         <label for="c-34-base-basemenu-props" class="badge ok as-toggle">24 prop types</label>
         
-        <label for="c-34-base-basemenu-stories" class="badge ok as-toggle">6 stories</label>
+        <label for="c-34-base-basemenu-stories" class="badge ok as-toggle">7 stories</label>
         
         
       </div>
@@ -10153,6 +10236,16 @@ import { menuItem } from '../menuUtils';</code></pre>
   aria-label=&quot;Application menu&quot;
   items={createItems()}
 /&gt;;</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Router Navigation</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const RouterNavigation = () =&gt; &lt;RoutedMenu /&gt;;</code></pre>
               
             </div>
             <div class="note ok">
@@ -11925,7 +12018,9 @@ onKeyDown?: KeyboardEventHandler&lt;HTMLDivElement&gt;
 onKeyUp?: KeyboardEventHandler&lt;HTMLDivElement&gt;
 
 /**
- * Controlled dismissal request. The owner decides when to commit the close.
+ * Reports dismissal as (false, reason) for Escape, an outside press, focus
+ * leaving a configured boundary or a backdrop press. The owner commits the
+ * close by setting open to false. Setting open directly does not notify.
  */
 onOpenChange: (open: boolean, reason: PopupDismissReason) =&gt; void
 
@@ -12402,7 +12497,7 @@ value?: number</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> BaseRadio</h2>
       <div class="badges">
-        <label for="c-43-base-baseradio-props" class="badge ok as-toggle">26 prop types</label>
+        <label for="c-43-base-baseradio-props" class="badge ok as-toggle">27 prop types</label>
         
         <label for="c-43-base-baseradio-stories" class="badge ok as-toggle">5 stories</label>
         
@@ -12440,7 +12535,7 @@ https://www.w3.org/WAI/ARIA/apg/patterns/radio/
           <div class="note ok">
             <div class="row">
               <span class="ex-name">Prop types <small>(react-component-meta)</small></span>
-              <span class="badge ok">26 prop types</span>
+              <span class="badge ok">27 prop types</span>
             </div>
             <pre><code>Component: src\components\BaseRadio\BaseRadio.tsx::BaseRadio</code></pre>
             <pre><code>Props:</code></pre>
@@ -12549,6 +12644,11 @@ onKeyDown?: KeyboardEventHandler&lt;HTMLInputElement&gt;
 readOnly?: boolean = false
 
 ref?: Ref&lt;HTMLInputElement&gt; | undefined
+
+/**
+ * Requires a selection in this radio&#39;s native group.
+ */
+required?: boolean = false
 
 /**
  * Tab index override.
@@ -12698,9 +12798,9 @@ value?: string | number | readonly string[] | undefined</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> BaseRadioGroup</h2>
       <div class="badges">
-        <label for="c-44-base-baseradiogroup-props" class="badge ok as-toggle">13 prop types</label>
+        <label for="c-44-base-baseradiogroup-props" class="badge ok as-toggle">15 prop types</label>
         
-        <label for="c-44-base-baseradiogroup-stories" class="badge ok as-toggle">2 stories</label>
+        <label for="c-44-base-baseradiogroup-stories" class="badge ok as-toggle">3 stories</label>
         
         
       </div>
@@ -12734,7 +12834,7 @@ https://www.w3.org/WAI/ARIA/apg/patterns/radio/</div>
           <div class="note ok">
             <div class="row">
               <span class="ex-name">Prop types <small>(react-component-meta)</small></span>
-              <span class="badge ok">13 prop types</span>
+              <span class="badge ok">15 prop types</span>
             </div>
             <pre><code>Component: src\components\BaseRadioGroup\BaseRadioGroup.tsx::BaseRadioGroup</code></pre>
             <pre><code>Props:</code></pre>
@@ -12761,6 +12861,11 @@ data-ui-radio-group-owner?: string
 disabled?: boolean = false
 
 /**
+ * Associates the fieldset and its BaseRadio descendants with a form by ID.
+ */
+form?: string
+
+/**
  * Hides the fieldset while keeping its native form association. Hide groups without any radio children.
  */
 hidden?: boolean
@@ -12777,7 +12882,12 @@ key?: Key | null | undefined
  */
 readOnly?: boolean = false
 
-ref?: Ref&lt;HTMLFieldSetElement&gt; | undefined</code></pre>
+ref?: Ref&lt;HTMLFieldSetElement&gt; | undefined
+
+/**
+ * Requires a selection in the native radio group. Applies to each descendant BaseRadio.
+ */
+required?: boolean = false</code></pre>
           </div>
         </div>
     
@@ -12789,7 +12899,7 @@ ref?: Ref&lt;HTMLFieldSetElement&gt; | undefined</code></pre>
                 <div class="row">
                   <span class="ex-name">Imports</span>
                 </div>
-                <pre><code>import { BaseFormField, BaseRadio, BaseRadioGroup } from 'ui-base';</code></pre>
+                <pre><code>import { BaseButton, BaseForm, BaseFormField, BaseRadio, BaseRadioGroup } from 'ui-base';</code></pre>
               </div>
           
           
@@ -12806,23 +12916,37 @@ ref?: Ref&lt;HTMLFieldSetElement&gt; | undefined</code></pre>
     title={() =&gt; &#39;Select a size&#39;}
     description={() =&gt; &#39;Choose the size you normally wear.&#39;}
     disabled={disabled}
+    required={args.required}
     readOnly={readOnly}
     control={({ controlProps }) =&gt; (
       &lt;BaseRadioGroup {...controlProps} {...args}&gt;
-        {[&#39;Small&#39;, &#39;Medium&#39;, &#39;Large&#39;].map((size, index) =&gt; (
-          &lt;label key={size} style={{ display: &#39;flex&#39;, gap: 8, marginBottom: 8 }}&gt;
-            &lt;BaseRadio
-              name={disabled ? &#39;base-rg-disabled&#39; : &#39;base-rg-size&#39;}
-              value={size}
-              defaultChecked={index === 0}
-            /&gt;
-            {size}
-          &lt;/label&gt;
-        ))}
+        &lt;SizeOptions required={args.required} /&gt;
       &lt;/BaseRadioGroup&gt;
     )}
   /&gt;
 );</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Required</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const Required = ({ disabled, readOnly, ...args }) =&gt; &lt;BaseFormField
+  labelMode=&quot;aria&quot;
+  title={() =&gt; &#39;Select a size&#39;}
+  description={() =&gt; &#39;Choose the size you normally wear.&#39;}
+  disabled={disabled}
+  required
+  readOnly={readOnly}
+  control={({ controlProps }) =&gt; (
+    &lt;BaseRadioGroup {...controlProps} {...args}&gt;
+      &lt;SizeOptions required={args.required} /&gt;
+    &lt;/BaseRadioGroup&gt;
+  )}
+/&gt;;</code></pre>
               
             </div>
             <div class="note ok">
@@ -12838,19 +12962,11 @@ ref?: Ref&lt;HTMLFieldSetElement&gt; | undefined</code></pre>
     title={() =&gt; &#39;Select a size&#39;}
     description={() =&gt; &#39;Choose the size you normally wear.&#39;}
     disabled={disabled}
+    required={args.required}
     readOnly={readOnly}
     control={({ controlProps }) =&gt; (
       &lt;BaseRadioGroup {...controlProps} {...args}&gt;
-        {[&#39;Small&#39;, &#39;Medium&#39;, &#39;Large&#39;].map((size, index) =&gt; (
-          &lt;label key={size} style={{ display: &#39;flex&#39;, gap: 8, marginBottom: 8 }}&gt;
-            &lt;BaseRadio
-              name={disabled ? &#39;base-rg-disabled&#39; : &#39;base-rg-size&#39;}
-              value={size}
-              defaultChecked={index === 0}
-            /&gt;
-            {size}
-          &lt;/label&gt;
-        ))}
+        &lt;SizeOptions required={args.required} /&gt;
       &lt;/BaseRadioGroup&gt;
     )}
   /&gt;
@@ -12877,9 +12993,9 @@ ref?: Ref&lt;HTMLFieldSetElement&gt; | undefined</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> BaseRating</h2>
       <div class="badges">
-        <label for="c-45-base-baserating-props" class="badge ok as-toggle">20 prop types</label>
+        <label for="c-45-base-baserating-props" class="badge ok as-toggle">23 prop types</label>
         
-        <label for="c-45-base-baserating-stories" class="badge ok as-toggle">7 stories</label>
+        <label for="c-45-base-baserating-stories" class="badge ok as-toggle">8 stories</label>
         
         
       </div>
@@ -12926,7 +13042,7 @@ communicate the rating to screen readers.</div>
           <div class="note ok">
             <div class="row">
               <span class="ex-name">Prop types <small>(react-component-meta)</small></span>
-              <span class="badge ok">20 prop types</span>
+              <span class="badge ok">23 prop types</span>
             </div>
             <pre><code>Component: src\components\BaseRating\BaseRating.tsx::BaseRating</code></pre>
             <pre><code>Props:</code></pre>
@@ -12974,6 +13090,16 @@ dir?: &quot;ltr&quot; | &quot;rtl&quot; | &quot;auto&quot;
 disabled?: boolean = false
 
 /**
+ * ID of the associated form. Defaults to the enclosing form.
+ */
+form?: string
+
+/**
+ * Native tree for reset before the first ref attachment. Defaults to the current document.
+ */
+formResetRoot?: Document | ShadowRoot | undefined
+
+/**
  * HTML id attribute.
  */
 id?: string
@@ -12991,6 +13117,11 @@ key?: Key | null | undefined
  * Maximum rating value from 0 through 100. Other values resolve to 5.
  */
 max?: number = 5
+
+/**
+ * Form field name for the displayed numeric score.
+ */
+name?: string
 
 /**
  * Called when the value changes.
@@ -13038,7 +13169,7 @@ value?: number</code></pre>
                 <div class="row">
                   <span class="ex-name">Imports</span>
                 </div>
-                <pre><code>import { BaseRating } from 'ui-base';</code></pre>
+                <pre><code>import { BaseButton, BaseForm, BaseRating } from 'ui-base';</code></pre>
               </div>
           
           
@@ -13068,6 +13199,21 @@ value?: number</code></pre>
     max={5}
     step={0.5}
   /&gt;
+);</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Form Reset</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const FormReset = () =&gt; (
+  &lt;BaseForm label=&quot;Delivery review&quot;&gt;
+    &lt;BaseRating aria-label=&quot;Delivery rating&quot; name=&quot;delivery&quot; defaultValue={2.5} step={0.5} /&gt;
+    &lt;BaseButton type=&quot;reset&quot;&gt;Reset rating&lt;/BaseButton&gt;
+  &lt;/BaseForm&gt;
 );</code></pre>
               
             </div>
@@ -13160,7 +13306,7 @@ value?: number</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> BaseRouterLink</h2>
       <div class="badges">
-        <label for="c-46-base-baserouterlink-props" class="badge ok as-toggle">28 prop types</label>
+        <label for="c-46-base-baserouterlink-props" class="badge ok as-toggle">29 prop types</label>
         
         <label for="c-46-base-baserouterlink-stories" class="badge ok as-toggle">3 stories</label>
         
@@ -13189,11 +13335,11 @@ value?: number</code></pre>
           <div class="note ok">
             <div class="row">
               <span class="ex-name">Prop types <small>(react-component-meta)</small></span>
-              <span class="badge ok">28 prop types</span>
+              <span class="badge ok">29 prop types</span>
             </div>
             <pre><code>Component: src\components\BaseRouterLink\index.ts::BaseRouterLink</code></pre>
             <pre><code>Props:</code></pre>
-            <pre><code>aria-current?: boolean | &quot;true&quot; | &quot;false&quot; | &quot;step&quot; | &quot;page&quot; | &quot;location&quot; | &quot;date&quot; | &quot;time&quot; | undefined
+            <pre><code>aria-current?: boolean | &quot;true&quot; | &quot;false&quot; | &quot;page&quot; | &quot;step&quot; | &quot;location&quot; | &quot;date&quot; | &quot;time&quot; | undefined
 
 aria-describedby?: string
 
@@ -13238,6 +13384,11 @@ href: string
 id?: string
 
 key?: Key | null | undefined
+
+/**
+ * Interaction props supplied by the menu link renderer for its single native anchor.
+ */
+menuItem?: MenuAnchorProps
 
 onBlur?: FocusEventHandler&lt;HTMLAnchorElement&gt;
 
@@ -17084,9 +17235,9 @@ wrap?: &quot;hard&quot; | &quot;soft&quot; | &quot;off&quot; = &#39;soft&#39;</c
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> BaseTimePicker</h2>
       <div class="badges">
-        <label for="c-62-base-basetimepicker-props" class="badge ok as-toggle">27 prop types</label>
+        <label for="c-62-base-basetimepicker-props" class="badge ok as-toggle">29 prop types</label>
         
-        <label for="c-62-base-basetimepicker-stories" class="badge ok as-toggle">4 stories</label>
+        <label for="c-62-base-basetimepicker-stories" class="badge ok as-toggle">5 stories</label>
         
         
       </div>
@@ -17118,7 +17269,7 @@ Values are ISO 8601 time strings: `HH:mm` or `HH:mm:ss`.</div>
           <div class="note ok">
             <div class="row">
               <span class="ex-name">Prop types <small>(react-component-meta)</small></span>
-              <span class="badge ok">27 prop types</span>
+              <span class="badge ok">29 prop types</span>
             </div>
             <pre><code>Component: src\components\BaseTimePicker\BaseTimePicker.tsx::BaseTimePicker</code></pre>
             <pre><code>Props:</code></pre>
@@ -17163,9 +17314,19 @@ disabled?: boolean = false
 formResetRoot?: Document | ShadowRoot | undefined
 
 /**
+ * Hour display in the chooser. The input always uses 24-hour ISO text.
+ */
+hourCycle?: 12 | 24 = 12
+
+/**
  * HTML `id` attribute.
  */
 id?: string
+
+/**
+ * Excludes a complete ISO time slot from the chooser and typed input.
+ */
+isTimeDisabled?: (time: string) =&gt; boolean
 
 key?: Key | null | undefined
 
@@ -17307,6 +17468,27 @@ value?: string</code></pre>
 );</code></pre>
               
             </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">24-hour clock with unavailable slots</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const AvailableSlots = () =&gt; (
+  &lt;BaseTimePicker
+    aria-label=&quot;Appointment time&quot;
+    defaultValue=&quot;13:30&quot;
+    hourCycle={24}
+    min=&quot;09:00&quot;
+    max=&quot;17:00&quot;
+    step={1800}
+    isTimeDisabled={(time) =&gt; time.startsWith(&#39;12:&#39;)}
+    popupDescription={() =&gt; &#39;The noon hour is unavailable.&#39;}
+  /&gt;
+);</code></pre>
+              
+            </div>
         </div>
     
     
@@ -17327,9 +17509,9 @@ value?: string</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> BaseTimeRangePicker</h2>
       <div class="badges">
-        <label for="c-63-base-basetimerangepicker-props" class="badge ok as-toggle">28 prop types</label>
+        <label for="c-63-base-basetimerangepicker-props" class="badge ok as-toggle">30 prop types</label>
         
-        <label for="c-63-base-basetimerangepicker-stories" class="badge ok as-toggle">4 stories</label>
+        <label for="c-63-base-basetimerangepicker-stories" class="badge ok as-toggle">5 stories</label>
         
         
       </div>
@@ -17362,7 +17544,7 @@ Values are ISO 8601 time strings: `HH:mm` or `HH:mm:ss`.</div>
           <div class="note ok">
             <div class="row">
               <span class="ex-name">Prop types <small>(react-component-meta)</small></span>
-              <span class="badge ok">28 prop types</span>
+              <span class="badge ok">30 prop types</span>
             </div>
             <pre><code>Component: src\components\BaseTimeRangePicker\BaseTimeRangePicker.tsx::BaseTimeRangePicker</code></pre>
             <pre><code>Props:</code></pre>
@@ -17427,6 +17609,11 @@ endTime?: string
 formResetRoot?: Document | ShadowRoot | undefined
 
 /**
+ * Hour display in the chooser. The input always uses 24-hour ISO text.
+ */
+hourCycle?: 12 | 24 = 12
+
+/**
  * HTML `id` attribute.
  */
 id?: string
@@ -17435,6 +17622,11 @@ id?: string
  * CSS class applied to input elements.
  */
 inputClassName?: string
+
+/**
+ * Excludes a complete ISO time slot from the chooser and typed input at both endpoints.
+ */
+isTimeDisabled?: (time: string) =&gt; boolean
 
 key?: Key | null | undefined
 
@@ -17586,6 +17778,28 @@ style?: CSSProperties</code></pre>
   {/* eslint-disable-next-line react/button-has-type -- Native reset demonstrates the picker&#39;s form reset contract. */}
   &lt;button type=&quot;reset&quot;&gt;Reset working hours&lt;/button&gt;
 &lt;/form&gt;;</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">24-hour clock with unavailable slots</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const AvailableSlots = () =&gt; (
+  &lt;BaseTimeRangePicker
+    aria-label=&quot;Shift hours&quot;
+    defaultStartTime=&quot;11:30&quot;
+    defaultEndTime=&quot;15:00&quot;
+    hourCycle={24}
+    min=&quot;09:00&quot;
+    max=&quot;17:00&quot;
+    step={1800}
+    isTimeDisabled={(time) =&gt; time.startsWith(&#39;12:&#39;)}
+    popupDescription={() =&gt; &#39;The noon hour is unavailable.&#39;}
+  /&gt;
+);</code></pre>
               
             </div>
         </div>
@@ -18725,9 +18939,9 @@ virtualization?: VirtualCollectionOptions</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> BaseTreeGrid</h2>
       <div class="badges">
-        <label for="c-69-base-basetreegrid-props" class="badge ok as-toggle">55 prop types</label>
+        <label for="c-69-base-basetreegrid-props" class="badge ok as-toggle">56 prop types</label>
         
-        <label for="c-69-base-basetreegrid-stories" class="badge ok as-toggle">15 stories</label>
+        <label for="c-69-base-basetreegrid-stories" class="badge ok as-toggle">17 stories</label>
         
         
       </div>
@@ -18785,7 +18999,7 @@ directly for fully custom styling.</div>
           <div class="note ok">
             <div class="row">
               <span class="ex-name">Prop types <small>(react-component-meta)</small></span>
-              <span class="badge ok">55 prop types</span>
+              <span class="badge ok">56 prop types</span>
             </div>
             <pre><code>Component: src\components\BaseTreeGrid\BaseTreeGrid.tsx::BaseTreeGrid</code></pre>
             <pre><code>Props:</code></pre>
@@ -18800,7 +19014,7 @@ aria-label?: string
 aria-labelledby?: string
 
 /**
- * ARIA row-count override, including all header rows when the total is known.
+ * Total including headers, or -1 if unknown. Defaults to the end of the supplied window.
  */
 aria-rowcount?: number
 
@@ -19005,6 +19219,11 @@ ref?: Ref&lt;HTMLDivElement&gt; | undefined
  * Enable roving focus (single tabindex=&quot;0&quot;).
  */
 rovingFocus?: boolean = true
+
+/**
+ * Number of canonical body rows preceding this server window. Excludes headers. Defaults to zero.
+ */
+rowOffset?: number = 0
 
 /**
  * Controlled row pinning state (overrides internal state when provided).
@@ -19204,6 +19423,38 @@ virtualization?: VirtualCollectionOptions</code></pre>
             </div>
             <div class="note ok">
               <div class="row">
+                <span class="ex-name">Column sizing</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const ColumnSizingStory = () =&gt; &lt;BaseTreeGrid
+  aria-label=&quot;File browser&quot;
+  columns={fileColumns.map((column) =&gt; ({ ...column, resizeLabel: `Resize ${column.key}` }))}
+  rows={createFileTreeRows()}
+  scrollable={{ x: true }}
+/&gt;;</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Server page</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              <div class="hint">The server supplies a branch after 20 visible rows. Expanding it shifts the following rows.</div>
+              <pre><code>const ServerWindow = () =&gt; &lt;BaseTreeGrid
+  scrollable={{ x: true }}
+  aria-label=&quot;File browser&quot;
+  columns={fileColumns}
+  rows={createFileTreeRows()}
+  rowOffset={20}
+  aria-rowcount={-1}
+/&gt;;</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
                 <span class="ex-name">Controlled filters, visibility and saved views</span>
                 <span class="badge ok">story ok</span>
               </div>
@@ -19302,7 +19553,7 @@ virtualization?: VirtualCollectionOptions</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> BaseTreeGrid</h2>
       <div class="badges">
-        <label for="c-70-base-basetreegrid-strategies-props" class="badge ok as-toggle">55 prop types</label>
+        <label for="c-70-base-basetreegrid-strategies-props" class="badge ok as-toggle">56 prop types</label>
         
         <label for="c-70-base-basetreegrid-strategies-stories" class="badge ok as-toggle">11 stories</label>
         
@@ -19362,7 +19613,7 @@ directly for fully custom styling.</div>
           <div class="note ok">
             <div class="row">
               <span class="ex-name">Prop types <small>(react-component-meta)</small></span>
-              <span class="badge ok">55 prop types</span>
+              <span class="badge ok">56 prop types</span>
             </div>
             <pre><code>Component: src\components\BaseTreeGrid\index.ts::BaseTreeGrid</code></pre>
             <pre><code>Props:</code></pre>
@@ -19377,7 +19628,7 @@ aria-label?: string
 aria-labelledby?: string
 
 /**
- * ARIA row-count override, including all header rows when the total is known.
+ * Total including headers, or -1 if unknown. Defaults to the end of the supplied window.
  */
 aria-rowcount?: number
 
@@ -19582,6 +19833,11 @@ ref?: Ref&lt;HTMLDivElement&gt; | undefined
  * Enable roving focus (single tabindex=&quot;0&quot;).
  */
 rovingFocus?: boolean = true
+
+/**
+ * Number of canonical body rows preceding this server window. Excludes headers. Defaults to zero.
+ */
+rowOffset?: number = 0
 
 /**
  * Controlled row pinning state (overrides internal state when provided).
@@ -20372,7 +20628,7 @@ ref?: Ref&lt;HTMLDivElement&gt; | undefined</code></pre>
       <div class="badges">
         <label for="c-75-hooks-hooks-err" class="badge err as-toggle">API error</label>
         <label for="c-75-hooks-hooks-info" class="badge info as-toggle">1 info</label>
-        <label for="c-75-hooks-hooks-stories" class="badge ok as-toggle">19 stories</label>
+        <label for="c-75-hooks-hooks-stories" class="badge ok as-toggle">24 stories</label>
         
         
       </div>
@@ -20398,8 +20654,8 @@ ref?: Ref&lt;HTMLDivElement&gt; | undefined</code></pre>
     <div class="note err">
       <div class="note-title">API error</div>
       <div class="note-body"><pre><code>We could not detect the component from your story file. Specify meta.component.
-stories/hooks/Hooks.stories.tsx: (44:0)
-&gt; 44 | const meta: Meta = {
+stories/hooks/Hooks.stories.tsx: (49:0)
+&gt; 49 | const meta: Meta = {
      | ^
 
 ./stories/hooks/Hooks.stories.tsx:
@@ -20441,6 +20697,11 @@ import {
   useControlledValue,
   useClickOutside,
   useDoubleClick,
+  useMediaQuery,
+  useBreakpoint,
+  useReducedMotion,
+  useColorScheme,
+  usePointerCapabilities,
   useWindowSize,
   useCssVariables,
 } from &#39;../../src/hooks&#39;;
@@ -21356,76 +21617,104 @@ export const UseDoubleClick: Story = { name: &#39;useDoubleClick&#39;, render: (
 function WindowSizeDemo() {
   const { width, height } = useWindowSize({ debounce: 100 });
 
-  const isMobile = width !== undefined &amp;&amp; width &lt; 640;
-  const isTablet = width !== undefined &amp;&amp; width &gt;= 640 &amp;&amp; width &lt; 1024;
-  const isDesktop = width !== undefined &amp;&amp; width &gt;= 1024;
-
   return (
-    &lt;div style={{ display: &#39;flex&#39;, flexDirection: &#39;column&#39;, gap: 16 }}&gt;
-      &lt;div
-        style={{
-          padding: 12,
-          backgroundColor: &#39;var(--ui-color-surface-sunken)&#39;,
-          color: &#39;var(--ui-color-text-primary)&#39;,
-          borderRadius: 6,
-          fontFamily: &#39;monospace&#39;,
-          fontSize: 12,
-        }}
-      &gt;
-        &lt;div&gt;width: {width ?? &#39;loading&#39;}px&lt;/div&gt;
-        &lt;div&gt;height: {height ?? &#39;loading&#39;}px&lt;/div&gt;
-      &lt;/div&gt;
-
-      &lt;div style={{ display: &#39;flex&#39;, gap: 12 }}&gt;
-        &lt;div
-          style={{
-            flex: 1,
-            padding: 12,
-            backgroundColor: isMobile ? &#39;var(--ui-color-primary)&#39; : &#39;var(--ui-color-surface-sunken)&#39;,
-            borderRadius: 6,
-            fontSize: 12,
-            fontWeight: isMobile ? 600 : 400,
-            color: isMobile ? &#39;var(--ui-color-on-solid)&#39; : &#39;var(--ui-color-text-primary)&#39;,
-          }}
-        &gt;
-          Mobile (&amp;lt; 640px)
-        &lt;/div&gt;
-        &lt;div
-          style={{
-            flex: 1,
-            padding: 12,
-            backgroundColor: isTablet ? &#39;var(--ui-color-primary)&#39; : &#39;var(--ui-color-surface-sunken)&#39;,
-            borderRadius: 6,
-            fontSize: 12,
-            fontWeight: isTablet ? 600 : 400,
-            color: isTablet ? &#39;var(--ui-color-on-solid)&#39; : &#39;var(--ui-color-text-primary)&#39;,
-          }}
-        &gt;
-          Tablet (640–1023px)
-        &lt;/div&gt;
-        &lt;div
-          style={{
-            flex: 1,
-            padding: 12,
-            backgroundColor: isDesktop ? &#39;var(--ui-color-primary)&#39; : &#39;var(--ui-color-surface-sunken)&#39;,
-            borderRadius: 6,
-            fontSize: 12,
-            fontWeight: isDesktop ? 600 : 400,
-            color: isDesktop ? &#39;var(--ui-color-on-solid)&#39; : &#39;var(--ui-color-text-primary)&#39;,
-          }}
-        &gt;
-          Desktop (≥ 1024px)
-        &lt;/div&gt;
-      &lt;/div&gt;
-
-      &lt;div style={{ fontSize: 12, color: &#39;var(--ui-color-text-secondary)&#39; }}&gt;
-        Resize your window to see breakpoints update.
-      &lt;/div&gt;
+    &lt;div&gt;
+      &lt;div&gt;width: {width ?? &#39;loading&#39;}px&lt;/div&gt;
+      &lt;div&gt;height: {height ?? &#39;loading&#39;}px&lt;/div&gt;
+      &lt;p&gt;Resize the preview to update the dimensions after 100 ms.&lt;/p&gt;
     &lt;/div&gt;
   );
 }
 
 export const UseWindowSize: Story = { name: &#39;useWindowSize&#39;, render: () =&gt; &lt;WindowSizeDemo /&gt; };
+
+function MediaQueryDemo() {
+  const landscape = useMediaQuery(&#39;(orientation: landscape)&#39;);
+  return (
+    &lt;div&gt;
+      &lt;output aria-label=&quot;Orientation&quot;&gt;{landscape ? &#39;Landscape&#39; : &#39;Portrait&#39;}&lt;/output&gt;
+      &lt;p&gt;Resize the preview to change its orientation.&lt;/p&gt;
+    &lt;/div&gt;
+  );
+}
+
+export const UseMediaQuery: Story = { name: &#39;useMediaQuery&#39;, render: () =&gt; &lt;MediaQueryDemo /&gt; };
+
+const viewportWidths = { mobile: 0, tablet: 640, desktop: 1024 };
+
+function BreakpointDemo() {
+  const active = useBreakpoint(viewportWidths);
+  const labels = {
+    mobile: `Mobile (&lt; ${viewportWidths.tablet}px)`,
+    tablet: `Tablet (${viewportWidths.tablet}–${viewportWidths.desktop - 1}px)`,
+    desktop: `Desktop (≥ ${viewportWidths.desktop}px)`,
+  };
+  return (
+    &lt;div&gt;
+      &lt;output aria-label=&quot;Current breakpoint&quot;&gt;{active}&lt;/output&gt;
+      &lt;ul className={styles.breakpoints}&gt;
+        {Object.entries(labels).map(([key, label]) =&gt; (
+          &lt;li key={key} aria-current={key === active ? &#39;true&#39; : undefined}&gt;
+            {label}
+          &lt;/li&gt;
+        ))}
+      &lt;/ul&gt;
+      &lt;p&gt;Resize the preview to cross a minimum width.&lt;/p&gt;
+    &lt;/div&gt;
+  );
+}
+
+export const UseBreakpoint: Story = { name: &#39;useBreakpoint&#39;, render: () =&gt; &lt;BreakpointDemo /&gt; };
+
+function ReducedMotionDemo() {
+  const reduced = useReducedMotion();
+  return (
+    &lt;div&gt;
+      &lt;output aria-label=&quot;Motion preference&quot;&gt;{reduced ? &#39;Reduce motion&#39; : &#39;No preference&#39;}&lt;/output&gt;
+      &lt;p&gt;{reduced ? &#39;Show the next slide immediately.&#39; : &#39;Use a short slide transition.&#39;}&lt;/p&gt;
+    &lt;/div&gt;
+  );
+}
+
+export const UseReducedMotion: Story = { name: &#39;useReducedMotion&#39;, render: () =&gt; &lt;ReducedMotionDemo /&gt; };
+
+function ColorSchemeDemo() {
+  const scheme = useColorScheme();
+  return (
+    &lt;div&gt;
+      System preference &lt;output aria-label=&quot;Preferred color scheme&quot;&gt;{scheme}&lt;/output&gt;
+      &lt;p&gt;Changing the preview theme leaves the system preference intact.&lt;/p&gt;
+    &lt;/div&gt;
+  );
+}
+
+export const UseColorScheme: Story = { name: &#39;useColorScheme&#39;, render: () =&gt; &lt;ColorSchemeDemo /&gt; };
+
+function PointerCapabilitiesDemo() {
+  const { pointer, canHover, anyCoarse, anyFine, anyHover } = usePointerCapabilities();
+  return (
+    &lt;div&gt;
+      &lt;dl&gt;
+        &lt;dt&gt;Primary pointer&lt;/dt&gt;
+        &lt;dd&gt;{pointer}&lt;/dd&gt;
+        &lt;dt&gt;Primary pointer supports hover&lt;/dt&gt;
+        &lt;dd&gt;{canHover ? &#39;Yes&#39; : &#39;No&#39;}&lt;/dd&gt;
+        &lt;dt&gt;Coarse pointer available&lt;/dt&gt;
+        &lt;dd&gt;{anyCoarse ? &#39;Yes&#39; : &#39;No&#39;}&lt;/dd&gt;
+        &lt;dt&gt;Fine pointer available&lt;/dt&gt;
+        &lt;dd&gt;{anyFine ? &#39;Yes&#39; : &#39;No&#39;}&lt;/dd&gt;
+        &lt;dt&gt;Hover available on any device&lt;/dt&gt;
+        &lt;dd&gt;{anyHover ? &#39;Yes&#39; : &#39;No&#39;}&lt;/dd&gt;
+      &lt;/dl&gt;
+      &lt;p&gt;Connect a mouse to a touch device to check for both fine and coarse pointers.&lt;/p&gt;
+    &lt;/div&gt;
+  );
+}
+
+export const UsePointerCapabilities: Story = {
+  name: &#39;usePointerCapabilities&#39;,
+  render: () =&gt; &lt;PointerCapabilitiesDemo /&gt;,
+};
 
 const cssVariablePalettes = {
   light: {
@@ -21718,6 +22007,56 @@ export const UseCssVariables: Story = { name: &#39;useCssVariables&#39;, render:
               
               
               <pre><code>const UseWindowSize = () =&gt; &lt;WindowSizeDemo /&gt;;</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">useMediaQuery</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const UseMediaQuery = () =&gt; &lt;MediaQueryDemo /&gt;;</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">useBreakpoint</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const UseBreakpoint = () =&gt; &lt;BreakpointDemo /&gt;;</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">useReducedMotion</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const UseReducedMotion = () =&gt; &lt;ReducedMotionDemo /&gt;;</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">useColorScheme</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const UseColorScheme = () =&gt; &lt;ColorSchemeDemo /&gt;;</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">usePointerCapabilities</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const UsePointerCapabilities = () =&gt; &lt;PointerCapabilitiesDemo /&gt;;</code></pre>
               
             </div>
             <div class="note ok">
@@ -23076,7 +23415,7 @@ export const NativeList: StoryObj&lt;typeof meta&gt; = {};
       <div class="badges">
         <label for="c-error-0-hooks-hooks-err" class="badge err as-toggle">API error</label>
         <label for="c-error-0-hooks-hooks-info" class="badge info as-toggle">1 info</label>
-        <label for="c-error-0-hooks-hooks-stories" class="badge ok as-toggle">19 stories</label>
+        <label for="c-error-0-hooks-hooks-stories" class="badge ok as-toggle">24 stories</label>
         
         
       </div>
@@ -23102,8 +23441,8 @@ export const NativeList: StoryObj&lt;typeof meta&gt; = {};
     <div class="note err">
       <div class="note-title">API error</div>
       <div class="note-body"><pre><code>We could not detect the component from your story file. Specify meta.component.
-stories/hooks/Hooks.stories.tsx: (44:0)
-&gt; 44 | const meta: Meta = {
+stories/hooks/Hooks.stories.tsx: (49:0)
+&gt; 49 | const meta: Meta = {
      | ^
 
 ./stories/hooks/Hooks.stories.tsx:
@@ -23145,6 +23484,11 @@ import {
   useControlledValue,
   useClickOutside,
   useDoubleClick,
+  useMediaQuery,
+  useBreakpoint,
+  useReducedMotion,
+  useColorScheme,
+  usePointerCapabilities,
   useWindowSize,
   useCssVariables,
 } from &#39;../../src/hooks&#39;;
@@ -24060,76 +24404,104 @@ export const UseDoubleClick: Story = { name: &#39;useDoubleClick&#39;, render: (
 function WindowSizeDemo() {
   const { width, height } = useWindowSize({ debounce: 100 });
 
-  const isMobile = width !== undefined &amp;&amp; width &lt; 640;
-  const isTablet = width !== undefined &amp;&amp; width &gt;= 640 &amp;&amp; width &lt; 1024;
-  const isDesktop = width !== undefined &amp;&amp; width &gt;= 1024;
-
   return (
-    &lt;div style={{ display: &#39;flex&#39;, flexDirection: &#39;column&#39;, gap: 16 }}&gt;
-      &lt;div
-        style={{
-          padding: 12,
-          backgroundColor: &#39;var(--ui-color-surface-sunken)&#39;,
-          color: &#39;var(--ui-color-text-primary)&#39;,
-          borderRadius: 6,
-          fontFamily: &#39;monospace&#39;,
-          fontSize: 12,
-        }}
-      &gt;
-        &lt;div&gt;width: {width ?? &#39;loading&#39;}px&lt;/div&gt;
-        &lt;div&gt;height: {height ?? &#39;loading&#39;}px&lt;/div&gt;
-      &lt;/div&gt;
-
-      &lt;div style={{ display: &#39;flex&#39;, gap: 12 }}&gt;
-        &lt;div
-          style={{
-            flex: 1,
-            padding: 12,
-            backgroundColor: isMobile ? &#39;var(--ui-color-primary)&#39; : &#39;var(--ui-color-surface-sunken)&#39;,
-            borderRadius: 6,
-            fontSize: 12,
-            fontWeight: isMobile ? 600 : 400,
-            color: isMobile ? &#39;var(--ui-color-on-solid)&#39; : &#39;var(--ui-color-text-primary)&#39;,
-          }}
-        &gt;
-          Mobile (&amp;lt; 640px)
-        &lt;/div&gt;
-        &lt;div
-          style={{
-            flex: 1,
-            padding: 12,
-            backgroundColor: isTablet ? &#39;var(--ui-color-primary)&#39; : &#39;var(--ui-color-surface-sunken)&#39;,
-            borderRadius: 6,
-            fontSize: 12,
-            fontWeight: isTablet ? 600 : 400,
-            color: isTablet ? &#39;var(--ui-color-on-solid)&#39; : &#39;var(--ui-color-text-primary)&#39;,
-          }}
-        &gt;
-          Tablet (640–1023px)
-        &lt;/div&gt;
-        &lt;div
-          style={{
-            flex: 1,
-            padding: 12,
-            backgroundColor: isDesktop ? &#39;var(--ui-color-primary)&#39; : &#39;var(--ui-color-surface-sunken)&#39;,
-            borderRadius: 6,
-            fontSize: 12,
-            fontWeight: isDesktop ? 600 : 400,
-            color: isDesktop ? &#39;var(--ui-color-on-solid)&#39; : &#39;var(--ui-color-text-primary)&#39;,
-          }}
-        &gt;
-          Desktop (≥ 1024px)
-        &lt;/div&gt;
-      &lt;/div&gt;
-
-      &lt;div style={{ fontSize: 12, color: &#39;var(--ui-color-text-secondary)&#39; }}&gt;
-        Resize your window to see breakpoints update.
-      &lt;/div&gt;
+    &lt;div&gt;
+      &lt;div&gt;width: {width ?? &#39;loading&#39;}px&lt;/div&gt;
+      &lt;div&gt;height: {height ?? &#39;loading&#39;}px&lt;/div&gt;
+      &lt;p&gt;Resize the preview to update the dimensions after 100 ms.&lt;/p&gt;
     &lt;/div&gt;
   );
 }
 
 export const UseWindowSize: Story = { name: &#39;useWindowSize&#39;, render: () =&gt; &lt;WindowSizeDemo /&gt; };
+
+function MediaQueryDemo() {
+  const landscape = useMediaQuery(&#39;(orientation: landscape)&#39;);
+  return (
+    &lt;div&gt;
+      &lt;output aria-label=&quot;Orientation&quot;&gt;{landscape ? &#39;Landscape&#39; : &#39;Portrait&#39;}&lt;/output&gt;
+      &lt;p&gt;Resize the preview to change its orientation.&lt;/p&gt;
+    &lt;/div&gt;
+  );
+}
+
+export const UseMediaQuery: Story = { name: &#39;useMediaQuery&#39;, render: () =&gt; &lt;MediaQueryDemo /&gt; };
+
+const viewportWidths = { mobile: 0, tablet: 640, desktop: 1024 };
+
+function BreakpointDemo() {
+  const active = useBreakpoint(viewportWidths);
+  const labels = {
+    mobile: `Mobile (&lt; ${viewportWidths.tablet}px)`,
+    tablet: `Tablet (${viewportWidths.tablet}–${viewportWidths.desktop - 1}px)`,
+    desktop: `Desktop (≥ ${viewportWidths.desktop}px)`,
+  };
+  return (
+    &lt;div&gt;
+      &lt;output aria-label=&quot;Current breakpoint&quot;&gt;{active}&lt;/output&gt;
+      &lt;ul className={styles.breakpoints}&gt;
+        {Object.entries(labels).map(([key, label]) =&gt; (
+          &lt;li key={key} aria-current={key === active ? &#39;true&#39; : undefined}&gt;
+            {label}
+          &lt;/li&gt;
+        ))}
+      &lt;/ul&gt;
+      &lt;p&gt;Resize the preview to cross a minimum width.&lt;/p&gt;
+    &lt;/div&gt;
+  );
+}
+
+export const UseBreakpoint: Story = { name: &#39;useBreakpoint&#39;, render: () =&gt; &lt;BreakpointDemo /&gt; };
+
+function ReducedMotionDemo() {
+  const reduced = useReducedMotion();
+  return (
+    &lt;div&gt;
+      &lt;output aria-label=&quot;Motion preference&quot;&gt;{reduced ? &#39;Reduce motion&#39; : &#39;No preference&#39;}&lt;/output&gt;
+      &lt;p&gt;{reduced ? &#39;Show the next slide immediately.&#39; : &#39;Use a short slide transition.&#39;}&lt;/p&gt;
+    &lt;/div&gt;
+  );
+}
+
+export const UseReducedMotion: Story = { name: &#39;useReducedMotion&#39;, render: () =&gt; &lt;ReducedMotionDemo /&gt; };
+
+function ColorSchemeDemo() {
+  const scheme = useColorScheme();
+  return (
+    &lt;div&gt;
+      System preference &lt;output aria-label=&quot;Preferred color scheme&quot;&gt;{scheme}&lt;/output&gt;
+      &lt;p&gt;Changing the preview theme leaves the system preference intact.&lt;/p&gt;
+    &lt;/div&gt;
+  );
+}
+
+export const UseColorScheme: Story = { name: &#39;useColorScheme&#39;, render: () =&gt; &lt;ColorSchemeDemo /&gt; };
+
+function PointerCapabilitiesDemo() {
+  const { pointer, canHover, anyCoarse, anyFine, anyHover } = usePointerCapabilities();
+  return (
+    &lt;div&gt;
+      &lt;dl&gt;
+        &lt;dt&gt;Primary pointer&lt;/dt&gt;
+        &lt;dd&gt;{pointer}&lt;/dd&gt;
+        &lt;dt&gt;Primary pointer supports hover&lt;/dt&gt;
+        &lt;dd&gt;{canHover ? &#39;Yes&#39; : &#39;No&#39;}&lt;/dd&gt;
+        &lt;dt&gt;Coarse pointer available&lt;/dt&gt;
+        &lt;dd&gt;{anyCoarse ? &#39;Yes&#39; : &#39;No&#39;}&lt;/dd&gt;
+        &lt;dt&gt;Fine pointer available&lt;/dt&gt;
+        &lt;dd&gt;{anyFine ? &#39;Yes&#39; : &#39;No&#39;}&lt;/dd&gt;
+        &lt;dt&gt;Hover available on any device&lt;/dt&gt;
+        &lt;dd&gt;{anyHover ? &#39;Yes&#39; : &#39;No&#39;}&lt;/dd&gt;
+      &lt;/dl&gt;
+      &lt;p&gt;Connect a mouse to a touch device to check for both fine and coarse pointers.&lt;/p&gt;
+    &lt;/div&gt;
+  );
+}
+
+export const UsePointerCapabilities: Story = {
+  name: &#39;usePointerCapabilities&#39;,
+  render: () =&gt; &lt;PointerCapabilitiesDemo /&gt;,
+};
 
 const cssVariablePalettes = {
   light: {
@@ -24422,6 +24794,56 @@ export const UseCssVariables: Story = { name: &#39;useCssVariables&#39;, render:
               
               
               <pre><code>const UseWindowSize = () =&gt; &lt;WindowSizeDemo /&gt;;</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">useMediaQuery</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const UseMediaQuery = () =&gt; &lt;MediaQueryDemo /&gt;;</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">useBreakpoint</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const UseBreakpoint = () =&gt; &lt;BreakpointDemo /&gt;;</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">useReducedMotion</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const UseReducedMotion = () =&gt; &lt;ReducedMotionDemo /&gt;;</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">useColorScheme</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const UseColorScheme = () =&gt; &lt;ColorSchemeDemo /&gt;;</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">usePointerCapabilities</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const UsePointerCapabilities = () =&gt; &lt;PointerCapabilitiesDemo /&gt;;</code></pre>
               
             </div>
             <div class="note ok">

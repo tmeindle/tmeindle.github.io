@@ -4,7 +4,7 @@
       "id": "base-baserating",
       "name": "BaseRating",
       "path": "./src/components/BaseRating/stories/BaseRating.stories.tsx",
-      "import": "import { BaseRating } from 'ui-base';",
+      "import": "import { BaseButton, BaseForm, BaseRating } from 'ui-base';",
       "stories": {
         "base-baserating--default": {
           "id": "base-baserating--default",
@@ -96,6 +96,14 @@
               "space": "\n    "
             },
             "\n  />\n);"
+          ]
+        },
+        "base-baserating--form-reset": {
+          "id": "base-baserating--form-reset",
+          "name": "Form Reset",
+          "snippet": "const FormReset = () => (\n  <BaseForm label=\"Delivery review\">\n    <BaseRating aria-label=\"Delivery rating\" name=\"delivery\" defaultValue={2.5} step={0.5} />\n    <BaseButton type=\"reset\">Reset rating</BaseButton>\n  </BaseForm>\n);",
+          "template": [
+            "const FormReset = () => (\n  <BaseForm label=\"Delivery review\">\n    <BaseRating aria-label=\"Delivery rating\" name=\"delivery\" defaultValue={2.5} step={0.5} />\n    <BaseButton type=\"reset\">Reset rating</BaseButton>\n  </BaseForm>\n);"
           ]
         },
         "base-baserating--css-direction": {

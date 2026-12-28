@@ -329,7 +329,7 @@
             "type": {
               "name": "(open: boolean, reason: PopupDismissReason) => void"
             },
-            "description": "Controlled dismissal request. The owner decides when to commit the close.",
+            "description": "Reports dismissal as (false, reason) for Escape, an outside press, focus\nleaving a configured boundary or a backdrop press. The owner commits the\nclose by setting open to false. Setting open directly does not notify.",
             "defaultValue": null,
             "parent": {
               "name": "BasePopupProps",
@@ -904,7 +904,7 @@
         },
         "onOpenChange": {
           "name": "onOpenChange",
-          "description": "Controlled dismissal request. The owner decides when to commit the close.",
+          "description": "Reports dismissal as (false, reason) for Escape, an outside press, focus\nleaving a configured boundary or a backdrop press. The owner commits the\nclose by setting open to false. Setting open directly does not notify.",
           "type": {
             "required": true,
             "name": "function",

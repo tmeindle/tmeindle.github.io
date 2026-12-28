@@ -1,0 +1,39 @@
+@use 'sass:list';
+@use 'sass:map';
+@use 'typography';
+@use '../../variables/semantic';
+
+$Radii: (
+  control-radius: semantic.$RadiusBase,
+  control-modal-radius: semantic.$RadiusXl,
+);
+
+// Each role keeps the same semantic reference in every scope.
+$Layout: (
+  control-inline-gap: semantic.$Spacing2xs,
+  control-field-gap: semantic.$SpacingSm,
+  control-panel-inset: semantic.$SpacingMd,
+  control-section-gap: semantic.$SpacingXl,
+  control-dialog-inset: semantic.$SpacingXl,
+  control-page-gutter: semantic.$SpacingXl,
+  control-cell-block: semantic.$SpacingXs,
+  control-cell-inline: semantic.$SpacingSm,
+
+  control-padding-inline-sm: semantic.$SpacingInlineSm,
+  control-padding-inline-md: semantic.$SpacingSm,
+  control-padding-inline-lg: semantic.$SpacingInlineLg,
+  control-gap-sm: semantic.$Spacing3xs,
+  control-gap-md: semantic.$Spacing2xs,
+  control-gap-lg: semantic.$SpacingInlineSm,
+
+  control-action-min-width-sm: semantic.$Size2xl,
+  control-action-min-width-md: semantic.$Size3xl,
+  control-action-min-width-lg: semantic.$Size4xl,
+  control-input-min-width-sm: semantic.$Size3xl,
+  control-input-min-width-md: semantic.$Size4xl,
+  control-input-min-width-lg: semantic.$Size5xl,
+);
+
+@each $role, $metrics in typography.$Roles {
+  $Layout: map.set($Layout, control-font-size-#{$role}, var(--ui-font-size-#{list.nth($metrics, 1)}));
+}

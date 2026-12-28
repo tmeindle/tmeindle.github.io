@@ -1,0 +1,13 @@
+@use '../tokens/controls/layout';
+@use '../tokens/semantic/scales';
+
+@layer ui-base.tokens.theme {
+  :root {
+    @each $name, $value in scales.$Scales {
+      --ui-#{$name}: #{$value};
+    }
+    @each $name, $value in layout.$Radii {
+      --ui-#{$name}: #{$value};
+    }
+  }
+}

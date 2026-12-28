@@ -109,7 +109,7 @@
             "name": "order",
             "required": false,
             "type": {
-              "name": "readonly (\"status\" | \"description\" | \"title\" | \"control\" | \"helper\")[]",
+              "name": "readonly (\"status\" | \"title\" | \"description\" | \"control\" | \"helper\")[]",
               "element": {
                 "name": "enum",
                 "raw": "\"control\" | \"description\" | \"helper\" | \"status\" | \"title\"",
@@ -537,7 +537,7 @@
           "description": "",
           "type": {
             "required": false,
-            "raw": "readonly (\"status\" | \"description\" | \"title\" | \"control\" | \"helper\")[]",
+            "raw": "readonly (\"status\" | \"title\" | \"description\" | \"control\" | \"helper\")[]",
             "name": "array",
             "value": {
               "raw": "\"control\" | \"description\" | \"helper\" | \"status\" | \"title\"",
@@ -553,7 +553,7 @@
           },
           "table": {
             "type": {
-              "summary": "readonly (\"status\" | \"description\" | \"title\" | \"control\" | \"helper\")[]"
+              "summary": "readonly (\"status\" | \"title\" | \"description\" | \"control\" | \"helper\")[]"
             },
             "defaultValue": {
               "summary": "['title', 'description', 'control', 'helper', 'status'] as const"

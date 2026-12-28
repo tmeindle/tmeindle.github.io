@@ -116,6 +116,63 @@
               }
             ]
           },
+          "name": {
+            "name": "name",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Form field name for the displayed numeric score.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseRatingProps",
+              "fileName": "src/components/BaseRating/BaseRating.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseRatingProps",
+                "fileName": "src/components/BaseRating/BaseRating.tsx"
+              }
+            ]
+          },
+          "form": {
+            "name": "form",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "ID of the associated form. Defaults to the enclosing form.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseRatingProps",
+              "fileName": "src/components/BaseRating/BaseRating.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseRatingProps",
+                "fileName": "src/components/BaseRating/BaseRating.tsx"
+              }
+            ]
+          },
+          "formResetRoot": {
+            "name": "formResetRoot",
+            "required": false,
+            "type": {
+              "name": "Document | ShadowRoot | undefined"
+            },
+            "description": "Native tree for reset before the first ref attachment. Defaults to the current document.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseRatingProps",
+              "fileName": "src/components/BaseRating/BaseRating.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseRatingProps",
+                "fileName": "src/components/BaseRating/BaseRating.tsx"
+              }
+            ]
+          },
           "readOnly": {
             "name": "readOnly",
             "required": false,
@@ -493,6 +550,46 @@
           "table": {
             "type": {
               "summary": "(value: number) => void"
+            }
+          }
+        },
+        "name": {
+          "name": "name",
+          "description": "Form field name for the displayed numeric score.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "form": {
+          "name": "form",
+          "description": "ID of the associated form. Defaults to the enclosing form.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "formResetRoot": {
+          "name": "formResetRoot",
+          "description": "Native tree for reset before the first ref attachment. Defaults to the current document.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Document | ShadowRoot | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Document | ShadowRoot | undefined"
             }
           }
         },

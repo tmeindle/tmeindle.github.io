@@ -1,0 +1,104 @@
+@use 'sass:list';
+@use 'sass:map';
+@use '../../variables/semantic';
+@use '../semantic/typography';
+
+// Role names are independent of markup. Headings can keep their document
+// outline while adopting the visual hierarchy of a panel or page.
+$Roles: (
+  display: '6xl' semantic.$FontWeightStrong,
+  page: '4xl' semantic.$FontWeightHeading,
+  section: '2xl' semantic.$FontWeightHeading,
+  title: xl semantic.$FontWeightHeading,
+  subheading: lg semantic.$FontWeightHeading,
+  body: md semantic.$FontWeightBody,
+  label: secondary semantic.$FontWeightLabel,
+  supporting: secondary semantic.$FontWeightBody,
+  caption: '2xs' semantic.$FontWeightBody,
+  data: sm semantic.$FontWeightBody,
+  code: sm semantic.$FontWeightBody,
+);
+
+$Variants: (
+  sm: semantic.$FontSize2xs,
+  md: semantic.$FontSizeSm,
+  lg: semantic.$FontSizeMd,
+);
+
+// Resolve private component aliases at compile time. The selected CSS
+// variables stay live across density changes and nested scopes.
+$-steps: ();
+@each $step, $_ in typography.$Steps {
+  $-steps: map.set($-steps, var(--ui-font-size-#{$step}), $step);
+}
+@each $name, $metrics in $Roles {
+  $-steps: map.set($-steps, var(--ui-control-font-size-#{$name}), list.nth($metrics, 1));
+}
+
+@function -type-size($token, $size: $token) {
+  $step: map.get($-steps, $token);
+  @if not $step {
+    @error 'Expected a semantic or control font size, received #{$token}';
+  }
+  @return (
+    font-size: $size,
+    line-height: var(--ui-line-height-#{$step}),
+    letter-spacing: var(--ui-letter-spacing-#{$step})
+  );
+}
+
+// The mixins and JS generator consume the same declarations.
+@function role-style($name) {
+  $style: -type-size(var(--ui-control-font-size-#{$name}));
+  $style: map.set($style, font-weight, list.nth(map.get($Roles, $name), 2));
+  $style: map.set(
+    $style,
+    font-family,
+    if(sass($name == code): semantic.$FontFamilyCode; else: semantic.$FontFamilyBody)
+  );
+  @if $name == data {
+    $style: map.set($style, font-variant-numeric, tabular-nums);
+  }
+  @return $style;
+}
+
+@function -variant-style($size, $weight) {
+  @return map.merge(
+    -type-size(map.get($Variants, $size)),
+    (
+      font-family: semantic.$FontFamilyBody,
+      font-weight: $weight,
+      word-spacing: inherit,
+    )
+  );
+}
+
+@function action-style($size) {
+  @return -variant-style($size, semantic.$FontWeightAction);
+}
+
+@function input-style($size) {
+  @return -variant-style($size, semantic.$FontWeightBody);
+}
+
+@mixin -apply($style) {
+  @each $property, $value in $style {
+    #{$property}: $value;
+  }
+}
+
+@mixin type-size($token, $size: $token) {
+  @include -apply(-type-size($token, $size));
+}
+
+@mixin role($name) {
+  @include -apply(role-style($name));
+}
+
+@mixin action($size: md) {
+  @include -apply(action-style($size));
+}
+
+@mixin input($size: md) {
+  @include -apply(input-style($size));
+}

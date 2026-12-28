@@ -150,6 +150,66 @@
             },
             "\n  />\n);"
           ]
+        },
+        "base-basedatetimepicker--booking-window": {
+          "id": "base-basedatetimepicker--booking-window",
+          "name": "Booking Window",
+          "snippet": "const BookingWindow = () => (\n  <BaseDateTimePicker\n    aria-label=\"Meeting starts\"\n    defaultValue=\"2026-03-15T09:30\"\n    step={900}\n    hourCycle={24}\n    isTimeDisabled={(time, date) => date === '2026-03-15' && time.startsWith('12:')}\n    popupDescription={() => 'On March 15, the noon hour is unavailable.'}\n  />\n);",
+          "template": [
+            "const BookingWindow = () => (\n  <BaseDateTimePicker",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Meeting starts\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue=\"2026-03-15T09:30\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "step",
+              "text": "\n    step={900}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "hourCycle",
+              "text": "\n    hourCycle={24}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isTimeDisabled",
+              "text": "\n    isTimeDisabled={(time, date) => date === '2026-03-15' && time.startsWith('12:')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "popupDescription",
+              "text": "\n    popupDescription={() => 'On March 15, the noon hour is unavailable.'}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "defaultValue",
+                "step",
+                "hourCycle",
+                "isTimeDisabled",
+                "popupDescription"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
         }
       }
     }

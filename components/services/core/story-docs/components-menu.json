@@ -6,6 +6,14 @@
       "path": "./src/components/Menu/stories/Menu.stories.tsx",
       "import": "import { Example, ExampleGrid, Menu } from 'ui-components';",
       "stories": {
+        "components-menu--router-navigation": {
+          "id": "components-menu--router-navigation",
+          "name": "Router Navigation",
+          "snippet": "const RouterNavigation = () => <RoutedMenu />;",
+          "template": [
+            "const RouterNavigation = () => <RoutedMenu />;"
+          ]
+        },
         "components-menu--showcase": {
           "id": "components-menu--showcase",
           "name": "Editor commands",
@@ -177,7 +185,7 @@
           "name": "Light Mode",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected render to be an arrow function or function expression\nsrc/components/Menu/stories/Menu.stories.tsx: (509:10)\n> 509 |   render: Default.render,\n      |           ^"
+            "message": "Expected render to be an arrow function or function expression\nsrc/components/Menu/stories/Menu.stories.tsx: (532:10)\n> 532 |   render: Default.render,\n      |           ^"
           }
         },
         "components-menu--dark-mode": {
@@ -185,7 +193,7 @@
           "name": "Dark Mode",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected render to be an arrow function or function expression\nsrc/components/Menu/stories/Menu.stories.tsx: (524:10)\n> 524 |   render: Default.render,\n      |           ^"
+            "message": "Expected render to be an arrow function or function expression\nsrc/components/Menu/stories/Menu.stories.tsx: (547:10)\n> 547 |   render: Default.render,\n      |           ^"
           }
         }
       }

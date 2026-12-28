@@ -4,7 +4,7 @@
       "id": "components-rating",
       "name": "Rating",
       "path": "./src/components/Rating/stories/Rating.stories.tsx",
-      "import": "import { Example, ExampleGrid, GridLayout, Rating } from 'ui-components';",
+      "import": "import { Button, Example, ExampleGrid, Form, GridLayout, Rating } from 'ui-components';",
       "stories": {
         "components-rating--showcase": {
           "id": "components-rating--showcase",
@@ -469,6 +469,14 @@
           "snippet": "const FieldComposition = () => <FieldCompositionTemplate />;",
           "template": [
             "const FieldComposition = () => <FieldCompositionTemplate />;"
+          ]
+        },
+        "components-rating--form-submission": {
+          "id": "components-rating--form-submission",
+          "name": "Form Submission",
+          "snippet": "const FormSubmission = () => <ReviewForm />;",
+          "template": [
+            "const FormSubmission = () => <ReviewForm />;"
           ]
         },
         "components-rating--controlled": {

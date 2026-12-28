@@ -4,7 +4,7 @@
       "id": "components-popup",
       "name": "Popup",
       "path": "./src/components/Popup/stories/Popup.stories.tsx",
-      "import": "import { Button, Example, ExampleGrid, Popup, Tooltip as TooltipComponent } from 'ui-components';",
+      "import": "import { Button, Example, ExampleGrid, FlexLayout, Popup, Tooltip as TooltipComponent } from 'ui-components';",
       "stories": {
         "components-popup--showcase": {
           "id": "components-popup--showcase",
@@ -37,6 +37,14 @@
               "text": "This is a popup card with some content inside."
             },
             "</PopupDemo>;"
+          ]
+        },
+        "components-popup--dismissal-reasons": {
+          "id": "components-popup--dismissal-reasons",
+          "name": "Dismissal Reasons",
+          "snippet": "const DismissalReasons = () => <DismissalDemo />;",
+          "template": [
+            "const DismissalReasons = () => <DismissalDemo />;"
           ]
         },
         "components-popup--dark": {

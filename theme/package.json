@@ -1,0 +1,87 @@
+{
+  "name": "ui-theme",
+  "type": "module",
+  "description": "css variables and global styles for the UI packages",
+  "license": "MIT",
+  "version": "1.0.0",
+  "files": [
+    "dist",
+    "docs/*.md",
+    "docs/adr/*.md",
+    "src/**/*.scss"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/variables-js/_index.d.ts",
+      "default": "./dist/variables-js/_index.js"
+    },
+    "./colors": {
+      "types": "./dist/variables-js/colors.d.ts",
+      "default": "./dist/variables-js/colors.js"
+    },
+    "./controls": {
+      "types": "./dist/variables-js/controls.d.ts",
+      "default": "./dist/variables-js/controls.js"
+    },
+    "./core": {
+      "types": "./dist/variables-js/core.d.ts",
+      "default": "./dist/variables-js/core.js"
+    },
+    "./elevation": {
+      "types": "./dist/variables-js/elevation.d.ts",
+      "default": "./dist/variables-js/elevation.js"
+    },
+    "./palette": {
+      "types": "./dist/variables-js/palette.d.ts",
+      "default": "./dist/variables-js/palette.js"
+    },
+    "./semantic": {
+      "types": "./dist/variables-js/semantic.d.ts",
+      "default": "./dist/variables-js/semantic.js"
+    },
+    "./src/variables/*": "./src/variables/_*.scss",
+    "./src/variables/*.scss": "./src/variables/_*.scss",
+    "./src/variables/_*.scss": "./src/variables/_*.scss",
+    "./theme.css": "./dist/theme.css",
+    "./theme.scss": "./src/theme.scss",
+    "./typography": {
+      "types": "./dist/variables-js/typography.d.ts",
+      "default": "./dist/variables-js/typography.js"
+    }
+  },
+  "sideEffects": [
+    "**/*.css",
+    "**/*.scss"
+  ],
+  "scripts": {
+    "build": "node ./scripts/generate-palette.cjs && node ./scripts/generate-theme-variables.cjs && sass --no-source-map src/theme.scss dist/theme.css && tsc --project tsconfig.prod.json",
+    "build-storybook": "storybook build",
+    "dev": "tsc --project tsconfig.prod.json --watch",
+    "format": "prettier --write .",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "start": "storybook dev -p 6006",
+    "storybook": "storybook dev -p 6006",
+    "test": "node --test tests/*.test.mjs && vitest run --config vitest.browser.config.ts",
+    "test:browser": "vitest run --config vitest.browser.config.ts",
+    "test:watch": "node --test --watch tests/*.test.mjs",
+    "type-check": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@rsbuild/plugin-sass": "2.1.0",
+    "@stack/eslint-config": "workspace:*",
+    "@stack/msw-config": "workspace:*",
+    "@stack/storybook-config": "workspace:*",
+    "@stack/tsconfig": "workspace:*",
+    "@stack/vitest-config": "workspace:*",
+    "@types/react": "18.3.33",
+    "@types/react-dom": "18.3.7",
+    "colorjs.io": "0.7.1",
+    "eslint": "10.17.0",
+    "prettier": "3.10.3",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "sass-embedded": "1.109.0",
+    "typescript": "6.0.3"
+  }
+}
