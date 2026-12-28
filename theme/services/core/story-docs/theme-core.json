@@ -1,0 +1,69 @@
+{
+  "components": {
+    "theme-core": {
+      "id": "theme-core",
+      "name": "Core",
+      "path": "./stories/Core.stories.tsx",
+      "import": "import { Catalogue, Filter, ResolvedTokenValue, Section, TokenRow } from 'ui-theme';",
+      "stories": {
+        "theme-core--border-radius": {
+          "id": "theme-core--border-radius",
+          "name": "Border Radius",
+          "snippet": "const BorderRadius = () => <CoreCatalogue only=\"Border Radius\" />;",
+          "template": [
+            "const BorderRadius = () => <CoreCatalogue only=\"Border Radius\" />;"
+          ]
+        },
+        "theme-core--border-widths": {
+          "id": "theme-core--border-widths",
+          "name": "Border Widths",
+          "snippet": "const BorderWidths = () => <CoreCatalogue only=\"Border Widths\" />;",
+          "template": [
+            "const BorderWidths = () => <CoreCatalogue only=\"Border Widths\" />;"
+          ]
+        },
+        "theme-core--elevation": {
+          "id": "theme-core--elevation",
+          "name": "Elevation",
+          "snippet": "const Elevation = () => <CoreCatalogue only=\"Elevation\" />;",
+          "template": [
+            "const Elevation = () => <CoreCatalogue only=\"Elevation\" />;"
+          ]
+        },
+        "theme-core--opacity": {
+          "id": "theme-core--opacity",
+          "name": "Opacity",
+          "snippet": "const Opacity = () => <CoreCatalogue only=\"Opacity\" />;",
+          "template": [
+            "const Opacity = () => <CoreCatalogue only=\"Opacity\" />;"
+          ]
+        },
+        "theme-core--duration": {
+          "id": "theme-core--duration",
+          "name": "Duration",
+          "snippet": "const Duration = () => <CoreCatalogue only=\"Animation Durations\" />;",
+          "template": [
+            "const Duration = () => <CoreCatalogue only=\"Animation Durations\" />;"
+          ]
+        },
+        "theme-core--easing": {
+          "id": "theme-core--easing",
+          "name": "Easing",
+          "snippet": "const Easing = () => <CoreCatalogue only=\"Easing Functions\" />;",
+          "template": [
+            "const Easing = () => <CoreCatalogue only=\"Easing Functions\" />;"
+          ]
+        },
+        "theme-core--all-core": {
+          "id": "theme-core--all-core",
+          "name": "Core Appearance and Motion Tokens",
+          "snippet": "const AllCore = () => <CoreCatalogue />;",
+          "template": [
+            "const AllCore = () => <CoreCatalogue />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

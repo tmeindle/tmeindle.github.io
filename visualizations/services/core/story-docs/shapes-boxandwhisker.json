@@ -1,0 +1,196 @@
+{
+  "components": {
+    "shapes-boxandwhisker": {
+      "id": "shapes-boxandwhisker",
+      "name": "BoxAndWhisker",
+      "path": "./src/shapes/BoxAndWhisker/BoxAndWhisker.stories.tsx",
+      "import": "import { BoxAndWhisker } from 'react-visualizations';",
+      "stories": {
+        "shapes-boxandwhisker--horizontal": {
+          "id": "shapes-boxandwhisker--horizontal",
+          "name": "Horizontal",
+          "snippet": "const Horizontal = (args) => <svg\n  width={args.vertical ? 120 : 480}\n  height={args.vertical ? 480 : 120}\n  role=\"img\"\n  aria-label={`Whiskers at ${args.min} and ${args.max}. Quartiles ${args.q1}, ${args.median}, ${args.q3}. Mean ${args.mean ?? 'omitted'}. Outliers ${args.outliers?.join(', ') ?? 'none'}.`}\n>\n  <BoxAndWhisker\n    center={60}\n    thickness={64}\n    min={60}\n    q1={144}\n    median={220}\n    q3={310}\n    max={402}\n    mean={245}\n    points={[98, 128, 172, 188, 270, 294, 335]}\n    outliers={[24, 436, 454]}\n  />\n</svg>;",
+          "template": [
+            "const Horizontal = (args) => <svg\n  width={args.vertical ? 120 : 480}\n  height={args.vertical ? 480 : 120}\n  role=\"img\"\n  aria-label={`Whiskers at ${args.min} and ${args.max}. Quartiles ${args.q1}, ${args.median}, ${args.q3}. Mean ${args.mean ?? 'omitted'}. Outliers ${args.outliers?.join(', ') ?? 'none'}.`}\n>\n  <BoxAndWhisker",
+            {
+              "kind": "attr",
+              "arg": "center",
+              "text": "\n    center={60}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "thickness",
+              "text": "\n    thickness={64}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "min",
+              "text": "\n    min={60}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "q1",
+              "text": "\n    q1={144}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "median",
+              "text": "\n    median={220}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "q3",
+              "text": "\n    q3={310}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": "\n    max={402}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "mean",
+              "text": "\n    mean={245}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "points",
+              "text": "\n    points={[98, 128, 172, 188, 270, 294, 335]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "outliers",
+              "text": "\n    outliers={[24, 436, 454]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "center",
+                "thickness",
+                "min",
+                "q1",
+                "median",
+                "q3",
+                "max",
+                "mean",
+                "points",
+                "outliers"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</svg>;"
+          ]
+        },
+        "shapes-boxandwhisker--vertical": {
+          "id": "shapes-boxandwhisker--vertical",
+          "name": "Vertical",
+          "snippet": "const Vertical = (args) => <svg\n  width={args.vertical ? 120 : 480}\n  height={args.vertical ? 480 : 120}\n  role=\"img\"\n  aria-label={`Whiskers at ${args.min} and ${args.max}. Quartiles ${args.q1}, ${args.median}, ${args.q3}. Mean ${args.mean ?? 'omitted'}. Outliers ${args.outliers?.join(', ') ?? 'none'}.`}\n>\n  <BoxAndWhisker\n    center={60}\n    thickness={64}\n    min={402}\n    q1={310}\n    median={220}\n    q3={144}\n    max={60}\n    mean={245}\n    points={[98, 128, 172, 188, 270, 294, 335]}\n    outliers={[24, 436, 454]}\n    vertical\n  />\n</svg>;",
+          "template": [
+            "const Vertical = (args) => <svg\n  width={args.vertical ? 120 : 480}\n  height={args.vertical ? 480 : 120}\n  role=\"img\"\n  aria-label={`Whiskers at ${args.min} and ${args.max}. Quartiles ${args.q1}, ${args.median}, ${args.q3}. Mean ${args.mean ?? 'omitted'}. Outliers ${args.outliers?.join(', ') ?? 'none'}.`}\n>\n  <BoxAndWhisker",
+            {
+              "kind": "attr",
+              "arg": "center",
+              "text": "\n    center={60}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "thickness",
+              "text": "\n    thickness={64}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "min",
+              "text": "\n    min={402}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "q1",
+              "text": "\n    q1={310}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "median",
+              "text": "\n    median={220}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "q3",
+              "text": "\n    q3={144}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": "\n    max={60}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "mean",
+              "text": "\n    mean={245}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "points",
+              "text": "\n    points={[98, 128, 172, 188, 270, 294, 335]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "outliers",
+              "text": "\n    outliers={[24, 436, 454]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "vertical",
+              "text": "\n    vertical",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "center",
+                "thickness",
+                "min",
+                "q1",
+                "median",
+                "q3",
+                "max",
+                "mean",
+                "points",
+                "outliers",
+                "vertical"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</svg>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

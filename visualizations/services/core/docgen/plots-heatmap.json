@@ -1,0 +1,381 @@
+{
+  "components": {
+    "plots-heatmap": {
+      "id": "plots-heatmap",
+      "path": "./src/plots/Heatmap/Heatmap.stories.tsx",
+      "name": "Heatmap",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Heatmap",
+        "exportName": "default",
+        "filePath": "src/plots/Heatmap/index.ts",
+        "props": {
+          "data": {
+            "name": "data",
+            "required": true,
+            "type": {
+              "name": "readonly T[]",
+              "element": {
+                "name": "HeatmapItem"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeatmapProps",
+              "fileName": "src/plots/Heatmap/Heatmap.tsx"
+            },
+            "declarations": [
+              {
+                "name": "HeatmapProps",
+                "fileName": "src/plots/Heatmap/Heatmap.tsx"
+              }
+            ]
+          },
+          "config": {
+            "name": "config",
+            "required": false,
+            "type": {
+              "name": "HeatmapConfig<T>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeatmapProps",
+              "fileName": "src/plots/Heatmap/Heatmap.tsx"
+            },
+            "declarations": [
+              {
+                "name": "HeatmapProps",
+                "fileName": "src/plots/Heatmap/Heatmap.tsx"
+              }
+            ]
+          },
+          "rows": {
+            "name": "rows",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Positive safe integer row count. Defaults to the highest row index plus one.",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeatmapProps",
+              "fileName": "src/plots/Heatmap/Heatmap.tsx"
+            },
+            "declarations": [
+              {
+                "name": "HeatmapProps",
+                "fileName": "src/plots/Heatmap/Heatmap.tsx"
+              }
+            ]
+          },
+          "columns": {
+            "name": "columns",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Positive safe integer column count. Defaults to the highest column index plus one.",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeatmapProps",
+              "fileName": "src/plots/Heatmap/Heatmap.tsx"
+            },
+            "declarations": [
+              {
+                "name": "HeatmapProps",
+                "fileName": "src/plots/Heatmap/Heatmap.tsx"
+              }
+            ]
+          },
+          "top": {
+            "name": "top",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/frames/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/frames/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "left": {
+            "name": "left",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/frames/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/frames/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "width": {
+            "name": "width",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/frames/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/frames/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "height": {
+            "name": "height",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/frames/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/frames/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "padding": {
+            "name": "padding",
+            "required": false,
+            "type": {
+              "name": "number | number[] | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/frames/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/frames/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/frames/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/frames/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "zIndex": {
+            "name": "zIndex",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/frames/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/frames/Plot/Plot.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "data": {
+          "name": "data",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "readonly T[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "HeatmapItem"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "readonly T[]"
+            }
+          }
+        },
+        "config": {
+          "name": "config",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "HeatmapConfig<T>"
+          },
+          "table": {
+            "type": {
+              "summary": "HeatmapConfig<T>"
+            }
+          }
+        },
+        "rows": {
+          "name": "rows",
+          "description": "Positive safe integer row count. Defaults to the highest row index plus one.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "columns": {
+          "name": "columns",
+          "description": "Positive safe integer column count. Defaults to the highest column index plus one.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "top": {
+          "name": "top",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "left": {
+          "name": "left",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "width": {
+          "name": "width",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "height": {
+          "name": "height",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "padding": {
+          "name": "padding",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "number | number[] | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "number | number[] | undefined"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "zIndex": {
+          "name": "zIndex",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        }
+      }
+    }
+  }
+}

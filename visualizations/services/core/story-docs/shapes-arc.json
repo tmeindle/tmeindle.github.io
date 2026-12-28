@@ -4,7 +4,7 @@
       "id": "shapes-arc",
       "name": "Arc",
       "path": "./src/shapes/Arc/Arc.stories.tsx",
-      "import": "import { Arc } from 'react-visualizations';\nimport styles from './stories/styles.module.scss';",
+      "import": "import { Arc } from 'react-visualizations';\nimport styles from './stories/styles.module.scss';\nimport { action } from 'storybook/actions';",
       "stories": {
         "shapes-arc--basic": {
           "id": "shapes-arc--basic",
@@ -375,7 +375,7 @@
         "shapes-arc--interactive": {
           "id": "shapes-arc--interactive",
           "name": "Interactive",
-          "snippet": "const Interactive = () => (\n  <Arc\n    cx={110}\n    cy={110}\n    innerRadius={60}\n    outerRadius={100}\n    startAngle={0}\n    endAngle={270}\n    fillColor=\"#00b4d8\"\n    strokeColor=\"#03045e\"\n    strokeWidth={2}\n    cornerRadius={8}\n    onClick={() => alert(\"Arc clicked!\")}\n  />\n);",
+          "snippet": "const Interactive = () => (\n  <Arc\n    cx={110}\n    cy={110}\n    innerRadius={60}\n    outerRadius={100}\n    startAngle={0}\n    endAngle={270}\n    fillColor=\"#00b4d8\"\n    strokeColor=\"#03045e\"\n    strokeWidth={2}\n    cornerRadius={8}\n    onClick={action('Arc clicked')}\n  />\n);",
           "template": [
             "const Interactive = () => (\n  <Arc",
             {
@@ -441,7 +441,7 @@
             {
               "kind": "attr",
               "arg": "onClick",
-              "text": "\n    onClick={() => alert(\"Arc clicked!\")}",
+              "text": "\n    onClick={action('Arc clicked')}",
               "space": "\n    "
             },
             {

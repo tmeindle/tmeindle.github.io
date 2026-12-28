@@ -1,0 +1,309 @@
+{
+  "components": {
+    "shapes-bullet": {
+      "id": "shapes-bullet",
+      "name": "Bullet",
+      "path": "./src/shapes/Bullet/Bullet.stories.tsx",
+      "import": "import { Bullet } from 'react-visualizations';",
+      "stories": {
+        "shapes-bullet--two-comparisons": {
+          "id": "shapes-bullet--two-comparisons",
+          "name": "Two Comparisons",
+          "snippet": "const TwoComparisons = (args) => <svg\n  width={args.width + 32}\n  height={args.height + 32}\n  role=\"img\"\n  aria-label={`Actual ${args.value}. Forecast ${args.projection ?? 'none'}. Comparisons ${args.comparisons?.join(' and ') ?? 'none'}. Thresholds ${args.thresholds?.join(', ') ?? 'none'}.`}\n>\n  <Bullet\n    x={16}\n    y={16}\n    width={420}\n    height={42}\n    value={295}\n    comparisons={[340, 234]}\n    thresholds={[190, 310]}\n  />\n</svg>;",
+          "template": [
+            "const TwoComparisons = (args) => <svg\n  width={args.width + 32}\n  height={args.height + 32}\n  role=\"img\"\n  aria-label={`Actual ${args.value}. Forecast ${args.projection ?? 'none'}. Comparisons ${args.comparisons?.join(' and ') ?? 'none'}. Thresholds ${args.thresholds?.join(', ') ?? 'none'}.`}\n>\n  <Bullet",
+            {
+              "kind": "attr",
+              "arg": "x",
+              "text": "\n    x={16}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "y",
+              "text": "\n    y={16}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={420}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={42}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n    value={295}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "comparisons",
+              "text": "\n    comparisons={[340, 234]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "thresholds",
+              "text": "\n    thresholds={[190, 310]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "x",
+                "y",
+                "width",
+                "height",
+                "value",
+                "comparisons",
+                "thresholds"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</svg>;"
+          ]
+        },
+        "shapes-bullet--five-ranges": {
+          "id": "shapes-bullet--five-ranges",
+          "name": "Five Ranges",
+          "snippet": "const FiveRanges = (args) => <svg\n  width={args.width + 32}\n  height={args.height + 32}\n  role=\"img\"\n  aria-label={`Actual ${args.value}. Forecast ${args.projection ?? 'none'}. Comparisons ${args.comparisons?.join(' and ') ?? 'none'}. Thresholds ${args.thresholds?.join(', ') ?? 'none'}.`}\n>\n  <Bullet\n    x={16}\n    y={16}\n    width={420}\n    height={42}\n    value={125}\n    comparisons={[150]}\n    thresholds={[60, 120, 200, 320]}\n    reverseRanges\n    rangeColors={['#749bac', '#99b9c6', '#bcd2db', '#dae8ee', '#f0f7fa']}\n    fillColor=\"#102c3b\"\n  />\n</svg>;",
+          "template": [
+            "const FiveRanges = (args) => <svg\n  width={args.width + 32}\n  height={args.height + 32}\n  role=\"img\"\n  aria-label={`Actual ${args.value}. Forecast ${args.projection ?? 'none'}. Comparisons ${args.comparisons?.join(' and ') ?? 'none'}. Thresholds ${args.thresholds?.join(', ') ?? 'none'}.`}\n>\n  <Bullet",
+            {
+              "kind": "attr",
+              "arg": "x",
+              "text": "\n    x={16}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "y",
+              "text": "\n    y={16}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={420}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={42}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n    value={125}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "comparisons",
+              "text": "\n    comparisons={[150]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "thresholds",
+              "text": "\n    thresholds={[60, 120, 200, 320]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "reverseRanges",
+              "text": "\n    reverseRanges",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "rangeColors",
+              "text": "\n    rangeColors={['#749bac', '#99b9c6', '#bcd2db', '#dae8ee', '#f0f7fa']}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fillColor",
+              "text": "\n    fillColor=\"#102c3b\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "x",
+                "y",
+                "width",
+                "height",
+                "value",
+                "comparisons",
+                "thresholds",
+                "reverseRanges",
+                "rangeColors",
+                "fillColor"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</svg>;"
+          ]
+        },
+        "shapes-bullet--measure-only": {
+          "id": "shapes-bullet--measure-only",
+          "name": "Measure Only",
+          "snippet": "const MeasureOnly = (args) => <svg\n  width={args.width + 32}\n  height={args.height + 32}\n  role=\"img\"\n  aria-label={`Actual ${args.value}. Forecast ${args.projection ?? 'none'}. Comparisons ${args.comparisons?.join(' and ') ?? 'none'}. Thresholds ${args.thresholds?.join(', ') ?? 'none'}.`}\n>\n  <Bullet x={16} y={16} width={420} height={42} value={224} />\n</svg>;",
+          "template": [
+            "const MeasureOnly = (args) => <svg\n  width={args.width + 32}\n  height={args.height + 32}\n  role=\"img\"\n  aria-label={`Actual ${args.value}. Forecast ${args.projection ?? 'none'}. Comparisons ${args.comparisons?.join(' and ') ?? 'none'}. Thresholds ${args.thresholds?.join(', ') ?? 'none'}.`}\n>\n  <Bullet",
+            {
+              "kind": "attr",
+              "arg": "x",
+              "text": " x={16}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "y",
+              "text": " y={16}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": " width={420}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": " height={42}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": " value={224}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "x",
+                "y",
+                "width",
+                "height",
+                "value"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n</svg>;"
+          ]
+        },
+        "shapes-bullet--truncated-forecast": {
+          "id": "shapes-bullet--truncated-forecast",
+          "name": "Truncated Forecast",
+          "snippet": "const TruncatedForecast = (args) => <svg\n  width={args.width + 32}\n  height={args.height + 32}\n  role=\"img\"\n  aria-label={`Actual ${args.value}. Forecast ${args.projection ?? 'none'}. Comparisons ${args.comparisons?.join(' and ') ?? 'none'}. Thresholds ${args.thresholds?.join(', ') ?? 'none'}.`}\n>\n  <Bullet\n    x={16}\n    y={16}\n    width={420}\n    height={42}\n    baseline={null}\n    value={295}\n    truncatedMarker=\"x\"\n    comparisons={[340]}\n    thresholds={[190, 310]}\n    projection={230}\n  />\n</svg>;",
+          "template": [
+            "const TruncatedForecast = (args) => <svg\n  width={args.width + 32}\n  height={args.height + 32}\n  role=\"img\"\n  aria-label={`Actual ${args.value}. Forecast ${args.projection ?? 'none'}. Comparisons ${args.comparisons?.join(' and ') ?? 'none'}. Thresholds ${args.thresholds?.join(', ') ?? 'none'}.`}\n>\n  <Bullet",
+            {
+              "kind": "attr",
+              "arg": "x",
+              "text": "\n    x={16}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "y",
+              "text": "\n    y={16}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={420}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={42}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "baseline",
+              "text": "\n    baseline={null}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n    value={295}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "truncatedMarker",
+              "text": "\n    truncatedMarker=\"x\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "comparisons",
+              "text": "\n    comparisons={[340]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "thresholds",
+              "text": "\n    thresholds={[190, 310]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "projection",
+              "text": "\n    projection={230}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "x",
+                "y",
+                "width",
+                "height",
+                "baseline",
+                "value",
+                "truncatedMarker",
+                "comparisons",
+                "thresholds",
+                "projection"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</svg>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -4,7 +4,7 @@
       "id": "shapes-gridlines",
       "name": "GridLines",
       "path": "./src/shapes/GridLines/GridLines.stories.tsx",
-      "import": "import { GridLines, GridWithDataExample, LayeredGridExample } from 'react-visualizations';",
+      "import": "import { GridLines, GridWithDataExample, LayeredGridExample } from 'react-visualizations';\nimport { action } from 'storybook/actions';",
       "stories": {
         "shapes-gridlines--basic-grid": {
           "id": "shapes-gridlines--basic-grid",
@@ -562,7 +562,7 @@
         "shapes-gridlines--with-tooltip": {
           "id": "shapes-gridlines--with-tooltip",
           "name": "With Tooltip",
-          "snippet": "const WithTooltip = () => (\n  <GridLines\n    x={20}\n    y={20}\n    width={360}\n    height={260}\n    xTickValues={[0, 72, 144, 216, 288, 360]}\n    yTickValues={[0, 65, 130, 195, 260]}\n    strokeColor=\"#6b7280\"\n    strokeWidth={1}\n    isTooltipActive\n    tooltipContent={<span style={{ color: 'white', fontSize: '12px' }}>\n      Grid lines for data visualization\n    </span>}\n    tooltipStyle={{\n      backgroundColor: '#374151',\n      padding: '8px',\n      borderRadius: '4px',\n    }}\n  />\n);",
+          "snippet": "const WithTooltip = () => (\n  <GridLines\n    x={20}\n    y={20}\n    width={360}\n    height={260}\n    xTickValues={[0, 72, 144, 216, 288, 360]}\n    yTickValues={[0, 65, 130, 195, 260]}\n    strokeColor=\"#6b7280\"\n    strokeWidth={1}\n    isTooltipActive\n    tooltipContent={<span style={{ color: 'white', fontSize: '12px' }}>Grid lines for data visualization</span>}\n    tooltipStyle={{\n      backgroundColor: '#374151',\n      padding: '8px',\n      borderRadius: '4px',\n    }}\n  />\n);",
           "template": [
             "const WithTooltip = () => (\n  <GridLines",
             {
@@ -622,7 +622,7 @@
             {
               "kind": "attr",
               "arg": "tooltipContent",
-              "text": "\n    tooltipContent={<span style={{ color: 'white', fontSize: '12px' }}>\n      Grid lines for data visualization\n    </span>}",
+              "text": "\n    tooltipContent={<span style={{ color: 'white', fontSize: '12px' }}>Grid lines for data visualization</span>}",
               "space": "\n    "
             },
             {
@@ -657,7 +657,7 @@
         "shapes-gridlines--interactive-grid": {
           "id": "shapes-gridlines--interactive-grid",
           "name": "Interactive Grid",
-          "snippet": "const InteractiveGrid = () => (\n  <GridLines\n    x={20}\n    y={20}\n    width={360}\n    height={260}\n    xTickValues={[0, 60, 120, 180, 240, 300, 360]}\n    yTickValues={[0, 52, 104, 156, 208, 260]}\n    strokeColor=\"#1f2937\"\n    strokeWidth={1}\n    className=\"interactive-grid\"\n    onClick={() => console.log('Grid clicked')}\n    onMouseEnter={() => console.log('Mouse entered grid')}\n    onMouseLeave={() => console.log('Mouse left grid')}\n  />\n);",
+          "snippet": "const InteractiveGrid = () => (\n  <GridLines\n    x={20}\n    y={20}\n    width={360}\n    height={260}\n    xTickValues={[0, 60, 120, 180, 240, 300, 360]}\n    yTickValues={[0, 52, 104, 156, 208, 260]}\n    strokeColor=\"#1f2937\"\n    strokeWidth={1}\n    className=\"interactive-grid\"\n    onClick={action('Grid clicked')}\n    onMouseEnter={action('Mouse entered grid')}\n    onMouseLeave={action('Mouse left grid')}\n  />\n);",
           "template": [
             "const InteractiveGrid = () => (\n  <GridLines",
             {
@@ -717,19 +717,19 @@
             {
               "kind": "attr",
               "arg": "onClick",
-              "text": "\n    onClick={() => console.log('Grid clicked')}",
+              "text": "\n    onClick={action('Grid clicked')}",
               "space": "\n    "
             },
             {
               "kind": "attr",
               "arg": "onMouseEnter",
-              "text": "\n    onMouseEnter={() => console.log('Mouse entered grid')}",
+              "text": "\n    onMouseEnter={action('Mouse entered grid')}",
               "space": "\n    "
             },
             {
               "kind": "attr",
               "arg": "onMouseLeave",
-              "text": "\n    onMouseLeave={() => console.log('Mouse left grid')}",
+              "text": "\n    onMouseLeave={action('Mouse left grid')}",
               "space": "\n    "
             },
             {

@@ -4,7 +4,7 @@
       "id": "shapes-axis",
       "name": "Axis",
       "path": "./src/shapes/Axis/Axis.stories.tsx",
-      "import": "import { Axis, CrossAxesExample } from 'react-visualizations';",
+      "import": "import { Axis, CrossAxesExample } from 'react-visualizations';\nimport { action } from 'storybook/actions';",
       "stories": {
         "shapes-axis--horizontal-axis": {
           "id": "shapes-axis--horizontal-axis",
@@ -783,7 +783,7 @@
         "shapes-axis--with-tooltip": {
           "id": "shapes-axis--with-tooltip",
           "name": "With Tooltip",
-          "snippet": "const WithTooltip = () => (\n  <Axis\n    x={50}\n    y={150}\n    tickSize={10}\n    axisAnchor=\"start\"\n    tickValues={[0, 75, 150, 225, 300]}\n    orientation=\"horizontal\"\n    tickAnchor=\"start\"\n    showTicks\n    strokeColor=\"black\"\n    strokeWidth={2}\n    isTooltipActive\n    tooltipContent={<span style={{ color: 'white', fontSize: '12px' }}>\n      This is a horizontal axis with pixel-based positioning\n    </span>}\n    tooltipStyle={{\n      backgroundColor: '#333',\n      padding: '8px',\n      borderRadius: '4px',\n    }}\n  />\n);",
+          "snippet": "const WithTooltip = () => (\n  <Axis\n    x={50}\n    y={150}\n    tickSize={10}\n    axisAnchor=\"start\"\n    tickValues={[0, 75, 150, 225, 300]}\n    orientation=\"horizontal\"\n    tickAnchor=\"start\"\n    showTicks\n    strokeColor=\"black\"\n    strokeWidth={2}\n    isTooltipActive\n    tooltipContent={<span style={{ color: 'white', fontSize: '12px' }}>This is a horizontal axis with pixel-based positioning</span>}\n    tooltipStyle={{\n      backgroundColor: '#333',\n      padding: '8px',\n      borderRadius: '4px',\n    }}\n  />\n);",
           "template": [
             "const WithTooltip = () => (\n  <Axis",
             {
@@ -855,7 +855,7 @@
             {
               "kind": "attr",
               "arg": "tooltipContent",
-              "text": "\n    tooltipContent={<span style={{ color: 'white', fontSize: '12px' }}>\n      This is a horizontal axis with pixel-based positioning\n    </span>}",
+              "text": "\n    tooltipContent={<span style={{ color: 'white', fontSize: '12px' }}>This is a horizontal axis with pixel-based positioning</span>}",
               "space": "\n    "
             },
             {
@@ -892,7 +892,7 @@
         "shapes-axis--interactive-axis": {
           "id": "shapes-axis--interactive-axis",
           "name": "Interactive Axis",
-          "snippet": "const InteractiveAxis = () => (\n  <Axis\n    x={50}\n    y={150}\n    tickSize={10}\n    axisAnchor=\"start\"\n    tickValues={[0, 60, 120, 180, 240, 300]}\n    orientation=\"horizontal\"\n    tickAnchor=\"start\"\n    showTicks\n    strokeColor=\"#1f2937\"\n    strokeWidth={2}\n    className=\"interactive-axis\"\n    onClick={() => console.log('Axis clicked')}\n    onMouseEnter={() => console.log('Mouse entered axis')}\n    onMouseLeave={() => console.log('Mouse left axis')}\n  />\n);",
+          "snippet": "const InteractiveAxis = () => (\n  <Axis\n    x={50}\n    y={150}\n    tickSize={10}\n    axisAnchor=\"start\"\n    tickValues={[0, 60, 120, 180, 240, 300]}\n    orientation=\"horizontal\"\n    tickAnchor=\"start\"\n    showTicks\n    strokeColor=\"#1f2937\"\n    strokeWidth={2}\n    className=\"interactive-axis\"\n    onClick={action('Axis clicked')}\n    onMouseEnter={action('Mouse entered axis')}\n    onMouseLeave={action('Mouse left axis')}\n  />\n);",
           "template": [
             "const InteractiveAxis = () => (\n  <Axis",
             {
@@ -964,19 +964,19 @@
             {
               "kind": "attr",
               "arg": "onClick",
-              "text": "\n    onClick={() => console.log('Axis clicked')}",
+              "text": "\n    onClick={action('Axis clicked')}",
               "space": "\n    "
             },
             {
               "kind": "attr",
               "arg": "onMouseEnter",
-              "text": "\n    onMouseEnter={() => console.log('Mouse entered axis')}",
+              "text": "\n    onMouseEnter={action('Mouse entered axis')}",
               "space": "\n    "
             },
             {
               "kind": "attr",
               "arg": "onMouseLeave",
-              "text": "\n    onMouseLeave={() => console.log('Mouse left axis')}",
+              "text": "\n    onMouseLeave={action('Mouse left axis')}",
               "space": "\n    "
             },
             {

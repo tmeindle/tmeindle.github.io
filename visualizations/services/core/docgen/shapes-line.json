@@ -33,90 +33,10 @@
             "name": "points",
             "required": true,
             "type": {
-              "name": "{ x: number; y: number; }[]",
+              "name": "Point[]",
               "element": {
-                "name": "{ x: number; y: number; }"
+                "name": "Point"
               }
-            },
-            "description": "",
-            "defaultValue": null,
-            "parent": {
-              "name": "LineProps",
-              "fileName": "src/shapes/Line/Line.tsx"
-            },
-            "declarations": [
-              {
-                "name": "LineProps",
-                "fileName": "src/shapes/Line/Line.tsx"
-              }
-            ]
-          },
-          "strokeColor": {
-            "name": "strokeColor",
-            "required": false,
-            "type": {
-              "name": "string"
-            },
-            "description": "",
-            "defaultValue": {
-              "value": "\"black\""
-            },
-            "parent": {
-              "name": "LineProps",
-              "fileName": "src/shapes/Line/Line.tsx"
-            },
-            "declarations": [
-              {
-                "name": "LineProps",
-                "fileName": "src/shapes/Line/Line.tsx"
-              }
-            ]
-          },
-          "strokeWidth": {
-            "name": "strokeWidth",
-            "required": false,
-            "type": {
-              "name": "number"
-            },
-            "description": "",
-            "defaultValue": {
-              "value": "1"
-            },
-            "parent": {
-              "name": "LineProps",
-              "fileName": "src/shapes/Line/Line.tsx"
-            },
-            "declarations": [
-              {
-                "name": "LineProps",
-                "fileName": "src/shapes/Line/Line.tsx"
-              }
-            ]
-          },
-          "strokeOpacity": {
-            "name": "strokeOpacity",
-            "required": false,
-            "type": {
-              "name": "number"
-            },
-            "description": "",
-            "defaultValue": null,
-            "parent": {
-              "name": "LineProps",
-              "fileName": "src/shapes/Line/Line.tsx"
-            },
-            "declarations": [
-              {
-                "name": "LineProps",
-                "fileName": "src/shapes/Line/Line.tsx"
-              }
-            ]
-          },
-          "opacity": {
-            "name": "opacity",
-            "required": false,
-            "type": {
-              "name": "number"
             },
             "description": "",
             "defaultValue": null,
@@ -139,70 +59,6 @@
             },
             "description": "",
             "defaultValue": null,
-            "parent": {
-              "name": "LineProps",
-              "fileName": "src/shapes/Line/Line.tsx"
-            },
-            "declarations": [
-              {
-                "name": "LineProps",
-                "fileName": "src/shapes/Line/Line.tsx"
-              }
-            ]
-          },
-          "className": {
-            "name": "className",
-            "required": false,
-            "type": {
-              "name": "string"
-            },
-            "description": "",
-            "defaultValue": null,
-            "parent": {
-              "name": "LineProps",
-              "fileName": "src/shapes/Line/Line.tsx"
-            },
-            "declarations": [
-              {
-                "name": "LineProps",
-                "fileName": "src/shapes/Line/Line.tsx"
-              }
-            ]
-          },
-          "curveType": {
-            "name": "curveType",
-            "required": false,
-            "type": {
-              "name": "enum",
-              "raw": "\"linear\" | \"basis\" | \"step\" | \"cardinal\" | \"catmullRom\" | \"monotoneX\" | \"natural\"",
-              "value": [
-                {
-                  "value": "\"linear\""
-                },
-                {
-                  "value": "\"basis\""
-                },
-                {
-                  "value": "\"step\""
-                },
-                {
-                  "value": "\"cardinal\""
-                },
-                {
-                  "value": "\"catmullRom\""
-                },
-                {
-                  "value": "\"monotoneX\""
-                },
-                {
-                  "value": "\"natural\""
-                }
-              ]
-            },
-            "description": "",
-            "defaultValue": {
-              "value": "\"linear\""
-            },
             "parent": {
               "name": "LineProps",
               "fileName": "src/shapes/Line/Line.tsx"
@@ -500,6 +356,235 @@
                 "fileName": "src/shapes/Line/Line.tsx"
               }
             ]
+          },
+          "curveType": {
+            "name": "curveType",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"linear\" | \"basis\" | \"step\" | \"cardinal\" | \"catmullRom\" | \"monotoneX\" | \"natural\"",
+              "value": [
+                {
+                  "value": "\"linear\""
+                },
+                {
+                  "value": "\"basis\""
+                },
+                {
+                  "value": "\"step\""
+                },
+                {
+                  "value": "\"cardinal\""
+                },
+                {
+                  "value": "\"catmullRom\""
+                },
+                {
+                  "value": "\"monotoneX\""
+                },
+                {
+                  "value": "\"natural\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'linear'"
+            },
+            "parent": {
+              "name": "LineStyle",
+              "fileName": "src/types/style/style.ts"
+            },
+            "declarations": [
+              {
+                "name": "LineStyle",
+                "fileName": "src/types/style/style.ts"
+              }
+            ]
+          },
+          "startCap": {
+            "name": "startCap",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"none\" | \"circle\" | \"arrow\"",
+              "value": [
+                {
+                  "value": "\"none\""
+                },
+                {
+                  "value": "\"circle\""
+                },
+                {
+                  "value": "\"arrow\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'none'"
+            },
+            "parent": {
+              "name": "LineStyle",
+              "fileName": "src/types/style/style.ts"
+            },
+            "declarations": [
+              {
+                "name": "LineStyle",
+                "fileName": "src/types/style/style.ts"
+              }
+            ]
+          },
+          "endCap": {
+            "name": "endCap",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"none\" | \"circle\" | \"arrow\"",
+              "value": [
+                {
+                  "value": "\"none\""
+                },
+                {
+                  "value": "\"circle\""
+                },
+                {
+                  "value": "\"arrow\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'none'"
+            },
+            "parent": {
+              "name": "LineStyle",
+              "fileName": "src/types/style/style.ts"
+            },
+            "declarations": [
+              {
+                "name": "LineStyle",
+                "fileName": "src/types/style/style.ts"
+              }
+            ]
+          },
+          "capSize": {
+            "name": "capSize",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Circle diameter or arrow length in SVG units. Defaults to 6. Zero hides both caps.",
+            "defaultValue": null,
+            "parent": {
+              "name": "LineStyle",
+              "fileName": "src/types/style/style.ts"
+            },
+            "declarations": [
+              {
+                "name": "LineStyle",
+                "fileName": "src/types/style/style.ts"
+              }
+            ]
+          },
+          "strokeColor": {
+            "name": "strokeColor",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'black'"
+            },
+            "parent": {
+              "name": "ShapeStyle",
+              "fileName": "src/types/style/style.ts"
+            },
+            "declarations": [
+              {
+                "name": "ShapeStyle",
+                "fileName": "src/types/style/style.ts"
+              }
+            ]
+          },
+          "strokeWidth": {
+            "name": "strokeWidth",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "1"
+            },
+            "parent": {
+              "name": "ShapeStyle",
+              "fileName": "src/types/style/style.ts"
+            },
+            "declarations": [
+              {
+                "name": "ShapeStyle",
+                "fileName": "src/types/style/style.ts"
+              }
+            ]
+          },
+          "strokeOpacity": {
+            "name": "strokeOpacity",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ShapeStyle",
+              "fileName": "src/types/style/style.ts"
+            },
+            "declarations": [
+              {
+                "name": "ShapeStyle",
+                "fileName": "src/types/style/style.ts"
+              }
+            ]
+          },
+          "opacity": {
+            "name": "opacity",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ShapeStyle",
+              "fileName": "src/types/style/style.ts"
+            },
+            "declarations": [
+              {
+                "name": "ShapeStyle",
+                "fileName": "src/types/style/style.ts"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ShapeStyle",
+              "fileName": "src/types/style/style.ts"
+            },
+            "declarations": [
+              {
+                "name": "ShapeStyle",
+                "fileName": "src/types/style/style.ts"
+              }
+            ]
           }
         }
       },
@@ -522,74 +607,16 @@
           "description": "",
           "type": {
             "required": true,
-            "raw": "{ x: number; y: number; }[]",
+            "raw": "Point[]",
             "name": "array",
             "value": {
               "name": "other",
-              "value": "{ x: number; y: number; }"
+              "value": "Point"
             }
           },
           "table": {
             "type": {
-              "summary": "{ x: number; y: number; }[]"
-            }
-          }
-        },
-        "strokeColor": {
-          "name": "strokeColor",
-          "description": "",
-          "type": {
-            "required": false,
-            "name": "string"
-          },
-          "table": {
-            "type": {
-              "summary": "string"
-            },
-            "defaultValue": {
-              "summary": "\"black\""
-            }
-          }
-        },
-        "strokeWidth": {
-          "name": "strokeWidth",
-          "description": "",
-          "type": {
-            "required": false,
-            "name": "number"
-          },
-          "table": {
-            "type": {
-              "summary": "number"
-            },
-            "defaultValue": {
-              "summary": "1"
-            }
-          }
-        },
-        "strokeOpacity": {
-          "name": "strokeOpacity",
-          "description": "",
-          "type": {
-            "required": false,
-            "name": "number"
-          },
-          "table": {
-            "type": {
-              "summary": "number"
-            }
-          }
-        },
-        "opacity": {
-          "name": "opacity",
-          "description": "",
-          "type": {
-            "required": false,
-            "name": "number"
-          },
-          "table": {
-            "type": {
-              "summary": "number"
+              "summary": "Point[]"
             }
           }
         },
@@ -603,45 +630,6 @@
           "table": {
             "type": {
               "summary": "string"
-            }
-          }
-        },
-        "className": {
-          "name": "className",
-          "description": "",
-          "type": {
-            "required": false,
-            "name": "string"
-          },
-          "table": {
-            "type": {
-              "summary": "string"
-            }
-          }
-        },
-        "curveType": {
-          "name": "curveType",
-          "description": "",
-          "type": {
-            "required": false,
-            "raw": "\"linear\" | \"basis\" | \"step\" | \"cardinal\" | \"catmullRom\" | \"monotoneX\" | \"natural\"",
-            "name": "enum",
-            "value": [
-              "linear",
-              "basis",
-              "step",
-              "cardinal",
-              "catmullRom",
-              "monotoneX",
-              "natural"
-            ]
-          },
-          "table": {
-            "type": {
-              "summary": "\"linear\" | \"basis\" | \"step\" | \"cardinal\" | \"catmullRom\" | \"monotoneX\" | \"natural\""
-            },
-            "defaultValue": {
-              "summary": "\"linear\""
             }
           }
         },
@@ -854,6 +842,160 @@
           "table": {
             "type": {
               "summary": "FocusEventHandler"
+            }
+          }
+        },
+        "curveType": {
+          "name": "curveType",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"linear\" | \"basis\" | \"step\" | \"cardinal\" | \"catmullRom\" | \"monotoneX\" | \"natural\"",
+            "name": "enum",
+            "value": [
+              "linear",
+              "basis",
+              "step",
+              "cardinal",
+              "catmullRom",
+              "monotoneX",
+              "natural"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"linear\" | \"basis\" | \"step\" | \"cardinal\" | \"catmullRom\" | \"monotoneX\" | \"natural\""
+            },
+            "defaultValue": {
+              "summary": "'linear'"
+            }
+          }
+        },
+        "startCap": {
+          "name": "startCap",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"none\" | \"circle\" | \"arrow\"",
+            "name": "enum",
+            "value": [
+              "none",
+              "circle",
+              "arrow"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"none\" | \"circle\" | \"arrow\""
+            },
+            "defaultValue": {
+              "summary": "'none'"
+            }
+          }
+        },
+        "endCap": {
+          "name": "endCap",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"none\" | \"circle\" | \"arrow\"",
+            "name": "enum",
+            "value": [
+              "none",
+              "circle",
+              "arrow"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"none\" | \"circle\" | \"arrow\""
+            },
+            "defaultValue": {
+              "summary": "'none'"
+            }
+          }
+        },
+        "capSize": {
+          "name": "capSize",
+          "description": "Circle diameter or arrow length in SVG units. Defaults to 6. Zero hides both caps.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "strokeColor": {
+          "name": "strokeColor",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'black'"
+            }
+          }
+        },
+        "strokeWidth": {
+          "name": "strokeWidth",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "1"
+            }
+          }
+        },
+        "strokeOpacity": {
+          "name": "strokeOpacity",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "opacity": {
+          "name": "opacity",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
             }
           }
         }

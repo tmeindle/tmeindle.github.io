@@ -1,0 +1,156 @@
+{
+  "components": {
+    "frames-cartesianplot": {
+      "id": "frames-cartesianplot",
+      "name": "CartesianPlot",
+      "path": "./src/frames/CartesianPlot/CartesianPlot.stories.tsx",
+      "import": "import { CartesianPlot, LabelPlot, LinePlot, ScatterPlot } from 'react-visualizations';",
+      "stories": {
+        "frames-cartesianplot--shared-axes": {
+          "id": "frames-cartesianplot--shared-axes",
+          "name": "Shared Axes",
+          "snippet": "const SharedAxes = () => <CartesianPlot\n  width={320}\n  height={180}\n  padding={20}\n  xMin={0}\n  xMax={4}\n  yMin={0}\n  yMax={4}\n>\n  <LinePlot\n    data={[\n      {\n        points: [\n          { x: 0, y: 1 },\n          { x: 2, y: 3 },\n          { x: 4, y: 2 },\n        ],\n      },\n    ]}\n  />\n  <ScatterPlot data={[{ x: 2, y: 3 }]} />\n  <LabelPlot data={[{ x: 2, y: 3, label: 'Peak' }]} config={{ anchor: 'topLeft' }} />\n</CartesianPlot>;",
+          "template": [
+            "const SharedAxes = () => <CartesianPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n  width={320}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n  height={180}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n  padding={20}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "xMin",
+              "text": "\n  xMin={0}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "xMax",
+              "text": "\n  xMax={4}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "yMin",
+              "text": "\n  yMin={0}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "yMax",
+              "text": "\n  yMax={4}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "xMin",
+                "xMax",
+                "yMin",
+                "yMax",
+                "children"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n>\n  <LinePlot\n    data={[\n      {\n        points: [\n          { x: 0, y: 1 },\n          { x: 2, y: 3 },\n          { x: 4, y: 2 },\n        ],\n      },\n    ]}\n  />\n  <ScatterPlot data={[{ x: 2, y: 3 }]} />\n  <LabelPlot data={[{ x: 2, y: 3, label: 'Peak' }]} config={{ anchor: 'topLeft' }} />\n</CartesianPlot>;"
+          ]
+        },
+        "frames-cartesianplot--with-axes-and-grid": {
+          "id": "frames-cartesianplot--with-axes-and-grid",
+          "name": "With Axes And Grid",
+          "snippet": "const WithAxesAndGrid = () => <CartesianPlot\n  width={320}\n  height={180}\n  padding={20}\n  xMin={0}\n  xMax={4}\n  yMin={0}\n  yMax={4}\n  axes={[\n    { position: 'bottom', tickValues: [0, 1, 2, 3, 4], renderGridLines: true, gridStyle: { strokeColor: '#ddd' } },\n    { position: 'left', tickCount: 4, renderGridLines: true, gridStyle: { strokeColor: '#ddd' } },\n  ]}\n>\n  <LinePlot\n    data={[\n      {\n        points: [\n          { x: 0, y: 1 },\n          { x: 2, y: 3 },\n          { x: 4, y: 2 },\n        ],\n      },\n    ]}\n  />\n  <ScatterPlot data={[{ x: 2, y: 3 }]} />\n  <LabelPlot data={[{ x: 2, y: 3, label: 'Peak' }]} config={{ anchor: 'topLeft' }} />\n</CartesianPlot>;",
+          "template": [
+            "const WithAxesAndGrid = () => <CartesianPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n  width={320}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n  height={180}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n  padding={20}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "xMin",
+              "text": "\n  xMin={0}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "xMax",
+              "text": "\n  xMax={4}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "yMin",
+              "text": "\n  yMin={0}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "yMax",
+              "text": "\n  yMax={4}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "axes",
+              "text": "\n  axes={[\n    { position: 'bottom', tickValues: [0, 1, 2, 3, 4], renderGridLines: true, gridStyle: { strokeColor: '#ddd' } },\n    { position: 'left', tickCount: 4, renderGridLines: true, gridStyle: { strokeColor: '#ddd' } },\n  ]}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "xMin",
+                "xMax",
+                "yMin",
+                "yMax",
+                "axes",
+                "children"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n>\n  <LinePlot\n    data={[\n      {\n        points: [\n          { x: 0, y: 1 },\n          { x: 2, y: 3 },\n          { x: 4, y: 2 },\n        ],\n      },\n    ]}\n  />\n  <ScatterPlot data={[{ x: 2, y: 3 }]} />\n  <LabelPlot data={[{ x: 2, y: 3, label: 'Peak' }]} config={{ anchor: 'topLeft' }} />\n</CartesianPlot>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,69 @@
+{
+  "components": {
+    "theme-typography": {
+      "id": "theme-typography",
+      "name": "Typography",
+      "path": "./stories/Typography.stories.tsx",
+      "import": "import { Catalogue, Filter, Section, TokenRow } from 'ui-theme';\nimport React from 'react';",
+      "stories": {
+        "theme-typography--type-roles": {
+          "id": "theme-typography--type-roles",
+          "name": "Type Roles",
+          "snippet": "const TypeRoles = () => <TypeCatalogue />;",
+          "template": [
+            "const TypeRoles = () => <TypeCatalogue />;"
+          ]
+        },
+        "theme-typography--font-families": {
+          "id": "theme-typography--font-families",
+          "name": "Font Families",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nstories/Typography.stories.tsx: (316:35)\n> 316 | export const FontFamilies: Story = baseStory('Font Families');\n      |                                    ^"
+          }
+        },
+        "theme-typography--font-sizes": {
+          "id": "theme-typography--font-sizes",
+          "name": "Font Sizes",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nstories/Typography.stories.tsx: (317:32)\n> 317 | export const FontSizes: Story = baseStory('Font Sizes');\n      |                                 ^"
+          }
+        },
+        "theme-typography--font-weights": {
+          "id": "theme-typography--font-weights",
+          "name": "Font Weights",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nstories/Typography.stories.tsx: (318:34)\n> 318 | export const FontWeights: Story = baseStory('Font Weights');\n      |                                   ^"
+          }
+        },
+        "theme-typography--line-heights": {
+          "id": "theme-typography--line-heights",
+          "name": "Line Heights",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nstories/Typography.stories.tsx: (319:34)\n> 319 | export const LineHeights: Story = baseStory('Line Heights');\n      |                                   ^"
+          }
+        },
+        "theme-typography--letter-spacings": {
+          "id": "theme-typography--letter-spacings",
+          "name": "Letter Spacings",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nstories/Typography.stories.tsx: (320:37)\n> 320 | export const LetterSpacings: Story = baseStory('Letter Spacing');\n      |                                      ^"
+          }
+        },
+        "theme-typography--all-typography": {
+          "id": "theme-typography--all-typography",
+          "name": "All Typography",
+          "snippet": "const AllTypography = () => <TypeCatalogue includeBase />;",
+          "template": [
+            "const AllTypography = () => <TypeCatalogue includeBase />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

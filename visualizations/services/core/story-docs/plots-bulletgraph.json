@@ -1,0 +1,497 @@
+{
+  "components": {
+    "plots-bulletgraph": {
+      "id": "plots-bulletgraph",
+      "name": "BulletGraph",
+      "path": "./src/plots/BulletGraph/BulletGraph.stories.tsx",
+      "import": "import { BulletGraph } from 'react-visualizations';\nimport { action } from 'storybook/actions';",
+      "stories": {
+        "plots-bulletgraph--independent-scales": {
+          "id": "plots-bulletgraph--independent-scales",
+          "name": "Independent Scales",
+          "snippet": "const IndependentScales = () => <BulletGraph vertical={false} />;",
+          "template": [
+            "const IndependentScales = () => <BulletGraph",
+            {
+              "kind": "attr",
+              "arg": "vertical",
+              "text": " vertical={false}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "vertical"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "plots-bulletgraph--independent-columns": {
+          "id": "plots-bulletgraph--independent-columns",
+          "name": "Independent Columns",
+          "snippet": "const IndependentColumns = () => <BulletGraph vertical />;",
+          "template": [
+            "const IndependentColumns = () => <BulletGraph",
+            {
+              "kind": "attr",
+              "arg": "vertical",
+              "text": " vertical",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "vertical"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "plots-bulletgraph--quarterly-sales": {
+          "id": "plots-bulletgraph--quarterly-sales",
+          "name": "Quarterly Sales",
+          "snippet": "const QuarterlySales = () => (\n  <BulletGraph\n    title=\"Quarterly sales ($ thousands)\"\n    description=\"The black bar shows sales to date. The black line marks the target and the gray line shows last quarter.\"\n    min={0}\n    max={500}\n    data={[\n      { name: 'North', value: 382, comparisons: [425, 320], thresholds: [220, 350] },\n      { name: 'Central', value: 348, comparisons: [310, 265], thresholds: [180, 300] },\n      { name: 'South', value: 196, comparisons: [350, 228], thresholds: [210, 310] },\n    ]}\n  />\n);",
+          "template": [
+            "const QuarterlySales = () => (\n  <BulletGraph",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Quarterly sales ($ thousands)\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n    description=\"The black bar shows sales to date. The black line marks the target and the gray line shows last quarter.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "min",
+              "text": "\n    min={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": "\n    max={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[\n      { name: 'North', value: 382, comparisons: [425, 320], thresholds: [220, 350] },\n      { name: 'Central', value: 348, comparisons: [310, 265], thresholds: [180, 300] },\n      { name: 'South', value: 196, comparisons: [350, 228], thresholds: [210, 310] },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "description",
+                "min",
+                "max",
+                "data"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-bulletgraph--vertical": {
+          "id": "plots-bulletgraph--vertical",
+          "name": "Vertical",
+          "snippet": "const Vertical = () => (\n  <BulletGraph\n    title=\"Quarterly sales ($ thousands)\"\n    description=\"The black bar shows sales to date. The black line marks the target and the gray line shows last quarter.\"\n    min={0}\n    max={500}\n    data={[\n      { name: 'North', value: 382, comparisons: [425, 320], thresholds: [220, 350] },\n      { name: 'Central', value: 348, comparisons: [310, 265], thresholds: [180, 300] },\n      { name: 'South', value: 196, comparisons: [350, 228], thresholds: [210, 310] },\n    ]}\n    vertical\n    width={410}\n    height={350}\n  />\n);",
+          "template": [
+            "const Vertical = () => (\n  <BulletGraph",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Quarterly sales ($ thousands)\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n    description=\"The black bar shows sales to date. The black line marks the target and the gray line shows last quarter.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "min",
+              "text": "\n    min={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": "\n    max={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[\n      { name: 'North', value: 382, comparisons: [425, 320], thresholds: [220, 350] },\n      { name: 'Central', value: 348, comparisons: [310, 265], thresholds: [180, 300] },\n      { name: 'South', value: 196, comparisons: [350, 228], thresholds: [210, 310] },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "vertical",
+              "text": "\n    vertical",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={410}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={350}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "description",
+                "min",
+                "max",
+                "data",
+                "vertical",
+                "width",
+                "height"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-bulletgraph--signed-values": {
+          "id": "plots-bulletgraph--signed-values",
+          "name": "Signed Values",
+          "snippet": "const SignedValues = () => (\n  <BulletGraph\n    title=\"Operating margin (%)\"\n    description=\"Losses extend left of zero. The line marks the planned margin.\"\n    min={-10}\n    max={20}\n    height={150}\n    data={[\n      { name: 'Retail', value: -4, comparisons: [6], thresholds: [0, 8] },\n      { name: 'Wholesale', value: 13, comparisons: [12], thresholds: [0, 8] },\n    ]}\n  />\n);",
+          "template": [
+            "const SignedValues = () => (\n  <BulletGraph",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Operating margin (%)\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n    description=\"Losses extend left of zero. The line marks the planned margin.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "min",
+              "text": "\n    min={-10}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": "\n    max={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={150}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[\n      { name: 'Retail', value: -4, comparisons: [6], thresholds: [0, 8] },\n      { name: 'Wholesale', value: 13, comparisons: [12], thresholds: [0, 8] },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "description",
+                "min",
+                "max",
+                "height",
+                "data"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-bulletgraph--truncated-scale": {
+          "id": "plots-bulletgraph--truncated-scale",
+          "name": "Truncated Scale",
+          "snippet": "const TruncatedScale = () => (\n  <BulletGraph\n    title=\"On-time deliveries (%)\"\n    description=\"Dots and crosses show actual rates. The open rings show forecasts and the lines mark targets.\"\n    min={90}\n    max={100}\n    height={140}\n    data={[\n      { name: 'Local', value: 98.6, projection: 96.8, comparisons: [98], thresholds: [94, 97] },\n      {\n        name: 'Regional',\n        value: 95.7,\n        projection: 97.2,\n        comparisons: [98],\n        thresholds: [94, 97],\n        style: { truncatedMarker: 'x' },\n      },\n    ]}\n  />\n);",
+          "template": [
+            "const TruncatedScale = () => (\n  <BulletGraph",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"On-time deliveries (%)\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n    description=\"Dots and crosses show actual rates. The open rings show forecasts and the lines mark targets.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "min",
+              "text": "\n    min={90}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": "\n    max={100}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={140}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[\n      { name: 'Local', value: 98.6, projection: 96.8, comparisons: [98], thresholds: [94, 97] },\n      {\n        name: 'Regional',\n        value: 95.7,\n        projection: 97.2,\n        comparisons: [98],\n        thresholds: [94, 97],\n        style: { truncatedMarker: 'x' },\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "description",
+                "min",
+                "max",
+                "height",
+                "data"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-bulletgraph--lower-is-better": {
+          "id": "plots-bulletgraph--lower-is-better",
+          "name": "Lower Is Better",
+          "snippet": "const LowerIsBetter = () => (\n  <BulletGraph\n    title=\"Wait time (minutes)\"\n    description=\"Shorter waits are better. The line marks the limit and the lightest band shows the shortest waits.\"\n    min={0}\n    max={30}\n    height={86}\n    data={[{ name: 'Support', value: 12, comparisons: [10], thresholds: [10, 20], lowerIsBetter: true }]}\n  />\n);",
+          "template": [
+            "const LowerIsBetter = () => (\n  <BulletGraph",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Wait time (minutes)\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n    description=\"Shorter waits are better. The line marks the limit and the lightest band shows the shortest waits.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "min",
+              "text": "\n    min={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": "\n    max={30}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={86}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[{ name: 'Support', value: 12, comparisons: [10], thresholds: [10, 20], lowerIsBetter: true }]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "description",
+                "min",
+                "max",
+                "height",
+                "data"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-bulletgraph--forecast": {
+          "id": "plots-bulletgraph--forecast",
+          "name": "Forecast",
+          "snippet": "const Forecast = () => (\n  <BulletGraph\n    title=\"Monthly bookings ($ thousands)\"\n    description=\"A lighter extension shows growth. An open ring marks a lower forecast. Lines mark targets.\"\n    min={0}\n    max={500}\n    height={150}\n    data={[\n      { name: 'Enterprise', value: 285, projection: 425, comparisons: [400], thresholds: [200, 360] },\n      { name: 'Retail', value: 370, projection: 295, comparisons: [320], thresholds: [160, 300] },\n    ]}\n    config={{ fillColor: '#113649', projectionColor: '#48859e', rangeColors: ['#b0c9d3', '#cedee5', '#edf4f7'] }}\n  />\n);",
+          "template": [
+            "const Forecast = () => (\n  <BulletGraph",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Monthly bookings ($ thousands)\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n    description=\"A lighter extension shows growth. An open ring marks a lower forecast. Lines mark targets.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "min",
+              "text": "\n    min={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": "\n    max={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={150}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[\n      { name: 'Enterprise', value: 285, projection: 425, comparisons: [400], thresholds: [200, 360] },\n      { name: 'Retail', value: 370, projection: 295, comparisons: [320], thresholds: [160, 300] },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{ fillColor: '#113649', projectionColor: '#48859e', rangeColors: ['#b0c9d3', '#cedee5', '#edf4f7'] }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "description",
+                "min",
+                "max",
+                "height",
+                "data",
+                "config"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-bulletgraph--select-measure": {
+          "id": "plots-bulletgraph--select-measure",
+          "name": "Select Measure",
+          "snippet": "const SelectMeasure = () => (\n  <BulletGraph\n    title=\"Quarterly sales ($ thousands)\"\n    description=\"The black bar shows sales to date. The black line marks the target and the gray line shows last quarter.\"\n    min={0}\n    max={500}\n    data={[\n      { name: 'North', value: 382, comparisons: [425, 320], thresholds: [220, 350] },\n      { name: 'Central', value: 348, comparisons: [310, 265], thresholds: [180, 300] },\n      { name: 'South', value: 196, comparisons: [350, 228], thresholds: [210, 310] },\n    ]}\n    config={{ onClick: action('Selected measure') }}\n  />\n);",
+          "template": [
+            "const SelectMeasure = () => (\n  <BulletGraph",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Quarterly sales ($ thousands)\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n    description=\"The black bar shows sales to date. The black line marks the target and the gray line shows last quarter.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "min",
+              "text": "\n    min={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": "\n    max={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[\n      { name: 'North', value: 382, comparisons: [425, 320], thresholds: [220, 350] },\n      { name: 'Central', value: 348, comparisons: [310, 265], thresholds: [180, 300] },\n      { name: 'South', value: 196, comparisons: [350, 228], thresholds: [210, 310] },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{ onClick: action('Selected measure') }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "description",
+                "min",
+                "max",
+                "data",
+                "config"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -4,12 +4,12 @@
       "id": "plots-arcplot",
       "name": "ArcPlot",
       "path": "./src/plots/ArcPlot/ArcPlot.stories.tsx",
-      "import": "import { ArcPlot, StackLayout } from 'react-visualizations';\nimport styles from './stories/styles.module.scss';",
+      "import": "import { ArcPlot, Plot } from 'react-visualizations';\nimport { energy } from './stories';\nimport styles from './stories/styles.module.scss';\nimport { action } from 'storybook/actions';",
       "stories": {
         "plots-arcplot--basic": {
           "id": "plots-arcplot--basic",
           "name": "Basic",
-          "snippet": "const Basic = () => (\n  <ArcPlot\n    cx={110}\n    cy={110}\n    innerRadius={40}\n    outerRadius={100}\n    data={[\n      { value: 30, style: { fillColor: \"#4cc9f0\" } },\n      { value: 50, style: { fillColor: \"#f72585\" } },\n      { value: 20, style: { fillColor: \"#ffd60a\" } },\n    ]}\n  />\n);",
+          "snippet": "const Basic = () => (\n  <ArcPlot\n    cx={110}\n    cy={110}\n    innerRadius={40}\n    outerRadius={100}\n    data={[\n      { value: 30, style: { fillColor: '#4cc9f0' } },\n      { value: 50, style: { fillColor: '#f72585' } },\n      { value: 20, style: { fillColor: '#ffd60a' } },\n    ]}\n  />\n);",
           "template": [
             "const Basic = () => (\n  <ArcPlot",
             {
@@ -39,7 +39,7 @@
             {
               "kind": "attr",
               "arg": "data",
-              "text": "\n    data={[\n      { value: 30, style: { fillColor: \"#4cc9f0\" } },\n      { value: 50, style: { fillColor: \"#f72585\" } },\n      { value: 20, style: { fillColor: \"#ffd60a\" } },\n    ]}",
+              "text": "\n    data={[\n      { value: 30, style: { fillColor: '#4cc9f0' } },\n      { value: 50, style: { fillColor: '#f72585' } },\n      { value: 20, style: { fillColor: '#ffd60a' } },\n    ]}",
               "space": "\n    "
             },
             {
@@ -59,12 +59,12 @@
             "\n  />\n);"
           ]
         },
-        "plots-arcplot--in-stack-layout": {
-          "id": "plots-arcplot--in-stack-layout",
-          "name": "In Stack Layout",
-          "snippet": "const InStackLayout = () => <StackLayout width={280} height={220} padding={[16, 24, 20, 12]}>\n  <ArcPlot innerRadius={40} data={Basic.args!.data} />\n</StackLayout>;",
+        "plots-arcplot--in-plot": {
+          "id": "plots-arcplot--in-plot",
+          "name": "In Plot",
+          "snippet": "const InPlot = () => <Plot width={280} height={220} padding={[16, 24, 20, 12]}>\n  <ArcPlot innerRadius={40} data={Basic.args!.data} />\n</Plot>;",
           "template": [
-            "const InStackLayout = () => <StackLayout width={280} height={220} padding={[16, 24, 20, 12]}>\n  <ArcPlot",
+            "const InPlot = () => <Plot width={280} height={220} padding={[16, 24, 20, 12]}>\n  <ArcPlot",
             {
               "kind": "attr",
               "arg": "innerRadius",
@@ -88,14 +88,218 @@
               "text": "",
               "space": " "
             },
-            " />\n</StackLayout>;"
+            " />\n</Plot>;"
           ],
           "warning": "Incomplete snippet: `Basic` could not be resolved statically."
+        },
+        "plots-arcplot--automatic-labels": {
+          "id": "plots-arcplot--automatic-labels",
+          "name": "Automatic Labels",
+          "snippet": "const AutomaticLabels = () => (\n  <ArcPlot\n    width={760}\n    height={480}\n    outerRadius={174}\n    innerRadius={52}\n    data={energy}\n    config={{ strokeColor: '#fff', strokeWidth: 2 }}\n    placement=\"auto\"\n    outsideRadius={240}\n    curveType=\"linear\"\n    startCap=\"circle\"\n    endCap=\"none\"\n    capSize={5}\n  />\n);",
+          "template": [
+            "const AutomaticLabels = () => (\n  <ArcPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={760}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={480}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "outerRadius",
+              "text": "\n    outerRadius={174}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "innerRadius",
+              "text": "\n    innerRadius={52}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={energy}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{ strokeColor: '#fff', strokeWidth: 2 }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placement",
+              "text": "\n    placement=\"auto\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "outsideRadius",
+              "text": "\n    outsideRadius={240}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "curveType",
+              "text": "\n    curveType=\"linear\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "startCap",
+              "text": "\n    startCap=\"circle\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "endCap",
+              "text": "\n    endCap=\"none\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "capSize",
+              "text": "\n    capSize={5}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "outerRadius",
+                "innerRadius",
+                "data",
+                "config",
+                "placement",
+                "outsideRadius",
+                "curveType",
+                "startCap",
+                "endCap",
+                "capSize"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-arcplot--curved-leaders": {
+          "id": "plots-arcplot--curved-leaders",
+          "name": "Curved Leaders",
+          "snippet": "const CurvedLeaders = () => (\n  <ArcPlot\n    width={760}\n    height={480}\n    outerRadius={174}\n    innerRadius={52}\n    data={energy}\n    config={{ strokeColor: '#fff', strokeWidth: 2 }}\n    placement=\"outside\"\n    outsideRadius={240}\n    curveType=\"basis\"\n    startCap=\"arrow\"\n    endCap=\"circle\"\n    capSize={7}\n  />\n);",
+          "template": [
+            "const CurvedLeaders = () => (\n  <ArcPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={760}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={480}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "outerRadius",
+              "text": "\n    outerRadius={174}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "innerRadius",
+              "text": "\n    innerRadius={52}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={energy}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{ strokeColor: '#fff', strokeWidth: 2 }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placement",
+              "text": "\n    placement=\"outside\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "outsideRadius",
+              "text": "\n    outsideRadius={240}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "curveType",
+              "text": "\n    curveType=\"basis\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "startCap",
+              "text": "\n    startCap=\"arrow\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "endCap",
+              "text": "\n    endCap=\"circle\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "capSize",
+              "text": "\n    capSize={7}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "outerRadius",
+                "innerRadius",
+                "data",
+                "config",
+                "placement",
+                "outsideRadius",
+                "curveType",
+                "startCap",
+                "endCap",
+                "capSize"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
         },
         "plots-arcplot--with-corner-radius": {
           "id": "plots-arcplot--with-corner-radius",
           "name": "With Corner Radius",
-          "snippet": "const WithCornerRadius = () => (\n  <ArcPlot\n    cx={110}\n    cy={110}\n    innerRadius={50}\n    outerRadius={100}\n    padAngle={3}\n    data={[\n      { value: 1, style: { fillColor: \"#b5179e\", cornerRadius: 12 } },\n      { value: 2, style: { fillColor: \"#7209b7\", cornerRadius: 12 } },\n      { value: 3, style: { fillColor: \"#560bad\", cornerRadius: 12 } },\n    ]}\n  />\n);",
+          "snippet": "const WithCornerRadius = () => (\n  <ArcPlot\n    cx={110}\n    cy={110}\n    innerRadius={50}\n    outerRadius={100}\n    padAngle={3}\n    data={[\n      { value: 1, style: { fillColor: '#b5179e', cornerRadius: 12 } },\n      { value: 2, style: { fillColor: '#7209b7', cornerRadius: 12 } },\n      { value: 3, style: { fillColor: '#560bad', cornerRadius: 12 } },\n    ]}\n  />\n);",
           "template": [
             "const WithCornerRadius = () => (\n  <ArcPlot",
             {
@@ -131,7 +335,7 @@
             {
               "kind": "attr",
               "arg": "data",
-              "text": "\n    data={[\n      { value: 1, style: { fillColor: \"#b5179e\", cornerRadius: 12 } },\n      { value: 2, style: { fillColor: \"#7209b7\", cornerRadius: 12 } },\n      { value: 3, style: { fillColor: \"#560bad\", cornerRadius: 12 } },\n    ]}",
+              "text": "\n    data={[\n      { value: 1, style: { fillColor: '#b5179e', cornerRadius: 12 } },\n      { value: 2, style: { fillColor: '#7209b7', cornerRadius: 12 } },\n      { value: 3, style: { fillColor: '#560bad', cornerRadius: 12 } },\n    ]}",
               "space": "\n    "
             },
             {
@@ -155,7 +359,7 @@
         "plots-arcplot--custom-angles": {
           "id": "plots-arcplot--custom-angles",
           "name": "Custom Angles",
-          "snippet": "const CustomAngles = () => (\n  <ArcPlot\n    cx={110}\n    cy={110}\n    innerRadius={60}\n    outerRadius={100}\n    startAngle={90}\n    endAngle={270}\n    data={[\n      { value: 1, style: { fillColor: \"#b9fbc0\" } },\n      { value: 2, style: { fillColor: \"#2d6a4f\" } },\n      { value: 1, style: { fillColor: \"#40916c\" } },\n    ]}\n  />\n);",
+          "snippet": "const CustomAngles = () => (\n  <ArcPlot\n    cx={110}\n    cy={110}\n    innerRadius={60}\n    outerRadius={100}\n    startAngle={90}\n    endAngle={270}\n    data={[\n      { value: 1, style: { fillColor: '#b9fbc0' } },\n      { value: 2, style: { fillColor: '#2d6a4f' } },\n      { value: 1, style: { fillColor: '#40916c' } },\n    ]}\n  />\n);",
           "template": [
             "const CustomAngles = () => (\n  <ArcPlot",
             {
@@ -197,7 +401,7 @@
             {
               "kind": "attr",
               "arg": "data",
-              "text": "\n    data={[\n      { value: 1, style: { fillColor: \"#b9fbc0\" } },\n      { value: 2, style: { fillColor: \"#2d6a4f\" } },\n      { value: 1, style: { fillColor: \"#40916c\" } },\n    ]}",
+              "text": "\n    data={[\n      { value: 1, style: { fillColor: '#b9fbc0' } },\n      { value: 2, style: { fillColor: '#2d6a4f' } },\n      { value: 1, style: { fillColor: '#40916c' } },\n    ]}",
               "space": "\n    "
             },
             {
@@ -222,7 +426,7 @@
         "plots-arcplot--interactive": {
           "id": "plots-arcplot--interactive",
           "name": "Interactive",
-          "snippet": "const Interactive = () => (\n  <ArcPlot\n    cx={110}\n    cy={110}\n    innerRadius={40}\n    outerRadius={100}\n    data={[\n      { value: 2, style: { fillColor: \"#00b4d8\", className: styles.interactive } },\n      { value: 3, style: { fillColor: \"#48cae4\", className: styles.interactive } },\n      { value: 1, style: { fillColor: \"#90e0ef\", className: styles.interactive } },\n    ]}\n    config={{\n      onClick: ({index}) => alert(`Arc ${index+1} clicked!`),\n      onMouseEnter: ({event}) => {\n        const target = event.target as SVGPathElement;\n        target.style.transform = 'scale(1.05)';\n      },\n      onMouseLeave: ({event}) => {\n        const target = event.target as SVGPathElement;\n        target.style.transform = 'scale(1)';\n      }\n    }}\n  />\n);",
+          "snippet": "const Interactive = () => (\n  <ArcPlot\n    cx={110}\n    cy={110}\n    innerRadius={40}\n    outerRadius={100}\n    data={[\n      { value: 2, style: { fillColor: '#00b4d8', className: styles.interactive } },\n      { value: 3, style: { fillColor: '#48cae4', className: styles.interactive } },\n      { value: 1, style: { fillColor: '#90e0ef', className: styles.interactive } },\n    ]}\n    config={{\n      onClick: action('Arc clicked'),\n      onMouseEnter: ({ event }) => {\n        const target = event.target as SVGPathElement;\n        target.style.transform = 'scale(1.05)';\n      },\n      onMouseLeave: ({ event }) => {\n        const target = event.target as SVGPathElement;\n        target.style.transform = 'scale(1)';\n      },\n    }}\n  />\n);",
           "template": [
             "const Interactive = () => (\n  <ArcPlot",
             {
@@ -252,13 +456,13 @@
             {
               "kind": "attr",
               "arg": "data",
-              "text": "\n    data={[\n      { value: 2, style: { fillColor: \"#00b4d8\", className: styles.interactive } },\n      { value: 3, style: { fillColor: \"#48cae4\", className: styles.interactive } },\n      { value: 1, style: { fillColor: \"#90e0ef\", className: styles.interactive } },\n    ]}",
+              "text": "\n    data={[\n      { value: 2, style: { fillColor: '#00b4d8', className: styles.interactive } },\n      { value: 3, style: { fillColor: '#48cae4', className: styles.interactive } },\n      { value: 1, style: { fillColor: '#90e0ef', className: styles.interactive } },\n    ]}",
               "space": "\n    "
             },
             {
               "kind": "attr",
               "arg": "config",
-              "text": "\n    config={{\n      onClick: ({index}) => alert(`Arc ${index+1} clicked!`),\n      onMouseEnter: ({event}) => {\n        const target = event.target as SVGPathElement;\n        target.style.transform = 'scale(1.05)';\n      },\n      onMouseLeave: ({event}) => {\n        const target = event.target as SVGPathElement;\n        target.style.transform = 'scale(1)';\n      }\n    }}",
+              "text": "\n    config={{\n      onClick: action('Arc clicked'),\n      onMouseEnter: ({ event }) => {\n        const target = event.target as SVGPathElement;\n        target.style.transform = 'scale(1.05)';\n      },\n      onMouseLeave: ({ event }) => {\n        const target = event.target as SVGPathElement;\n        target.style.transform = 'scale(1)';\n      },\n    }}",
               "space": "\n    "
             },
             {

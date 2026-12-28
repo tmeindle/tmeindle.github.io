@@ -4,193 +4,13 @@
       "id": "plots-sunburstplot",
       "path": "./src/plots/SunburstPlot/SunburstPlot.stories.tsx",
       "name": "SunburstPlot",
+      "description": "Draws rings in the resolved box; without a box the default center and radius are 250.",
       "jsDocTags": {},
       "reactComponentMeta": {
         "displayName": "SunburstPlot",
         "exportName": "default",
         "filePath": "src/plots/SunburstPlot/index.ts",
         "props": {
-          "cx": {
-            "name": "cx",
-            "required": false,
-            "type": {
-              "name": "number"
-            },
-            "description": "",
-            "defaultValue": null,
-            "parent": {
-              "name": "SunburstPlotProps",
-              "fileName": "src/plots/SunburstPlot/SunburstPlot.tsx"
-            },
-            "declarations": [
-              {
-                "name": "SunburstPlotProps",
-                "fileName": "src/plots/SunburstPlot/SunburstPlot.tsx"
-              }
-            ]
-          },
-          "cy": {
-            "name": "cy",
-            "required": false,
-            "type": {
-              "name": "number"
-            },
-            "description": "",
-            "defaultValue": null,
-            "parent": {
-              "name": "SunburstPlotProps",
-              "fileName": "src/plots/SunburstPlot/SunburstPlot.tsx"
-            },
-            "declarations": [
-              {
-                "name": "SunburstPlotProps",
-                "fileName": "src/plots/SunburstPlot/SunburstPlot.tsx"
-              }
-            ]
-          },
-          "radius": {
-            "name": "radius",
-            "required": false,
-            "type": {
-              "name": "number"
-            },
-            "description": "",
-            "defaultValue": null,
-            "parent": {
-              "name": "SunburstPlotProps",
-              "fileName": "src/plots/SunburstPlot/SunburstPlot.tsx"
-            },
-            "declarations": [
-              {
-                "name": "SunburstPlotProps",
-                "fileName": "src/plots/SunburstPlot/SunburstPlot.tsx"
-              }
-            ]
-          },
-          "startAngle": {
-            "name": "startAngle",
-            "required": false,
-            "type": {
-              "name": "number"
-            },
-            "description": "",
-            "defaultValue": {
-              "value": "0"
-            },
-            "parent": {
-              "name": "SunburstPlotProps",
-              "fileName": "src/plots/SunburstPlot/SunburstPlot.tsx"
-            },
-            "declarations": [
-              {
-                "name": "SunburstPlotProps",
-                "fileName": "src/plots/SunburstPlot/SunburstPlot.tsx"
-              }
-            ]
-          },
-          "angle": {
-            "name": "angle",
-            "required": false,
-            "type": {
-              "name": "number"
-            },
-            "description": "",
-            "defaultValue": {
-              "value": "360"
-            },
-            "parent": {
-              "name": "SunburstPlotProps",
-              "fileName": "src/plots/SunburstPlot/SunburstPlot.tsx"
-            },
-            "declarations": [
-              {
-                "name": "SunburstPlotProps",
-                "fileName": "src/plots/SunburstPlot/SunburstPlot.tsx"
-              }
-            ]
-          },
-          "padAngle": {
-            "name": "padAngle",
-            "required": false,
-            "type": {
-              "name": "number"
-            },
-            "description": "",
-            "defaultValue": {
-              "value": "0"
-            },
-            "parent": {
-              "name": "SunburstPlotProps",
-              "fileName": "src/plots/SunburstPlot/SunburstPlot.tsx"
-            },
-            "declarations": [
-              {
-                "name": "SunburstPlotProps",
-                "fileName": "src/plots/SunburstPlot/SunburstPlot.tsx"
-              }
-            ]
-          },
-          "depthRadii": {
-            "name": "depthRadii",
-            "required": false,
-            "type": {
-              "name": "number | number[] | undefined"
-            },
-            "description": "",
-            "defaultValue": {
-              "value": "0"
-            },
-            "parent": {
-              "name": "SunburstPlotProps",
-              "fileName": "src/plots/SunburstPlot/SunburstPlot.tsx"
-            },
-            "declarations": [
-              {
-                "name": "SunburstPlotProps",
-                "fileName": "src/plots/SunburstPlot/SunburstPlot.tsx"
-              }
-            ]
-          },
-          "radiusPadding": {
-            "name": "radiusPadding",
-            "required": false,
-            "type": {
-              "name": "number | number[] | undefined"
-            },
-            "description": "",
-            "defaultValue": {
-              "value": "0"
-            },
-            "parent": {
-              "name": "SunburstPlotProps",
-              "fileName": "src/plots/SunburstPlot/SunburstPlot.tsx"
-            },
-            "declarations": [
-              {
-                "name": "SunburstPlotProps",
-                "fileName": "src/plots/SunburstPlot/SunburstPlot.tsx"
-              }
-            ]
-          },
-          "data": {
-            "name": "data",
-            "required": true,
-            "type": {
-              "name": "SunburstDataItem"
-            },
-            "description": "",
-            "defaultValue": null,
-            "parent": {
-              "name": "SunburstPlotProps",
-              "fileName": "src/plots/SunburstPlot/SunburstPlot.tsx"
-            },
-            "declarations": [
-              {
-                "name": "SunburstPlotProps",
-                "fileName": "src/plots/SunburstPlot/SunburstPlot.tsx"
-              }
-            ]
-          },
           "className": {
             "name": "className",
             "required": false,
@@ -229,8 +49,8 @@
               }
             ]
           },
-          "left": {
-            "name": "left",
+          "cx": {
+            "name": "cx",
             "required": false,
             "type": {
               "name": "number"
@@ -238,13 +58,165 @@
             "description": "",
             "defaultValue": null,
             "parent": {
-              "name": "RadialPlotBoxProps",
-              "fileName": "src/helpers/resolveRadialPlotBox/resolveRadialPlotBox.ts"
+              "name": "SunburstLayoutOptions",
+              "fileName": "src/plots/SunburstPlot/SunburstPlot.tsx"
             },
             "declarations": [
               {
-                "name": "RadialPlotBoxProps",
-                "fileName": "src/helpers/resolveRadialPlotBox/resolveRadialPlotBox.ts"
+                "name": "SunburstLayoutOptions",
+                "fileName": "src/plots/SunburstPlot/SunburstPlot.tsx"
+              }
+            ]
+          },
+          "cy": {
+            "name": "cy",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SunburstLayoutOptions",
+              "fileName": "src/plots/SunburstPlot/SunburstPlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SunburstLayoutOptions",
+                "fileName": "src/plots/SunburstPlot/SunburstPlot.tsx"
+              }
+            ]
+          },
+          "radius": {
+            "name": "radius",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SunburstLayoutOptions",
+              "fileName": "src/plots/SunburstPlot/SunburstPlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SunburstLayoutOptions",
+                "fileName": "src/plots/SunburstPlot/SunburstPlot.tsx"
+              }
+            ]
+          },
+          "startAngle": {
+            "name": "startAngle",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SunburstLayoutOptions",
+              "fileName": "src/plots/SunburstPlot/SunburstPlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SunburstLayoutOptions",
+                "fileName": "src/plots/SunburstPlot/SunburstPlot.tsx"
+              }
+            ]
+          },
+          "angle": {
+            "name": "angle",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SunburstLayoutOptions",
+              "fileName": "src/plots/SunburstPlot/SunburstPlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SunburstLayoutOptions",
+                "fileName": "src/plots/SunburstPlot/SunburstPlot.tsx"
+              }
+            ]
+          },
+          "padAngle": {
+            "name": "padAngle",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SunburstLayoutOptions",
+              "fileName": "src/plots/SunburstPlot/SunburstPlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SunburstLayoutOptions",
+                "fileName": "src/plots/SunburstPlot/SunburstPlot.tsx"
+              }
+            ]
+          },
+          "depthRadii": {
+            "name": "depthRadii",
+            "required": false,
+            "type": {
+              "name": "number | number[] | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SunburstLayoutOptions",
+              "fileName": "src/plots/SunburstPlot/SunburstPlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SunburstLayoutOptions",
+                "fileName": "src/plots/SunburstPlot/SunburstPlot.tsx"
+              }
+            ]
+          },
+          "radiusPadding": {
+            "name": "radiusPadding",
+            "required": false,
+            "type": {
+              "name": "number | number[] | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SunburstLayoutOptions",
+              "fileName": "src/plots/SunburstPlot/SunburstPlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SunburstLayoutOptions",
+                "fileName": "src/plots/SunburstPlot/SunburstPlot.tsx"
+              }
+            ]
+          },
+          "data": {
+            "name": "data",
+            "required": true,
+            "type": {
+              "name": "SunburstDataItem"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SunburstLayoutOptions",
+              "fileName": "src/plots/SunburstPlot/SunburstPlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SunburstLayoutOptions",
+                "fileName": "src/plots/SunburstPlot/SunburstPlot.tsx"
               }
             ]
           },
@@ -257,13 +229,32 @@
             "description": "",
             "defaultValue": null,
             "parent": {
-              "name": "RadialPlotBoxProps",
-              "fileName": "src/helpers/resolveRadialPlotBox/resolveRadialPlotBox.ts"
+              "name": "PlotLayoutProps",
+              "fileName": "src/frames/Plot/Plot.tsx"
             },
             "declarations": [
               {
-                "name": "RadialPlotBoxProps",
-                "fileName": "src/helpers/resolveRadialPlotBox/resolveRadialPlotBox.ts"
+                "name": "PlotLayoutProps",
+                "fileName": "src/frames/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "left": {
+            "name": "left",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/frames/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/frames/Plot/Plot.tsx"
               }
             ]
           },
@@ -276,13 +267,13 @@
             "description": "",
             "defaultValue": null,
             "parent": {
-              "name": "RadialPlotBoxProps",
-              "fileName": "src/helpers/resolveRadialPlotBox/resolveRadialPlotBox.ts"
+              "name": "PlotLayoutProps",
+              "fileName": "src/frames/Plot/Plot.tsx"
             },
             "declarations": [
               {
-                "name": "RadialPlotBoxProps",
-                "fileName": "src/helpers/resolveRadialPlotBox/resolveRadialPlotBox.ts"
+                "name": "PlotLayoutProps",
+                "fileName": "src/frames/Plot/Plot.tsx"
               }
             ]
           },
@@ -295,19 +286,65 @@
             "description": "",
             "defaultValue": null,
             "parent": {
-              "name": "RadialPlotBoxProps",
-              "fileName": "src/helpers/resolveRadialPlotBox/resolveRadialPlotBox.ts"
+              "name": "PlotLayoutProps",
+              "fileName": "src/frames/Plot/Plot.tsx"
             },
             "declarations": [
               {
-                "name": "RadialPlotBoxProps",
-                "fileName": "src/helpers/resolveRadialPlotBox/resolveRadialPlotBox.ts"
+                "name": "PlotLayoutProps",
+                "fileName": "src/frames/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "zIndex": {
+            "name": "zIndex",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/frames/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/frames/Plot/Plot.tsx"
               }
             ]
           }
         }
       },
       "argTypes": {
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "config": {
+          "name": "config",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "SunburstConfig"
+          },
+          "table": {
+            "type": {
+              "summary": "SunburstConfig"
+            }
+          }
+        },
         "cx": {
           "name": "cx",
           "description": "",
@@ -357,9 +394,6 @@
           "table": {
             "type": {
               "summary": "number"
-            },
-            "defaultValue": {
-              "summary": "0"
             }
           }
         },
@@ -373,9 +407,6 @@
           "table": {
             "type": {
               "summary": "number"
-            },
-            "defaultValue": {
-              "summary": "360"
             }
           }
         },
@@ -389,9 +420,6 @@
           "table": {
             "type": {
               "summary": "number"
-            },
-            "defaultValue": {
-              "summary": "0"
             }
           }
         },
@@ -406,9 +434,6 @@
           "table": {
             "type": {
               "summary": "number | number[] | undefined"
-            },
-            "defaultValue": {
-              "summary": "0"
             }
           }
         },
@@ -423,9 +448,6 @@
           "table": {
             "type": {
               "summary": "number | number[] | undefined"
-            },
-            "defaultValue": {
-              "summary": "0"
             }
           }
         },
@@ -443,35 +465,8 @@
             }
           }
         },
-        "className": {
-          "name": "className",
-          "description": "",
-          "type": {
-            "required": false,
-            "name": "string"
-          },
-          "table": {
-            "type": {
-              "summary": "string"
-            }
-          }
-        },
-        "config": {
-          "name": "config",
-          "description": "",
-          "type": {
-            "required": false,
-            "name": "other",
-            "value": "SunburstConfig"
-          },
-          "table": {
-            "type": {
-              "summary": "SunburstConfig"
-            }
-          }
-        },
-        "left": {
-          "name": "left",
+        "top": {
+          "name": "top",
           "description": "",
           "type": {
             "required": false,
@@ -483,8 +478,8 @@
             }
           }
         },
-        "top": {
-          "name": "top",
+        "left": {
+          "name": "left",
           "description": "",
           "type": {
             "required": false,
@@ -511,6 +506,19 @@
         },
         "height": {
           "name": "height",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "zIndex": {
+          "name": "zIndex",
           "description": "",
           "type": {
             "required": false,

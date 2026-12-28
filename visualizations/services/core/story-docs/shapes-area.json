@@ -4,7 +4,7 @@
       "id": "shapes-area",
       "name": "Area",
       "path": "./src/shapes/Area/Area.stories.tsx",
-      "import": "import { Area } from 'react-visualizations';\nimport { curveBasis, curveStepAfter, curveCardinal } from 'd3-shape';\nimport styles from './stories/styles.module.scss';",
+      "import": "import { Area } from 'react-visualizations';\nimport { curveBasis, curveStepAfter, curveCardinal } from 'd3-shape';\nimport styles from './stories/styles.module.scss';\nimport { action } from 'storybook/actions';",
       "stories": {
         "shapes-area--basic": {
           "id": "shapes-area--basic",
@@ -274,7 +274,7 @@
         "shapes-area--interactive": {
           "id": "shapes-area--interactive",
           "name": "Interactive",
-          "snippet": "const Interactive = () => (\n  <Area\n    fillColor=\"#8338ec\"\n    fillOpacity={0.7}\n    onClick={() => alert(\"Area clicked!\")}\n  />\n);",
+          "snippet": "const Interactive = () => (\n  <Area\n    fillColor=\"#8338ec\"\n    fillOpacity={0.7}\n    onClick={action('Area clicked')}\n  />\n);",
           "template": [
             "const Interactive = () => (\n  <Area",
             {
@@ -292,7 +292,7 @@
             {
               "kind": "attr",
               "arg": "onClick",
-              "text": "\n    onClick={() => alert(\"Area clicked!\")}",
+              "text": "\n    onClick={action('Area clicked')}",
               "space": "\n    "
             },
             {

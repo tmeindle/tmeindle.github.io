@@ -51,24 +51,24 @@
         "$ref": "../services/core/story-docs/components-withpositionprops.json#/components/components-withpositionprops"
       }
     },
-    "layouts-autosizer": {
-      "id": "layouts-autosizer",
-      "name": "AutoSizer",
+    "frames-cartesianplot": {
+      "id": "frames-cartesianplot",
+      "name": "CartesianPlot",
       "docgen": {
-        "$ref": "../services/core/docgen/layouts-autosizer.json#/components/layouts-autosizer"
+        "$ref": "../services/core/docgen/frames-cartesianplot.json#/components/frames-cartesianplot"
       },
       "stories": {
-        "$ref": "../services/core/story-docs/layouts-autosizer.json#/components/layouts-autosizer"
+        "$ref": "../services/core/story-docs/frames-cartesianplot.json#/components/frames-cartesianplot"
       }
     },
-    "layouts-axeslayout": {
-      "id": "layouts-axeslayout",
-      "name": "AxesLayout",
+    "frames-plot": {
+      "id": "frames-plot",
+      "name": "Plot",
       "docgen": {
-        "$ref": "../services/core/docgen/layouts-axeslayout.json#/components/layouts-axeslayout"
+        "$ref": "../services/core/docgen/frames-plot.json#/components/frames-plot"
       },
       "stories": {
-        "$ref": "../services/core/story-docs/layouts-axeslayout.json#/components/layouts-axeslayout"
+        "$ref": "../services/core/story-docs/frames-plot.json#/components/frames-plot"
       }
     },
     "layouts-flexlayout": {
@@ -79,16 +79,6 @@
       },
       "stories": {
         "$ref": "../services/core/story-docs/layouts-flexlayout.json#/components/layouts-flexlayout"
-      }
-    },
-    "layouts-stacklayout": {
-      "id": "layouts-stacklayout",
-      "name": "StackLayout",
-      "docgen": {
-        "$ref": "../services/core/docgen/layouts-stacklayout.json#/components/layouts-stacklayout"
-      },
-      "stories": {
-        "$ref": "../services/core/story-docs/layouts-stacklayout.json#/components/layouts-stacklayout"
       }
     },
     "plots-arcplot": {
@@ -131,6 +121,26 @@
         "$ref": "../services/core/story-docs/plots-bargraph.json#/components/plots-bargraph"
       }
     },
+    "plots-boxplot": {
+      "id": "plots-boxplot",
+      "name": "BoxPlot",
+      "docgen": {
+        "$ref": "../services/core/docgen/plots-boxplot.json#/components/plots-boxplot"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/plots-boxplot.json#/components/plots-boxplot"
+      }
+    },
+    "plots-bulletgraph": {
+      "id": "plots-bulletgraph",
+      "name": "BulletGraph",
+      "docgen": {
+        "$ref": "../services/core/docgen/plots-bulletgraph.json#/components/plots-bulletgraph"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/plots-bulletgraph.json#/components/plots-bulletgraph"
+      }
+    },
     "plots-dumbbellgraph": {
       "id": "plots-dumbbellgraph",
       "name": "DumbbellGraph",
@@ -149,6 +159,16 @@
       },
       "stories": {
         "$ref": "../services/core/story-docs/plots-geoprojection.json#/components/plots-geoprojection"
+      }
+    },
+    "plots-heatmap": {
+      "id": "plots-heatmap",
+      "name": "Heatmap",
+      "docgen": {
+        "$ref": "../services/core/docgen/plots-heatmap.json#/components/plots-heatmap"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/plots-heatmap.json#/components/plots-heatmap"
       }
     },
     "plots-labelplot": {
@@ -171,14 +191,26 @@
         "$ref": "../services/core/story-docs/plots-lineplot.json#/components/plots-lineplot"
       }
     },
-    "plots-plot": {
-      "id": "plots-plot",
-      "name": "Plot",
+    "plots-radiallabelplot": {
+      "id": "plots-radiallabelplot",
+      "name": "RadialLabelPlot",
+      "description": "Draw explicitly positioned dial labels independently of sectors and collision placement.",
       "docgen": {
-        "$ref": "../services/core/docgen/plots-plot.json#/components/plots-plot"
+        "$ref": "../services/core/docgen/plots-radiallabelplot.json#/components/plots-radiallabelplot"
       },
       "stories": {
-        "$ref": "../services/core/story-docs/plots-plot.json#/components/plots-plot"
+        "$ref": "../services/core/story-docs/plots-radiallabelplot.json#/components/plots-radiallabelplot"
+      }
+    },
+    "plots-radiallineplot": {
+      "id": "plots-radiallineplot",
+      "name": "RadialLinePlot",
+      "description": "Draw ticks, spokes or pointers around a shared center in the enclosing SVG.",
+      "docgen": {
+        "$ref": "../services/core/docgen/plots-radiallineplot.json#/components/plots-radiallineplot"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/plots-radiallineplot.json#/components/plots-radiallineplot"
       }
     },
     "plots-rangebargraph": {
@@ -224,6 +256,7 @@
     "plots-sunburstplot": {
       "id": "plots-sunburstplot",
       "name": "SunburstPlot",
+      "description": "Draws rings in the resolved box; without a box the default center and radius are 250.",
       "docgen": {
         "$ref": "../services/core/docgen/plots-sunburstplot.json#/components/plots-sunburstplot"
       },
@@ -279,6 +312,28 @@
       },
       "stories": {
         "$ref": "../services/core/story-docs/shapes-axis.json#/components/shapes-axis"
+      }
+    },
+    "shapes-boxandwhisker": {
+      "id": "shapes-boxandwhisker",
+      "name": "BoxAndWhisker",
+      "description": "All statistics are SVG positions on X (horizontal) or Y (vertical), in either drawing direction.",
+      "docgen": {
+        "$ref": "../services/core/docgen/shapes-boxandwhisker.json#/components/shapes-boxandwhisker"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/shapes-boxandwhisker.json#/components/shapes-boxandwhisker"
+      }
+    },
+    "shapes-bullet": {
+      "id": "shapes-bullet",
+      "name": "Bullet",
+      "description": "Positions are drawing offsets from the box's left edge, or its top edge for vertical marks.",
+      "docgen": {
+        "$ref": "../services/core/docgen/shapes-bullet.json#/components/shapes-bullet"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/shapes-bullet.json#/components/shapes-bullet"
       }
     },
     "shapes-circle": {

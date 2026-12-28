@@ -1,0 +1,45 @@
+{
+  "components": {
+    "theme-colors": {
+      "id": "theme-colors",
+      "name": "Colors",
+      "path": "./stories/Colors.stories.tsx",
+      "import": "import { BaseName, Catalogue, Filter, ResolvedTokenValue } from 'ui-theme';",
+      "stories": {
+        "theme-colors--all-colors": {
+          "id": "theme-colors--all-colors",
+          "name": "All Semantic Colors",
+          "snippet": "const AllColors = () => <SemanticColors title=\"Semantic Colors\" groups={COLOR_GROUPS} />;",
+          "template": [
+            "const AllColors = () => <SemanticColors title=\"Semantic Colors\" groups={COLOR_GROUPS} />;"
+          ]
+        },
+        "theme-colors--base-colors": {
+          "id": "theme-colors--base-colors",
+          "name": "Foundation",
+          "snippet": "const BaseColors = () => <SemanticColors title=\"Foundation\" groups={COLOR_GROUPS.slice(0, 6)} />;",
+          "template": [
+            "const BaseColors = () => <SemanticColors title=\"Foundation\" groups={COLOR_GROUPS.slice(0, 6)} />;"
+          ]
+        },
+        "theme-colors--interactive-colors": {
+          "id": "theme-colors--interactive-colors",
+          "name": "Interactive",
+          "snippet": "const InteractiveColors = () => (\n  <SemanticColors\n    title=\"Interactive colors\"\n    groups={COLOR_GROUPS.filter(({ group }) => ['Primary', 'Secondary', 'Tertiary'].includes(group))}\n  />\n);",
+          "template": [
+            "const InteractiveColors = () => (\n  <SemanticColors\n    title=\"Interactive colors\"\n    groups={COLOR_GROUPS.filter(({ group }) => ['Primary', 'Secondary', 'Tertiary'].includes(group))}\n  />\n);"
+          ]
+        },
+        "theme-colors--status-colors": {
+          "id": "theme-colors--status-colors",
+          "name": "Status",
+          "snippet": "const StatusColors = () => (\n  <SemanticColors\n    title=\"Status colors\"\n    groups={COLOR_GROUPS.filter(({ group }) =>\n      ['Success', 'Warning', 'Error', 'Information', 'Status borders'].includes(group),\n    )}\n  >\n    <section data-status-pairs=\"\" style={{ marginBottom: '2rem' }}>\n      <div\n        style={{\n          display: 'grid',\n          gap: 'var(--ui-spacing-md)',\n          gridTemplateColumns: 'repeat(auto-fit, minmax(min(250px, 100%), 1fr))',\n        }}\n      >\n        {[\n          { role: 'success', title: 'Success', message: 'All changes saved.', action: 'Approve' },\n          { role: 'info', title: 'Information', message: 'A new version is available.', action: 'View details' },\n          { role: 'warning', title: 'Warning', message: 'Your session expires soon.', action: 'Review' },\n          { role: 'error', title: 'Error', message: 'The upload failed.', action: 'Remove' },\n        ].map(({ role, title, message, action }) => {\n          const color = (suffix = '') => `var(--ui-color-${role}${suffix})`;\n          return (\n            <div\n              key={role}\n              style={{\n                background: colors.colorSurface,\n                border: `1px solid ${colors.colorBorder}`,\n                borderRadius: 'var(--ui-radius-md)',\n                padding: 'var(--ui-control-panel-inset)',\n              }}\n            >\n              <p style={{ color: color('-text'), fontWeight: 600, margin: 0 }}>{title}</p>\n              <p\n                style={{\n                  background: color('-subtle'),\n                  color: color('-on-subtle'),\n                  border: `1px solid ${color('-border')}`,\n                  borderInlineStart: `4px solid ${color('-accent')}`,\n                  padding: 'var(--ui-control-field-gap)',\n                  borderRadius: 'var(--ui-radius-sm)',\n                  fontSize: 'var(--ui-control-font-size-supporting)',\n                }}\n              >\n                {message}\n              </p>\n              <p\n                style={{\n                  display: 'inline-block',\n                  margin: 0,\n                  background: color(),\n                  color: colors.colorOnSolid,\n                  fontWeight: 600,\n                  padding: 'var(--ui-spacing-3xs) var(--ui-control-field-gap)',\n                  fontSize: 'var(--ui-font-size-sm)',\n                  borderRadius: 'var(--ui-control-radius)',\n                }}\n              >\n                {action}\n              </p>\n            </div>\n          );\n        })}\n      </div>\n    </section>\n  </SemanticColors>\n);",
+          "template": [
+            "const StatusColors = () => (\n  <SemanticColors\n    title=\"Status colors\"\n    groups={COLOR_GROUPS.filter(({ group }) =>\n      ['Success', 'Warning', 'Error', 'Information', 'Status borders'].includes(group),\n    )}\n  >\n    <section data-status-pairs=\"\" style={{ marginBottom: '2rem' }}>\n      <div\n        style={{\n          display: 'grid',\n          gap: 'var(--ui-spacing-md)',\n          gridTemplateColumns: 'repeat(auto-fit, minmax(min(250px, 100%), 1fr))',\n        }}\n      >\n        {[\n          { role: 'success', title: 'Success', message: 'All changes saved.', action: 'Approve' },\n          { role: 'info', title: 'Information', message: 'A new version is available.', action: 'View details' },\n          { role: 'warning', title: 'Warning', message: 'Your session expires soon.', action: 'Review' },\n          { role: 'error', title: 'Error', message: 'The upload failed.', action: 'Remove' },\n        ].map(({ role, title, message, action }) => {\n          const color = (suffix = '') => `var(--ui-color-${role}${suffix})`;\n          return (\n            <div\n              key={role}\n              style={{\n                background: colors.colorSurface,\n                border: `1px solid ${colors.colorBorder}`,\n                borderRadius: 'var(--ui-radius-md)',\n                padding: 'var(--ui-control-panel-inset)',\n              }}\n            >\n              <p style={{ color: color('-text'), fontWeight: 600, margin: 0 }}>{title}</p>\n              <p\n                style={{\n                  background: color('-subtle'),\n                  color: color('-on-subtle'),\n                  border: `1px solid ${color('-border')}`,\n                  borderInlineStart: `4px solid ${color('-accent')}`,\n                  padding: 'var(--ui-control-field-gap)',\n                  borderRadius: 'var(--ui-radius-sm)',\n                  fontSize: 'var(--ui-control-font-size-supporting)',\n                }}\n              >\n                {message}\n              </p>\n              <p\n                style={{\n                  display: 'inline-block',\n                  margin: 0,\n                  background: color(),\n                  color: colors.colorOnSolid,\n                  fontWeight: 600,\n                  padding: 'var(--ui-spacing-3xs) var(--ui-control-field-gap)',\n                  fontSize: 'var(--ui-font-size-sm)',\n                  borderRadius: 'var(--ui-control-radius)',\n                }}\n              >\n                {action}\n              </p>\n            </div>\n          );\n        })}\n      </div>\n    </section>\n  </SemanticColors>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

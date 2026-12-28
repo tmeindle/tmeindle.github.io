@@ -1,0 +1,141 @@
+{
+  "components": {
+    "plots-radiallabelplot": {
+      "id": "plots-radiallabelplot",
+      "name": "RadialLabelPlot",
+      "path": "./src/plots/RadialLabelPlot/RadialLabelPlot.stories.tsx",
+      "import": "import { RadialLabelPlot } from 'react-visualizations';",
+      "stories": {
+        "plots-radiallabelplot--horizontal": {
+          "id": "plots-radiallabelplot--horizontal",
+          "name": "Horizontal",
+          "snippet": "const Horizontal = () => (\n  <RadialLabelPlot\n    data={Array.from({ length: 12 }, (_, i) => ({\n      angle: i * 30,\n      radius: 115,\n      label: String(i || 12),\n    }))}\n    config={{ padding: [3, 8], backgroundColor: 'white', fontSize: 18, fontWeight: 600, fillColor: '#214569' }}\n  />\n);",
+          "template": [
+            "const Horizontal = () => (\n  <RadialLabelPlot",
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={Array.from({ length: 12 }, (_, i) => ({\n      angle: i * 30,\n      radius: 115,\n      label: String(i || 12),\n    }))}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{ padding: [3, 8], backgroundColor: 'white', fontSize: 18, fontWeight: 600, fillColor: '#214569' }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data",
+                "config"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-radiallabelplot--radial": {
+          "id": "plots-radiallabelplot--radial",
+          "name": "Radial",
+          "snippet": "const Radial = () => (\n  <RadialLabelPlot\n    data={Array.from({ length: 12 }, (_, i) => ({\n      angle: i * 30,\n      radius: 115,\n      label: String(i || 12),\n    }))}\n    config={{\n      padding: [3, 8],\n      backgroundColor: 'white',\n      fontSize: 18,\n      fontWeight: 600,\n      fillColor: '#214569',\n      orientation: 'radial',\n    }}\n  />\n);",
+          "template": [
+            "const Radial = () => (\n  <RadialLabelPlot",
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={Array.from({ length: 12 }, (_, i) => ({\n      angle: i * 30,\n      radius: 115,\n      label: String(i || 12),\n    }))}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{\n      padding: [3, 8],\n      backgroundColor: 'white',\n      fontSize: 18,\n      fontWeight: 600,\n      fillColor: '#214569',\n      orientation: 'radial',\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data",
+                "config"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-radiallabelplot--tangential": {
+          "id": "plots-radiallabelplot--tangential",
+          "name": "Tangential",
+          "snippet": "const Tangential = () => (\n  <RadialLabelPlot\n    data={Array.from({ length: 12 }, (_, i) => ({\n      angle: i * 30,\n      radius: 115,\n      label: String(i || 12),\n    }))}\n    config={{\n      padding: [3, 8],\n      backgroundColor: 'white',\n      fontSize: 18,\n      fontWeight: 600,\n      fillColor: '#214569',\n      orientation: 'tangential',\n    }}\n  />\n);",
+          "template": [
+            "const Tangential = () => (\n  <RadialLabelPlot",
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={Array.from({ length: 12 }, (_, i) => ({\n      angle: i * 30,\n      radius: 115,\n      label: String(i || 12),\n    }))}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{\n      padding: [3, 8],\n      backgroundColor: 'white',\n      fontSize: 18,\n      fontWeight: 600,\n      fillColor: '#214569',\n      orientation: 'tangential',\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data",
+                "config"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-radiallabelplot--compass": {
+          "id": "plots-radiallabelplot--compass",
+          "name": "Compass",
+          "snippet": "const Compass = () => (\n  <RadialLabelPlot\n    config={{\n      padding: [3, 8],\n      backgroundColor: 'white',\n      fontSize: 18,\n      fontWeight: 600,\n      fillColor: '#087f80',\n    }}\n    data={[\n      { angle: 0, radius: 115, label: 'N', style: { fillColor: '#df6041' } },\n      { angle: 90, radius: 115, label: 'E' },\n      { angle: 180, radius: 115, label: 'S' },\n      { angle: -90, radius: 115, label: 'W' },\n      {\n        angle: 0,\n        radius: 0,\n        label: [\n          { text: 'Bearing\\n', fontSize: 13, fontWeight: 400 },\n          { text: '045°', fontSize: 26 },\n        ],\n      },\n      { angle: 45, radius: 130, label: 'NE', style: { orientation: 'tangential', fontSize: 14 } },\n    ]}\n  />\n);",
+          "template": [
+            "const Compass = () => (\n  <RadialLabelPlot",
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{\n      padding: [3, 8],\n      backgroundColor: 'white',\n      fontSize: 18,\n      fontWeight: 600,\n      fillColor: '#087f80',\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[\n      { angle: 0, radius: 115, label: 'N', style: { fillColor: '#df6041' } },\n      { angle: 90, radius: 115, label: 'E' },\n      { angle: 180, radius: 115, label: 'S' },\n      { angle: -90, radius: 115, label: 'W' },\n      {\n        angle: 0,\n        radius: 0,\n        label: [\n          { text: 'Bearing\\n', fontSize: 13, fontWeight: 400 },\n          { text: '045°', fontSize: 26 },\n        ],\n      },\n      { angle: 45, radius: 130, label: 'NE', style: { orientation: 'tangential', fontSize: 14 } },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "config",
+                "data"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

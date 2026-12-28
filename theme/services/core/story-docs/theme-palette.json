@@ -1,0 +1,53 @@
+{
+  "components": {
+    "theme-palette": {
+      "id": "theme-palette",
+      "name": "Palette",
+      "path": "./stories/Palette.stories.tsx",
+      "import": "import { Catalogue, Filter } from 'ui-theme';",
+      "stories": {
+        "theme-palette--all-colors": {
+          "id": "theme-palette--all-colors",
+          "name": "All Colors",
+          "snippet": "const AllColors = () => <Palette />;",
+          "template": [
+            "const AllColors = () => <Palette />;"
+          ]
+        },
+        "theme-palette--neutral": {
+          "id": "theme-palette--neutral",
+          "name": "Neutral",
+          "snippet": "const Neutral = () => <Palette family=\"Neutral\" />;",
+          "template": [
+            "const Neutral = () => <Palette family=\"Neutral\" />;"
+          ]
+        },
+        "theme-palette--sky": {
+          "id": "theme-palette--sky",
+          "name": "Sky",
+          "snippet": "const Sky = () => <Palette family=\"Sky\" />;",
+          "template": [
+            "const Sky = () => <Palette family=\"Sky\" />;"
+          ]
+        },
+        "theme-palette--green": {
+          "id": "theme-palette--green",
+          "name": "Green",
+          "snippet": "const Green = () => <Palette family=\"Green\" />;",
+          "template": [
+            "const Green = () => <Palette family=\"Green\" />;"
+          ]
+        },
+        "theme-palette--red": {
+          "id": "theme-palette--red",
+          "name": "Red",
+          "snippet": "const Red = () => <Palette family=\"Red\" />;",
+          "template": [
+            "const Red = () => <Palette family=\"Red\" />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,349 @@
+{
+  "components": {
+    "plots-radiallineplot": {
+      "id": "plots-radiallineplot",
+      "path": "./src/plots/RadialLinePlot/RadialLinePlot.stories.tsx",
+      "name": "RadialLinePlot",
+      "description": "Draw ticks, spokes or pointers around a shared center in the enclosing SVG.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "RadialLinePlot",
+        "exportName": "default",
+        "filePath": "src/plots/RadialLinePlot/index.ts",
+        "props": {
+          "data": {
+            "name": "data",
+            "required": true,
+            "type": {
+              "name": "readonly T[]",
+              "element": {
+                "name": "RadialLineData"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "RadialLinePlotProps",
+              "fileName": "src/plots/RadialLinePlot/RadialLinePlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "RadialLinePlotProps",
+                "fileName": "src/plots/RadialLinePlot/RadialLinePlot.tsx"
+              }
+            ]
+          },
+          "config": {
+            "name": "config",
+            "required": false,
+            "type": {
+              "name": "RadialLineConfig<T>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "RadialLinePlotProps",
+              "fileName": "src/plots/RadialLinePlot/RadialLinePlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "RadialLinePlotProps",
+                "fileName": "src/plots/RadialLinePlot/RadialLinePlot.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "RadialLinePlotProps",
+              "fileName": "src/plots/RadialLinePlot/RadialLinePlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "RadialLinePlotProps",
+                "fileName": "src/plots/RadialLinePlot/RadialLinePlot.tsx"
+              }
+            ]
+          },
+          "cx": {
+            "name": "cx",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Local center coordinates. Each defaults to the corresponding box midpoint, or 100 without a box.",
+            "defaultValue": null,
+            "parent": {
+              "name": "RadialCenterProps",
+              "fileName": "src/helpers/resolveRadialPlotBox/resolveRadialPlotBox.ts"
+            },
+            "declarations": [
+              {
+                "name": "RadialCenterProps",
+                "fileName": "src/helpers/resolveRadialPlotBox/resolveRadialPlotBox.ts"
+              }
+            ]
+          },
+          "cy": {
+            "name": "cy",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "RadialCenterProps",
+              "fileName": "src/helpers/resolveRadialPlotBox/resolveRadialPlotBox.ts"
+            },
+            "declarations": [
+              {
+                "name": "RadialCenterProps",
+                "fileName": "src/helpers/resolveRadialPlotBox/resolveRadialPlotBox.ts"
+              }
+            ]
+          },
+          "top": {
+            "name": "top",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/frames/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/frames/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "left": {
+            "name": "left",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/frames/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/frames/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "width": {
+            "name": "width",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/frames/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/frames/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "height": {
+            "name": "height",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/frames/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/frames/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "zIndex": {
+            "name": "zIndex",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/frames/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/frames/Plot/Plot.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "data": {
+          "name": "data",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "readonly T[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "RadialLineData"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "readonly T[]"
+            }
+          }
+        },
+        "config": {
+          "name": "config",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "RadialLineConfig<T>"
+          },
+          "table": {
+            "type": {
+              "summary": "RadialLineConfig<T>"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "cx": {
+          "name": "cx",
+          "description": "Local center coordinates. Each defaults to the corresponding box midpoint, or 100 without a box.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "cy": {
+          "name": "cy",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "top": {
+          "name": "top",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "left": {
+          "name": "left",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "width": {
+          "name": "width",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "height": {
+          "name": "height",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "zIndex": {
+          "name": "zIndex",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        }
+      }
+    }
+  }
+}

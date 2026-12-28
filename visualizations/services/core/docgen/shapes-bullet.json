@@ -1,0 +1,818 @@
+{
+  "components": {
+    "shapes-bullet": {
+      "id": "shapes-bullet",
+      "path": "./src/shapes/Bullet/Bullet.stories.tsx",
+      "name": "Bullet",
+      "description": "Positions are drawing offsets from the box's left edge, or its top edge for vertical marks.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Bullet",
+        "exportName": "default",
+        "filePath": "src/shapes/Bullet/index.ts",
+        "props": {
+          "id": {
+            "name": "id",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BulletProps",
+              "fileName": "src/shapes/Bullet/Bullet.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BulletProps",
+                "fileName": "src/shapes/Bullet/Bullet.tsx"
+              }
+            ]
+          },
+          "role": {
+            "name": "role",
+            "required": false,
+            "type": {
+              "name": "AriaRole | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BulletProps",
+              "fileName": "src/shapes/Bullet/Bullet.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BulletProps",
+                "fileName": "src/shapes/Bullet/Bullet.tsx"
+              }
+            ]
+          },
+          "tabIndex": {
+            "name": "tabIndex",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BulletProps",
+              "fileName": "src/shapes/Bullet/Bullet.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BulletProps",
+                "fileName": "src/shapes/Bullet/Bullet.tsx"
+              }
+            ]
+          },
+          "x": {
+            "name": "x",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "0"
+            },
+            "parent": {
+              "name": "BulletProps",
+              "fileName": "src/shapes/Bullet/Bullet.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BulletProps",
+                "fileName": "src/shapes/Bullet/Bullet.tsx"
+              }
+            ]
+          },
+          "y": {
+            "name": "y",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "0"
+            },
+            "parent": {
+              "name": "BulletProps",
+              "fileName": "src/shapes/Bullet/Bullet.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BulletProps",
+                "fileName": "src/shapes/Bullet/Bullet.tsx"
+              }
+            ]
+          },
+          "width": {
+            "name": "width",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BulletProps",
+              "fileName": "src/shapes/Bullet/Bullet.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BulletProps",
+                "fileName": "src/shapes/Bullet/Bullet.tsx"
+              }
+            ]
+          },
+          "height": {
+            "name": "height",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BulletProps",
+              "fileName": "src/shapes/Bullet/Bullet.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BulletProps",
+                "fileName": "src/shapes/Bullet/Bullet.tsx"
+              }
+            ]
+          },
+          "vertical": {
+            "name": "vertical",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "BulletProps",
+              "fileName": "src/shapes/Bullet/Bullet.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BulletProps",
+                "fileName": "src/shapes/Bullet/Bullet.tsx"
+              }
+            ]
+          },
+          "baseline": {
+            "name": "baseline",
+            "required": false,
+            "type": {
+              "name": "number | null | undefined"
+            },
+            "description": "Projected zero. Use null for a symbol when zero is outside the scale.",
+            "defaultValue": {
+              "value": "0"
+            },
+            "parent": {
+              "name": "BulletProps",
+              "fileName": "src/shapes/Bullet/Bullet.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BulletProps",
+                "fileName": "src/shapes/Bullet/Bullet.tsx"
+              }
+            ]
+          },
+          "reverseRanges": {
+            "name": "reverseRanges",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Reverse the palette along the drawing axis, including custom colors.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "BulletProps",
+              "fileName": "src/shapes/Bullet/Bullet.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BulletProps",
+                "fileName": "src/shapes/Bullet/Bullet.tsx"
+              }
+            ]
+          },
+          "value": {
+            "name": "value",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BulletMeasures",
+              "fileName": "src/shapes/Bullet/Bullet.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BulletMeasures",
+                "fileName": "src/shapes/Bullet/Bullet.tsx"
+              }
+            ]
+          },
+          "comparisons": {
+            "name": "comparisons",
+            "required": false,
+            "type": {
+              "name": "readonly number[]",
+              "element": {
+                "name": "number"
+              }
+            },
+            "description": "Up to two reference positions, primary first.",
+            "defaultValue": {
+              "value": "[]"
+            },
+            "parent": {
+              "name": "BulletMeasures",
+              "fileName": "src/shapes/Bullet/Bullet.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BulletMeasures",
+                "fileName": "src/shapes/Bullet/Bullet.tsx"
+              }
+            ]
+          },
+          "thresholds": {
+            "name": "thresholds",
+            "required": false,
+            "type": {
+              "name": "readonly number[]",
+              "element": {
+                "name": "number"
+              }
+            },
+            "description": "One to four internal boundaries. Omit for a clear background.",
+            "defaultValue": {
+              "value": "[]"
+            },
+            "parent": {
+              "name": "BulletMeasures",
+              "fileName": "src/shapes/Bullet/Bullet.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BulletMeasures",
+                "fileName": "src/shapes/Bullet/Bullet.tsx"
+              }
+            ]
+          },
+          "projection": {
+            "name": "projection",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Forecast endpoint, in the same units as the actual value.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BulletMeasures",
+              "fileName": "src/shapes/Bullet/Bullet.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BulletMeasures",
+                "fileName": "src/shapes/Bullet/Bullet.tsx"
+              }
+            ]
+          },
+          "truncatedMarker": {
+            "name": "truncatedMarker",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"dot\" | \"x\"",
+              "value": [
+                {
+                  "value": "\"dot\""
+                },
+                {
+                  "value": "\"x\""
+                }
+              ]
+            },
+            "description": "Symbol used when the value domain excludes zero. Defaults to a dot.",
+            "defaultValue": {
+              "value": "'dot'"
+            },
+            "parent": {
+              "name": "BulletStyle",
+              "fileName": "src/shapes/Bullet/Bullet.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BulletStyle",
+                "fileName": "src/shapes/Bullet/Bullet.tsx"
+              }
+            ]
+          },
+          "fillColor": {
+            "name": "fillColor",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'#000'"
+            },
+            "parent": {
+              "name": "BulletStyle",
+              "fileName": "src/shapes/Bullet/Bullet.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BulletStyle",
+                "fileName": "src/shapes/Bullet/Bullet.tsx"
+              }
+            ]
+          },
+          "projectionColor": {
+            "name": "projectionColor",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'#666'"
+            },
+            "parent": {
+              "name": "BulletStyle",
+              "fileName": "src/shapes/Bullet/Bullet.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BulletStyle",
+                "fileName": "src/shapes/Bullet/Bullet.tsx"
+              }
+            ]
+          },
+          "comparisonColors": {
+            "name": "comparisonColors",
+            "required": false,
+            "type": {
+              "name": "readonly string[]",
+              "element": {
+                "name": "string"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BulletStyle",
+              "fileName": "src/shapes/Bullet/Bullet.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BulletStyle",
+                "fileName": "src/shapes/Bullet/Bullet.tsx"
+              }
+            ]
+          },
+          "comparisonWidth": {
+            "name": "comparisonWidth",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BulletStyle",
+              "fileName": "src/shapes/Bullet/Bullet.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BulletStyle",
+                "fileName": "src/shapes/Bullet/Bullet.tsx"
+              }
+            ]
+          },
+          "rangeColors": {
+            "name": "rangeColors",
+            "required": false,
+            "type": {
+              "name": "readonly string[]",
+              "element": {
+                "name": "string"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BulletStyle",
+              "fileName": "src/shapes/Bullet/Bullet.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BulletStyle",
+                "fileName": "src/shapes/Bullet/Bullet.tsx"
+              }
+            ]
+          },
+          "opacity": {
+            "name": "opacity",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BulletStyle",
+              "fileName": "src/shapes/Bullet/Bullet.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BulletStyle",
+                "fileName": "src/shapes/Bullet/Bullet.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BulletStyle",
+              "fileName": "src/shapes/Bullet/Bullet.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BulletStyle",
+                "fileName": "src/shapes/Bullet/Bullet.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "id": {
+          "name": "id",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "role": {
+          "name": "role",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "AriaRole | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "AriaRole | undefined"
+            }
+          }
+        },
+        "tabIndex": {
+          "name": "tabIndex",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "x": {
+          "name": "x",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "0"
+            }
+          }
+        },
+        "y": {
+          "name": "y",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "0"
+            }
+          }
+        },
+        "width": {
+          "name": "width",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "height": {
+          "name": "height",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "vertical": {
+          "name": "vertical",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "baseline": {
+          "name": "baseline",
+          "description": "Projected zero. Use null for a symbol when zero is outside the scale.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "number | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "number | null | undefined"
+            },
+            "defaultValue": {
+              "summary": "0"
+            }
+          }
+        },
+        "reverseRanges": {
+          "name": "reverseRanges",
+          "description": "Reverse the palette along the drawing axis, including custom colors.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "value": {
+          "name": "value",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "comparisons": {
+          "name": "comparisons",
+          "description": "Up to two reference positions, primary first.",
+          "type": {
+            "required": false,
+            "raw": "readonly number[]",
+            "name": "array",
+            "value": {
+              "name": "number"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "readonly number[]"
+            },
+            "defaultValue": {
+              "summary": "[]"
+            }
+          }
+        },
+        "thresholds": {
+          "name": "thresholds",
+          "description": "One to four internal boundaries. Omit for a clear background.",
+          "type": {
+            "required": false,
+            "raw": "readonly number[]",
+            "name": "array",
+            "value": {
+              "name": "number"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "readonly number[]"
+            },
+            "defaultValue": {
+              "summary": "[]"
+            }
+          }
+        },
+        "projection": {
+          "name": "projection",
+          "description": "Forecast endpoint, in the same units as the actual value.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "truncatedMarker": {
+          "name": "truncatedMarker",
+          "description": "Symbol used when the value domain excludes zero. Defaults to a dot.",
+          "type": {
+            "required": false,
+            "raw": "\"dot\" | \"x\"",
+            "name": "enum",
+            "value": [
+              "dot",
+              "x"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"dot\" | \"x\""
+            },
+            "defaultValue": {
+              "summary": "'dot'"
+            }
+          }
+        },
+        "fillColor": {
+          "name": "fillColor",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'#000'"
+            }
+          }
+        },
+        "projectionColor": {
+          "name": "projectionColor",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'#666'"
+            }
+          }
+        },
+        "comparisonColors": {
+          "name": "comparisonColors",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "readonly string[]",
+            "name": "array",
+            "value": {
+              "name": "string"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "readonly string[]"
+            }
+          }
+        },
+        "comparisonWidth": {
+          "name": "comparisonWidth",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "rangeColors": {
+          "name": "rangeColors",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "readonly string[]",
+            "name": "array",
+            "value": {
+              "name": "string"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "readonly string[]"
+            }
+          }
+        },
+        "opacity": {
+          "name": "opacity",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

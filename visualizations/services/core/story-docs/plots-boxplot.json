@@ -1,0 +1,133 @@
+{
+  "components": {
+    "plots-boxplot": {
+      "id": "plots-boxplot",
+      "name": "BoxPlot",
+      "path": "./src/plots/BoxPlot/BoxPlot.stories.tsx",
+      "import": "import { BoxPlot } from 'react-visualizations';\nimport { testScores, classes } from './stories';\nimport { action } from 'storybook/actions';",
+      "stories": {
+        "plots-boxplot--anatomy": {
+          "id": "plots-boxplot--anatomy",
+          "name": "Anatomy",
+          "snippet": "const Anatomy = () => <BoxPlot width={800} />;",
+          "template": [
+            "const Anatomy = () => <BoxPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": " width={800}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "The box, whiskers, mean, median and outliers in the [reference diagram](https://www.geeksforgeeks.org/data-visualization/box-and-whisker-plot-meaning-uses-and-example/)."
+        },
+        "plots-boxplot--test-scores": {
+          "id": "plots-boxplot--test-scores",
+          "name": "Test Scores",
+          "snippet": "const TestScores = () => <BoxPlot data={testScores} width={740} height={212} />;",
+          "template": [
+            "const TestScores = () => <BoxPlot",
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": " data={testScores}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": " width={740}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": " height={212}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data",
+                "width",
+                "height"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "The worked example uses the minimum and maximum of all 13 scores as its whiskers."
+        },
+        "plots-boxplot--compare-classes": {
+          "id": "plots-boxplot--compare-classes",
+          "name": "Compare Classes",
+          "snippet": "const CompareClasses = () => (\n  <BoxPlot\n    data={classes}\n    vertical\n    width={580}\n    height={360}\n    config={{ onClick: action('Selected class') }}\n  />\n);",
+          "template": [
+            "const CompareClasses = () => (\n  <BoxPlot",
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={classes}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "vertical",
+              "text": "\n    vertical",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={580}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={360}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{ onClick: action('Selected class') }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data",
+                "vertical",
+                "width",
+                "height",
+                "config"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "With 1.5 IQR fences, the score of 120 in Class A appears as an outlier."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

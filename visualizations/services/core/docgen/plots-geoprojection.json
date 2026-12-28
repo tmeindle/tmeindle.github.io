@@ -29,9 +29,7 @@
               ]
             },
             "description": "",
-            "defaultValue": {
-              "value": "'mercator'"
-            },
+            "defaultValue": null,
             "parent": {
               "name": "GeoProjectionProps",
               "fileName": "src/plots/GeoProjection/GeoProjection.tsx"
@@ -50,9 +48,7 @@
               "name": "GeoFeatureDataItem"
             },
             "description": "",
-            "defaultValue": {
-              "value": "{\n  stroke: '#000',\n  strokeWidth: 1,\n  fill: 'transparent',\n}"
-            },
+            "defaultValue": null,
             "parent": {
               "name": "GeoProjectionProps",
               "fileName": "src/plots/GeoProjection/GeoProjection.tsx"
@@ -90,9 +86,7 @@
               "name": "number"
             },
             "description": "",
-            "defaultValue": {
-              "value": "0"
-            },
+            "defaultValue": null,
             "parent": {
               "name": "GeoProjectionProps",
               "fileName": "src/plots/GeoProjection/GeoProjection.tsx"
@@ -111,9 +105,7 @@
               "name": "ExtendedFeatureCollection<ExtendedFeature<GeoGeometryObjects | null, GeoJsonProperties>>"
             },
             "description": "",
-            "defaultValue": {
-              "value": "{\n  type: 'FeatureCollection',\n  features: [],\n}"
-            },
+            "defaultValue": null,
             "parent": {
               "name": "GeoProjectionProps",
               "fileName": "src/plots/GeoProjection/GeoProjection.tsx"
@@ -132,9 +124,7 @@
               "name": "GeoFeatureData"
             },
             "description": "",
-            "defaultValue": {
-              "value": "{}"
-            },
+            "defaultValue": null,
             "parent": {
               "name": "GeoProjectionProps",
               "fileName": "src/plots/GeoProjection/GeoProjection.tsx"
@@ -153,9 +143,7 @@
               "name": "string"
             },
             "description": "Property used for item styles and event identity; falls back to id, FIPS, then position.",
-            "defaultValue": {
-              "value": "'state'"
-            },
+            "defaultValue": null,
             "parent": {
               "name": "GeoProjectionProps",
               "fileName": "src/plots/GeoProjection/GeoProjection.tsx"
@@ -177,12 +165,12 @@
             "defaultValue": null,
             "parent": {
               "name": "PlotLayoutProps",
-              "fileName": "src/plots/Plot/Plot.tsx"
+              "fileName": "src/frames/Plot/Plot.tsx"
             },
             "declarations": [
               {
                 "name": "PlotLayoutProps",
-                "fileName": "src/plots/Plot/Plot.tsx"
+                "fileName": "src/frames/Plot/Plot.tsx"
               }
             ]
           },
@@ -196,12 +184,12 @@
             "defaultValue": null,
             "parent": {
               "name": "PlotLayoutProps",
-              "fileName": "src/plots/Plot/Plot.tsx"
+              "fileName": "src/frames/Plot/Plot.tsx"
             },
             "declarations": [
               {
                 "name": "PlotLayoutProps",
-                "fileName": "src/plots/Plot/Plot.tsx"
+                "fileName": "src/frames/Plot/Plot.tsx"
               }
             ]
           },
@@ -215,12 +203,12 @@
             "defaultValue": null,
             "parent": {
               "name": "PlotLayoutProps",
-              "fileName": "src/plots/Plot/Plot.tsx"
+              "fileName": "src/frames/Plot/Plot.tsx"
             },
             "declarations": [
               {
                 "name": "PlotLayoutProps",
-                "fileName": "src/plots/Plot/Plot.tsx"
+                "fileName": "src/frames/Plot/Plot.tsx"
               }
             ]
           },
@@ -234,12 +222,31 @@
             "defaultValue": null,
             "parent": {
               "name": "PlotLayoutProps",
-              "fileName": "src/plots/Plot/Plot.tsx"
+              "fileName": "src/frames/Plot/Plot.tsx"
             },
             "declarations": [
               {
                 "name": "PlotLayoutProps",
-                "fileName": "src/plots/Plot/Plot.tsx"
+                "fileName": "src/frames/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "zIndex": {
+            "name": "zIndex",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/frames/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/frames/Plot/Plot.tsx"
               }
             ]
           }
@@ -262,9 +269,6 @@
           "table": {
             "type": {
               "summary": "\"albers\" | \"conicConformal\" | \"mercator\""
-            },
-            "defaultValue": {
-              "summary": "'mercator'"
             }
           }
         },
@@ -279,10 +283,6 @@
           "table": {
             "type": {
               "summary": "GeoFeatureDataItem"
-            },
-            "defaultValue": {
-              "summary": "object",
-              "detail": "{\n  stroke: '#000',\n  strokeWidth: 1,\n  fill: 'transparent'\n}"
             }
           }
         },
@@ -310,9 +310,6 @@
           "table": {
             "type": {
               "summary": "number"
-            },
-            "defaultValue": {
-              "summary": "0"
             }
           }
         },
@@ -327,10 +324,6 @@
           "table": {
             "type": {
               "summary": "ExtendedFeatureCollection<ExtendedFeature<GeoGeometryObjects | null, GeoJsonProperties>>"
-            },
-            "defaultValue": {
-              "summary": "object",
-              "detail": "{\n  type: 'FeatureCollection',\n  features: []\n}"
             }
           }
         },
@@ -345,9 +338,6 @@
           "table": {
             "type": {
               "summary": "GeoFeatureData"
-            },
-            "defaultValue": {
-              "summary": "{  }"
             }
           }
         },
@@ -361,9 +351,6 @@
           "table": {
             "type": {
               "summary": "string"
-            },
-            "defaultValue": {
-              "summary": "'state'"
             }
           }
         },
@@ -408,6 +395,19 @@
         },
         "height": {
           "name": "height",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "zIndex": {
+          "name": "zIndex",
           "description": "",
           "type": {
             "required": false,

@@ -6,173 +6,10 @@
       "name": "ArcPlot",
       "jsDocTags": {},
       "reactComponentMeta": {
-        "displayName": "ArcPlot",
+        "displayName": "ArcPlotComponent",
         "exportName": "default",
         "filePath": "src/plots/ArcPlot/index.ts",
         "props": {
-          "cx": {
-            "name": "cx",
-            "required": false,
-            "type": {
-              "name": "number"
-            },
-            "description": "",
-            "defaultValue": null,
-            "parent": {
-              "name": "ArcPlotProps",
-              "fileName": "src/plots/ArcPlot/ArcPlot.tsx"
-            },
-            "declarations": [
-              {
-                "name": "ArcPlotProps",
-                "fileName": "src/plots/ArcPlot/ArcPlot.tsx"
-              }
-            ]
-          },
-          "cy": {
-            "name": "cy",
-            "required": false,
-            "type": {
-              "name": "number"
-            },
-            "description": "",
-            "defaultValue": null,
-            "parent": {
-              "name": "ArcPlotProps",
-              "fileName": "src/plots/ArcPlot/ArcPlot.tsx"
-            },
-            "declarations": [
-              {
-                "name": "ArcPlotProps",
-                "fileName": "src/plots/ArcPlot/ArcPlot.tsx"
-              }
-            ]
-          },
-          "innerRadius": {
-            "name": "innerRadius",
-            "required": false,
-            "type": {
-              "name": "number"
-            },
-            "description": "",
-            "defaultValue": {
-              "value": "0"
-            },
-            "parent": {
-              "name": "ArcPlotProps",
-              "fileName": "src/plots/ArcPlot/ArcPlot.tsx"
-            },
-            "declarations": [
-              {
-                "name": "ArcPlotProps",
-                "fileName": "src/plots/ArcPlot/ArcPlot.tsx"
-              }
-            ]
-          },
-          "outerRadius": {
-            "name": "outerRadius",
-            "required": false,
-            "type": {
-              "name": "number"
-            },
-            "description": "",
-            "defaultValue": null,
-            "parent": {
-              "name": "ArcPlotProps",
-              "fileName": "src/plots/ArcPlot/ArcPlot.tsx"
-            },
-            "declarations": [
-              {
-                "name": "ArcPlotProps",
-                "fileName": "src/plots/ArcPlot/ArcPlot.tsx"
-              }
-            ]
-          },
-          "startAngle": {
-            "name": "startAngle",
-            "required": false,
-            "type": {
-              "name": "number"
-            },
-            "description": "",
-            "defaultValue": {
-              "value": "0"
-            },
-            "parent": {
-              "name": "ArcPlotProps",
-              "fileName": "src/plots/ArcPlot/ArcPlot.tsx"
-            },
-            "declarations": [
-              {
-                "name": "ArcPlotProps",
-                "fileName": "src/plots/ArcPlot/ArcPlot.tsx"
-              }
-            ]
-          },
-          "endAngle": {
-            "name": "endAngle",
-            "required": false,
-            "type": {
-              "name": "number"
-            },
-            "description": "",
-            "defaultValue": {
-              "value": "360"
-            },
-            "parent": {
-              "name": "ArcPlotProps",
-              "fileName": "src/plots/ArcPlot/ArcPlot.tsx"
-            },
-            "declarations": [
-              {
-                "name": "ArcPlotProps",
-                "fileName": "src/plots/ArcPlot/ArcPlot.tsx"
-              }
-            ]
-          },
-          "padAngle": {
-            "name": "padAngle",
-            "required": false,
-            "type": {
-              "name": "number"
-            },
-            "description": "",
-            "defaultValue": {
-              "value": "0"
-            },
-            "parent": {
-              "name": "ArcPlotProps",
-              "fileName": "src/plots/ArcPlot/ArcPlot.tsx"
-            },
-            "declarations": [
-              {
-                "name": "ArcPlotProps",
-                "fileName": "src/plots/ArcPlot/ArcPlot.tsx"
-              }
-            ]
-          },
-          "data": {
-            "name": "data",
-            "required": true,
-            "type": {
-              "name": "ArcDataItem[]",
-              "element": {
-                "name": "ArcDataItem"
-              }
-            },
-            "description": "",
-            "defaultValue": null,
-            "parent": {
-              "name": "ArcPlotProps",
-              "fileName": "src/plots/ArcPlot/ArcPlot.tsx"
-            },
-            "declarations": [
-              {
-                "name": "ArcPlotProps",
-                "fileName": "src/plots/ArcPlot/ArcPlot.tsx"
-              }
-            ]
-          },
           "className": {
             "name": "className",
             "required": false,
@@ -211,8 +48,8 @@
               }
             ]
           },
-          "left": {
-            "name": "left",
+          "cx": {
+            "name": "cx",
             "required": false,
             "type": {
               "name": "number"
@@ -220,13 +57,149 @@
             "description": "",
             "defaultValue": null,
             "parent": {
-              "name": "RadialPlotBoxProps",
-              "fileName": "src/helpers/resolveRadialPlotBox/resolveRadialPlotBox.ts"
+              "name": "ArcLayoutOptions",
+              "fileName": "src/plots/ArcPlot/ArcPlot.tsx"
             },
             "declarations": [
               {
-                "name": "RadialPlotBoxProps",
-                "fileName": "src/helpers/resolveRadialPlotBox/resolveRadialPlotBox.ts"
+                "name": "ArcLayoutOptions",
+                "fileName": "src/plots/ArcPlot/ArcPlot.tsx"
+              }
+            ]
+          },
+          "cy": {
+            "name": "cy",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ArcLayoutOptions",
+              "fileName": "src/plots/ArcPlot/ArcPlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ArcLayoutOptions",
+                "fileName": "src/plots/ArcPlot/ArcPlot.tsx"
+              }
+            ]
+          },
+          "innerRadius": {
+            "name": "innerRadius",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ArcLayoutOptions",
+              "fileName": "src/plots/ArcPlot/ArcPlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ArcLayoutOptions",
+                "fileName": "src/plots/ArcPlot/ArcPlot.tsx"
+              }
+            ]
+          },
+          "outerRadius": {
+            "name": "outerRadius",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ArcLayoutOptions",
+              "fileName": "src/plots/ArcPlot/ArcPlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ArcLayoutOptions",
+                "fileName": "src/plots/ArcPlot/ArcPlot.tsx"
+              }
+            ]
+          },
+          "startAngle": {
+            "name": "startAngle",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ArcLayoutOptions",
+              "fileName": "src/plots/ArcPlot/ArcPlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ArcLayoutOptions",
+                "fileName": "src/plots/ArcPlot/ArcPlot.tsx"
+              }
+            ]
+          },
+          "endAngle": {
+            "name": "endAngle",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ArcLayoutOptions",
+              "fileName": "src/plots/ArcPlot/ArcPlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ArcLayoutOptions",
+                "fileName": "src/plots/ArcPlot/ArcPlot.tsx"
+              }
+            ]
+          },
+          "padAngle": {
+            "name": "padAngle",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ArcLayoutOptions",
+              "fileName": "src/plots/ArcPlot/ArcPlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ArcLayoutOptions",
+                "fileName": "src/plots/ArcPlot/ArcPlot.tsx"
+              }
+            ]
+          },
+          "data": {
+            "name": "data",
+            "required": true,
+            "type": {
+              "name": "readonly ArcDataItem[]",
+              "element": {
+                "name": "ArcDataItem"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ArcLayoutOptions",
+              "fileName": "src/plots/ArcPlot/ArcPlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ArcLayoutOptions",
+                "fileName": "src/plots/ArcPlot/ArcPlot.tsx"
               }
             ]
           },
@@ -239,13 +212,32 @@
             "description": "",
             "defaultValue": null,
             "parent": {
-              "name": "RadialPlotBoxProps",
-              "fileName": "src/helpers/resolveRadialPlotBox/resolveRadialPlotBox.ts"
+              "name": "PlotLayoutProps",
+              "fileName": "src/frames/Plot/Plot.tsx"
             },
             "declarations": [
               {
-                "name": "RadialPlotBoxProps",
-                "fileName": "src/helpers/resolveRadialPlotBox/resolveRadialPlotBox.ts"
+                "name": "PlotLayoutProps",
+                "fileName": "src/frames/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "left": {
+            "name": "left",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/frames/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/frames/Plot/Plot.tsx"
               }
             ]
           },
@@ -258,13 +250,13 @@
             "description": "",
             "defaultValue": null,
             "parent": {
-              "name": "RadialPlotBoxProps",
-              "fileName": "src/helpers/resolveRadialPlotBox/resolveRadialPlotBox.ts"
+              "name": "PlotLayoutProps",
+              "fileName": "src/frames/Plot/Plot.tsx"
             },
             "declarations": [
               {
-                "name": "RadialPlotBoxProps",
-                "fileName": "src/helpers/resolveRadialPlotBox/resolveRadialPlotBox.ts"
+                "name": "PlotLayoutProps",
+                "fileName": "src/frames/Plot/Plot.tsx"
               }
             ]
           },
@@ -277,19 +269,65 @@
             "description": "",
             "defaultValue": null,
             "parent": {
-              "name": "RadialPlotBoxProps",
-              "fileName": "src/helpers/resolveRadialPlotBox/resolveRadialPlotBox.ts"
+              "name": "PlotLayoutProps",
+              "fileName": "src/frames/Plot/Plot.tsx"
             },
             "declarations": [
               {
-                "name": "RadialPlotBoxProps",
-                "fileName": "src/helpers/resolveRadialPlotBox/resolveRadialPlotBox.ts"
+                "name": "PlotLayoutProps",
+                "fileName": "src/frames/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "zIndex": {
+            "name": "zIndex",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/frames/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/frames/Plot/Plot.tsx"
               }
             ]
           }
         }
       },
       "argTypes": {
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "config": {
+          "name": "config",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ArcConfig"
+          },
+          "table": {
+            "type": {
+              "summary": "ArcConfig"
+            }
+          }
+        },
         "cx": {
           "name": "cx",
           "description": "",
@@ -326,9 +364,6 @@
           "table": {
             "type": {
               "summary": "number"
-            },
-            "defaultValue": {
-              "summary": "0"
             }
           }
         },
@@ -355,9 +390,6 @@
           "table": {
             "type": {
               "summary": "number"
-            },
-            "defaultValue": {
-              "summary": "0"
             }
           }
         },
@@ -371,9 +403,6 @@
           "table": {
             "type": {
               "summary": "number"
-            },
-            "defaultValue": {
-              "summary": "360"
             }
           }
         },
@@ -387,9 +416,6 @@
           "table": {
             "type": {
               "summary": "number"
-            },
-            "defaultValue": {
-              "summary": "0"
             }
           }
         },
@@ -398,7 +424,7 @@
           "description": "",
           "type": {
             "required": true,
-            "raw": "ArcDataItem[]",
+            "raw": "readonly ArcDataItem[]",
             "name": "array",
             "value": {
               "name": "other",
@@ -407,39 +433,12 @@
           },
           "table": {
             "type": {
-              "summary": "ArcDataItem[]"
+              "summary": "readonly ArcDataItem[]"
             }
           }
         },
-        "className": {
-          "name": "className",
-          "description": "",
-          "type": {
-            "required": false,
-            "name": "string"
-          },
-          "table": {
-            "type": {
-              "summary": "string"
-            }
-          }
-        },
-        "config": {
-          "name": "config",
-          "description": "",
-          "type": {
-            "required": false,
-            "name": "other",
-            "value": "ArcConfig"
-          },
-          "table": {
-            "type": {
-              "summary": "ArcConfig"
-            }
-          }
-        },
-        "left": {
-          "name": "left",
+        "top": {
+          "name": "top",
           "description": "",
           "type": {
             "required": false,
@@ -451,8 +450,8 @@
             }
           }
         },
-        "top": {
-          "name": "top",
+        "left": {
+          "name": "left",
           "description": "",
           "type": {
             "required": false,
@@ -479,6 +478,19 @@
         },
         "height": {
           "name": "height",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "zIndex": {
+          "name": "zIndex",
           "description": "",
           "type": {
             "required": false,

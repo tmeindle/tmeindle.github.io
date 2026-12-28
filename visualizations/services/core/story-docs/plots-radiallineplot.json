@@ -1,0 +1,155 @@
+{
+  "components": {
+    "plots-radiallineplot": {
+      "id": "plots-radiallineplot",
+      "name": "RadialLinePlot",
+      "path": "./src/plots/RadialLinePlot/RadialLinePlot.stories.tsx",
+      "import": "import { RadialLinePlot } from 'react-visualizations';",
+      "stories": {
+        "plots-radiallineplot--spokes": {
+          "id": "plots-radiallineplot--spokes",
+          "name": "Spokes",
+          "snippet": "const Spokes = () => (\n  <RadialLinePlot\n    width={320}\n    height={320}\n    data={Array.from({ length: 24 }, (_, i) => ({\n      angle: i * 15,\n      innerRadius: 50,\n      outerRadius: 140 - (i % 6) * 12,\n    }))}\n    config={{ strokeWidth: 3, strokeColor: '#087f80', endCap: 'circle', capSize: 10 }}\n  />\n);",
+          "template": [
+            "const Spokes = () => (\n  <RadialLinePlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={320}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={320}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={Array.from({ length: 24 }, (_, i) => ({\n      angle: i * 15,\n      innerRadius: 50,\n      outerRadius: 140 - (i % 6) * 12,\n    }))}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{ strokeWidth: 3, strokeColor: '#087f80', endCap: 'circle', capSize: 10 }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "data",
+                "config"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-radiallineplot--cap-overrides": {
+          "id": "plots-radiallineplot--cap-overrides",
+          "name": "Cap Overrides",
+          "snippet": "const CapOverrides = () => (\n  <RadialLinePlot\n    width={320}\n    height={320}\n    data={[\n      { angle: 0, innerRadius: 30, outerRadius: 130 },\n      { angle: 60, innerRadius: 130, outerRadius: 30 },\n      { angle: 120, innerRadius: 30, outerRadius: 130, style: { startCap: 'arrow' } },\n      { angle: 180, innerRadius: 30, outerRadius: 130, style: { endCap: 'circle', strokeColor: '#df6041' } },\n      { angle: 240, innerRadius: 30, outerRadius: 130, style: { startCap: 'none' } },\n      { angle: 300, innerRadius: 30, outerRadius: 130, style: { capSize: 0 } },\n    ]}\n    config={{ strokeWidth: 4, strokeColor: '#214569', startCap: 'circle', endCap: 'arrow', capSize: 15 }}\n  />\n);",
+          "template": [
+            "const CapOverrides = () => (\n  <RadialLinePlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={320}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={320}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[\n      { angle: 0, innerRadius: 30, outerRadius: 130 },\n      { angle: 60, innerRadius: 130, outerRadius: 30 },\n      { angle: 120, innerRadius: 30, outerRadius: 130, style: { startCap: 'arrow' } },\n      { angle: 180, innerRadius: 30, outerRadius: 130, style: { endCap: 'circle', strokeColor: '#df6041' } },\n      { angle: 240, innerRadius: 30, outerRadius: 130, style: { startCap: 'none' } },\n      { angle: 300, innerRadius: 30, outerRadius: 130, style: { capSize: 0 } },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n    config={{ strokeWidth: 4, strokeColor: '#214569', startCap: 'circle', endCap: 'arrow', capSize: 15 }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "data",
+                "config"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "plots-radiallineplot--speedometer": {
+          "id": "plots-radiallineplot--speedometer",
+          "name": "Speedometer",
+          "snippet": "const Speedometer = () => <RadialLinePlot value={80} />;",
+          "template": [
+            "const Speedometer = () => <RadialLinePlot",
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": " value={80}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "value"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "plots-radiallineplot--sales-goal": {
+          "id": "plots-radiallineplot--sales-goal",
+          "name": "Sales Goal",
+          "snippet": "const SalesGoal = () => <RadialLinePlot value={873_500} />;",
+          "template": [
+            "const SalesGoal = () => <RadialLinePlot",
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": " value={873_500}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "value"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

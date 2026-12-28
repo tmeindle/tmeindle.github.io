@@ -4,7 +4,7 @@
       "id": "shapes-rect",
       "name": "Rect",
       "path": "./src/shapes/Rect/Rect.stories.tsx",
-      "import": "import { Rect } from 'react-visualizations';\nimport styles from './stories/styles.module.scss';",
+      "import": "import { Rect } from 'react-visualizations';\nimport styles from './stories/styles.module.scss';\nimport { action } from 'storybook/actions';",
       "stories": {
         "shapes-rect--basic": {
           "id": "shapes-rect--basic",
@@ -270,7 +270,7 @@
         "shapes-rect--interactive": {
           "id": "shapes-rect--interactive",
           "name": "Interactive",
-          "snippet": "const Interactive = () => (\n  <Rect\n    width={120}\n    height={80}\n    fillColor=\"#00b4d8\"\n    strokeColor=\"#03045e\"\n    strokeWidth={2}\n    borderRadius={8}\n    onClick={() => alert(\"Rect clicked!\")}\n  />\n);",
+          "snippet": "const Interactive = () => (\n  <Rect\n    width={120}\n    height={80}\n    fillColor=\"#00b4d8\"\n    strokeColor=\"#03045e\"\n    strokeWidth={2}\n    borderRadius={8}\n    onClick={action('Rect clicked')}\n  />\n);",
           "template": [
             "const Interactive = () => (\n  <Rect",
             {
@@ -312,7 +312,7 @@
             {
               "kind": "attr",
               "arg": "onClick",
-              "text": "\n    onClick={() => alert(\"Rect clicked!\")}",
+              "text": "\n    onClick={action('Rect clicked')}",
               "space": "\n    "
             },
             {

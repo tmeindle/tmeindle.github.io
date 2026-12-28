@@ -1,0 +1,927 @@
+{
+  "components": {
+    "shapes-boxandwhisker": {
+      "id": "shapes-boxandwhisker",
+      "path": "./src/shapes/BoxAndWhisker/BoxAndWhisker.stories.tsx",
+      "name": "BoxAndWhisker",
+      "description": "All statistics are SVG positions on X (horizontal) or Y (vertical), in either drawing direction.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "BoxAndWhisker",
+        "exportName": "default",
+        "filePath": "src/shapes/BoxAndWhisker/index.ts",
+        "props": {
+          "id": {
+            "name": "id",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BoxAndWhiskerProps",
+              "fileName": "src/shapes/BoxAndWhisker/BoxAndWhisker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BoxAndWhiskerProps",
+                "fileName": "src/shapes/BoxAndWhisker/BoxAndWhisker.tsx"
+              }
+            ]
+          },
+          "role": {
+            "name": "role",
+            "required": false,
+            "type": {
+              "name": "AriaRole | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BoxAndWhiskerProps",
+              "fileName": "src/shapes/BoxAndWhisker/BoxAndWhisker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BoxAndWhiskerProps",
+                "fileName": "src/shapes/BoxAndWhisker/BoxAndWhisker.tsx"
+              }
+            ]
+          },
+          "tabIndex": {
+            "name": "tabIndex",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BoxAndWhiskerProps",
+              "fileName": "src/shapes/BoxAndWhisker/BoxAndWhisker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BoxAndWhiskerProps",
+                "fileName": "src/shapes/BoxAndWhisker/BoxAndWhisker.tsx"
+              }
+            ]
+          },
+          "center": {
+            "name": "center",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "Y coordinate for horizontal boxes, X for vertical boxes.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BoxAndWhiskerProps",
+              "fileName": "src/shapes/BoxAndWhisker/BoxAndWhisker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BoxAndWhiskerProps",
+                "fileName": "src/shapes/BoxAndWhisker/BoxAndWhisker.tsx"
+              }
+            ]
+          },
+          "thickness": {
+            "name": "thickness",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "Full size of the box perpendicular to the value axis, in SVG units.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BoxAndWhiskerProps",
+              "fileName": "src/shapes/BoxAndWhisker/BoxAndWhisker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BoxAndWhiskerProps",
+                "fileName": "src/shapes/BoxAndWhisker/BoxAndWhisker.tsx"
+              }
+            ]
+          },
+          "vertical": {
+            "name": "vertical",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "BoxAndWhiskerProps",
+              "fileName": "src/shapes/BoxAndWhisker/BoxAndWhisker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BoxAndWhiskerProps",
+                "fileName": "src/shapes/BoxAndWhisker/BoxAndWhisker.tsx"
+              }
+            ]
+          },
+          "min": {
+            "name": "min",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "Lower and upper whisker endpoints, excluding any outliers.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BoxSummary",
+              "fileName": "src/helpers/getBoxSummary/getBoxSummary.ts"
+            },
+            "declarations": [
+              {
+                "name": "BoxSummary",
+                "fileName": "src/helpers/getBoxSummary/getBoxSummary.ts"
+              }
+            ]
+          },
+          "q1": {
+            "name": "q1",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BoxSummary",
+              "fileName": "src/helpers/getBoxSummary/getBoxSummary.ts"
+            },
+            "declarations": [
+              {
+                "name": "BoxSummary",
+                "fileName": "src/helpers/getBoxSummary/getBoxSummary.ts"
+              }
+            ]
+          },
+          "median": {
+            "name": "median",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BoxSummary",
+              "fileName": "src/helpers/getBoxSummary/getBoxSummary.ts"
+            },
+            "declarations": [
+              {
+                "name": "BoxSummary",
+                "fileName": "src/helpers/getBoxSummary/getBoxSummary.ts"
+              }
+            ]
+          },
+          "q3": {
+            "name": "q3",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BoxSummary",
+              "fileName": "src/helpers/getBoxSummary/getBoxSummary.ts"
+            },
+            "declarations": [
+              {
+                "name": "BoxSummary",
+                "fileName": "src/helpers/getBoxSummary/getBoxSummary.ts"
+              }
+            ]
+          },
+          "max": {
+            "name": "max",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BoxSummary",
+              "fileName": "src/helpers/getBoxSummary/getBoxSummary.ts"
+            },
+            "declarations": [
+              {
+                "name": "BoxSummary",
+                "fileName": "src/helpers/getBoxSummary/getBoxSummary.ts"
+              }
+            ]
+          },
+          "mean": {
+            "name": "mean",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BoxSummary",
+              "fileName": "src/helpers/getBoxSummary/getBoxSummary.ts"
+            },
+            "declarations": [
+              {
+                "name": "BoxSummary",
+                "fileName": "src/helpers/getBoxSummary/getBoxSummary.ts"
+              }
+            ]
+          },
+          "points": {
+            "name": "points",
+            "required": false,
+            "type": {
+              "name": "readonly number[]",
+              "element": {
+                "name": "number"
+              }
+            },
+            "description": "Individual observations between the whiskers, including the endpoints.",
+            "defaultValue": {
+              "value": "[]"
+            },
+            "parent": {
+              "name": "BoxSummary",
+              "fileName": "src/helpers/getBoxSummary/getBoxSummary.ts"
+            },
+            "declarations": [
+              {
+                "name": "BoxSummary",
+                "fileName": "src/helpers/getBoxSummary/getBoxSummary.ts"
+              }
+            ]
+          },
+          "outliers": {
+            "name": "outliers",
+            "required": false,
+            "type": {
+              "name": "readonly number[]",
+              "element": {
+                "name": "number"
+              }
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "[]"
+            },
+            "parent": {
+              "name": "BoxSummary",
+              "fileName": "src/helpers/getBoxSummary/getBoxSummary.ts"
+            },
+            "declarations": [
+              {
+                "name": "BoxSummary",
+                "fileName": "src/helpers/getBoxSummary/getBoxSummary.ts"
+              }
+            ]
+          },
+          "medianColor": {
+            "name": "medianColor",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'#194b45'"
+            },
+            "parent": {
+              "name": "BoxAndWhiskerStyle",
+              "fileName": "src/shapes/BoxAndWhisker/BoxAndWhisker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BoxAndWhiskerStyle",
+                "fileName": "src/shapes/BoxAndWhisker/BoxAndWhisker.tsx"
+              }
+            ]
+          },
+          "meanColor": {
+            "name": "meanColor",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'#a24210'"
+            },
+            "parent": {
+              "name": "BoxAndWhiskerStyle",
+              "fileName": "src/shapes/BoxAndWhisker/BoxAndWhisker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BoxAndWhiskerStyle",
+                "fileName": "src/shapes/BoxAndWhisker/BoxAndWhisker.tsx"
+              }
+            ]
+          },
+          "meanSize": {
+            "name": "meanSize",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Side length of the mean cross in SVG units. Zero hides it.",
+            "defaultValue": {
+              "value": "10"
+            },
+            "parent": {
+              "name": "BoxAndWhiskerStyle",
+              "fileName": "src/shapes/BoxAndWhisker/BoxAndWhisker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BoxAndWhiskerStyle",
+                "fileName": "src/shapes/BoxAndWhisker/BoxAndWhisker.tsx"
+              }
+            ]
+          },
+          "pointRadius": {
+            "name": "pointRadius",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "3"
+            },
+            "parent": {
+              "name": "BoxAndWhiskerStyle",
+              "fileName": "src/shapes/BoxAndWhisker/BoxAndWhisker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BoxAndWhiskerStyle",
+                "fileName": "src/shapes/BoxAndWhisker/BoxAndWhisker.tsx"
+              }
+            ]
+          },
+          "outlierColor": {
+            "name": "outlierColor",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'#a24210'"
+            },
+            "parent": {
+              "name": "BoxAndWhiskerStyle",
+              "fileName": "src/shapes/BoxAndWhisker/BoxAndWhisker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BoxAndWhiskerStyle",
+                "fileName": "src/shapes/BoxAndWhisker/BoxAndWhisker.tsx"
+              }
+            ]
+          },
+          "outlierRadius": {
+            "name": "outlierRadius",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "4"
+            },
+            "parent": {
+              "name": "BoxAndWhiskerStyle",
+              "fileName": "src/shapes/BoxAndWhisker/BoxAndWhisker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BoxAndWhiskerStyle",
+                "fileName": "src/shapes/BoxAndWhisker/BoxAndWhisker.tsx"
+              }
+            ]
+          },
+          "fillColor": {
+            "name": "fillColor",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'#d2eddb'"
+            },
+            "parent": {
+              "name": "ShapeStyle",
+              "fileName": "src/types/style/style.ts"
+            },
+            "declarations": [
+              {
+                "name": "ShapeStyle",
+                "fileName": "src/types/style/style.ts"
+              }
+            ]
+          },
+          "fillOpacity": {
+            "name": "fillOpacity",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ShapeStyle",
+              "fileName": "src/types/style/style.ts"
+            },
+            "declarations": [
+              {
+                "name": "ShapeStyle",
+                "fileName": "src/types/style/style.ts"
+              }
+            ]
+          },
+          "strokeColor": {
+            "name": "strokeColor",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'#194b45'"
+            },
+            "parent": {
+              "name": "ShapeStyle",
+              "fileName": "src/types/style/style.ts"
+            },
+            "declarations": [
+              {
+                "name": "ShapeStyle",
+                "fileName": "src/types/style/style.ts"
+              }
+            ]
+          },
+          "strokeWidth": {
+            "name": "strokeWidth",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "1.5"
+            },
+            "parent": {
+              "name": "ShapeStyle",
+              "fileName": "src/types/style/style.ts"
+            },
+            "declarations": [
+              {
+                "name": "ShapeStyle",
+                "fileName": "src/types/style/style.ts"
+              }
+            ]
+          },
+          "opacity": {
+            "name": "opacity",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ShapeStyle",
+              "fileName": "src/types/style/style.ts"
+            },
+            "declarations": [
+              {
+                "name": "ShapeStyle",
+                "fileName": "src/types/style/style.ts"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ShapeStyle",
+              "fileName": "src/types/style/style.ts"
+            },
+            "declarations": [
+              {
+                "name": "ShapeStyle",
+                "fileName": "src/types/style/style.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "id": {
+          "name": "id",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "role": {
+          "name": "role",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "AriaRole | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "AriaRole | undefined"
+            }
+          }
+        },
+        "tabIndex": {
+          "name": "tabIndex",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "center": {
+          "name": "center",
+          "description": "Y coordinate for horizontal boxes, X for vertical boxes.",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "thickness": {
+          "name": "thickness",
+          "description": "Full size of the box perpendicular to the value axis, in SVG units.",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "vertical": {
+          "name": "vertical",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "min": {
+          "name": "min",
+          "description": "Lower and upper whisker endpoints, excluding any outliers.",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "q1": {
+          "name": "q1",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "median": {
+          "name": "median",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "q3": {
+          "name": "q3",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "max": {
+          "name": "max",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "mean": {
+          "name": "mean",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "points": {
+          "name": "points",
+          "description": "Individual observations between the whiskers, including the endpoints.",
+          "type": {
+            "required": false,
+            "raw": "readonly number[]",
+            "name": "array",
+            "value": {
+              "name": "number"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "readonly number[]"
+            },
+            "defaultValue": {
+              "summary": "[]"
+            }
+          }
+        },
+        "outliers": {
+          "name": "outliers",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "readonly number[]",
+            "name": "array",
+            "value": {
+              "name": "number"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "readonly number[]"
+            },
+            "defaultValue": {
+              "summary": "[]"
+            }
+          }
+        },
+        "medianColor": {
+          "name": "medianColor",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'#194b45'"
+            }
+          }
+        },
+        "meanColor": {
+          "name": "meanColor",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'#a24210'"
+            }
+          }
+        },
+        "meanSize": {
+          "name": "meanSize",
+          "description": "Side length of the mean cross in SVG units. Zero hides it.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "10"
+            }
+          }
+        },
+        "pointRadius": {
+          "name": "pointRadius",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "3"
+            }
+          }
+        },
+        "outlierColor": {
+          "name": "outlierColor",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'#a24210'"
+            }
+          }
+        },
+        "outlierRadius": {
+          "name": "outlierRadius",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "4"
+            }
+          }
+        },
+        "fillColor": {
+          "name": "fillColor",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'#d2eddb'"
+            }
+          }
+        },
+        "fillOpacity": {
+          "name": "fillOpacity",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "strokeColor": {
+          "name": "strokeColor",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'#194b45'"
+            }
+          }
+        },
+        "strokeWidth": {
+          "name": "strokeWidth",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "1.5"
+            }
+          }
+        },
+        "opacity": {
+          "name": "opacity",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

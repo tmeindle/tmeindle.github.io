@@ -14,7 +14,7 @@
             "name": "data",
             "required": true,
             "type": {
-              "name": "ScatterPointData[]",
+              "name": "readonly ScatterPointData[]",
               "element": {
                 "name": "ScatterPointData"
               }
@@ -40,7 +40,7 @@
             },
             "description": "",
             "defaultValue": {
-              "value": "{\n  defaultShape: 'circle',\n  defaultSize: 10,\n  fillColor: '#3366CC',\n  strokeColor: 'none',\n  strokeWidth: 0,\n  // Polygon defaults\n  sides: 6,\n  rotation: 0,\n  // Star defaults\n  innerRadius: undefined,\n  // Asterisk defaults\n  armWidth: 4,\n}"
+              "value": "{\n  defaultShape: 'circle',\n  fillColor: '#3366CC',\n  strokeColor: 'none',\n  strokeWidth: 0,\n  // Polygon defaults\n  sides: 6,\n  rotation: 0,\n  // Star defaults\n  innerRadius: undefined,\n  // Asterisk defaults\n  armWidth: 4,\n}"
             },
             "parent": {
               "name": "ScatterPlotProps",
@@ -63,12 +63,12 @@
             "defaultValue": null,
             "parent": {
               "name": "PlotLayoutProps",
-              "fileName": "src/plots/Plot/Plot.tsx"
+              "fileName": "src/frames/Plot/Plot.tsx"
             },
             "declarations": [
               {
                 "name": "PlotLayoutProps",
-                "fileName": "src/plots/Plot/Plot.tsx"
+                "fileName": "src/frames/Plot/Plot.tsx"
               }
             ]
           },
@@ -82,12 +82,12 @@
             "defaultValue": null,
             "parent": {
               "name": "PlotLayoutProps",
-              "fileName": "src/plots/Plot/Plot.tsx"
+              "fileName": "src/frames/Plot/Plot.tsx"
             },
             "declarations": [
               {
                 "name": "PlotLayoutProps",
-                "fileName": "src/plots/Plot/Plot.tsx"
+                "fileName": "src/frames/Plot/Plot.tsx"
               }
             ]
           },
@@ -101,12 +101,12 @@
             "defaultValue": null,
             "parent": {
               "name": "PlotLayoutProps",
-              "fileName": "src/plots/Plot/Plot.tsx"
+              "fileName": "src/frames/Plot/Plot.tsx"
             },
             "declarations": [
               {
                 "name": "PlotLayoutProps",
-                "fileName": "src/plots/Plot/Plot.tsx"
+                "fileName": "src/frames/Plot/Plot.tsx"
               }
             ]
           },
@@ -120,12 +120,12 @@
             "defaultValue": null,
             "parent": {
               "name": "PlotLayoutProps",
-              "fileName": "src/plots/Plot/Plot.tsx"
+              "fileName": "src/frames/Plot/Plot.tsx"
             },
             "declarations": [
               {
                 "name": "PlotLayoutProps",
-                "fileName": "src/plots/Plot/Plot.tsx"
+                "fileName": "src/frames/Plot/Plot.tsx"
               }
             ]
           },
@@ -139,12 +139,12 @@
             "defaultValue": null,
             "parent": {
               "name": "PlotLayoutProps",
-              "fileName": "src/plots/Plot/Plot.tsx"
+              "fileName": "src/frames/Plot/Plot.tsx"
             },
             "declarations": [
               {
                 "name": "PlotLayoutProps",
-                "fileName": "src/plots/Plot/Plot.tsx"
+                "fileName": "src/frames/Plot/Plot.tsx"
               }
             ]
           },
@@ -158,12 +158,31 @@
             "defaultValue": null,
             "parent": {
               "name": "PlotLayoutProps",
-              "fileName": "src/plots/Plot/Plot.tsx"
+              "fileName": "src/frames/Plot/Plot.tsx"
             },
             "declarations": [
               {
                 "name": "PlotLayoutProps",
-                "fileName": "src/plots/Plot/Plot.tsx"
+                "fileName": "src/frames/Plot/Plot.tsx"
+              }
+            ]
+          },
+          "zIndex": {
+            "name": "zIndex",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlotLayoutProps",
+              "fileName": "src/frames/Plot/Plot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PlotLayoutProps",
+                "fileName": "src/frames/Plot/Plot.tsx"
               }
             ]
           },
@@ -176,13 +195,13 @@
             "description": "",
             "defaultValue": null,
             "parent": {
-              "name": "CartesianScaleProps",
-              "fileName": "src/plots/CartesianPlot/CartesianPlot.tsx"
+              "name": "AxisProps",
+              "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
             },
             "declarations": [
               {
-                "name": "CartesianScaleProps",
-                "fileName": "src/plots/CartesianPlot/CartesianPlot.tsx"
+                "name": "AxisProps",
+                "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
               }
             ]
           },
@@ -195,13 +214,13 @@
             "description": "",
             "defaultValue": null,
             "parent": {
-              "name": "CartesianScaleProps",
-              "fileName": "src/plots/CartesianPlot/CartesianPlot.tsx"
+              "name": "AxisProps",
+              "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
             },
             "declarations": [
               {
-                "name": "CartesianScaleProps",
-                "fileName": "src/plots/CartesianPlot/CartesianPlot.tsx"
+                "name": "AxisProps",
+                "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
               }
             ]
           },
@@ -214,13 +233,13 @@
             "description": "",
             "defaultValue": null,
             "parent": {
-              "name": "CartesianScaleProps",
-              "fileName": "src/plots/CartesianPlot/CartesianPlot.tsx"
+              "name": "AxisProps",
+              "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
             },
             "declarations": [
               {
-                "name": "CartesianScaleProps",
-                "fileName": "src/plots/CartesianPlot/CartesianPlot.tsx"
+                "name": "AxisProps",
+                "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
               }
             ]
           },
@@ -233,13 +252,13 @@
             "description": "",
             "defaultValue": null,
             "parent": {
-              "name": "CartesianScaleProps",
-              "fileName": "src/plots/CartesianPlot/CartesianPlot.tsx"
+              "name": "AxisProps",
+              "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
             },
             "declarations": [
               {
-                "name": "CartesianScaleProps",
-                "fileName": "src/plots/CartesianPlot/CartesianPlot.tsx"
+                "name": "AxisProps",
+                "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
               }
             ]
           },
@@ -252,13 +271,13 @@
             "description": "",
             "defaultValue": null,
             "parent": {
-              "name": "CartesianScaleProps",
-              "fileName": "src/plots/CartesianPlot/CartesianPlot.tsx"
+              "name": "AxisProps",
+              "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
             },
             "declarations": [
               {
-                "name": "CartesianScaleProps",
-                "fileName": "src/plots/CartesianPlot/CartesianPlot.tsx"
+                "name": "AxisProps",
+                "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
               }
             ]
           },
@@ -271,13 +290,13 @@
             "description": "",
             "defaultValue": null,
             "parent": {
-              "name": "CartesianScaleProps",
-              "fileName": "src/plots/CartesianPlot/CartesianPlot.tsx"
+              "name": "AxisProps",
+              "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
             },
             "declarations": [
               {
-                "name": "CartesianScaleProps",
-                "fileName": "src/plots/CartesianPlot/CartesianPlot.tsx"
+                "name": "AxisProps",
+                "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
               }
             ]
           },
@@ -290,13 +309,13 @@
             "description": "",
             "defaultValue": null,
             "parent": {
-              "name": "CartesianScaleProps",
-              "fileName": "src/plots/CartesianPlot/CartesianPlot.tsx"
+              "name": "AxisProps",
+              "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
             },
             "declarations": [
               {
-                "name": "CartesianScaleProps",
-                "fileName": "src/plots/CartesianPlot/CartesianPlot.tsx"
+                "name": "AxisProps",
+                "fileName": "src/frames/CartesianPlot/CartesianPlot.tsx"
               }
             ]
           }
@@ -308,7 +327,7 @@
           "description": "",
           "type": {
             "required": true,
-            "raw": "ScatterPointData[]",
+            "raw": "readonly ScatterPointData[]",
             "name": "array",
             "value": {
               "name": "other",
@@ -317,7 +336,7 @@
           },
           "table": {
             "type": {
-              "summary": "ScatterPointData[]"
+              "summary": "readonly ScatterPointData[]"
             }
           }
         },
@@ -335,7 +354,7 @@
             },
             "defaultValue": {
               "summary": "object",
-              "detail": "{\n  defaultShape: 'circle',\n  defaultSize: 10,\n  fillColor: '#3366CC',\n  strokeColor: 'none',\n  strokeWidth: 0,\n  sides: 6,\n  rotation: 0,\n  innerRadius: undefined,\n  armWidth: 4\n}"
+              "detail": "{\n  defaultShape: 'circle',\n  fillColor: '#3366CC',\n  strokeColor: 'none',\n  strokeWidth: 0,\n  sides: 6,\n  rotation: 0,\n  innerRadius: undefined,\n  armWidth: 4\n}"
             }
           }
         },
@@ -415,6 +434,19 @@
           "table": {
             "type": {
               "summary": "string"
+            }
+          }
+        },
+        "zIndex": {
+          "name": "zIndex",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
             }
           }
         },

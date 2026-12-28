@@ -1,0 +1,53 @@
+{
+  "components": {
+    "theme-spacing": {
+      "id": "theme-spacing",
+      "name": "Spacing",
+      "path": "./stories/Spacing.stories.tsx",
+      "import": "import { Catalogue, Filter, Section, TokenRow } from 'ui-theme';",
+      "stories": {
+        "theme-spacing--semantic-spacing": {
+          "id": "theme-spacing--semantic-spacing",
+          "name": "Semantic Tokens",
+          "snippet": "const SemanticSpacing = () => <LayoutCatalogue title=\"Semantic Tokens\" showRoles />;",
+          "template": [
+            "const SemanticSpacing = () => <LayoutCatalogue title=\"Semantic Tokens\" showRoles />;"
+          ]
+        },
+        "theme-spacing--control-spacing": {
+          "id": "theme-spacing--control-spacing",
+          "name": "Control Tokens",
+          "snippet": "const ControlSpacing = () => <LayoutCatalogue title=\"Control Tokens\" showControls />;",
+          "template": [
+            "const ControlSpacing = () => <LayoutCatalogue title=\"Control Tokens\" showControls />;"
+          ]
+        },
+        "theme-spacing--core-spacing": {
+          "id": "theme-spacing--core-spacing",
+          "name": "Core Spacing Scale",
+          "snippet": "const CoreSpacing = () => <LayoutCatalogue title=\"Core Spacing Scale\" spacing />;",
+          "template": [
+            "const CoreSpacing = () => <LayoutCatalogue title=\"Core Spacing Scale\" spacing />;"
+          ]
+        },
+        "theme-spacing--core-sizing": {
+          "id": "theme-spacing--core-sizing",
+          "name": "Core Sizing Scale",
+          "snippet": "const CoreSizing = () => <LayoutCatalogue title=\"Core Sizing Scale\" sizing />;",
+          "template": [
+            "const CoreSizing = () => <LayoutCatalogue title=\"Core Sizing Scale\" sizing />;"
+          ]
+        },
+        "theme-spacing--all-spacing": {
+          "id": "theme-spacing--all-spacing",
+          "name": "Base, Semantic and Control Tokens",
+          "snippet": "const AllSpacing = () => <LayoutCatalogue title=\"Base, Semantic and Control Tokens\" showRoles showControls spacing sizing />;",
+          "template": [
+            "const AllSpacing = () => <LayoutCatalogue title=\"Base, Semantic and Control Tokens\" showRoles showControls spacing sizing />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,296 @@
+{
+  "components": {
+    "plots-heatmap": {
+      "id": "plots-heatmap",
+      "name": "Heatmap",
+      "path": "./src/plots/Heatmap/Heatmap.stories.tsx",
+      "import": "import { CorrelationMatrixExample, Example, Heatmap } from 'react-visualizations';\nimport { regions, hourlyTraffic } from './stories';\nimport { scaleLinear } from 'd3-scale';",
+      "stories": {
+        "plots-heatmap--equal-areas": {
+          "id": "plots-heatmap--equal-areas",
+          "name": "Equal Areas",
+          "snippet": "const EqualAreas = () => <Example\n  width={360}\n  height={180}\n  padding={8}\n  data={regions}\n/>;",
+          "template": [
+            "const EqualAreas = () => <Example",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n  width={360}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n  height={180}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n  padding={8}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n  data={regions}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "plots-heatmap--fixed-grid": {
+          "id": "plots-heatmap--fixed-grid",
+          "name": "Fixed Grid",
+          "snippet": "const FixedGrid = () => <Example\n  width={360}\n  height={180}\n  padding={8}\n  data={regions.filter(({ name }) => name !== 'West')}\n  rows={2}\n  columns={3}\n  config={{ paddingInner: 8 }}\n  labels\n/>;",
+          "template": [
+            "const FixedGrid = () => <Example",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n  width={360}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n  height={180}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n  padding={8}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n  data={regions.filter(({ name }) => name !== 'West')}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "rows",
+              "text": "\n  rows={2}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "columns",
+              "text": "\n  columns={3}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n  config={{ paddingInner: 8 }}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "labels",
+                "width",
+                "height",
+                "padding",
+                "data",
+                "rows",
+                "columns",
+                "config"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n  labels\n/>;"
+          ]
+        },
+        "plots-heatmap--hourly-traffic": {
+          "id": "plots-heatmap--hourly-traffic",
+          "name": "Hourly Traffic",
+          "snippet": "const HourlyTraffic = () => <Example\n  width={560}\n  height={320}\n  padding={8}\n  data={hourlyTraffic}\n  config={{ paddingInner: 6, strokeWidth: 2, strokeColor: '#1e40af' }}\n  labels\n/>;",
+          "template": [
+            "const HourlyTraffic = () => <Example",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n  width={560}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n  height={320}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n  padding={8}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n  data={hourlyTraffic}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n  config={{ paddingInner: 6, strokeWidth: 2, strokeColor: '#1e40af' }}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "labels",
+                "width",
+                "height",
+                "padding",
+                "data",
+                "config"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n  labels\n/>;"
+          ]
+        },
+        "plots-heatmap--custom-color-scale": {
+          "id": "plots-heatmap--custom-color-scale",
+          "name": "Custom Color Scale",
+          "snippet": "const CustomColorScale = () => <Example\n  width={360}\n  height={180}\n  padding={8}\n  data={regions}\n  config={{ colorScale: scaleLinear<string>().domain([0, 100]).range(['#fff7ed', '#ea580c']) }}\n/>;",
+          "template": [
+            "const CustomColorScale = () => <Example",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n  width={360}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n  height={180}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n  padding={8}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n  data={regions}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n  config={{ colorScale: scaleLinear<string>().domain([0, 100]).range(['#fff7ed', '#ea580c']) }}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "padding",
+                "data",
+                "config"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "plots-heatmap--with-label-layer": {
+          "id": "plots-heatmap--with-label-layer",
+          "name": "With Label Layer",
+          "snippet": "const WithLabelLayer = () => <Example\n  width={360}\n  height={180}\n  padding={8}\n  data={regions}\n  config={{ paddingInner: 8 }}\n  labels\n/>;",
+          "template": [
+            "const WithLabelLayer = () => <Example",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n  width={360}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n  height={180}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n  padding={8}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n  data={regions}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "config",
+              "text": "\n  config={{ paddingInner: 8 }}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "labels",
+                "width",
+                "height",
+                "padding",
+                "data",
+                "config"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n  labels\n/>;"
+          ]
+        },
+        "plots-heatmap--correlation-matrix": {
+          "id": "plots-heatmap--correlation-matrix",
+          "name": "Correlation Matrix",
+          "snippet": "const CorrelationMatrix = () => <CorrelationMatrixExample />;",
+          "template": [
+            "const CorrelationMatrix = () => <CorrelationMatrixExample />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}
