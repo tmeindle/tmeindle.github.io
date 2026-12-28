@@ -1,0 +1,842 @@
+{
+  "components": {
+    "base-basepopover": {
+      "id": "base-basepopover",
+      "path": "./src/components/BasePopover/stories/BasePopover.stories.tsx",
+      "name": "BasePopover",
+      "description": "Button-owned, nonmodal dialog for interactive content.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "BasePopover",
+        "exportName": "BasePopover",
+        "filePath": "src/components/BasePopover/index.ts",
+        "props": {
+          "trigger": {
+            "name": "trigger",
+            "required": true,
+            "type": {
+              "name": "(props: PopoverTriggerProps) => ReactNode"
+            },
+            "description": "Spread the complete bundle on a button.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BasePopoverProps",
+              "fileName": "src/components/BasePopover/BasePopover.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BasePopoverProps",
+                "fileName": "src/components/BasePopover/BasePopover.tsx"
+              }
+            ]
+          },
+          "triggerId": {
+            "name": "triggerId",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BasePopoverProps",
+              "fileName": "src/components/BasePopover/BasePopover.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BasePopoverProps",
+                "fileName": "src/components/BasePopover/BasePopover.tsx"
+              }
+            ]
+          },
+          "content": {
+            "name": "content",
+            "required": true,
+            "type": {
+              "name": "(props: PopoverContentProps) => ReactNode"
+            },
+            "description": "Rendered while open. Actions decide when to close.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BasePopoverProps",
+              "fileName": "src/components/BasePopover/BasePopover.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BasePopoverProps",
+                "fileName": "src/components/BasePopover/BasePopover.tsx"
+              }
+            ]
+          },
+          "open": {
+            "name": "open",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Controlled visibility.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BasePopoverProps",
+              "fileName": "src/components/BasePopover/BasePopover.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BasePopoverProps",
+                "fileName": "src/components/BasePopover/BasePopover.tsx"
+              }
+            ]
+          },
+          "defaultOpen": {
+            "name": "defaultOpen",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Initial uncontrolled visibility.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BasePopoverProps",
+              "fileName": "src/components/BasePopover/BasePopover.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BasePopoverProps",
+                "fileName": "src/components/BasePopover/BasePopover.tsx"
+              }
+            ]
+          },
+          "onOpenChange": {
+            "name": "onOpenChange",
+            "required": false,
+            "type": {
+              "name": "(open: boolean, reason: PopoverOpenChangeReason) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BasePopoverProps",
+              "fileName": "src/components/BasePopover/BasePopover.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BasePopoverProps",
+                "fileName": "src/components/BasePopover/BasePopover.tsx"
+              }
+            ]
+          },
+          "initialFocusRef": {
+            "name": "initialFocusRef",
+            "required": false,
+            "type": {
+              "name": "RefObject<HTMLElement | null>"
+            },
+            "description": "Preferred focus destination inside the dialog, including a static element with tabIndex=-1.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BasePopoverProps",
+              "fileName": "src/components/BasePopover/BasePopover.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BasePopoverProps",
+                "fileName": "src/components/BasePopover/BasePopover.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Class on the trigger wrapper, which also receives the forwarded ref.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BasePopoverProps",
+              "fileName": "src/components/BasePopover/BasePopover.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BasePopoverProps",
+                "fileName": "src/components/BasePopover/BasePopover.tsx"
+              }
+            ]
+          },
+          "popoverClassName": {
+            "name": "popoverClassName",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Class on the positioned dialog.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BasePopoverProps",
+              "fileName": "src/components/BasePopover/BasePopover.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BasePopoverProps",
+                "fileName": "src/components/BasePopover/BasePopover.tsx"
+              }
+            ]
+          },
+          "renderPopup": {
+            "name": "renderPopup",
+            "required": false,
+            "type": {
+              "name": "(props: BasePopupProps) => ReactNode"
+            },
+            "description": "Presentation slot. Forward the supplied props to BasePopup or a styled Popup.",
+            "defaultValue": {
+              "value": "(props) => <BasePopup {...props} />"
+            },
+            "parent": {
+              "name": "BasePopoverProps",
+              "fileName": "src/components/BasePopover/BasePopover.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BasePopoverProps",
+                "fileName": "src/components/BasePopover/BasePopover.tsx"
+              }
+            ]
+          },
+          "placement": {
+            "name": "placement",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"auto\" | \"auto-start\" | \"auto-end\" | \"top-start\" | \"top-end\" | \"bottom-start\" | \"bottom-end\" | \"right-start\" | \"right-end\" | \"left-start\" | \"left-end\" | \"bottom\" | \"left\" | \"right\" | \"top\"",
+              "value": [
+                {
+                  "value": "\"auto\""
+                },
+                {
+                  "value": "\"auto-start\""
+                },
+                {
+                  "value": "\"auto-end\""
+                },
+                {
+                  "value": "\"top-start\""
+                },
+                {
+                  "value": "\"top-end\""
+                },
+                {
+                  "value": "\"bottom-start\""
+                },
+                {
+                  "value": "\"bottom-end\""
+                },
+                {
+                  "value": "\"right-start\""
+                },
+                {
+                  "value": "\"right-end\""
+                },
+                {
+                  "value": "\"left-start\""
+                },
+                {
+                  "value": "\"left-end\""
+                },
+                {
+                  "value": "\"bottom\""
+                },
+                {
+                  "value": "\"left\""
+                },
+                {
+                  "value": "\"right\""
+                },
+                {
+                  "value": "\"top\""
+                }
+              ]
+            },
+            "description": "Preferred placement of the popup relative to the anchor.\nPopper.js may switch to the opposite side when there is insufficient\nviewport space on the preferred side.",
+            "defaultValue": {
+              "value": "'bottom-start'"
+            },
+            "parent": {
+              "name": "BasePopupProps",
+              "fileName": "src/components/BasePopup/BasePopup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BasePopupProps",
+                "fileName": "src/components/BasePopup/BasePopup.tsx"
+              }
+            ]
+          },
+          "offset": {
+            "name": "offset",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Distance (in pixels) between the popup and the anchor element.",
+            "defaultValue": {
+              "value": "6"
+            },
+            "parent": {
+              "name": "BasePopupProps",
+              "fileName": "src/components/BasePopup/BasePopup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BasePopupProps",
+                "fileName": "src/components/BasePopup/BasePopup.tsx"
+              }
+            ]
+          },
+          "flip": {
+            "name": "flip",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Automatically flip the popup to the opposite side when it would overflow\nthe viewport.",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "BasePopupProps",
+              "fileName": "src/components/BasePopup/BasePopup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BasePopupProps",
+                "fileName": "src/components/BasePopup/BasePopup.tsx"
+              }
+            ]
+          },
+          "shift": {
+            "name": "shift",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Shift the popup along both viewport axes to reduce overflow while preserving Popper tethering.",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "BasePopupProps",
+              "fileName": "src/components/BasePopup/BasePopup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BasePopupProps",
+                "fileName": "src/components/BasePopup/BasePopup.tsx"
+              }
+            ]
+          },
+          "showArrow": {
+            "name": "showArrow",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Show a directional arrow pointing from the popup toward the anchor.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "BasePopupProps",
+              "fileName": "src/components/BasePopup/BasePopup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BasePopupProps",
+                "fileName": "src/components/BasePopup/BasePopup.tsx"
+              }
+            ]
+          },
+          "aria-label": {
+            "name": "aria-label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BasePopupProps",
+              "fileName": "src/components/BasePopup/BasePopup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BasePopupProps",
+                "fileName": "src/components/BasePopup/BasePopup.tsx"
+              }
+            ]
+          },
+          "aria-labelledby": {
+            "name": "aria-labelledby",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BasePopupProps",
+              "fileName": "src/components/BasePopup/BasePopup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BasePopupProps",
+                "fileName": "src/components/BasePopup/BasePopup.tsx"
+              }
+            ]
+          },
+          "aria-describedby": {
+            "name": "aria-describedby",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BasePopupProps",
+              "fileName": "src/components/BasePopup/BasePopup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BasePopupProps",
+                "fileName": "src/components/BasePopup/BasePopup.tsx"
+              }
+            ]
+          },
+          "lang": {
+            "name": "lang",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Surface language, including its name. Generated targets default to the declarative source language; eligible explicit targets inherit their own language. Empty marks an unknown language.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BasePopupProps",
+              "fileName": "src/components/BasePopup/BasePopup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BasePopupProps",
+                "fileName": "src/components/BasePopup/BasePopup.tsx"
+              }
+            ]
+          },
+          "id": {
+            "name": "id",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "HTML `id` for the popup element. Useful for `aria-controls` / `aria-describedby`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BasePopupProps",
+              "fileName": "src/components/BasePopup/BasePopup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BasePopupProps",
+                "fileName": "src/components/BasePopup/BasePopup.tsx"
+              }
+            ]
+          },
+          "portalTarget": {
+            "name": "portalTarget",
+            "required": false,
+            "type": {
+              "name": "HTMLElement"
+            },
+            "description": "Target for the portal container. The default is the anchor's tree scope (its native body, or an HTML insertion\ncontext beside the anchor in a bodyless document).\nWhen rendered within a modal, the target remains in that modal's composed subtree. For an assigned light-DOM\nanchor, the shared host stays in the anchor's document ID tree and uses the same slot so native ID references\nresolve while popup controls remain available inside the modal. An explicit target in another tree scope is ignored.\nPopups sharing a target and slot use one overlay div. Manual slots share by physical slot identity.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BasePopupProps",
+              "fileName": "src/components/BasePopup/BasePopup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BasePopupProps",
+                "fileName": "src/components/BasePopup/BasePopup.tsx"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLDivElement> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/utilities/forwardRef/index.ts"
+              }
+            ]
+          },
+          "key": {
+            "name": "key",
+            "required": false,
+            "type": {
+              "name": "Key | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Attributes",
+              "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Attributes",
+                "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "trigger": {
+          "name": "trigger",
+          "description": "Spread the complete bundle on a button.",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(props: PopoverTriggerProps) => ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "(props: PopoverTriggerProps) => ReactNode"
+            }
+          }
+        },
+        "triggerId": {
+          "name": "triggerId",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "content": {
+          "name": "content",
+          "description": "Rendered while open. Actions decide when to close.",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(props: PopoverContentProps) => ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "(props: PopoverContentProps) => ReactNode"
+            }
+          }
+        },
+        "open": {
+          "name": "open",
+          "description": "Controlled visibility.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "defaultOpen": {
+          "name": "defaultOpen",
+          "description": "Initial uncontrolled visibility.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "onOpenChange": {
+          "name": "onOpenChange",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(open: boolean, reason: PopoverOpenChangeReason) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(open: boolean, reason: PopoverOpenChangeReason) => void"
+            }
+          }
+        },
+        "initialFocusRef": {
+          "name": "initialFocusRef",
+          "description": "Preferred focus destination inside the dialog, including a static element with tabIndex=-1.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "RefObject<HTMLElement | null>"
+          },
+          "table": {
+            "type": {
+              "summary": "RefObject<HTMLElement | null>"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "Class on the trigger wrapper, which also receives the forwarded ref.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "popoverClassName": {
+          "name": "popoverClassName",
+          "description": "Class on the positioned dialog.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "renderPopup": {
+          "name": "renderPopup",
+          "description": "Presentation slot. Forward the supplied props to BasePopup or a styled Popup.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(props: BasePopupProps) => ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "(props: BasePopupProps) => ReactNode"
+            },
+            "defaultValue": {
+              "summary": "(props) => <BasePopup {...props} />"
+            }
+          }
+        },
+        "placement": {
+          "name": "placement",
+          "description": "Preferred placement of the popup relative to the anchor.\nPopper.js may switch to the opposite side when there is insufficient\nviewport space on the preferred side.",
+          "type": {
+            "required": false,
+            "raw": "\"auto\" | \"auto-start\" | \"auto-end\" | \"top-start\" | \"top-end\" | \"bottom-start\" | \"bottom-end\" | \"right-start\" | \"right-end\" | \"left-start\" | \"left-end\" | \"bottom\" | \"left\" | \"right\" | \"top\"",
+            "name": "enum",
+            "value": [
+              "auto",
+              "auto-start",
+              "auto-end",
+              "top-start",
+              "top-end",
+              "bottom-start",
+              "bottom-end",
+              "right-start",
+              "right-end",
+              "left-start",
+              "left-end",
+              "bottom",
+              "left",
+              "right",
+              "top"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"auto\" | \"auto-start\" | \"auto-end\" | \"top-start\" | \"top-end\" | \"bottom-start\" | \"bottom-end\" | \"right-start\" | \"right-end\" | \"left-start\" | \"left-end\" | \"bottom\" | \"left\" | \"right\" | \"top\""
+            },
+            "defaultValue": {
+              "summary": "'bottom-start'"
+            }
+          }
+        },
+        "offset": {
+          "name": "offset",
+          "description": "Distance (in pixels) between the popup and the anchor element.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "6"
+            }
+          }
+        },
+        "flip": {
+          "name": "flip",
+          "description": "Automatically flip the popup to the opposite side when it would overflow\nthe viewport.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "shift": {
+          "name": "shift",
+          "description": "Shift the popup along both viewport axes to reduce overflow while preserving Popper tethering.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "showArrow": {
+          "name": "showArrow",
+          "description": "Show a directional arrow pointing from the popup toward the anchor.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "aria-label": {
+          "name": "aria-label",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-labelledby": {
+          "name": "aria-labelledby",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-describedby": {
+          "name": "aria-describedby",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "lang": {
+          "name": "lang",
+          "description": "Surface language, including its name. Generated targets default to the declarative source language; eligible explicit targets inherit their own language. Empty marks an unknown language.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "id": {
+          "name": "id",
+          "description": "HTML `id` for the popup element. Useful for `aria-controls` / `aria-describedby`.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "portalTarget": {
+          "name": "portalTarget",
+          "description": "Target for the portal container. The default is the anchor's tree scope (its native body, or an HTML insertion\ncontext beside the anchor in a bodyless document).\nWhen rendered within a modal, the target remains in that modal's composed subtree. For an assigned light-DOM\nanchor, the shared host stays in the anchor's document ID tree and uses the same slot so native ID references\nresolve while popup controls remain available inside the modal. An explicit target in another tree scope is ignored.\nPopups sharing a target and slot use one overlay div. Manual slots share by physical slot identity.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "HTMLElement"
+          },
+          "table": {
+            "type": {
+              "summary": "HTMLElement"
+            }
+          }
+        },
+        "ref": {
+          "name": "ref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLDivElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLDivElement> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

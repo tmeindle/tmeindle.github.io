@@ -1,0 +1,1200 @@
+{
+  "components": {
+    "components-spinbutton": {
+      "id": "components-spinbutton",
+      "path": "./src/components/SpinButton/stories/SpinButton.stories.tsx",
+      "name": "SpinButton",
+      "description": "Styled spin button — renders `BaseNumberInput` with size-based styles.",
+      "jsDocTags": {
+        "example": [
+          "```tsx\n<SpinButton\n  aria-label=\"Quantity\"\n  value={qty}\n  onChange={setQty}\n  min={0}\n  max={99}\n  size=\"md\"\n/>\n```"
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "SpinButton",
+        "exportName": "SpinButton",
+        "filePath": "src/components/SpinButton/SpinButton.tsx",
+        "props": {
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"sm\" | \"md\" | \"lg\"",
+              "value": [
+                {
+                  "value": "\"sm\""
+                },
+                {
+                  "value": "\"md\""
+                },
+                {
+                  "value": "\"lg\""
+                }
+              ]
+            },
+            "description": "Size variant — controls font size and button/input dimensions.",
+            "defaultValue": {
+              "value": "'md'"
+            },
+            "parent": {
+              "name": "SpinButtonProps",
+              "fileName": "src/components/SpinButton/SpinButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SpinButtonProps",
+                "fileName": "src/components/SpinButton/SpinButton.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS class applied to the root wrapper.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SpinButtonProps",
+              "fileName": "src/components/SpinButton/SpinButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SpinButtonProps",
+                "fileName": "src/components/SpinButton/SpinButton.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "Inline styles applied to the root wrapper.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SpinButtonProps",
+              "fileName": "src/components/SpinButton/SpinButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SpinButtonProps",
+                "fileName": "src/components/SpinButton/SpinButton.tsx"
+              }
+            ]
+          },
+          "value": {
+            "name": "value",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Controlled value. Omit (or pass `defaultValue`) for uncontrolled usage.\nDisplay and submission project the supplied value onto the current bounds\nand step without emitting onChange or replacing the owner's stored value.\nBounds remain reachable even when the maximum is not a step multiple.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseSpinButtonProps",
+              "fileName": "../ui-base/src/components/BaseSpinButton/BaseSpinButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSpinButtonProps",
+                "fileName": "../ui-base/src/components/BaseSpinButton/BaseSpinButton.tsx"
+              }
+            ]
+          },
+          "defaultValue": {
+            "name": "defaultValue",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Initial value for uncontrolled usage.",
+            "defaultValue": {
+              "value": "0"
+            },
+            "parent": {
+              "name": "BaseSpinButtonProps",
+              "fileName": "../ui-base/src/components/BaseSpinButton/BaseSpinButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSpinButtonProps",
+                "fileName": "../ui-base/src/components/BaseSpinButton/BaseSpinButton.tsx"
+              }
+            ]
+          },
+          "min": {
+            "name": "min",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Minimum allowed value.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseSpinButtonProps",
+              "fileName": "../ui-base/src/components/BaseSpinButton/BaseSpinButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSpinButtonProps",
+                "fileName": "../ui-base/src/components/BaseSpinButton/BaseSpinButton.tsx"
+              }
+            ]
+          },
+          "max": {
+            "name": "max",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Maximum allowed value.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseSpinButtonProps",
+              "fileName": "../ui-base/src/components/BaseSpinButton/BaseSpinButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSpinButtonProps",
+                "fileName": "../ui-base/src/components/BaseSpinButton/BaseSpinButton.tsx"
+              }
+            ]
+          },
+          "step": {
+            "name": "step",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Positive finite increment for arrow key / button presses. Other values use 1.\nSteps retain JavaScript's numeric precision at the current value's magnitude.",
+            "defaultValue": {
+              "value": "1"
+            },
+            "parent": {
+              "name": "BaseSpinButtonProps",
+              "fileName": "../ui-base/src/components/BaseSpinButton/BaseSpinButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSpinButtonProps",
+                "fileName": "../ui-base/src/components/BaseSpinButton/BaseSpinButton.tsx"
+              }
+            ]
+          },
+          "pageStep": {
+            "name": "pageStep",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Large step increment used for Page Up / Page Down.",
+            "defaultValue": {
+              "value": "10"
+            },
+            "parent": {
+              "name": "BaseSpinButtonProps",
+              "fileName": "../ui-base/src/components/BaseSpinButton/BaseSpinButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSpinButtonProps",
+                "fileName": "../ui-base/src/components/BaseSpinButton/BaseSpinButton.tsx"
+              }
+            ]
+          },
+          "disabled": {
+            "name": "disabled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Disables the spin button.\nSets `aria-disabled` and prevents interaction.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseSpinButtonProps",
+              "fileName": "../ui-base/src/components/BaseSpinButton/BaseSpinButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSpinButtonProps",
+                "fileName": "../ui-base/src/components/BaseSpinButton/BaseSpinButton.tsx"
+              }
+            ]
+          },
+          "readOnly": {
+            "name": "readOnly",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Whether the field is read-only.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseSpinButtonProps",
+              "fileName": "../ui-base/src/components/BaseSpinButton/BaseSpinButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSpinButtonProps",
+                "fileName": "../ui-base/src/components/BaseSpinButton/BaseSpinButton.tsx"
+              }
+            ]
+          },
+          "onChange": {
+            "name": "onChange",
+            "required": false,
+            "type": {
+              "name": "(value: number) => void"
+            },
+            "description": "Called when the value changes.\nReceives the new clamped numeric value.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseSpinButtonProps",
+              "fileName": "../ui-base/src/components/BaseSpinButton/BaseSpinButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSpinButtonProps",
+                "fileName": "../ui-base/src/components/BaseSpinButton/BaseSpinButton.tsx"
+              }
+            ]
+          },
+          "formatValue": {
+            "name": "formatValue",
+            "required": false,
+            "type": {
+              "name": "(value: number) => string"
+            },
+            "description": "Formats the value for display in the text field.",
+            "defaultValue": {
+              "value": "`String(value)`"
+            },
+            "parent": {
+              "name": "BaseSpinButtonProps",
+              "fileName": "../ui-base/src/components/BaseSpinButton/BaseSpinButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSpinButtonProps",
+                "fileName": "../ui-base/src/components/BaseSpinButton/BaseSpinButton.tsx"
+              }
+            ]
+          },
+          "parseValue": {
+            "name": "parseValue",
+            "required": false,
+            "type": {
+              "name": "(text: string) => number"
+            },
+            "description": "Parses user text input back to a number.\nReturn `NaN` to reject the input and keep the previous value.",
+            "defaultValue": {
+              "value": "`parseFloat(text)`"
+            },
+            "parent": {
+              "name": "BaseSpinButtonProps",
+              "fileName": "../ui-base/src/components/BaseSpinButton/BaseSpinButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSpinButtonProps",
+                "fileName": "../ui-base/src/components/BaseSpinButton/BaseSpinButton.tsx"
+              }
+            ]
+          },
+          "aria-valuetext": {
+            "name": "aria-valuetext",
+            "required": false,
+            "type": {
+              "name": "string | ((value: number) => string) | undefined"
+            },
+            "description": "Human-readable text for the current value announced by screen readers.\nE.g. \"50 percent\" instead of just \"50\".",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseSpinButtonProps",
+              "fileName": "../ui-base/src/components/BaseSpinButton/BaseSpinButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSpinButtonProps",
+                "fileName": "../ui-base/src/components/BaseSpinButton/BaseSpinButton.tsx"
+              }
+            ]
+          },
+          "aria-label": {
+            "name": "aria-label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Accessible label.\nSupply a native associated label, `aria-label`, or `aria-labelledby` (WCAG 4.1.2).",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseSpinButtonProps",
+              "fileName": "../ui-base/src/components/BaseSpinButton/BaseSpinButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSpinButtonProps",
+                "fileName": "../ui-base/src/components/BaseSpinButton/BaseSpinButton.tsx"
+              }
+            ]
+          },
+          "aria-labelledby": {
+            "name": "aria-labelledby",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseSpinButtonProps",
+              "fileName": "../ui-base/src/components/BaseSpinButton/BaseSpinButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSpinButtonProps",
+                "fileName": "../ui-base/src/components/BaseSpinButton/BaseSpinButton.tsx"
+              }
+            ]
+          },
+          "aria-describedby": {
+            "name": "aria-describedby",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseSpinButtonProps",
+              "fileName": "../ui-base/src/components/BaseSpinButton/BaseSpinButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSpinButtonProps",
+                "fileName": "../ui-base/src/components/BaseSpinButton/BaseSpinButton.tsx"
+              }
+            ]
+          },
+          "aria-invalid": {
+            "name": "aria-invalid",
+            "required": false,
+            "type": {
+              "name": "boolean | \"true\" | \"false\" | \"grammar\" | \"spelling\" | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseSpinButtonProps",
+              "fileName": "../ui-base/src/components/BaseSpinButton/BaseSpinButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSpinButtonProps",
+                "fileName": "../ui-base/src/components/BaseSpinButton/BaseSpinButton.tsx"
+              }
+            ]
+          },
+          "id": {
+            "name": "id",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "HTML `id` attribute.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseSpinButtonProps",
+              "fileName": "../ui-base/src/components/BaseSpinButton/BaseSpinButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSpinButtonProps",
+                "fileName": "../ui-base/src/components/BaseSpinButton/BaseSpinButton.tsx"
+              }
+            ]
+          },
+          "name": {
+            "name": "name",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "HTML `name` — set on the hidden `<input>` for form submission.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseSpinButtonProps",
+              "fileName": "../ui-base/src/components/BaseSpinButton/BaseSpinButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSpinButtonProps",
+                "fileName": "../ui-base/src/components/BaseSpinButton/BaseSpinButton.tsx"
+              }
+            ]
+          },
+          "form": {
+            "name": "form",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Associates the input with a `<form>` by ID.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseSpinButtonProps",
+              "fileName": "../ui-base/src/components/BaseSpinButton/BaseSpinButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSpinButtonProps",
+                "fileName": "../ui-base/src/components/BaseSpinButton/BaseSpinButton.tsx"
+              }
+            ]
+          },
+          "required": {
+            "name": "required",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Whether the field is required.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseSpinButtonProps",
+              "fileName": "../ui-base/src/components/BaseSpinButton/BaseSpinButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSpinButtonProps",
+                "fileName": "../ui-base/src/components/BaseSpinButton/BaseSpinButton.tsx"
+              }
+            ]
+          },
+          "tabIndex": {
+            "name": "tabIndex",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Tab index override.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseSpinButtonProps",
+              "fileName": "../ui-base/src/components/BaseSpinButton/BaseSpinButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSpinButtonProps",
+                "fileName": "../ui-base/src/components/BaseSpinButton/BaseSpinButton.tsx"
+              }
+            ]
+          },
+          "inputMode": {
+            "name": "inputMode",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"decimal\" | \"email\" | \"none\" | \"numeric\" | \"search\" | \"tel\" | \"text\" | \"url\"",
+              "value": [
+                {
+                  "value": "\"decimal\""
+                },
+                {
+                  "value": "\"email\""
+                },
+                {
+                  "value": "\"none\""
+                },
+                {
+                  "value": "\"numeric\""
+                },
+                {
+                  "value": "\"search\""
+                },
+                {
+                  "value": "\"tel\""
+                },
+                {
+                  "value": "\"text\""
+                },
+                {
+                  "value": "\"url\""
+                }
+              ]
+            },
+            "description": "Virtual keyboard hint. Use `text` for custom syntax or signs unavailable on a decimal keypad.",
+            "defaultValue": {
+              "value": "'decimal'"
+            },
+            "parent": {
+              "name": "BaseSpinButtonProps",
+              "fileName": "../ui-base/src/components/BaseSpinButton/BaseSpinButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSpinButtonProps",
+                "fileName": "../ui-base/src/components/BaseSpinButton/BaseSpinButton.tsx"
+              }
+            ]
+          },
+          "onFocus": {
+            "name": "onFocus",
+            "required": false,
+            "type": {
+              "name": "FocusEventHandler<HTMLInputElement>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseSpinButtonProps",
+              "fileName": "../ui-base/src/components/BaseSpinButton/BaseSpinButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSpinButtonProps",
+                "fileName": "../ui-base/src/components/BaseSpinButton/BaseSpinButton.tsx"
+              }
+            ]
+          },
+          "onBlur": {
+            "name": "onBlur",
+            "required": false,
+            "type": {
+              "name": "FocusEventHandler<HTMLInputElement>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseSpinButtonProps",
+              "fileName": "../ui-base/src/components/BaseSpinButton/BaseSpinButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSpinButtonProps",
+                "fileName": "../ui-base/src/components/BaseSpinButton/BaseSpinButton.tsx"
+              }
+            ]
+          },
+          "onHoverStart": {
+            "name": "onHoverStart",
+            "required": false,
+            "type": {
+              "name": "(e: HoverEvent) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseSpinButtonProps",
+              "fileName": "../ui-base/src/components/BaseSpinButton/BaseSpinButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSpinButtonProps",
+                "fileName": "../ui-base/src/components/BaseSpinButton/BaseSpinButton.tsx"
+              }
+            ]
+          },
+          "onHoverEnd": {
+            "name": "onHoverEnd",
+            "required": false,
+            "type": {
+              "name": "(e: HoverEvent) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseSpinButtonProps",
+              "fileName": "../ui-base/src/components/BaseSpinButton/BaseSpinButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSpinButtonProps",
+                "fileName": "../ui-base/src/components/BaseSpinButton/BaseSpinButton.tsx"
+              }
+            ]
+          },
+          "onHoverChange": {
+            "name": "onHoverChange",
+            "required": false,
+            "type": {
+              "name": "(isHovering: boolean) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseSpinButtonProps",
+              "fileName": "../ui-base/src/components/BaseSpinButton/BaseSpinButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSpinButtonProps",
+                "fileName": "../ui-base/src/components/BaseSpinButton/BaseSpinButton.tsx"
+              }
+            ]
+          },
+          "onFocusChange": {
+            "name": "onFocusChange",
+            "required": false,
+            "type": {
+              "name": "(isFocused: boolean) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseSpinButtonProps",
+              "fileName": "../ui-base/src/components/BaseSpinButton/BaseSpinButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSpinButtonProps",
+                "fileName": "../ui-base/src/components/BaseSpinButton/BaseSpinButton.tsx"
+              }
+            ]
+          },
+          "onFocusVisibleChange": {
+            "name": "onFocusVisibleChange",
+            "required": false,
+            "type": {
+              "name": "(isFocusVisible: boolean) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseSpinButtonProps",
+              "fileName": "../ui-base/src/components/BaseSpinButton/BaseSpinButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSpinButtonProps",
+                "fileName": "../ui-base/src/components/BaseSpinButton/BaseSpinButton.tsx"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLInputElement> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../ui-base/src/utilities/forwardRef/index.ts"
+              }
+            ]
+          },
+          "key": {
+            "name": "key",
+            "required": false,
+            "type": {
+              "name": "Key | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Attributes",
+              "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Attributes",
+                "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "size": {
+          "name": "size",
+          "description": "Size variant — controls font size and button/input dimensions.",
+          "type": {
+            "required": false,
+            "raw": "\"sm\" | \"md\" | \"lg\"",
+            "name": "enum",
+            "value": [
+              "sm",
+              "md",
+              "lg"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"sm\" | \"md\" | \"lg\""
+            },
+            "defaultValue": {
+              "summary": "'md'"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "CSS class applied to the root wrapper.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "Inline styles applied to the root wrapper.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "value": {
+          "name": "value",
+          "description": "Controlled value. Omit (or pass `defaultValue`) for uncontrolled usage.\nDisplay and submission project the supplied value onto the current bounds\nand step without emitting onChange or replacing the owner's stored value.\nBounds remain reachable even when the maximum is not a step multiple.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "defaultValue": {
+          "name": "defaultValue",
+          "description": "Initial value for uncontrolled usage.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "0"
+            }
+          }
+        },
+        "min": {
+          "name": "min",
+          "description": "Minimum allowed value.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "max": {
+          "name": "max",
+          "description": "Maximum allowed value.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "step": {
+          "name": "step",
+          "description": "Positive finite increment for arrow key / button presses. Other values use 1.\nSteps retain JavaScript's numeric precision at the current value's magnitude.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "1"
+            }
+          }
+        },
+        "pageStep": {
+          "name": "pageStep",
+          "description": "Large step increment used for Page Up / Page Down.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "10"
+            }
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "description": "Disables the spin button.\nSets `aria-disabled` and prevents interaction.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "readOnly": {
+          "name": "readOnly",
+          "description": "Whether the field is read-only.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "onChange": {
+          "name": "onChange",
+          "description": "Called when the value changes.\nReceives the new clamped numeric value.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(value: number) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(value: number) => void"
+            }
+          }
+        },
+        "formatValue": {
+          "name": "formatValue",
+          "description": "Formats the value for display in the text field.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(value: number) => string"
+          },
+          "table": {
+            "type": {
+              "summary": "(value: number) => string"
+            },
+            "defaultValue": {
+              "summary": "`String(value)`"
+            }
+          }
+        },
+        "parseValue": {
+          "name": "parseValue",
+          "description": "Parses user text input back to a number.\nReturn `NaN` to reject the input and keep the previous value.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(text: string) => number"
+          },
+          "table": {
+            "type": {
+              "summary": "(text: string) => number"
+            },
+            "defaultValue": {
+              "summary": "`parseFloat(text)`"
+            }
+          }
+        },
+        "aria-valuetext": {
+          "name": "aria-valuetext",
+          "description": "Human-readable text for the current value announced by screen readers.\nE.g. \"50 percent\" instead of just \"50\".",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "string | ((value: number) => string) | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "string | ((value: number) => string) | undefined"
+            }
+          }
+        },
+        "aria-label": {
+          "name": "aria-label",
+          "description": "Accessible label.\nSupply a native associated label, `aria-label`, or `aria-labelledby` (WCAG 4.1.2).",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-labelledby": {
+          "name": "aria-labelledby",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-describedby": {
+          "name": "aria-describedby",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-invalid": {
+          "name": "aria-invalid",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "boolean | \"true\" | \"false\" | \"grammar\" | \"spelling\" | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean | \"true\" | \"false\" | \"grammar\" | \"spelling\" | undefined"
+            }
+          }
+        },
+        "id": {
+          "name": "id",
+          "description": "HTML `id` attribute.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "name": {
+          "name": "name",
+          "description": "HTML `name` — set on the hidden `<input>` for form submission.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "form": {
+          "name": "form",
+          "description": "Associates the input with a `<form>` by ID.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "required": {
+          "name": "required",
+          "description": "Whether the field is required.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "tabIndex": {
+          "name": "tabIndex",
+          "description": "Tab index override.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "inputMode": {
+          "name": "inputMode",
+          "description": "Virtual keyboard hint. Use `text` for custom syntax or signs unavailable on a decimal keypad.",
+          "type": {
+            "required": false,
+            "raw": "\"decimal\" | \"email\" | \"none\" | \"numeric\" | \"search\" | \"tel\" | \"text\" | \"url\"",
+            "name": "enum",
+            "value": [
+              "decimal",
+              "email",
+              "none",
+              "numeric",
+              "search",
+              "tel",
+              "text",
+              "url"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"decimal\" | \"email\" | \"none\" | \"numeric\" | \"search\" | \"tel\" | \"text\" | \"url\""
+            },
+            "defaultValue": {
+              "summary": "'decimal'"
+            }
+          }
+        },
+        "onFocus": {
+          "name": "onFocus",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "FocusEventHandler<HTMLInputElement>"
+          },
+          "table": {
+            "type": {
+              "summary": "FocusEventHandler<HTMLInputElement>"
+            }
+          }
+        },
+        "onBlur": {
+          "name": "onBlur",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "FocusEventHandler<HTMLInputElement>"
+          },
+          "table": {
+            "type": {
+              "summary": "FocusEventHandler<HTMLInputElement>"
+            }
+          }
+        },
+        "onHoverStart": {
+          "name": "onHoverStart",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(e: HoverEvent) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(e: HoverEvent) => void"
+            }
+          }
+        },
+        "onHoverEnd": {
+          "name": "onHoverEnd",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(e: HoverEvent) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(e: HoverEvent) => void"
+            }
+          }
+        },
+        "onHoverChange": {
+          "name": "onHoverChange",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(isHovering: boolean) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(isHovering: boolean) => void"
+            }
+          }
+        },
+        "onFocusChange": {
+          "name": "onFocusChange",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(isFocused: boolean) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(isFocused: boolean) => void"
+            }
+          }
+        },
+        "onFocusVisibleChange": {
+          "name": "onFocusVisibleChange",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(isFocusVisible: boolean) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(isFocusVisible: boolean) => void"
+            }
+          }
+        },
+        "ref": {
+          "name": "ref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLInputElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLInputElement> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

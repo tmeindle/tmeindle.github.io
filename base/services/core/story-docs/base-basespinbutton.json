@@ -1,0 +1,358 @@
+{
+  "components": {
+    "base-basespinbutton": {
+      "id": "base-basespinbutton",
+      "name": "BaseSpinButton",
+      "path": "./src/components/BaseSpinButton/stories/BaseSpinButton.stories.tsx",
+      "import": "import { BaseSpinButton } from 'ui-base';",
+      "stories": {
+        "base-basespinbutton--default": {
+          "id": "base-basespinbutton--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <BaseSpinButton\n    aria-label=\"Quantity\"\n    defaultValue={0}\n    min={0}\n    max={100}\n    step={1}\n  />\n);",
+          "template": [
+            "const Default = () => (\n  <BaseSpinButton",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Quantity\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "min",
+              "text": "\n    min={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": "\n    max={100}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "step",
+              "text": "\n    step={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "defaultValue",
+                "min",
+                "max",
+                "step"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "base-basespinbutton--with-min-max": {
+          "id": "base-basespinbutton--with-min-max",
+          "name": "With Min Max",
+          "snippet": "const WithMinMax = () => (\n  <BaseSpinButton\n    aria-label=\"Price\"\n    defaultValue={50}\n    min={0}\n    max={100}\n    step={5}\n  />\n);",
+          "template": [
+            "const WithMinMax = () => (\n  <BaseSpinButton",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Price\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue={50}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "min",
+              "text": "\n    min={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": "\n    max={100}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "step",
+              "text": "\n    step={5}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "defaultValue",
+                "min",
+                "max",
+                "step"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "base-basespinbutton--decimal-step": {
+          "id": "base-basespinbutton--decimal-step",
+          "name": "Decimal Step",
+          "snippet": "const DecimalStep = () => (\n  <BaseSpinButton\n    aria-label=\"Weight (kg)\"\n    defaultValue={1.0}\n    min={0}\n    max={10}\n    step={0.1}\n    inputMode=\"decimal\"\n  />\n);",
+          "template": [
+            "const DecimalStep = () => (\n  <BaseSpinButton",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Weight (kg)\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue={1.0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "min",
+              "text": "\n    min={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": "\n    max={10}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "step",
+              "text": "\n    step={0.1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "inputMode",
+              "text": "\n    inputMode=\"decimal\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "defaultValue",
+                "min",
+                "max",
+                "step",
+                "inputMode"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "base-basespinbutton--disabled": {
+          "id": "base-basespinbutton--disabled",
+          "name": "Disabled",
+          "snippet": "const Disabled = () => (\n  <BaseSpinButton aria-label=\"Disabled field\" defaultValue={42} disabled />\n);",
+          "template": [
+            "const Disabled = () => (\n  <BaseSpinButton",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Disabled field\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": " defaultValue={42}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "defaultValue",
+                "disabled"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "base-basespinbutton--read-only": {
+          "id": "base-basespinbutton--read-only",
+          "name": "Read Only",
+          "snippet": "const ReadOnly = () => (\n  <BaseSpinButton aria-label=\"Read-only field\" defaultValue={7} readOnly />\n);",
+          "template": [
+            "const ReadOnly = () => (\n  <BaseSpinButton",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Read-only field\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": " defaultValue={7}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "readOnly",
+              "text": " readOnly",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "defaultValue",
+                "readOnly"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "base-basespinbutton--controlled": {
+          "id": "base-basespinbutton--controlled",
+          "name": "Controlled",
+          "snippet": "const Controlled = () => <ControlledTemplate />;",
+          "template": [
+            "const Controlled = () => <ControlledTemplate />;"
+          ]
+        },
+        "base-basespinbutton--formatted-value": {
+          "id": "base-basespinbutton--formatted-value",
+          "name": "Formatted Value",
+          "snippet": "const FormattedValue = () => <FormattedTemplate />;",
+          "template": [
+            "const FormattedValue = () => <FormattedTemplate />;"
+          ]
+        },
+        "base-basespinbutton--native-label": {
+          "id": "base-basespinbutton--native-label",
+          "name": "Native Label",
+          "snippet": "const NativeLabel = () => <NativeLabelTemplate defaultValue={1.5} step={0.25} />;",
+          "template": [
+            "const NativeLabel = () => <NativeLabelTemplate",
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": " defaultValue={1.5}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "step",
+              "text": " step={0.25}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "defaultValue",
+                "step"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "base-basespinbutton--signed-exponent-entry": {
+          "id": "base-basespinbutton--signed-exponent-entry",
+          "name": "Signed Exponent Entry",
+          "snippet": "const SignedExponentEntry = () => (\n  <BaseSpinButton\n    aria-label=\"Scientific value\"\n    defaultValue={-2.5}\n    step={0.25}\n    inputMode=\"text\"\n    parseValue={Number}\n  />\n);",
+          "template": [
+            "const SignedExponentEntry = () => (\n  <BaseSpinButton",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Scientific value\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue={-2.5}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "step",
+              "text": "\n    step={0.25}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "inputMode",
+              "text": "\n    inputMode=\"text\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "parseValue",
+              "text": "\n    parseValue={Number}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "defaultValue",
+                "step",
+                "inputMode",
+                "parseValue"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

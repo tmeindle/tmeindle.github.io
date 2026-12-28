@@ -1,0 +1,402 @@
+{
+  "components": {
+    "base-baselabel": {
+      "id": "base-baselabel",
+      "path": "./src/components/BaseLabel/stories/BaseLabel.stories.tsx",
+      "name": "BaseLabel",
+      "description": "Unstyled `<label>` primitive for associating a visible label with a native\nlabelable element in the same tree via `htmlFor`.\n\n- Renders a single `<label>` element — no wrapper `<div>`.\n- Label activation follows the browser's native behavior for the target and\n  the part of the label clicked.\n- Children and slot output must be valid phrasing content for a label; do\n  not include another label or an unrelated labelable element.\n- The required indicator is `aria-hidden`. The associated control owns its\n  required semantics: use native `required` where supported, or follow the\n  actual widget's required-state contract. Native required state takes\n  precedence over `aria-required` when both are present.\n- Visible labels are the preferred labelling mechanism for form controls (WCAG 1.3.1).",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "BaseLabel",
+        "exportName": "BaseLabel",
+        "filePath": "src/components/BaseLabel/BaseLabel.tsx",
+        "props": {
+          "htmlFor": {
+            "name": "htmlFor",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "The `id` of a labelable element in the same tree. **Required.**",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseLabelProps",
+              "fileName": "src/components/BaseLabel/BaseLabel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseLabelProps",
+                "fileName": "src/components/BaseLabel/BaseLabel.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "The label text or content.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseLabelProps",
+              "fileName": "src/components/BaseLabel/BaseLabel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseLabelProps",
+                "fileName": "src/components/BaseLabel/BaseLabel.tsx"
+              }
+            ]
+          },
+          "required": {
+            "name": "required",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Show a required indicator next to the label text.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "BaseLabelProps",
+              "fileName": "src/components/BaseLabel/BaseLabel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseLabelProps",
+                "fileName": "src/components/BaseLabel/BaseLabel.tsx"
+              }
+            ]
+          },
+          "requiredIndicator": {
+            "name": "requiredIndicator",
+            "required": false,
+            "type": {
+              "name": "() => ReactNode"
+            },
+            "description": "Decorative, noninteractive, nonfocusable required indicator. Its wrapper is\n`aria-hidden`; place actionable help outside it. Only rendered when\n`required` is true.",
+            "defaultValue": {
+              "value": "'*'"
+            },
+            "parent": {
+              "name": "BaseLabelProps",
+              "fileName": "src/components/BaseLabel/BaseLabel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseLabelProps",
+                "fileName": "src/components/BaseLabel/BaseLabel.tsx"
+              }
+            ]
+          },
+          "description": {
+            "name": "description",
+            "required": false,
+            "type": {
+              "name": "() => ReactNode"
+            },
+            "description": "Secondary text rendered inside the native label. It can contribute to the\ncontrol's accessible name; provide `descriptionId` and connect it with\n`aria-describedby` when it should also be exposed as a description. Use a\nfield footer/helper when the text should only describe the control.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseLabelProps",
+              "fileName": "src/components/BaseLabel/BaseLabel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseLabelProps",
+                "fileName": "src/components/BaseLabel/BaseLabel.tsx"
+              }
+            ]
+          },
+          "descriptionId": {
+            "name": "descriptionId",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "`id` applied to the description `<span>` for `aria-describedby` wiring.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseLabelProps",
+              "fileName": "src/components/BaseLabel/BaseLabel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseLabelProps",
+                "fileName": "src/components/BaseLabel/BaseLabel.tsx"
+              }
+            ]
+          },
+          "id": {
+            "name": "id",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "HTML `id` applied to the `<label>` element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseLabelProps",
+              "fileName": "src/components/BaseLabel/BaseLabel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseLabelProps",
+                "fileName": "src/components/BaseLabel/BaseLabel.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS class applied to `<label>`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseLabelProps",
+              "fileName": "src/components/BaseLabel/BaseLabel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseLabelProps",
+                "fileName": "src/components/BaseLabel/BaseLabel.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "Inline styles applied to `<label>`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseLabelProps",
+              "fileName": "src/components/BaseLabel/BaseLabel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseLabelProps",
+                "fileName": "src/components/BaseLabel/BaseLabel.tsx"
+              }
+            ]
+          },
+          "data-part": {
+            "name": "data-part",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseLabelProps",
+              "fileName": "src/components/BaseLabel/BaseLabel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseLabelProps",
+                "fileName": "src/components/BaseLabel/BaseLabel.tsx"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLLabelElement> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/utilities/forwardRef/index.ts"
+              }
+            ]
+          },
+          "key": {
+            "name": "key",
+            "required": false,
+            "type": {
+              "name": "Key | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Attributes",
+              "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Attributes",
+                "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "htmlFor": {
+          "name": "htmlFor",
+          "description": "The `id` of a labelable element in the same tree. **Required.**",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "The label text or content.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "required": {
+          "name": "required",
+          "description": "Show a required indicator next to the label text.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "requiredIndicator": {
+          "name": "requiredIndicator",
+          "description": "Decorative, noninteractive, nonfocusable required indicator. Its wrapper is\n`aria-hidden`; place actionable help outside it. Only rendered when\n`required` is true.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "() => ReactNode"
+            },
+            "defaultValue": {
+              "summary": "'*'"
+            }
+          }
+        },
+        "description": {
+          "name": "description",
+          "description": "Secondary text rendered inside the native label. It can contribute to the\ncontrol's accessible name; provide `descriptionId` and connect it with\n`aria-describedby` when it should also be exposed as a description. Use a\nfield footer/helper when the text should only describe the control.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "() => ReactNode"
+            }
+          }
+        },
+        "descriptionId": {
+          "name": "descriptionId",
+          "description": "`id` applied to the description `<span>` for `aria-describedby` wiring.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "id": {
+          "name": "id",
+          "description": "HTML `id` applied to the `<label>` element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "CSS class applied to `<label>`.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "Inline styles applied to `<label>`.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "data-part": {
+          "name": "data-part",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "ref": {
+          "name": "ref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLLabelElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLLabelElement> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

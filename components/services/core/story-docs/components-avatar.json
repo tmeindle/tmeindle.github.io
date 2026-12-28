@@ -1,0 +1,256 @@
+{
+  "components": {
+    "components-avatar": {
+      "id": "components-avatar",
+      "name": "Avatar",
+      "path": "./src/components/Avatar/stories/Avatar.stories.tsx",
+      "import": "import { Avatar, ExampleMatrix } from 'ui-components';",
+      "stories": {
+        "components-avatar--showcase": {
+          "id": "components-avatar--showcase",
+          "name": "Variants and sizes",
+          "snippet": "const Showcase = () => (\n  <ExampleMatrix\n    label=\"Avatar comparison\"\n    rowHeading=\"Variant\"\n    rows={['circle', 'square'] as const}\n    columns={['sm', 'md', 'lg', 'xl'] as const}\n    cell={(variant, size) => <Avatar name=\"Avery Chen\" variant={variant} size={size} />}\n  />\n);",
+          "template": [
+            "const Showcase = () => (\n  <ExampleMatrix\n    label=\"Avatar comparison\"\n    rowHeading=\"Variant\"\n    rows={['circle', 'square'] as const}\n    columns={['sm', 'md', 'lg', 'xl'] as const}\n    cell={(variant, size) => <Avatar name=\"Avery Chen\" variant={variant} size={size} />}\n  />\n);"
+          ]
+        },
+        "components-avatar--default": {
+          "id": "components-avatar--default",
+          "name": "Default",
+          "snippet": "const Default = () => <Avatar name=\"Jane Doe\" />;",
+          "template": [
+            "const Default = () => <Avatar",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"Jane Doe\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-avatar--with-image": {
+          "id": "components-avatar--with-image",
+          "name": "With Image",
+          "snippet": "const WithImage = () => (\n  <Avatar name=\"Jane Doe\" src=\"https://i.pravatar.cc/150?u=jane\" />\n);",
+          "template": [
+            "const WithImage = () => (\n  <Avatar",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"Jane Doe\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "src",
+              "text": " src=\"https://i.pravatar.cc/150?u=jane\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "src"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "components-avatar--square": {
+          "id": "components-avatar--square",
+          "name": "Square",
+          "snippet": "const Square = () => <Avatar name=\"Jane Doe\" variant=\"square\" />;",
+          "template": [
+            "const Square = () => <Avatar",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"Jane Doe\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"square\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "variant"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-avatar--small": {
+          "id": "components-avatar--small",
+          "name": "Small",
+          "snippet": "const Small = () => <Avatar name=\"Jane Doe\" size=\"sm\" />;",
+          "template": [
+            "const Small = () => <Avatar",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"Jane Doe\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"sm\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "size"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-avatar--large": {
+          "id": "components-avatar--large",
+          "name": "Large",
+          "snippet": "const Large = () => <Avatar name=\"Jane Doe\" size=\"lg\" />;",
+          "template": [
+            "const Large = () => <Avatar",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"Jane Doe\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"lg\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "size"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-avatar--extra-large": {
+          "id": "components-avatar--extra-large",
+          "name": "Extra Large",
+          "snippet": "const ExtraLarge = () => <Avatar name=\"Jane Doe\" size=\"xl\" />;",
+          "template": [
+            "const ExtraLarge = () => <Avatar",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"Jane Doe\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"xl\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "size"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-avatar--light-mode": {
+          "id": "components-avatar--light-mode",
+          "name": "Light Mode",
+          "snippet": "const LightMode = () => <Avatar name=\"Jane Doe\" />;",
+          "template": [
+            "const LightMode = () => <Avatar",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"Jane Doe\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-avatar--dark-mode": {
+          "id": "components-avatar--dark-mode",
+          "name": "Dark Mode",
+          "snippet": "const DarkMode = () => <Avatar name=\"Jane Doe\" />;",
+          "template": [
+            "const DarkMode = () => <Avatar",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"Jane Doe\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

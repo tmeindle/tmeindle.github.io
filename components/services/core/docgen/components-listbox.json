@@ -1,0 +1,792 @@
+{
+  "components": {
+    "components-listbox": {
+      "id": "components-listbox",
+      "path": "./src/components/Listbox/stories/Listbox.stories.tsx",
+      "name": "Listbox",
+      "description": "Styled listbox component.\n\nWraps `BaseListbox` with variant and size styles. Options include a check\nmark selection indicator and focus/hover highlights.",
+      "jsDocTags": {
+        "example": [
+          "```tsx\n<Listbox\n  variant=\"bordered\"\n  items={[\n    listboxOption({ name: 'apple', content: 'Apple' }),\n    listboxOption({ name: 'banana', content: 'Banana' }),\n  ]}\n  aria-label=\"Choose a fruit\"\n/>\n```"
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "Listbox",
+        "exportName": "Listbox",
+        "filePath": "src/components/Listbox/Listbox.tsx",
+        "props": {
+          "loading": {
+            "name": "loading",
+            "required": false,
+            "type": {
+              "name": "CollectionLoadingOptions | undefined"
+            },
+            "description": "Application-owned initial, refresh, or append loading operation.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ListboxOptions",
+              "fileName": "../ui-base/src/components/BaseListbox/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "ListboxOptions",
+                "fileName": "../ui-base/src/components/BaseListbox/types.ts"
+              }
+            ]
+          },
+          "skeleton": {
+            "name": "skeleton",
+            "required": false,
+            "type": {
+              "name": "CollectionSkeleton"
+            },
+            "description": "Decorative content only; the owner supplies a noninteractive placeholder host.",
+            "defaultValue": {
+              "value": "renderDefaultSkeleton"
+            },
+            "parent": {
+              "name": "ListboxOptions",
+              "fileName": "../ui-base/src/components/BaseListbox/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "ListboxOptions",
+                "fileName": "../ui-base/src/components/BaseListbox/types.ts"
+              }
+            ]
+          },
+          "virtualization": {
+            "name": "virtualization",
+            "required": false,
+            "type": {
+              "name": "VirtualCollectionOptions"
+            },
+            "description": "Opt in to measured vertical row windowing. Requires a constrained viewport.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ListboxOptions",
+              "fileName": "../ui-base/src/components/BaseListbox/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "ListboxOptions",
+                "fileName": "../ui-base/src/components/BaseListbox/types.ts"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "Inline styles for the list host, which is also the virtual scrolling viewport.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ListboxOptions",
+              "fileName": "../ui-base/src/components/BaseListbox/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "ListboxOptions",
+                "fileName": "../ui-base/src/components/BaseListbox/types.ts"
+              }
+            ]
+          },
+          "items": {
+            "name": "items",
+            "required": true,
+            "type": {
+              "name": "ListboxItemConfig[]",
+              "element": {
+                "name": "ListboxItemConfig"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ListboxOptions",
+              "fileName": "../ui-base/src/components/BaseListbox/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "ListboxOptions",
+                "fileName": "../ui-base/src/components/BaseListbox/types.ts"
+              }
+            ]
+          },
+          "orientation": {
+            "name": "orientation",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"horizontal\" | \"vertical\"",
+              "value": [
+                {
+                  "value": "\"horizontal\""
+                },
+                {
+                  "value": "\"vertical\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ListboxOptions",
+              "fileName": "../ui-base/src/components/BaseListbox/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "ListboxOptions",
+                "fileName": "../ui-base/src/components/BaseListbox/types.ts"
+              }
+            ]
+          },
+          "selectedKeys": {
+            "name": "selectedKeys",
+            "required": false,
+            "type": {
+              "name": "Set<string>"
+            },
+            "description": "Controlled membership. Single mode renders its first key without changing the supplied set.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ListboxOptions",
+              "fileName": "../ui-base/src/components/BaseListbox/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "ListboxOptions",
+                "fileName": "../ui-base/src/components/BaseListbox/types.ts"
+              }
+            ]
+          },
+          "defaultSelectedKeys": {
+            "name": "defaultSelectedKeys",
+            "required": false,
+            "type": {
+              "name": "Set<string>"
+            },
+            "description": "Initial uncontrolled membership, projected to its first key when single-select.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ListboxOptions",
+              "fileName": "../ui-base/src/components/BaseListbox/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "ListboxOptions",
+                "fileName": "../ui-base/src/components/BaseListbox/types.ts"
+              }
+            ]
+          },
+          "onSelectionChange": {
+            "name": "onSelectionChange",
+            "required": false,
+            "type": {
+              "name": "(selectedKeys: Set<string>) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ListboxOptions",
+              "fileName": "../ui-base/src/components/BaseListbox/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "ListboxOptions",
+                "fileName": "../ui-base/src/components/BaseListbox/types.ts"
+              }
+            ]
+          },
+          "onActivate": {
+            "name": "onActivate",
+            "required": false,
+            "type": {
+              "name": "(key: string) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ListboxOptions",
+              "fileName": "../ui-base/src/components/BaseListbox/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "ListboxOptions",
+                "fileName": "../ui-base/src/components/BaseListbox/types.ts"
+              }
+            ]
+          },
+          "multiselectable": {
+            "name": "multiselectable",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ListboxOptions",
+              "fileName": "../ui-base/src/components/BaseListbox/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "ListboxOptions",
+                "fileName": "../ui-base/src/components/BaseListbox/types.ts"
+              }
+            ]
+          },
+          "selectionFollowsFocus": {
+            "name": "selectionFollowsFocus",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ListboxOptions",
+              "fileName": "../ui-base/src/components/BaseListbox/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "ListboxOptions",
+                "fileName": "../ui-base/src/components/BaseListbox/types.ts"
+              }
+            ]
+          },
+          "strategy": {
+            "name": "strategy",
+            "required": false,
+            "type": {
+              "name": "ListboxInteractionStrategy"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ListboxOptions",
+              "fileName": "../ui-base/src/components/BaseListbox/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "ListboxOptions",
+                "fileName": "../ui-base/src/components/BaseListbox/types.ts"
+              }
+            ]
+          },
+          "listboxComponents": {
+            "name": "listboxComponents",
+            "required": false,
+            "type": {
+              "name": "ListboxComponentsConfig"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ListboxOptions",
+              "fileName": "../ui-base/src/components/BaseListbox/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "ListboxOptions",
+                "fileName": "../ui-base/src/components/BaseListbox/types.ts"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS class applied to the list host.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ListboxOptions",
+              "fileName": "../ui-base/src/components/BaseListbox/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "ListboxOptions",
+                "fileName": "../ui-base/src/components/BaseListbox/types.ts"
+              }
+            ]
+          },
+          "id": {
+            "name": "id",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ListboxOptions",
+              "fileName": "../ui-base/src/components/BaseListbox/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "ListboxOptions",
+                "fileName": "../ui-base/src/components/BaseListbox/types.ts"
+              }
+            ]
+          },
+          "aria-label": {
+            "name": "aria-label",
+            "required": false,
+            "type": {
+              "name": "string | undefined"
+            },
+            "description": "Accessible name for the listbox.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ListboxSharedProps",
+              "fileName": "../ui-base/src/components/BaseListbox/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../ui-base/src/components/BaseListbox/types.ts"
+              }
+            ]
+          },
+          "aria-labelledby": {
+            "name": "aria-labelledby",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ListboxSharedProps",
+              "fileName": "../ui-base/src/components/BaseListbox/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../ui-base/src/components/BaseListbox/types.ts"
+              }
+            ]
+          },
+          "variant": {
+            "name": "variant",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"default\" | \"bordered\"",
+              "value": [
+                {
+                  "value": "\"default\""
+                },
+                {
+                  "value": "\"bordered\""
+                }
+              ]
+            },
+            "description": "Visual variant.\n- `'default'` — no border/background.\n- `'bordered'` — boxed with border and border-radius.",
+            "defaultValue": {
+              "value": "'default'"
+            },
+            "parent": {
+              "name": "ListboxProps",
+              "fileName": "src/components/Listbox/Listbox.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/Listbox/Listbox.tsx"
+              }
+            ]
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"sm\" | \"md\" | \"lg\"",
+              "value": [
+                {
+                  "value": "\"sm\""
+                },
+                {
+                  "value": "\"md\""
+                },
+                {
+                  "value": "\"lg\""
+                }
+              ]
+            },
+            "description": "Size — controls option padding and font-size.",
+            "defaultValue": {
+              "value": "'md'"
+            },
+            "parent": {
+              "name": "ListboxProps",
+              "fileName": "src/components/Listbox/Listbox.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/Listbox/Listbox.tsx"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLUListElement> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../ui-base/src/utilities/forwardRef/index.ts"
+              }
+            ]
+          },
+          "key": {
+            "name": "key",
+            "required": false,
+            "type": {
+              "name": "Key | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Attributes",
+              "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Attributes",
+                "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "loading": {
+          "name": "loading",
+          "description": "Application-owned initial, refresh, or append loading operation.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CollectionLoadingOptions | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "CollectionLoadingOptions | undefined"
+            }
+          }
+        },
+        "skeleton": {
+          "name": "skeleton",
+          "description": "Decorative content only; the owner supplies a noninteractive placeholder host.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CollectionSkeleton"
+          },
+          "table": {
+            "type": {
+              "summary": "CollectionSkeleton"
+            },
+            "defaultValue": {
+              "summary": "renderDefaultSkeleton"
+            }
+          }
+        },
+        "virtualization": {
+          "name": "virtualization",
+          "description": "Opt in to measured vertical row windowing. Requires a constrained viewport.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "VirtualCollectionOptions"
+          },
+          "table": {
+            "type": {
+              "summary": "VirtualCollectionOptions"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "Inline styles for the list host, which is also the virtual scrolling viewport.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "items": {
+          "name": "items",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "ListboxItemConfig[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "ListboxItemConfig"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "ListboxItemConfig[]"
+            }
+          }
+        },
+        "orientation": {
+          "name": "orientation",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"horizontal\" | \"vertical\"",
+            "name": "enum",
+            "value": [
+              "horizontal",
+              "vertical"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"horizontal\" | \"vertical\""
+            }
+          }
+        },
+        "selectedKeys": {
+          "name": "selectedKeys",
+          "description": "Controlled membership. Single mode renders its first key without changing the supplied set.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Set<string>"
+          },
+          "table": {
+            "type": {
+              "summary": "Set<string>"
+            }
+          }
+        },
+        "defaultSelectedKeys": {
+          "name": "defaultSelectedKeys",
+          "description": "Initial uncontrolled membership, projected to its first key when single-select.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Set<string>"
+          },
+          "table": {
+            "type": {
+              "summary": "Set<string>"
+            }
+          }
+        },
+        "onSelectionChange": {
+          "name": "onSelectionChange",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(selectedKeys: Set<string>) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(selectedKeys: Set<string>) => void"
+            }
+          }
+        },
+        "onActivate": {
+          "name": "onActivate",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(key: string) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(key: string) => void"
+            }
+          }
+        },
+        "multiselectable": {
+          "name": "multiselectable",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "selectionFollowsFocus": {
+          "name": "selectionFollowsFocus",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "strategy": {
+          "name": "strategy",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ListboxInteractionStrategy"
+          },
+          "table": {
+            "type": {
+              "summary": "ListboxInteractionStrategy"
+            }
+          }
+        },
+        "listboxComponents": {
+          "name": "listboxComponents",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ListboxComponentsConfig"
+          },
+          "table": {
+            "type": {
+              "summary": "ListboxComponentsConfig"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "CSS class applied to the list host.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "id": {
+          "name": "id",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-label": {
+          "name": "aria-label",
+          "description": "Accessible name for the listbox.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "string | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "string | undefined"
+            }
+          }
+        },
+        "aria-labelledby": {
+          "name": "aria-labelledby",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "variant": {
+          "name": "variant",
+          "description": "Visual variant.\n- `'default'` — no border/background.\n- `'bordered'` — boxed with border and border-radius.",
+          "type": {
+            "required": false,
+            "raw": "\"default\" | \"bordered\"",
+            "name": "enum",
+            "value": [
+              "default",
+              "bordered"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"default\" | \"bordered\""
+            },
+            "defaultValue": {
+              "summary": "'default'"
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "Size — controls option padding and font-size.",
+          "type": {
+            "required": false,
+            "raw": "\"sm\" | \"md\" | \"lg\"",
+            "name": "enum",
+            "value": [
+              "sm",
+              "md",
+              "lg"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"sm\" | \"md\" | \"lg\""
+            },
+            "defaultValue": {
+              "summary": "'md'"
+            }
+          }
+        },
+        "ref": {
+          "name": "ref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLUListElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLUListElement> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

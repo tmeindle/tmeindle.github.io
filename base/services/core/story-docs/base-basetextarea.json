@@ -1,0 +1,233 @@
+{
+  "components": {
+    "base-basetextarea": {
+      "id": "base-basetextarea",
+      "name": "BaseTextarea",
+      "path": "./src/components/BaseTextarea/stories/BaseTextarea.stories.tsx",
+      "import": "import { BaseTextarea } from 'ui-base';",
+      "stories": {
+        "base-basetextarea--default": {
+          "id": "base-basetextarea--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <BaseTextarea aria-label=\"Comment\" placeholder=\"Type something…\" />\n);",
+          "template": [
+            "const Default = () => (\n  <BaseTextarea",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Comment\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": " placeholder=\"Type something…\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "placeholder"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "base-basetextarea--with-value": {
+          "id": "base-basetextarea--with-value",
+          "name": "With Value",
+          "snippet": "const WithValue = () => (\n  <BaseTextarea aria-label=\"Pre-filled\" defaultValue={'Hello,\\nworld!'} />\n);",
+          "template": [
+            "const WithValue = () => (\n  <BaseTextarea",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Pre-filled\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": " defaultValue={'Hello,\\nworld!'}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "defaultValue"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "base-basetextarea--disabled": {
+          "id": "base-basetextarea--disabled",
+          "name": "Disabled",
+          "snippet": "const Disabled = () => (\n  <BaseTextarea aria-label=\"Disabled\" disabled defaultValue=\"Cannot edit\" />\n);",
+          "template": [
+            "const Disabled = () => (\n  <BaseTextarea",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Disabled\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": " defaultValue=\"Cannot edit\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "disabled",
+                "defaultValue"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "base-basetextarea--read-only": {
+          "id": "base-basetextarea--read-only",
+          "name": "Read Only",
+          "snippet": "const ReadOnly = () => (\n  <BaseTextarea\n    aria-label=\"Read only\"\n    readOnly\n    defaultValue=\"Read-only value\"\n  />\n);",
+          "template": [
+            "const ReadOnly = () => (\n  <BaseTextarea",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Read only\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "readOnly",
+              "text": "\n    readOnly",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue=\"Read-only value\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "readOnly",
+                "defaultValue"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "base-basetextarea--required": {
+          "id": "base-basetextarea--required",
+          "name": "Required",
+          "snippet": "const Required = () => (\n  <BaseTextarea aria-label=\"Required\" required placeholder=\"Required\" />\n);",
+          "template": [
+            "const Required = () => (\n  <BaseTextarea",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Required\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "required",
+              "text": " required",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": " placeholder=\"Required\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "required",
+                "placeholder"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "base-basetextarea--five-rows": {
+          "id": "base-basetextarea--five-rows",
+          "name": "5 rows",
+          "snippet": "const FiveRows = () => (\n  <BaseTextarea aria-label=\"Tall\" rows={5} placeholder=\"Taller textarea\" />\n);",
+          "template": [
+            "const FiveRows = () => (\n  <BaseTextarea",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Tall\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "rows",
+              "text": " rows={5}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": " placeholder=\"Taller textarea\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "rows",
+                "placeholder"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,101 @@
+{
+  "components": {
+    "components-treegrid-strategies": {
+      "id": "components-treegrid-strategies",
+      "name": "TreeGrid",
+      "path": "./src/components/TreeGrid/stories/TreeGrid.strategies.stories.tsx",
+      "import": "import { TreeGrid, TreeGridStrategyDemo } from 'ui-components';",
+      "stories": {
+        "components-treegrid-strategies--default": {
+          "id": "components-treegrid-strategies--default",
+          "name": "Keyboard and mouse",
+          "snippet": "const Default = () => <TreeGridStrategyDemo component={TreeGrid} controls={styledGridControls} mode=\"default\" />;",
+          "template": [
+            "const Default = () => <TreeGridStrategyDemo component={TreeGrid} controls={styledGridControls} mode=\"default\" />;"
+          ]
+        },
+        "components-treegrid-strategies--row-selection": {
+          "id": "components-treegrid-strategies--row-selection",
+          "name": "Row Selection",
+          "snippet": "const RowSelection = () => <TreeGridStrategyDemo component={TreeGrid} controls={styledGridControls} mode=\"row\" />;",
+          "template": [
+            "const RowSelection = () => <TreeGridStrategyDemo component={TreeGrid} controls={styledGridControls} mode=\"row\" />;"
+          ]
+        },
+        "components-treegrid-strategies--cell-selection": {
+          "id": "components-treegrid-strategies--cell-selection",
+          "name": "Cell Selection",
+          "snippet": "const CellSelection = () => <TreeGridStrategyDemo component={TreeGrid} controls={styledGridControls} mode=\"cell\" />;",
+          "template": [
+            "const CellSelection = () => <TreeGridStrategyDemo component={TreeGrid} controls={styledGridControls} mode=\"cell\" />;"
+          ]
+        },
+        "components-treegrid-strategies--cell-range-selection": {
+          "id": "components-treegrid-strategies--cell-range-selection",
+          "name": "Rectangular cell selection",
+          "snippet": "const CellRangeSelection = () => <TreeGridStrategyDemo component={TreeGrid} controls={styledGridControls} mode=\"range\" />;",
+          "template": [
+            "const CellRangeSelection = () => <TreeGridStrategyDemo component={TreeGrid} controls={styledGridControls} mode=\"range\" />;"
+          ]
+        },
+        "components-treegrid-strategies--keyboard-only": {
+          "id": "components-treegrid-strategies--keyboard-only",
+          "name": "Keyboard Only",
+          "snippet": "const KeyboardOnly = () => <TreeGridStrategyDemo component={TreeGrid} controls={styledGridControls} mode=\"keyboard\" />;",
+          "template": [
+            "const KeyboardOnly = () => <TreeGridStrategyDemo component={TreeGrid} controls={styledGridControls} mode=\"keyboard\" />;"
+          ]
+        },
+        "components-treegrid-strategies--mouse-only": {
+          "id": "components-treegrid-strategies--mouse-only",
+          "name": "Mouse Only",
+          "snippet": "const MouseOnly = () => <TreeGridStrategyDemo component={TreeGrid} controls={styledGridControls} mode=\"mouse\" />;",
+          "template": [
+            "const MouseOnly = () => <TreeGridStrategyDemo component={TreeGrid} controls={styledGridControls} mode=\"mouse\" />;"
+          ]
+        },
+        "components-treegrid-strategies--single-row-keyboard": {
+          "id": "components-treegrid-strategies--single-row-keyboard",
+          "name": "Single-row keyboard selection",
+          "snippet": "const SingleRowKeyboard = () => <TreeGridStrategyDemo component={TreeGrid} controls={styledGridControls} mode=\"single\" />;",
+          "template": [
+            "const SingleRowKeyboard = () => <TreeGridStrategyDemo component={TreeGrid} controls={styledGridControls} mode=\"single\" />;"
+          ]
+        },
+        "components-treegrid-strategies--wrap-navigation": {
+          "id": "components-treegrid-strategies--wrap-navigation",
+          "name": "Wrapping navigation",
+          "snippet": "const WrapNavigation = () => <TreeGridStrategyDemo component={TreeGrid} controls={styledGridControls} mode=\"wrap\" />;",
+          "template": [
+            "const WrapNavigation = () => <TreeGridStrategyDemo component={TreeGrid} controls={styledGridControls} mode=\"wrap\" />;"
+          ]
+        },
+        "components-treegrid-strategies--hover-highlight": {
+          "id": "components-treegrid-strategies--hover-highlight",
+          "name": "Hover highlighting",
+          "snippet": "const HoverHighlight = () => <TreeGridStrategyDemo component={TreeGrid} controls={styledGridControls} mode=\"hover\" />;",
+          "template": [
+            "const HoverHighlight = () => <TreeGridStrategyDemo component={TreeGrid} controls={styledGridControls} mode=\"hover\" />;"
+          ]
+        },
+        "components-treegrid-strategies--click-to-expand": {
+          "id": "components-treegrid-strategies--click-to-expand",
+          "name": "Click to expand",
+          "snippet": "const ClickToExpand = () => <TreeGridStrategyDemo component={TreeGrid} controls={styledGridControls} mode=\"expansion\" />;",
+          "template": [
+            "const ClickToExpand = () => <TreeGridStrategyDemo component={TreeGrid} controls={styledGridControls} mode=\"expansion\" />;"
+          ]
+        },
+        "components-treegrid-strategies--custom-composition": {
+          "id": "components-treegrid-strategies--custom-composition",
+          "name": "Custom composition with Escape",
+          "snippet": "const CustomComposition = () => <TreeGridStrategyDemo component={TreeGrid} controls={styledGridControls} mode=\"custom\" />;",
+          "template": [
+            "const CustomComposition = () => <TreeGridStrategyDemo component={TreeGrid} controls={styledGridControls} mode=\"custom\" />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

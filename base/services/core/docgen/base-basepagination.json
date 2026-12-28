@@ -1,0 +1,379 @@
+{
+  "components": {
+    "base-basepagination": {
+      "id": "base-basepagination",
+      "path": "./src/components/BasePagination/stories/BasePagination.stories.tsx",
+      "name": "BasePagination",
+      "description": "Unstyled accessible pagination primitive.\n\nImplements `role=\"navigation\"` with `aria-label=\"Pagination\"`, marking the\ncurrent page with `aria-current=\"page\"`.\n\nRenders Previous / page items / Next controls. By default renders `<button>`\nelements; use `renderItem` for custom rendering (e.g. `<a>` links).",
+      "jsDocTags": {
+        "example": [
+          "```tsx\n<BasePagination\n  currentPage={3}\n  totalPages={10}\n  onPageChange={(page) => setPage(page)}\n/>\n```"
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "BasePagination",
+        "exportName": "BasePagination",
+        "filePath": "src/components/BasePagination/BasePagination.tsx",
+        "props": {
+          "currentPage": {
+            "name": "currentPage",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "Current page: positive 1-based safe integer within totalPages (or 1 when empty). Caller invariant.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BasePaginationProps",
+              "fileName": "src/components/BasePagination/BasePagination.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BasePaginationProps",
+                "fileName": "src/components/BasePagination/BasePagination.tsx"
+              }
+            ]
+          },
+          "totalPages": {
+            "name": "totalPages",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "Total number of pages: a nonnegative safe integer (at most Number.MAX_SAFE_INTEGER). Caller invariant.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BasePaginationProps",
+              "fileName": "src/components/BasePagination/BasePagination.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BasePaginationProps",
+                "fileName": "src/components/BasePagination/BasePagination.tsx"
+              }
+            ]
+          },
+          "onPageChange": {
+            "name": "onPageChange",
+            "required": true,
+            "type": {
+              "name": "(page: number) => void"
+            },
+            "description": "Called when the user selects a different page.\nReceives the 1-based safe-integer page number.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BasePaginationProps",
+              "fileName": "src/components/BasePagination/BasePagination.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BasePaginationProps",
+                "fileName": "src/components/BasePagination/BasePagination.tsx"
+              }
+            ]
+          },
+          "siblingCount": {
+            "name": "siblingCount",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Nonnegative safe integer request for sibling pages on each side of the current page.\nThe effective budget saturates at 10, yielding at most 25 range entries plus Previous/Next.\nSafe-integer inputs are caller invariants; page numbers and totalPages are not coerced.",
+            "defaultValue": {
+              "value": "1"
+            },
+            "parent": {
+              "name": "BasePaginationProps",
+              "fileName": "src/components/BasePagination/BasePagination.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BasePaginationProps",
+                "fileName": "src/components/BasePagination/BasePagination.tsx"
+              }
+            ]
+          },
+          "renderItem": {
+            "name": "renderItem",
+            "required": false,
+            "type": {
+              "name": "(item: PaginationItem) => ReactNode"
+            },
+            "description": "Render function for each page item. Receives the item descriptor and\nshould return a `<button>`, `<a>`, or similar interactive element.\n\nWhen not provided a default `<button>` is rendered for each item.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BasePaginationProps",
+              "fileName": "src/components/BasePagination/BasePagination.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BasePaginationProps",
+                "fileName": "src/components/BasePagination/BasePagination.tsx"
+              }
+            ]
+          },
+          "ellipsisLabel": {
+            "name": "ellipsisLabel",
+            "required": false,
+            "type": {
+              "name": "() => ReactNode"
+            },
+            "description": "Label used as the ellipsis placeholder.",
+            "defaultValue": {
+              "value": "() => '…'"
+            },
+            "parent": {
+              "name": "BasePaginationProps",
+              "fileName": "src/components/BasePagination/BasePagination.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BasePaginationProps",
+                "fileName": "src/components/BasePagination/BasePagination.tsx"
+              }
+            ]
+          },
+          "aria-label": {
+            "name": "aria-label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Accessible label for the `<nav>` element.",
+            "defaultValue": {
+              "value": "'Pagination'"
+            },
+            "parent": {
+              "name": "BasePaginationProps",
+              "fileName": "src/components/BasePagination/BasePagination.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BasePaginationProps",
+                "fileName": "src/components/BasePagination/BasePagination.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS class applied to the `<nav>` element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BasePaginationProps",
+              "fileName": "src/components/BasePagination/BasePagination.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BasePaginationProps",
+                "fileName": "src/components/BasePagination/BasePagination.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "Inline styles applied to the `<nav>` element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BasePaginationProps",
+              "fileName": "src/components/BasePagination/BasePagination.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BasePaginationProps",
+                "fileName": "src/components/BasePagination/BasePagination.tsx"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLElement> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/utilities/forwardRef/index.ts"
+              }
+            ]
+          },
+          "key": {
+            "name": "key",
+            "required": false,
+            "type": {
+              "name": "Key | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Attributes",
+              "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Attributes",
+                "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "currentPage": {
+          "name": "currentPage",
+          "description": "Current page: positive 1-based safe integer within totalPages (or 1 when empty). Caller invariant.",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "totalPages": {
+          "name": "totalPages",
+          "description": "Total number of pages: a nonnegative safe integer (at most Number.MAX_SAFE_INTEGER). Caller invariant.",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "onPageChange": {
+          "name": "onPageChange",
+          "description": "Called when the user selects a different page.\nReceives the 1-based safe-integer page number.",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(page: number) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(page: number) => void"
+            }
+          }
+        },
+        "siblingCount": {
+          "name": "siblingCount",
+          "description": "Nonnegative safe integer request for sibling pages on each side of the current page.\nThe effective budget saturates at 10, yielding at most 25 range entries plus Previous/Next.\nSafe-integer inputs are caller invariants; page numbers and totalPages are not coerced.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "1"
+            }
+          }
+        },
+        "renderItem": {
+          "name": "renderItem",
+          "description": "Render function for each page item. Receives the item descriptor and\nshould return a `<button>`, `<a>`, or similar interactive element.\n\nWhen not provided a default `<button>` is rendered for each item.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(item: PaginationItem) => ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "(item: PaginationItem) => ReactNode"
+            }
+          }
+        },
+        "ellipsisLabel": {
+          "name": "ellipsisLabel",
+          "description": "Label used as the ellipsis placeholder.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "() => ReactNode"
+            },
+            "defaultValue": {
+              "summary": "() => '\\u2026'"
+            }
+          }
+        },
+        "aria-label": {
+          "name": "aria-label",
+          "description": "Accessible label for the `<nav>` element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'Pagination'"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "CSS class applied to the `<nav>` element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "Inline styles applied to the `<nav>` element.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "ref": {
+          "name": "ref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLElement> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

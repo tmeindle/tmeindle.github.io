@@ -1,0 +1,257 @@
+{
+  "components": {
+    "components-visuallyhidden": {
+      "id": "components-visuallyhidden",
+      "path": "./src/components/VisuallyHidden/stories/VisuallyHidden.stories.tsx",
+      "name": "VisuallyHidden",
+      "description": "Hides its children visually while keeping them in the accessibility tree.\n\nScreen readers announce the content normally; sighted users do not see it.\nThis is useful when an icon conveys meaning that must also be communicated\nvia text, or when a native form control needs to be hidden but remain\nfunctional.\n\n### Positioning constraint\nThe element uses `position: absolute`. Its nearest ancestor with\n`position: relative` or `position: absolute` acts as the containing block.\nEnsure such an ancestor exists to prevent unintended scrollbars.",
+      "jsDocTags": {
+        "example": [
+          "// Provide an accessible label for an icon-only button\n<button>\n  <GearIcon aria-hidden />\n  <VisuallyHidden>Settings</VisuallyHidden>\n</button>"
+        ],
+        "see": [
+          "https://webaim.org/techniques/css/invisiblecontent/"
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "VisuallyHidden",
+        "exportName": "VisuallyHidden",
+        "filePath": "src/components/VisuallyHidden/VisuallyHidden.tsx",
+        "props": {
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Content to be hidden from sighted users but announced by screen readers.",
+            "defaultValue": null,
+            "parent": {
+              "name": "VisuallyHiddenContentProps",
+              "fileName": "src/components/VisuallyHidden/VisuallyHidden.tsx"
+            },
+            "declarations": [
+              {
+                "name": "VisuallyHiddenContentProps",
+                "fileName": "src/components/VisuallyHidden/VisuallyHidden.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS class merged onto the container element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "VisuallyHiddenContentProps",
+              "fileName": "src/components/VisuallyHidden/VisuallyHidden.tsx"
+            },
+            "declarations": [
+              {
+                "name": "VisuallyHiddenContentProps",
+                "fileName": "src/components/VisuallyHidden/VisuallyHidden.tsx"
+              }
+            ]
+          },
+          "id": {
+            "name": "id",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "HTML `id` attribute forwarded to the container element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "VisuallyHiddenContentProps",
+              "fileName": "src/components/VisuallyHidden/VisuallyHidden.tsx"
+            },
+            "declarations": [
+              {
+                "name": "VisuallyHiddenContentProps",
+                "fileName": "src/components/VisuallyHidden/VisuallyHidden.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "Inline styles forwarded to the container element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "VisuallyHiddenContentProps",
+              "fileName": "src/components/VisuallyHidden/VisuallyHidden.tsx"
+            },
+            "declarations": [
+              {
+                "name": "VisuallyHiddenContentProps",
+                "fileName": "src/components/VisuallyHidden/VisuallyHidden.tsx"
+              }
+            ]
+          },
+          "as": {
+            "name": "as",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"div\" | \"li\" | \"p\" | \"span\" | \"td\" | \"th\"",
+              "value": [
+                {
+                  "value": "\"div\""
+                },
+                {
+                  "value": "\"li\""
+                },
+                {
+                  "value": "\"p\""
+                },
+                {
+                  "value": "\"span\""
+                },
+                {
+                  "value": "\"td\""
+                },
+                {
+                  "value": "\"th\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'span'"
+            },
+            "parent": {
+              "name": "VisuallyHiddenHostProps",
+              "fileName": "src/components/VisuallyHidden/VisuallyHidden.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/VisuallyHidden/VisuallyHidden.tsx"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "((instance: HTMLDivElement | null) => void) | RefObject<HTMLDivElement> | ((instance: HTMLSpanElement | null) => void) | ... 9 more ... | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "VisuallyHiddenHostProps",
+              "fileName": "src/components/VisuallyHidden/VisuallyHidden.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/VisuallyHidden/VisuallyHidden.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "children": {
+          "name": "children",
+          "description": "Content to be hidden from sighted users but announced by screen readers.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "CSS class merged onto the container element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "id": {
+          "name": "id",
+          "description": "HTML `id` attribute forwarded to the container element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "Inline styles forwarded to the container element.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "as": {
+          "name": "as",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"div\" | \"li\" | \"p\" | \"span\" | \"td\" | \"th\"",
+            "name": "enum",
+            "value": [
+              "div",
+              "li",
+              "p",
+              "span",
+              "td",
+              "th"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"div\" | \"li\" | \"p\" | \"span\" | \"td\" | \"th\""
+            },
+            "defaultValue": {
+              "summary": "'span'"
+            }
+          }
+        },
+        "ref": {
+          "name": "ref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "((instance: HTMLDivElement | null) => void) | RefObject<HTMLDivElement> | ((instance: HTMLSpanElement | null) => void) | ... 9 more ... | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "((instance: HTMLDivElement | null) => void) | RefObject<HTMLDivElement> | ((instance: HTMLSpanElement | null) => void) | ... 9 more ... | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

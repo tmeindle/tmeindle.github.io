@@ -1,0 +1,171 @@
+{
+  "components": {
+    "components-routerlink": {
+      "id": "components-routerlink",
+      "name": "RouterLink",
+      "path": "./src/components/RouterLink/stories/RouterLink.stories.tsx",
+      "import": "import { RouterLink } from 'ui-components';",
+      "stories": {
+        "components-routerlink--default": {
+          "id": "components-routerlink--default",
+          "name": "Default",
+          "snippet": "const Default = () => <RouterLink href=\"#projects\">Projects</RouterLink>;",
+          "template": [
+            "const Default = () => <RouterLink",
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": " href=\"#projects\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "href",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Projects"
+            },
+            "</RouterLink>;"
+          ]
+        },
+        "components-routerlink--active-route": {
+          "id": "components-routerlink--active-route",
+          "name": "Active Route",
+          "snippet": "const ActiveRoute = () => (\n  <RouterLink\n    href=\"#projects\"\n    current\n    variant=\"standalone\"\n    data-status=\"active\"\n  >\n    Projects\n  </RouterLink>\n);",
+          "template": [
+            "const ActiveRoute = () => (\n  <RouterLink",
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": "\n    href=\"#projects\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "current",
+              "text": "\n    current",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"standalone\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data-status",
+              "text": "\n    data-status=\"active\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "href",
+                "current",
+                "variant",
+                "data-status",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Projects",
+              "space": "\n    "
+            },
+            "\n  </RouterLink>\n);"
+          ]
+        },
+        "components-routerlink--disabled": {
+          "id": "components-routerlink--disabled",
+          "name": "Disabled",
+          "snippet": "const Disabled = () => (\n  <RouterLink href=\"#projects\" disabled>\n    Projects\n  </RouterLink>\n);",
+          "template": [
+            "const Disabled = () => (\n  <RouterLink",
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": " href=\"#projects\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "href",
+                "disabled",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Projects",
+              "space": "\n    "
+            },
+            "\n  </RouterLink>\n);"
+          ]
+        },
+        "components-routerlink--intercept-navigation": {
+          "id": "components-routerlink--intercept-navigation",
+          "name": "Intercept Navigation",
+          "snippet": "const InterceptNavigation = () => <NavigationExample href=\"#projects\">Projects</NavigationExample>;",
+          "template": [
+            "const InterceptNavigation = () => <NavigationExample",
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": " href=\"#projects\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "href",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Projects"
+            },
+            "</NavigationExample>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,1686 @@
+{
+  "components": {
+    "components-button": {
+      "id": "components-button",
+      "path": "./src/components/Button/stories/Button.stories.tsx",
+      "name": "Button",
+      "description": "Styled button with a color role, visual treatment, size, and icon slots.\nARIA logic lives in BaseButton — compose LoadingButton on top if you need a spinner.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Button",
+        "exportName": "Button",
+        "filePath": "src/components/Button/Button.tsx",
+        "props": {
+          "color": {
+            "name": "color",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"primary\" | \"secondary\" | \"tertiary\" | \"success\" | \"warning\" | \"error\" | \"info\"",
+              "value": [
+                {
+                  "value": "\"primary\""
+                },
+                {
+                  "value": "\"secondary\""
+                },
+                {
+                  "value": "\"tertiary\""
+                },
+                {
+                  "value": "\"success\""
+                },
+                {
+                  "value": "\"warning\""
+                },
+                {
+                  "value": "\"error\""
+                },
+                {
+                  "value": "\"info\""
+                }
+              ]
+            },
+            "description": "Semantic color role.",
+            "defaultValue": {
+              "value": "'primary'"
+            },
+            "parent": {
+              "name": "ButtonProps",
+              "fileName": "src/components/Button/Button.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ButtonProps",
+                "fileName": "src/components/Button/Button.tsx"
+              }
+            ]
+          },
+          "variant": {
+            "name": "variant",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"solid\" | \"subtle\" | \"outline\" | \"ghost\"",
+              "value": [
+                {
+                  "value": "\"solid\""
+                },
+                {
+                  "value": "\"subtle\""
+                },
+                {
+                  "value": "\"outline\""
+                },
+                {
+                  "value": "\"ghost\""
+                }
+              ]
+            },
+            "description": "Visual treatment.",
+            "defaultValue": {
+              "value": "'solid'"
+            },
+            "parent": {
+              "name": "ButtonProps",
+              "fileName": "src/components/Button/Button.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ButtonProps",
+                "fileName": "src/components/Button/Button.tsx"
+              }
+            ]
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"sm\" | \"md\" | \"lg\"",
+              "value": [
+                {
+                  "value": "\"sm\""
+                },
+                {
+                  "value": "\"md\""
+                },
+                {
+                  "value": "\"lg\""
+                }
+              ]
+            },
+            "description": "Size of the button.",
+            "defaultValue": {
+              "value": "'md'"
+            },
+            "parent": {
+              "name": "ButtonProps",
+              "fileName": "src/components/Button/Button.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ButtonProps",
+                "fileName": "src/components/Button/Button.tsx"
+              }
+            ]
+          },
+          "fullWidth": {
+            "name": "fullWidth",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Stretches the button to fill its container width.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "ButtonProps",
+              "fileName": "src/components/Button/Button.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ButtonProps",
+                "fileName": "src/components/Button/Button.tsx"
+              }
+            ]
+          },
+          "icon": {
+            "name": "icon",
+            "required": false,
+            "type": {
+              "name": "() => ReactNode"
+            },
+            "description": "Icon placed before the button label.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ButtonProps",
+              "fileName": "src/components/Button/Button.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ButtonProps",
+                "fileName": "src/components/Button/Button.tsx"
+              }
+            ]
+          },
+          "iconEnd": {
+            "name": "iconEnd",
+            "required": false,
+            "type": {
+              "name": "() => ReactNode"
+            },
+            "description": "Icon placed after the button label.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ButtonProps",
+              "fileName": "src/components/Button/Button.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ButtonProps",
+                "fileName": "src/components/Button/Button.tsx"
+              }
+            ]
+          },
+          "iconOnly": {
+            "name": "iconOnly",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Use a square target for a glyph. Defaults to true for an icon slot without children.",
+            "defaultValue": {
+              "value": "children == null && (icon != null || iconEnd != null)"
+            },
+            "parent": {
+              "name": "ButtonProps",
+              "fileName": "src/components/Button/Button.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ButtonProps",
+                "fileName": "src/components/Button/Button.tsx"
+              }
+            ]
+          },
+          "type": {
+            "name": "type",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"button\" | \"submit\" | \"reset\"",
+              "value": [
+                {
+                  "value": "\"button\""
+                },
+                {
+                  "value": "\"submit\""
+                },
+                {
+                  "value": "\"reset\""
+                }
+              ]
+            },
+            "description": "Native button type.",
+            "defaultValue": {
+              "value": "'button'"
+            },
+            "parent": {
+              "name": "BaseButtonProps",
+              "fileName": "../ui-base/src/components/BaseButton/BaseButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseButtonProps",
+                "fileName": "../ui-base/src/components/BaseButton/BaseButton.tsx"
+              }
+            ]
+          },
+          "disabled": {
+            "name": "disabled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Disables the button.\nSets both the native `disabled` attribute and `aria-disabled` to expose the\nunavailable state consistently to browsers and assistive technology.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseButtonProps",
+              "fileName": "../ui-base/src/components/BaseButton/BaseButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseButtonProps",
+                "fileName": "../ui-base/src/components/BaseButton/BaseButton.tsx"
+              }
+            ]
+          },
+          "aria-disabled": {
+            "name": "aria-disabled",
+            "required": false,
+            "type": {
+              "name": "boolean | \"true\" | \"false\" | undefined"
+            },
+            "description": "Suppresses activation while retaining keyboard focus (for pending actions).",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseButtonProps",
+              "fileName": "../ui-base/src/components/BaseButton/BaseButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseButtonProps",
+                "fileName": "../ui-base/src/components/BaseButton/BaseButton.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseButtonProps",
+              "fileName": "../ui-base/src/components/BaseButton/BaseButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseButtonProps",
+                "fileName": "../ui-base/src/components/BaseButton/BaseButton.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS class appended to the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseButtonProps",
+              "fileName": "../ui-base/src/components/BaseButton/BaseButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseButtonProps",
+                "fileName": "../ui-base/src/components/BaseButton/BaseButton.tsx"
+              }
+            ]
+          },
+          "id": {
+            "name": "id",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "HTML `id` attribute.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseButtonProps",
+              "fileName": "../ui-base/src/components/BaseButton/BaseButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseButtonProps",
+                "fileName": "../ui-base/src/components/BaseButton/BaseButton.tsx"
+              }
+            ]
+          },
+          "name": {
+            "name": "name",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "HTML `name` attribute.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseButtonProps",
+              "fileName": "../ui-base/src/components/BaseButton/BaseButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseButtonProps",
+                "fileName": "../ui-base/src/components/BaseButton/BaseButton.tsx"
+              }
+            ]
+          },
+          "value": {
+            "name": "value",
+            "required": false,
+            "type": {
+              "name": "string | number | readonly string[] | undefined"
+            },
+            "description": "HTML `value` attribute.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseButtonProps",
+              "fileName": "../ui-base/src/components/BaseButton/BaseButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseButtonProps",
+                "fileName": "../ui-base/src/components/BaseButton/BaseButton.tsx"
+              }
+            ]
+          },
+          "form": {
+            "name": "form",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Associates the button with a `<form>` by ID.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseButtonProps",
+              "fileName": "../ui-base/src/components/BaseButton/BaseButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseButtonProps",
+                "fileName": "../ui-base/src/components/BaseButton/BaseButton.tsx"
+              }
+            ]
+          },
+          "formAction": {
+            "name": "formAction",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Override form action URL.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseButtonProps",
+              "fileName": "../ui-base/src/components/BaseButton/BaseButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseButtonProps",
+                "fileName": "../ui-base/src/components/BaseButton/BaseButton.tsx"
+              }
+            ]
+          },
+          "formEncType": {
+            "name": "formEncType",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Override form `enctype`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseButtonProps",
+              "fileName": "../ui-base/src/components/BaseButton/BaseButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseButtonProps",
+                "fileName": "../ui-base/src/components/BaseButton/BaseButton.tsx"
+              }
+            ]
+          },
+          "formMethod": {
+            "name": "formMethod",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Override form `method`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseButtonProps",
+              "fileName": "../ui-base/src/components/BaseButton/BaseButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseButtonProps",
+                "fileName": "../ui-base/src/components/BaseButton/BaseButton.tsx"
+              }
+            ]
+          },
+          "formNoValidate": {
+            "name": "formNoValidate",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Override form `novalidate`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseButtonProps",
+              "fileName": "../ui-base/src/components/BaseButton/BaseButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseButtonProps",
+                "fileName": "../ui-base/src/components/BaseButton/BaseButton.tsx"
+              }
+            ]
+          },
+          "formTarget": {
+            "name": "formTarget",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Override form `target`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseButtonProps",
+              "fileName": "../ui-base/src/components/BaseButton/BaseButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseButtonProps",
+                "fileName": "../ui-base/src/components/BaseButton/BaseButton.tsx"
+              }
+            ]
+          },
+          "tabIndex": {
+            "name": "tabIndex",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Tab index override.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseButtonProps",
+              "fileName": "../ui-base/src/components/BaseButton/BaseButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseButtonProps",
+                "fileName": "../ui-base/src/components/BaseButton/BaseButton.tsx"
+              }
+            ]
+          },
+          "onPress": {
+            "name": "onPress",
+            "required": false,
+            "type": {
+              "name": "(e: PressEvent) => void"
+            },
+            "description": "Submit and reset buttons deliver the press in the native click.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseButtonProps",
+              "fileName": "../ui-base/src/components/BaseButton/BaseButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseButtonProps",
+                "fileName": "../ui-base/src/components/BaseButton/BaseButton.tsx"
+              }
+            ]
+          },
+          "onPressStart": {
+            "name": "onPressStart",
+            "required": false,
+            "type": {
+              "name": "(e: PressEvent) => void"
+            },
+            "description": "Called when a press interaction starts.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseButtonProps",
+              "fileName": "../ui-base/src/components/BaseButton/BaseButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseButtonProps",
+                "fileName": "../ui-base/src/components/BaseButton/BaseButton.tsx"
+              }
+            ]
+          },
+          "onPressEnd": {
+            "name": "onPressEnd",
+            "required": false,
+            "type": {
+              "name": "(e: PressEvent) => void"
+            },
+            "description": "Called when a press interaction ends (even if released off target).",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseButtonProps",
+              "fileName": "../ui-base/src/components/BaseButton/BaseButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseButtonProps",
+                "fileName": "../ui-base/src/components/BaseButton/BaseButton.tsx"
+              }
+            ]
+          },
+          "onPressChange": {
+            "name": "onPressChange",
+            "required": false,
+            "type": {
+              "name": "(isPressed: boolean) => void"
+            },
+            "description": "Called when the pressed state changes.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseButtonProps",
+              "fileName": "../ui-base/src/components/BaseButton/BaseButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseButtonProps",
+                "fileName": "../ui-base/src/components/BaseButton/BaseButton.tsx"
+              }
+            ]
+          },
+          "onClick": {
+            "name": "onClick",
+            "required": false,
+            "type": {
+              "name": "MouseEventHandler<HTMLButtonElement>"
+            },
+            "description": "Native click handler for composing trigger props (for example, MenuButton).",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseButtonProps",
+              "fileName": "../ui-base/src/components/BaseButton/BaseButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseButtonProps",
+                "fileName": "../ui-base/src/components/BaseButton/BaseButton.tsx"
+              }
+            ]
+          },
+          "onContextMenu": {
+            "name": "onContextMenu",
+            "required": false,
+            "type": {
+              "name": "MouseEventHandler<HTMLButtonElement>"
+            },
+            "description": "Compose context menu triggers on the button itself.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseButtonProps",
+              "fileName": "../ui-base/src/components/BaseButton/BaseButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseButtonProps",
+                "fileName": "../ui-base/src/components/BaseButton/BaseButton.tsx"
+              }
+            ]
+          },
+          "onPointerDown": {
+            "name": "onPointerDown",
+            "required": false,
+            "type": {
+              "name": "PointerEventHandler<HTMLButtonElement>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseButtonProps",
+              "fileName": "../ui-base/src/components/BaseButton/BaseButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseButtonProps",
+                "fileName": "../ui-base/src/components/BaseButton/BaseButton.tsx"
+              }
+            ]
+          },
+          "onKeyDown": {
+            "name": "onKeyDown",
+            "required": false,
+            "type": {
+              "name": "KeyboardEventHandler<HTMLButtonElement>"
+            },
+            "description": "Own Enter/Space with preventDefault. Escape cancels a held press first.\nA focused, expanded ARIA-disabled trigger forwards only uncanceled,\nnoncomposing Escape, Tab and Shift+Tab for dismissal.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseButtonProps",
+              "fileName": "../ui-base/src/components/BaseButton/BaseButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseButtonProps",
+                "fileName": "../ui-base/src/components/BaseButton/BaseButton.tsx"
+              }
+            ]
+          },
+          "onHoverStart": {
+            "name": "onHoverStart",
+            "required": false,
+            "type": {
+              "name": "(e: HoverEvent) => void"
+            },
+            "description": "Called when a hover interaction starts (filtered on touch devices).",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseButtonProps",
+              "fileName": "../ui-base/src/components/BaseButton/BaseButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseButtonProps",
+                "fileName": "../ui-base/src/components/BaseButton/BaseButton.tsx"
+              }
+            ]
+          },
+          "onHoverEnd": {
+            "name": "onHoverEnd",
+            "required": false,
+            "type": {
+              "name": "(e: HoverEvent) => void"
+            },
+            "description": "Called when a hover interaction ends.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseButtonProps",
+              "fileName": "../ui-base/src/components/BaseButton/BaseButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseButtonProps",
+                "fileName": "../ui-base/src/components/BaseButton/BaseButton.tsx"
+              }
+            ]
+          },
+          "onHoverChange": {
+            "name": "onHoverChange",
+            "required": false,
+            "type": {
+              "name": "(isHovering: boolean) => void"
+            },
+            "description": "Called when the hover state changes.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseButtonProps",
+              "fileName": "../ui-base/src/components/BaseButton/BaseButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseButtonProps",
+                "fileName": "../ui-base/src/components/BaseButton/BaseButton.tsx"
+              }
+            ]
+          },
+          "onFocus": {
+            "name": "onFocus",
+            "required": false,
+            "type": {
+              "name": "(e: FocusInteractionEvent) => void"
+            },
+            "description": "Called when the button receives focus (non-bubbling).",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseButtonProps",
+              "fileName": "../ui-base/src/components/BaseButton/BaseButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseButtonProps",
+                "fileName": "../ui-base/src/components/BaseButton/BaseButton.tsx"
+              }
+            ]
+          },
+          "onBlur": {
+            "name": "onBlur",
+            "required": false,
+            "type": {
+              "name": "(e: FocusInteractionEvent) => void"
+            },
+            "description": "Called when the button loses focus (non-bubbling).",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseButtonProps",
+              "fileName": "../ui-base/src/components/BaseButton/BaseButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseButtonProps",
+                "fileName": "../ui-base/src/components/BaseButton/BaseButton.tsx"
+              }
+            ]
+          },
+          "onFocusChange": {
+            "name": "onFocusChange",
+            "required": false,
+            "type": {
+              "name": "(isFocused: boolean) => void"
+            },
+            "description": "Called when the focus state changes.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseButtonProps",
+              "fileName": "../ui-base/src/components/BaseButton/BaseButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseButtonProps",
+                "fileName": "../ui-base/src/components/BaseButton/BaseButton.tsx"
+              }
+            ]
+          },
+          "onFocusVisibleChange": {
+            "name": "onFocusVisibleChange",
+            "required": false,
+            "type": {
+              "name": "(isFocusVisible: boolean) => void"
+            },
+            "description": "Called when focus-visible state changes (keyboard vs pointer focus).",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseButtonProps",
+              "fileName": "../ui-base/src/components/BaseButton/BaseButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseButtonProps",
+                "fileName": "../ui-base/src/components/BaseButton/BaseButton.tsx"
+              }
+            ]
+          },
+          "aria-label": {
+            "name": "aria-label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseButtonProps",
+              "fileName": "../ui-base/src/components/BaseButton/BaseButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseButtonProps",
+                "fileName": "../ui-base/src/components/BaseButton/BaseButton.tsx"
+              }
+            ]
+          },
+          "aria-labelledby": {
+            "name": "aria-labelledby",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseButtonProps",
+              "fileName": "../ui-base/src/components/BaseButton/BaseButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseButtonProps",
+                "fileName": "../ui-base/src/components/BaseButton/BaseButton.tsx"
+              }
+            ]
+          },
+          "aria-describedby": {
+            "name": "aria-describedby",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseButtonProps",
+              "fileName": "../ui-base/src/components/BaseButton/BaseButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseButtonProps",
+                "fileName": "../ui-base/src/components/BaseButton/BaseButton.tsx"
+              }
+            ]
+          },
+          "aria-expanded": {
+            "name": "aria-expanded",
+            "required": false,
+            "type": {
+              "name": "boolean | \"true\" | \"false\" | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseButtonProps",
+              "fileName": "../ui-base/src/components/BaseButton/BaseButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseButtonProps",
+                "fileName": "../ui-base/src/components/BaseButton/BaseButton.tsx"
+              }
+            ]
+          },
+          "aria-haspopup": {
+            "name": "aria-haspopup",
+            "required": false,
+            "type": {
+              "name": "boolean | \"true\" | \"false\" | \"grid\" | \"menu\" | \"dialog\" | \"listbox\" | \"tree\" | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseButtonProps",
+              "fileName": "../ui-base/src/components/BaseButton/BaseButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseButtonProps",
+                "fileName": "../ui-base/src/components/BaseButton/BaseButton.tsx"
+              }
+            ]
+          },
+          "aria-controls": {
+            "name": "aria-controls",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseButtonProps",
+              "fileName": "../ui-base/src/components/BaseButton/BaseButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseButtonProps",
+                "fileName": "../ui-base/src/components/BaseButton/BaseButton.tsx"
+              }
+            ]
+          },
+          "aria-keyshortcuts": {
+            "name": "aria-keyshortcuts",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseButtonProps",
+              "fileName": "../ui-base/src/components/BaseButton/BaseButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseButtonProps",
+                "fileName": "../ui-base/src/components/BaseButton/BaseButton.tsx"
+              }
+            ]
+          },
+          "aria-pressed": {
+            "name": "aria-pressed",
+            "required": false,
+            "type": {
+              "name": "boolean | \"true\" | \"false\" | \"mixed\" | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseButtonProps",
+              "fileName": "../ui-base/src/components/BaseButton/BaseButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseButtonProps",
+                "fileName": "../ui-base/src/components/BaseButton/BaseButton.tsx"
+              }
+            ]
+          },
+          "aria-busy": {
+            "name": "aria-busy",
+            "required": false,
+            "type": {
+              "name": "boolean | \"true\" | \"false\" | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseButtonProps",
+              "fileName": "../ui-base/src/components/BaseButton/BaseButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseButtonProps",
+                "fileName": "../ui-base/src/components/BaseButton/BaseButton.tsx"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLButtonElement> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../ui-base/src/utilities/forwardRef/index.ts"
+              }
+            ]
+          },
+          "key": {
+            "name": "key",
+            "required": false,
+            "type": {
+              "name": "Key | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Attributes",
+              "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Attributes",
+                "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "color": {
+          "name": "color",
+          "description": "Semantic color role.",
+          "type": {
+            "required": false,
+            "raw": "\"primary\" | \"secondary\" | \"tertiary\" | \"success\" | \"warning\" | \"error\" | \"info\"",
+            "name": "enum",
+            "value": [
+              "primary",
+              "secondary",
+              "tertiary",
+              "success",
+              "warning",
+              "error",
+              "info"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"primary\" | \"secondary\" | \"tertiary\" | \"success\" | \"warning\" | \"error\" | \"info\""
+            },
+            "defaultValue": {
+              "summary": "'primary'"
+            }
+          }
+        },
+        "variant": {
+          "name": "variant",
+          "description": "Visual treatment.",
+          "type": {
+            "required": false,
+            "raw": "\"solid\" | \"subtle\" | \"outline\" | \"ghost\"",
+            "name": "enum",
+            "value": [
+              "solid",
+              "subtle",
+              "outline",
+              "ghost"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"solid\" | \"subtle\" | \"outline\" | \"ghost\""
+            },
+            "defaultValue": {
+              "summary": "'solid'"
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "Size of the button.",
+          "type": {
+            "required": false,
+            "raw": "\"sm\" | \"md\" | \"lg\"",
+            "name": "enum",
+            "value": [
+              "sm",
+              "md",
+              "lg"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"sm\" | \"md\" | \"lg\""
+            },
+            "defaultValue": {
+              "summary": "'md'"
+            }
+          }
+        },
+        "fullWidth": {
+          "name": "fullWidth",
+          "description": "Stretches the button to fill its container width.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "icon": {
+          "name": "icon",
+          "description": "Icon placed before the button label.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "() => ReactNode"
+            }
+          }
+        },
+        "iconEnd": {
+          "name": "iconEnd",
+          "description": "Icon placed after the button label.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "() => ReactNode"
+            }
+          }
+        },
+        "iconOnly": {
+          "name": "iconOnly",
+          "description": "Use a square target for a glyph. Defaults to true for an icon slot without children.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "children == null && (icon != null || iconEnd != null)"
+            }
+          }
+        },
+        "type": {
+          "name": "type",
+          "description": "Native button type.",
+          "type": {
+            "required": false,
+            "raw": "\"button\" | \"submit\" | \"reset\"",
+            "name": "enum",
+            "value": [
+              "button",
+              "submit",
+              "reset"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"button\" | \"submit\" | \"reset\""
+            },
+            "defaultValue": {
+              "summary": "'button'"
+            }
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "description": "Disables the button.\nSets both the native `disabled` attribute and `aria-disabled` to expose the\nunavailable state consistently to browsers and assistive technology.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "aria-disabled": {
+          "name": "aria-disabled",
+          "description": "Suppresses activation while retaining keyboard focus (for pending actions).",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "boolean | \"true\" | \"false\" | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean | \"true\" | \"false\" | undefined"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "CSS class appended to the root element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "id": {
+          "name": "id",
+          "description": "HTML `id` attribute.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "name": {
+          "name": "name",
+          "description": "HTML `name` attribute.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "value": {
+          "name": "value",
+          "description": "HTML `value` attribute.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "string | number | readonly string[] | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "string | number | readonly string[] | undefined"
+            }
+          }
+        },
+        "form": {
+          "name": "form",
+          "description": "Associates the button with a `<form>` by ID.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "formAction": {
+          "name": "formAction",
+          "description": "Override form action URL.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "formEncType": {
+          "name": "formEncType",
+          "description": "Override form `enctype`.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "formMethod": {
+          "name": "formMethod",
+          "description": "Override form `method`.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "formNoValidate": {
+          "name": "formNoValidate",
+          "description": "Override form `novalidate`.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "formTarget": {
+          "name": "formTarget",
+          "description": "Override form `target`.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "tabIndex": {
+          "name": "tabIndex",
+          "description": "Tab index override.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "onPress": {
+          "name": "onPress",
+          "description": "Submit and reset buttons deliver the press in the native click.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(e: PressEvent) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(e: PressEvent) => void"
+            }
+          }
+        },
+        "onPressStart": {
+          "name": "onPressStart",
+          "description": "Called when a press interaction starts.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(e: PressEvent) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(e: PressEvent) => void"
+            }
+          }
+        },
+        "onPressEnd": {
+          "name": "onPressEnd",
+          "description": "Called when a press interaction ends (even if released off target).",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(e: PressEvent) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(e: PressEvent) => void"
+            }
+          }
+        },
+        "onPressChange": {
+          "name": "onPressChange",
+          "description": "Called when the pressed state changes.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(isPressed: boolean) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(isPressed: boolean) => void"
+            }
+          }
+        },
+        "onClick": {
+          "name": "onClick",
+          "description": "Native click handler for composing trigger props (for example, MenuButton).",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "MouseEventHandler<HTMLButtonElement>"
+          },
+          "table": {
+            "type": {
+              "summary": "MouseEventHandler<HTMLButtonElement>"
+            }
+          }
+        },
+        "onContextMenu": {
+          "name": "onContextMenu",
+          "description": "Compose context menu triggers on the button itself.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "MouseEventHandler<HTMLButtonElement>"
+          },
+          "table": {
+            "type": {
+              "summary": "MouseEventHandler<HTMLButtonElement>"
+            }
+          }
+        },
+        "onPointerDown": {
+          "name": "onPointerDown",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "PointerEventHandler<HTMLButtonElement>"
+          },
+          "table": {
+            "type": {
+              "summary": "PointerEventHandler<HTMLButtonElement>"
+            }
+          }
+        },
+        "onKeyDown": {
+          "name": "onKeyDown",
+          "description": "Own Enter/Space with preventDefault. Escape cancels a held press first.\nA focused, expanded ARIA-disabled trigger forwards only uncanceled,\nnoncomposing Escape, Tab and Shift+Tab for dismissal.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "KeyboardEventHandler<HTMLButtonElement>"
+          },
+          "table": {
+            "type": {
+              "summary": "KeyboardEventHandler<HTMLButtonElement>"
+            }
+          }
+        },
+        "onHoverStart": {
+          "name": "onHoverStart",
+          "description": "Called when a hover interaction starts (filtered on touch devices).",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(e: HoverEvent) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(e: HoverEvent) => void"
+            }
+          }
+        },
+        "onHoverEnd": {
+          "name": "onHoverEnd",
+          "description": "Called when a hover interaction ends.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(e: HoverEvent) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(e: HoverEvent) => void"
+            }
+          }
+        },
+        "onHoverChange": {
+          "name": "onHoverChange",
+          "description": "Called when the hover state changes.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(isHovering: boolean) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(isHovering: boolean) => void"
+            }
+          }
+        },
+        "onFocus": {
+          "name": "onFocus",
+          "description": "Called when the button receives focus (non-bubbling).",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(e: FocusInteractionEvent) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(e: FocusInteractionEvent) => void"
+            }
+          }
+        },
+        "onBlur": {
+          "name": "onBlur",
+          "description": "Called when the button loses focus (non-bubbling).",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(e: FocusInteractionEvent) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(e: FocusInteractionEvent) => void"
+            }
+          }
+        },
+        "onFocusChange": {
+          "name": "onFocusChange",
+          "description": "Called when the focus state changes.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(isFocused: boolean) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(isFocused: boolean) => void"
+            }
+          }
+        },
+        "onFocusVisibleChange": {
+          "name": "onFocusVisibleChange",
+          "description": "Called when focus-visible state changes (keyboard vs pointer focus).",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(isFocusVisible: boolean) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(isFocusVisible: boolean) => void"
+            }
+          }
+        },
+        "aria-label": {
+          "name": "aria-label",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-labelledby": {
+          "name": "aria-labelledby",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-describedby": {
+          "name": "aria-describedby",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-expanded": {
+          "name": "aria-expanded",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "boolean | \"true\" | \"false\" | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean | \"true\" | \"false\" | undefined"
+            }
+          }
+        },
+        "aria-haspopup": {
+          "name": "aria-haspopup",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "boolean | \"true\" | \"false\" | \"grid\" | \"menu\" | \"dialog\" | \"listbox\" | \"tree\" | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean | \"true\" | \"false\" | \"grid\" | \"menu\" | \"dialog\" | \"listbox\" | \"tree\" | undefined"
+            }
+          }
+        },
+        "aria-controls": {
+          "name": "aria-controls",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-keyshortcuts": {
+          "name": "aria-keyshortcuts",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-pressed": {
+          "name": "aria-pressed",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "boolean | \"true\" | \"false\" | \"mixed\" | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean | \"true\" | \"false\" | \"mixed\" | undefined"
+            }
+          }
+        },
+        "aria-busy": {
+          "name": "aria-busy",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "boolean | \"true\" | \"false\" | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean | \"true\" | \"false\" | undefined"
+            }
+          }
+        },
+        "ref": {
+          "name": "ref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLButtonElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLButtonElement> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

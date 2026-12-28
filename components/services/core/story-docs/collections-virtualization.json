@@ -1,0 +1,47 @@
+{
+  "components": {
+    "collections-virtualization": {
+      "id": "collections-virtualization",
+      "name": "CollectionsExample",
+      "path": "./stories/collections/VirtualCollection.stories.tsx",
+      "import": "import {\n  BaseTableBody,\n  BaseTableCell,\n  BaseTableHead,\n  BaseTableHeaderCell,\n  BaseTableRow,\n} from 'ui-base/components/BaseTable';\nimport {\n  Combobox,\n  Example,\n  ExampleGrid,\n  Grid,\n  Listbox,\n  ScrollArea,\n  Table,\n  TextInput,\n  Tree,\n  TreeGrid,\n} from 'ui-components';",
+      "stories": {
+        "collections-virtualization--virtual-table-example": {
+          "id": "collections-virtualization--virtual-table-example",
+          "name": "Virtual Table Example",
+          "snippet": "function VirtualTableExample() {\n  const noteProps = useRecordNotes();\n  const viewport = useRef<HTMLDivElement>(null);\n  const { ref: headerRef, bounds: headerBounds } = useBounds<HTMLTableSectionElement>({ box: 'border-box' });\n  const [focusedIndex, setFocusedIndex] = useState<number | null>(null);\n  const retainedKeys =\n    focusedIndex === null\n      ? []\n      : [focusedIndex - 1, focusedIndex, focusedIndex + 1]\n          .filter((index) => index >= 0 && index < items.length)\n          .map(String);\n  const getItemKey = useCallback((index: number) => items[index].name, []);\n  const virtual = useVirtualCollection({\n    count: items.length,\n    getItemKey,\n    getScrollElement: () => viewport.current,\n    estimateSize: estimateTableRow,\n    overscan: 4,\n    retainedKeys,\n    scrollMargin: headerBounds?.height ?? 0,\n  });\n  return (\n    <ScrollArea maxHeight={300} viewportRef={viewport}>\n      <div\n        style={{\n          height: (headerBounds?.height ?? 0) + Math.max(virtual.totalSize + virtual.renderOffset, 0),\n          overflow: virtual.renderOffset < 0 ? 'clip' : 'visible',\n        }}\n      >\n        <Table\n          aria-label=\"Editable records\"\n          aria-rowcount={items.length + 1}\n          aria-colcount={2}\n          style={{ tableLayout: 'fixed', width: '100%', borderCollapse: 'collapse' }}\n        >\n          <colgroup>\n            <col style={{ width: '40%' }} />\n            <col style={{ width: '60%' }} />\n          </colgroup>\n          <BaseTableHead ref={headerRef}>\n            <BaseTableRow aria-rowindex={1}>\n              <BaseTableHeaderCell scope=\"col\">Record</BaseTableHeaderCell>\n              <BaseTableHeaderCell scope=\"col\">Note</BaseTableHeaderCell>\n            </BaseTableRow>\n          </BaseTableHead>\n          <BaseTableBody\n            style={{\n              transform: virtual.renderOffset === 0 ? undefined : `translateY(${virtual.renderOffset}px)`,\n              clipPath: virtual.renderOffset < 0 ? `inset(${-virtual.renderOffset}px 0 0 0)` : undefined,\n            }}\n          >\n            {getVirtualCollectionSegments(virtual.virtualItems, virtual.totalSize).map((segment) =>\n              segment.kind === 'gap' ? (\n                <BaseTableRow key={`gap:${segment.start}`} role=\"presentation\" aria-hidden>\n                  <BaseTableCell colSpan={2} style={{ height: segment.size, padding: 0, border: 0 }} />\n                </BaseTableRow>\n              ) : (\n                <BaseTableRow\n                  key={segment.item.key}\n                  aria-rowindex={segment.item.index + 2}\n                  data-index={segment.item.index}\n                  ref={virtual.getMeasurementRef(segment.item.key)}\n                  onFocusCapture={() => setFocusedIndex(segment.item.index)}\n                  onBlurCapture={(event) => {\n                    if (!viewport.current?.contains(event.relatedTarget)) setFocusedIndex(null);\n                  }}\n                >\n                  <BaseTableCell>{items[segment.item.index].content}</BaseTableCell>\n                  <BaseTableCell>\n                    <TextInput\n                      {...noteProps(items[segment.item.index].name, `Note for record ${segment.item.index + 1}`)}\n                    />\n                  </BaseTableCell>\n                </BaseTableRow>\n              ),\n            )}\n          </BaseTableBody>\n        </Table>\n      </div>\n    </ScrollArea>\n  );\n}",
+          "template": [
+            "function VirtualTableExample() {\n  const noteProps = useRecordNotes();\n  const viewport = useRef<HTMLDivElement>(null);\n  const { ref: headerRef, bounds: headerBounds } = useBounds<HTMLTableSectionElement>({ box: 'border-box' });\n  const [focusedIndex, setFocusedIndex] = useState<number | null>(null);\n  const retainedKeys =\n    focusedIndex === null\n      ? []\n      : [focusedIndex - 1, focusedIndex, focusedIndex + 1]\n          .filter((index) => index >= 0 && index < items.length)\n          .map(String);\n  const getItemKey = useCallback((index: number) => items[index].name, []);\n  const virtual = useVirtualCollection({\n    count: items.length,\n    getItemKey,\n    getScrollElement: () => viewport.current,\n    estimateSize: estimateTableRow,\n    overscan: 4,\n    retainedKeys,\n    scrollMargin: headerBounds?.height ?? 0,\n  });\n  return (\n    <ScrollArea maxHeight={300} viewportRef={viewport}>\n      <div\n        style={{\n          height: (headerBounds?.height ?? 0) + Math.max(virtual.totalSize + virtual.renderOffset, 0),\n          overflow: virtual.renderOffset < 0 ? 'clip' : 'visible',\n        }}\n      >\n        <Table\n          aria-label=\"Editable records\"\n          aria-rowcount={items.length + 1}\n          aria-colcount={2}\n          style={{ tableLayout: 'fixed', width: '100%', borderCollapse: 'collapse' }}\n        >\n          <colgroup>\n            <col style={{ width: '40%' }} />\n            <col style={{ width: '60%' }} />\n          </colgroup>\n          <BaseTableHead ref={headerRef}>\n            <BaseTableRow aria-rowindex={1}>\n              <BaseTableHeaderCell scope=\"col\">Record</BaseTableHeaderCell>\n              <BaseTableHeaderCell scope=\"col\">Note</BaseTableHeaderCell>\n            </BaseTableRow>\n          </BaseTableHead>\n          <BaseTableBody\n            style={{\n              transform: virtual.renderOffset === 0 ? undefined : `translateY(${virtual.renderOffset}px)`,\n              clipPath: virtual.renderOffset < 0 ? `inset(${-virtual.renderOffset}px 0 0 0)` : undefined,\n            }}\n          >\n            {getVirtualCollectionSegments(virtual.virtualItems, virtual.totalSize).map((segment) =>\n              segment.kind === 'gap' ? (\n                <BaseTableRow key={`gap:${segment.start}`} role=\"presentation\" aria-hidden>\n                  <BaseTableCell colSpan={2} style={{ height: segment.size, padding: 0, border: 0 }} />\n                </BaseTableRow>\n              ) : (\n                <BaseTableRow\n                  key={segment.item.key}\n                  aria-rowindex={segment.item.index + 2}\n                  data-index={segment.item.index}\n                  ref={virtual.getMeasurementRef(segment.item.key)}\n                  onFocusCapture={() => setFocusedIndex(segment.item.index)}\n                  onBlurCapture={(event) => {\n                    if (!viewport.current?.contains(event.relatedTarget)) setFocusedIndex(null);\n                  }}\n                >\n                  <BaseTableCell>{items[segment.item.index].content}</BaseTableCell>\n                  <BaseTableCell>\n                    <TextInput\n                      {...noteProps(items[segment.item.index].name, `Note for record ${segment.item.index + 1}`)}\n                    />\n                  </BaseTableCell>\n                </BaseTableRow>\n              ),\n            )}\n          </BaseTableBody>\n        </Table>\n      </div>\n    </ScrollArea>\n  );\n}"
+          ],
+          "description": "Native Table composition retains focused rows and their neighbours for sequential Tab traversal."
+        },
+        "collections-virtualization--widgets": {
+          "id": "collections-virtualization--widgets",
+          "name": "10,000 records across widgets",
+          "snippet": "const Widgets = () => <CollectionsExample />;",
+          "template": [
+            "const Widgets = () => <CollectionsExample",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "collections-virtualization--native-table": {
+          "id": "collections-virtualization--native-table",
+          "name": "Native Table",
+          "snippet": "const NativeTable = () => <VirtualTableExample />;",
+          "template": [
+            "const NativeTable = () => <VirtualTableExample />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

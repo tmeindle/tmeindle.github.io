@@ -1,0 +1,548 @@
+{
+  "components": {
+    "landmarks-form": {
+      "id": "landmarks-form",
+      "path": "./src/landmarks/Form/stories/Form.stories.tsx",
+      "name": "Form",
+      "description": "Styled form landmark for significant forms.\n\nRenders a `<form>` element with flex layout. Add an accessible name via\n`label` or `labelledBy` to create a form landmark for navigation.\nCustomize via CSS custom properties:\n- `--landmark-form-gap`\n- `--landmark-form-padding`\n- `--landmark-form-max-width`\n- `--landmark-form-card-*` (card variant, including `--landmark-form-card-color`)",
+      "jsDocTags": {
+        "example": [
+          "<Form labelledBy=\"form-title\" onSubmit={handleSubmit}>\n  <h2 id=\"form-title\">Contact Us</h2>\n  <label htmlFor=\"contact-name\">Name</label>\n  <TextInput id=\"contact-name\" name=\"name\" required />\n  <label htmlFor=\"contact-email\">Email</label>\n  <TextInput id=\"contact-email\" name=\"email\" type=\"email\" required />\n  <label htmlFor=\"contact-message\">Message</label>\n  <Textarea id=\"contact-message\" name=\"message\" required />\n  <Button type=\"submit\">Send</Button>\n</Form>"
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "Form",
+        "exportName": "Form",
+        "filePath": "src/landmarks/Form/Form.tsx",
+        "props": {
+          "variant": {
+            "name": "variant",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"default\" | \"card\"",
+              "value": [
+                {
+                  "value": "\"default\""
+                },
+                {
+                  "value": "\"card\""
+                }
+              ]
+            },
+            "description": "Variant style.\n- `'default'` — vertical flex layout with gap\n- `'card'` — padded card with border and shadow",
+            "defaultValue": {
+              "value": "'default'"
+            },
+            "parent": {
+              "name": "FormProps",
+              "fileName": "src/landmarks/Form/Form.tsx"
+            },
+            "declarations": [
+              {
+                "name": "FormProps",
+                "fileName": "src/landmarks/Form/Form.tsx"
+              }
+            ]
+          },
+          "action": {
+            "name": "action",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Form action URL.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseFormProps",
+              "fileName": "../ui-base/src/landmarks/BaseLandmarks.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseFormProps",
+                "fileName": "../ui-base/src/landmarks/BaseLandmarks.tsx"
+              }
+            ]
+          },
+          "method": {
+            "name": "method",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"get\" | \"post\"",
+              "value": [
+                {
+                  "value": "\"get\""
+                },
+                {
+                  "value": "\"post\""
+                }
+              ]
+            },
+            "description": "Form method.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseFormProps",
+              "fileName": "../ui-base/src/landmarks/BaseLandmarks.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseFormProps",
+                "fileName": "../ui-base/src/landmarks/BaseLandmarks.tsx"
+              }
+            ]
+          },
+          "encType": {
+            "name": "encType",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"application/x-www-form-urlencoded\" | \"multipart/form-data\" | \"text/plain\"",
+              "value": [
+                {
+                  "value": "\"application/x-www-form-urlencoded\""
+                },
+                {
+                  "value": "\"multipart/form-data\""
+                },
+                {
+                  "value": "\"text/plain\""
+                }
+              ]
+            },
+            "description": "Form encoding type.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseFormProps",
+              "fileName": "../ui-base/src/landmarks/BaseLandmarks.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseFormProps",
+                "fileName": "../ui-base/src/landmarks/BaseLandmarks.tsx"
+              }
+            ]
+          },
+          "noValidate": {
+            "name": "noValidate",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Disable browser validation.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseFormProps",
+              "fileName": "../ui-base/src/landmarks/BaseLandmarks.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseFormProps",
+                "fileName": "../ui-base/src/landmarks/BaseLandmarks.tsx"
+              }
+            ]
+          },
+          "autoComplete": {
+            "name": "autoComplete",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"on\" | \"off\"",
+              "value": [
+                {
+                  "value": "\"on\""
+                },
+                {
+                  "value": "\"off\""
+                }
+              ]
+            },
+            "description": "Autocomplete behavior.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseFormProps",
+              "fileName": "../ui-base/src/landmarks/BaseLandmarks.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseFormProps",
+                "fileName": "../ui-base/src/landmarks/BaseLandmarks.tsx"
+              }
+            ]
+          },
+          "id": {
+            "name": "id",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "HTML `id` attribute.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseFormProps",
+              "fileName": "../ui-base/src/landmarks/BaseLandmarks.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseFormProps",
+                "fileName": "../ui-base/src/landmarks/BaseLandmarks.tsx"
+              }
+            ]
+          },
+          "name": {
+            "name": "name",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "HTML `name` attribute for the form.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseFormProps",
+              "fileName": "../ui-base/src/landmarks/BaseLandmarks.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseFormProps",
+                "fileName": "../ui-base/src/landmarks/BaseLandmarks.tsx"
+              }
+            ]
+          },
+          "label": {
+            "name": "label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Accessible label for the landmark (aria-label).\nUse when no visible heading exists for the landmark.\nDo NOT include the landmark role in the label (screen readers announce it).",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseLandmarkProps",
+              "fileName": "../ui-base/src/landmarks/BaseLandmarks.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseLandmarkProps",
+                "fileName": "../ui-base/src/landmarks/BaseLandmarks.tsx"
+              }
+            ]
+          },
+          "labelledBy": {
+            "name": "labelledBy",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "ID of element providing the accessible name (aria-labelledby).\nPreferred over `label` when a visible heading exists.\nCan reference multiple IDs separated by spaces for compound labels.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseLandmarkProps",
+              "fileName": "../ui-base/src/landmarks/BaseLandmarks.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseLandmarkProps",
+                "fileName": "../ui-base/src/landmarks/BaseLandmarks.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS class applied to the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseLandmarkProps",
+              "fileName": "../ui-base/src/landmarks/BaseLandmarks.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseLandmarkProps",
+                "fileName": "../ui-base/src/landmarks/BaseLandmarks.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "Inline styles.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseLandmarkProps",
+              "fileName": "../ui-base/src/landmarks/BaseLandmarks.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseLandmarkProps",
+                "fileName": "../ui-base/src/landmarks/BaseLandmarks.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Child content.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseLandmarkProps",
+              "fileName": "../ui-base/src/landmarks/BaseLandmarks.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseLandmarkProps",
+                "fileName": "../ui-base/src/landmarks/BaseLandmarks.tsx"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLFormElement> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../ui-base/src/utilities/forwardRef/index.ts"
+              }
+            ]
+          }
+        },
+        "hiddenProps": [
+          {
+            "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts",
+            "types": [
+              "DOMAttributes",
+              "AriaAttributes",
+              "HTMLAttributes",
+              "Attributes"
+            ],
+            "count": 260
+          }
+        ]
+      },
+      "argTypes": {
+        "variant": {
+          "name": "variant",
+          "description": "Variant style.\n- `'default'` — vertical flex layout with gap\n- `'card'` — padded card with border and shadow",
+          "type": {
+            "required": false,
+            "raw": "\"default\" | \"card\"",
+            "name": "enum",
+            "value": [
+              "default",
+              "card"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"default\" | \"card\""
+            },
+            "defaultValue": {
+              "summary": "'default'"
+            }
+          }
+        },
+        "action": {
+          "name": "action",
+          "description": "Form action URL.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "method": {
+          "name": "method",
+          "description": "Form method.",
+          "type": {
+            "required": false,
+            "raw": "\"get\" | \"post\"",
+            "name": "enum",
+            "value": [
+              "get",
+              "post"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"get\" | \"post\""
+            }
+          }
+        },
+        "encType": {
+          "name": "encType",
+          "description": "Form encoding type.",
+          "type": {
+            "required": false,
+            "raw": "\"application/x-www-form-urlencoded\" | \"multipart/form-data\" | \"text/plain\"",
+            "name": "enum",
+            "value": [
+              "application/x-www-form-urlencoded",
+              "multipart/form-data",
+              "text/plain"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"application/x-www-form-urlencoded\" | \"multipart/form-data\" | \"text/plain\""
+            }
+          }
+        },
+        "noValidate": {
+          "name": "noValidate",
+          "description": "Disable browser validation.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "autoComplete": {
+          "name": "autoComplete",
+          "description": "Autocomplete behavior.",
+          "type": {
+            "required": false,
+            "raw": "\"on\" | \"off\"",
+            "name": "enum",
+            "value": [
+              "on",
+              "off"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"on\" | \"off\""
+            }
+          }
+        },
+        "id": {
+          "name": "id",
+          "description": "HTML `id` attribute.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "name": {
+          "name": "name",
+          "description": "HTML `name` attribute for the form.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "label": {
+          "name": "label",
+          "description": "Accessible label for the landmark (aria-label).\nUse when no visible heading exists for the landmark.\nDo NOT include the landmark role in the label (screen readers announce it).",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "labelledBy": {
+          "name": "labelledBy",
+          "description": "ID of element providing the accessible name (aria-labelledby).\nPreferred over `label` when a visible heading exists.\nCan reference multiple IDs separated by spaces for compound labels.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "CSS class applied to the root element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "Inline styles.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "Child content.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "ref": {
+          "name": "ref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLFormElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLFormElement> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

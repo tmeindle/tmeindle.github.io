@@ -1,0 +1,127 @@
+{
+  "components": {
+    "base-baseavatar": {
+      "id": "base-baseavatar",
+      "name": "BaseAvatar",
+      "path": "./src/components/BaseAvatar/stories/BaseAvatar.stories.tsx",
+      "import": "import { BaseAvatar } from 'ui-base';",
+      "stories": {
+        "base-baseavatar--default": {
+          "id": "base-baseavatar--default",
+          "name": "Default",
+          "snippet": "const Default = () => <BaseAvatar name=\"Jane Doe\" />;",
+          "template": [
+            "const Default = () => <BaseAvatar",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"Jane Doe\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "base-baseavatar--with-image": {
+          "id": "base-baseavatar--with-image",
+          "name": "With Image",
+          "snippet": "const WithImage = () => (\n  <BaseAvatar name=\"Jane Doe\" src=\"https://i.pravatar.cc/150?u=jane\" />\n);",
+          "template": [
+            "const WithImage = () => (\n  <BaseAvatar",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"Jane Doe\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "src",
+              "text": " src=\"https://i.pravatar.cc/150?u=jane\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "src"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "base-baseavatar--single-name": {
+          "id": "base-baseavatar--single-name",
+          "name": "Single Name",
+          "snippet": "const SingleName = () => <BaseAvatar name=\"Jane\" />;",
+          "template": [
+            "const SingleName = () => <BaseAvatar",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"Jane\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "base-baseavatar--custom-fallback": {
+          "id": "base-baseavatar--custom-fallback",
+          "name": "Custom Fallback",
+          "snippet": "const CustomFallback = () => (\n  <BaseAvatar name=\"Unknown User\" fallback={() => '?'} />\n);",
+          "template": [
+            "const CustomFallback = () => (\n  <BaseAvatar",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"Unknown User\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "fallback",
+              "text": " fallback={() => '?'}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "fallback"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

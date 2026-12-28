@@ -1,0 +1,323 @@
+{
+  "components": {
+    "base-basecarousel": {
+      "id": "base-basecarousel",
+      "name": "BaseCarousel",
+      "path": "./src/components/BaseCarousel/stories/BaseCarousel.stories.tsx",
+      "import": "import { BaseCarousel } from 'ui-base';",
+      "stories": {
+        "base-basecarousel--default": {
+          "id": "base-basecarousel--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <BaseCarousel\n    slides={[\n      {\n        name: 'welcome',\n        content: () => (\n          <article style={{ padding: 24, color: '#111827', background: '#eaf2ff' }}>\n            <h3>Welcome</h3>\n            <p>Arbitrary slide content is supported, including headings and rich markup.</p>\n          </article>\n        ),\n      },\n      {\n        name: 'stats',\n        content: () => (\n          <article style={{ padding: 24, color: '#111827', background: '#f7f4ea' }}>\n            <h3>Quarterly stats</h3>\n            <ul>\n              <li>Revenue up 12%</li>\n              <li>Retention up 6%</li>\n            </ul>\n          </article>\n        ),\n      },\n      {\n        name: 'cta',\n        content: () => (\n          <article style={{ padding: 24, color: '#111827', background: '#ecf8ef' }}>\n            <h3>Get started</h3>\n            <button type=\"button\">Create account</button>\n          </article>\n        ),\n      },\n    ]}\n    aria-label=\"Featured content\"\n  />\n);",
+          "template": [
+            "const Default = () => (\n  <BaseCarousel",
+            {
+              "kind": "attr",
+              "arg": "slides",
+              "text": "\n    slides={[\n      {\n        name: 'welcome',\n        content: () => (\n          <article style={{ padding: 24, color: '#111827', background: '#eaf2ff' }}>\n            <h3>Welcome</h3>\n            <p>Arbitrary slide content is supported, including headings and rich markup.</p>\n          </article>\n        ),\n      },\n      {\n        name: 'stats',\n        content: () => (\n          <article style={{ padding: 24, color: '#111827', background: '#f7f4ea' }}>\n            <h3>Quarterly stats</h3>\n            <ul>\n              <li>Revenue up 12%</li>\n              <li>Retention up 6%</li>\n            </ul>\n          </article>\n        ),\n      },\n      {\n        name: 'cta',\n        content: () => (\n          <article style={{ padding: 24, color: '#111827', background: '#ecf8ef' }}>\n            <h3>Get started</h3>\n            <button type=\"button\">Create account</button>\n          </article>\n        ),\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Featured content\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "slides",
+                "aria-label"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "base-basecarousel--auto-rotate": {
+          "id": "base-basecarousel--auto-rotate",
+          "name": "Auto Rotate",
+          "snippet": "const AutoRotate = () => (\n  <BaseCarousel\n    slides={[\n      {\n        name: 'welcome',\n        content: () => (\n          <article style={{ padding: 24, color: '#111827', background: '#eaf2ff' }}>\n            <h3>Welcome</h3>\n            <p>Arbitrary slide content is supported, including headings and rich markup.</p>\n          </article>\n        ),\n      },\n      {\n        name: 'stats',\n        content: () => (\n          <article style={{ padding: 24, color: '#111827', background: '#f7f4ea' }}>\n            <h3>Quarterly stats</h3>\n            <ul>\n              <li>Revenue up 12%</li>\n              <li>Retention up 6%</li>\n            </ul>\n          </article>\n        ),\n      },\n      {\n        name: 'cta',\n        content: () => (\n          <article style={{ padding: 24, color: '#111827', background: '#ecf8ef' }}>\n            <h3>Get started</h3>\n            <button type=\"button\">Create account</button>\n          </article>\n        ),\n      },\n    ]}\n    aria-label=\"Featured content\"\n    autoRotate\n    rotationInterval={3000}\n  />\n);",
+          "template": [
+            "const AutoRotate = () => (\n  <BaseCarousel",
+            {
+              "kind": "attr",
+              "arg": "slides",
+              "text": "\n    slides={[\n      {\n        name: 'welcome',\n        content: () => (\n          <article style={{ padding: 24, color: '#111827', background: '#eaf2ff' }}>\n            <h3>Welcome</h3>\n            <p>Arbitrary slide content is supported, including headings and rich markup.</p>\n          </article>\n        ),\n      },\n      {\n        name: 'stats',\n        content: () => (\n          <article style={{ padding: 24, color: '#111827', background: '#f7f4ea' }}>\n            <h3>Quarterly stats</h3>\n            <ul>\n              <li>Revenue up 12%</li>\n              <li>Retention up 6%</li>\n            </ul>\n          </article>\n        ),\n      },\n      {\n        name: 'cta',\n        content: () => (\n          <article style={{ padding: 24, color: '#111827', background: '#ecf8ef' }}>\n            <h3>Get started</h3>\n            <button type=\"button\">Create account</button>\n          </article>\n        ),\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Featured content\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "autoRotate",
+              "text": "\n    autoRotate",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "rotationInterval",
+              "text": "\n    rotationInterval={3000}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "slides",
+                "aria-label",
+                "autoRotate",
+                "rotationInterval"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "base-basecarousel--embedded-editor": {
+          "id": "base-basecarousel--embedded-editor",
+          "name": "Embedded Editor",
+          "snippet": "const EmbeddedEditor = () => (\n  <BaseCarousel\n    slides={[\n      {\n        name: 'editor',\n        'aria-label': 'Draft title',\n        content: () => <iframe title=\"Edit draft\" srcDoc=\"<label>Title <input value='Quarterly results'></label>\" />,\n      },\n      slides[1],\n    ]}\n    aria-label=\"Featured content\"\n    autoRotate\n  />\n);",
+          "template": [
+            "const EmbeddedEditor = () => (\n  <BaseCarousel",
+            {
+              "kind": "attr",
+              "arg": "slides",
+              "text": "\n    slides={[\n      {\n        name: 'editor',\n        'aria-label': 'Draft title',\n        content: () => <iframe title=\"Edit draft\" srcDoc=\"<label>Title <input value='Quarterly results'></label>\" />,\n      },\n      slides[1],\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Featured content\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "autoRotate",
+              "text": "\n    autoRotate",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "slides",
+                "aria-label",
+                "autoRotate"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `slides` could not be resolved statically."
+        },
+        "base-basecarousel--visible-heading": {
+          "id": "base-basecarousel--visible-heading",
+          "name": "Visible Heading",
+          "snippet": "const VisibleHeading = () => (\n  <>\n    <h2 id=\"featured-content-heading\">Featured content</h2>\n    <BaseCarousel slides={slides} aria-labelledby=\"featured-content-heading\" />\n  </>\n);",
+          "template": [
+            "const VisibleHeading = () => (\n  <>\n    <h2 id=\"featured-content-heading\">Featured content</h2>\n    <BaseCarousel slides={slides} aria-labelledby=\"featured-content-heading\" />\n  </>\n);"
+          ]
+        },
+        "base-basecarousel--localized-controls": {
+          "id": "base-basecarousel--localized-controls",
+          "name": "Localized Controls",
+          "snippet": "const LocalizedControls = () => (\n  <BaseCarousel\n    slides={[\n      {\n        name: 'welcome',\n        content: () => (\n          <article style={{ padding: 24, color: '#111827', background: '#eaf2ff' }}>\n            <h3>Welcome</h3>\n            <p>Arbitrary slide content is supported, including headings and rich markup.</p>\n          </article>\n        ),\n      },\n      {\n        name: 'stats',\n        content: () => (\n          <article style={{ padding: 24, color: '#111827', background: '#f7f4ea' }}>\n            <h3>Quarterly stats</h3>\n            <ul>\n              <li>Revenue up 12%</li>\n              <li>Retention up 6%</li>\n            </ul>\n          </article>\n        ),\n      },\n      {\n        name: 'cta',\n        content: () => (\n          <article style={{ padding: 24, color: '#111827', background: '#ecf8ef' }}>\n            <h3>Get started</h3>\n            <button type=\"button\">Create account</button>\n          </article>\n        ),\n      },\n    ]}\n    aria-label=\"Contenido destacado\"\n    autoRotate\n    previousLabel=\"Anterior\"\n    nextLabel=\"Siguiente\"\n    startRotationLabel=\"Iniciar rotación\"\n    stopRotationLabel=\"Detener rotación\"\n  />\n);",
+          "template": [
+            "const LocalizedControls = () => (\n  <BaseCarousel",
+            {
+              "kind": "attr",
+              "arg": "slides",
+              "text": "\n    slides={[\n      {\n        name: 'welcome',\n        content: () => (\n          <article style={{ padding: 24, color: '#111827', background: '#eaf2ff' }}>\n            <h3>Welcome</h3>\n            <p>Arbitrary slide content is supported, including headings and rich markup.</p>\n          </article>\n        ),\n      },\n      {\n        name: 'stats',\n        content: () => (\n          <article style={{ padding: 24, color: '#111827', background: '#f7f4ea' }}>\n            <h3>Quarterly stats</h3>\n            <ul>\n              <li>Revenue up 12%</li>\n              <li>Retention up 6%</li>\n            </ul>\n          </article>\n        ),\n      },\n      {\n        name: 'cta',\n        content: () => (\n          <article style={{ padding: 24, color: '#111827', background: '#ecf8ef' }}>\n            <h3>Get started</h3>\n            <button type=\"button\">Create account</button>\n          </article>\n        ),\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Contenido destacado\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "autoRotate",
+              "text": "\n    autoRotate",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "previousLabel",
+              "text": "\n    previousLabel=\"Anterior\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "nextLabel",
+              "text": "\n    nextLabel=\"Siguiente\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "startRotationLabel",
+              "text": "\n    startRotationLabel=\"Iniciar rotación\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "stopRotationLabel",
+              "text": "\n    stopRotationLabel=\"Detener rotación\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "slides",
+                "aria-label",
+                "autoRotate",
+                "previousLabel",
+                "nextLabel",
+                "startRotationLabel",
+                "stopRotationLabel"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "base-basecarousel--vertical": {
+          "id": "base-basecarousel--vertical",
+          "name": "Vertical",
+          "snippet": "const Vertical = () => (\n  <BaseCarousel\n    slides={[\n      {\n        name: 'welcome',\n        content: () => (\n          <article style={{ padding: 24, color: '#111827', background: '#eaf2ff' }}>\n            <h3>Welcome</h3>\n            <p>Arbitrary slide content is supported, including headings and rich markup.</p>\n          </article>\n        ),\n      },\n      {\n        name: 'stats',\n        content: () => (\n          <article style={{ padding: 24, color: '#111827', background: '#f7f4ea' }}>\n            <h3>Quarterly stats</h3>\n            <ul>\n              <li>Revenue up 12%</li>\n              <li>Retention up 6%</li>\n            </ul>\n          </article>\n        ),\n      },\n      {\n        name: 'cta',\n        content: () => (\n          <article style={{ padding: 24, color: '#111827', background: '#ecf8ef' }}>\n            <h3>Get started</h3>\n            <button type=\"button\">Create account</button>\n          </article>\n        ),\n      },\n    ]}\n    aria-label=\"Featured content\"\n    orientation=\"vertical\"\n  />\n);",
+          "template": [
+            "const Vertical = () => (\n  <BaseCarousel",
+            {
+              "kind": "attr",
+              "arg": "slides",
+              "text": "\n    slides={[\n      {\n        name: 'welcome',\n        content: () => (\n          <article style={{ padding: 24, color: '#111827', background: '#eaf2ff' }}>\n            <h3>Welcome</h3>\n            <p>Arbitrary slide content is supported, including headings and rich markup.</p>\n          </article>\n        ),\n      },\n      {\n        name: 'stats',\n        content: () => (\n          <article style={{ padding: 24, color: '#111827', background: '#f7f4ea' }}>\n            <h3>Quarterly stats</h3>\n            <ul>\n              <li>Revenue up 12%</li>\n              <li>Retention up 6%</li>\n            </ul>\n          </article>\n        ),\n      },\n      {\n        name: 'cta',\n        content: () => (\n          <article style={{ padding: 24, color: '#111827', background: '#ecf8ef' }}>\n            <h3>Get started</h3>\n            <button type=\"button\">Create account</button>\n          </article>\n        ),\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Featured content\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "orientation",
+              "text": "\n    orientation=\"vertical\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "slides",
+                "aria-label",
+                "orientation"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "base-basecarousel--inverted": {
+          "id": "base-basecarousel--inverted",
+          "name": "Inverted",
+          "snippet": "const Inverted = () => (\n  <BaseCarousel\n    slides={[\n      {\n        name: 'welcome',\n        content: () => (\n          <article style={{ padding: 24, color: '#111827', background: '#eaf2ff' }}>\n            <h3>Welcome</h3>\n            <p>Arbitrary slide content is supported, including headings and rich markup.</p>\n          </article>\n        ),\n      },\n      {\n        name: 'stats',\n        content: () => (\n          <article style={{ padding: 24, color: '#111827', background: '#f7f4ea' }}>\n            <h3>Quarterly stats</h3>\n            <ul>\n              <li>Revenue up 12%</li>\n              <li>Retention up 6%</li>\n            </ul>\n          </article>\n        ),\n      },\n      {\n        name: 'cta',\n        content: () => (\n          <article style={{ padding: 24, color: '#111827', background: '#ecf8ef' }}>\n            <h3>Get started</h3>\n            <button type=\"button\">Create account</button>\n          </article>\n        ),\n      },\n    ]}\n    aria-label=\"Featured content\"\n    invertAnimation\n  />\n);",
+          "template": [
+            "const Inverted = () => (\n  <BaseCarousel",
+            {
+              "kind": "attr",
+              "arg": "slides",
+              "text": "\n    slides={[\n      {\n        name: 'welcome',\n        content: () => (\n          <article style={{ padding: 24, color: '#111827', background: '#eaf2ff' }}>\n            <h3>Welcome</h3>\n            <p>Arbitrary slide content is supported, including headings and rich markup.</p>\n          </article>\n        ),\n      },\n      {\n        name: 'stats',\n        content: () => (\n          <article style={{ padding: 24, color: '#111827', background: '#f7f4ea' }}>\n            <h3>Quarterly stats</h3>\n            <ul>\n              <li>Revenue up 12%</li>\n              <li>Retention up 6%</li>\n            </ul>\n          </article>\n        ),\n      },\n      {\n        name: 'cta',\n        content: () => (\n          <article style={{ padding: 24, color: '#111827', background: '#ecf8ef' }}>\n            <h3>Get started</h3>\n            <button type=\"button\">Create account</button>\n          </article>\n        ),\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Featured content\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "invertAnimation",
+              "text": "\n    invertAnimation",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "slides",
+                "aria-label",
+                "invertAnimation"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "base-basecarousel--slow-transition": {
+          "id": "base-basecarousel--slow-transition",
+          "name": "Slow Transition",
+          "snippet": "const SlowTransition = () => (\n  <BaseCarousel\n    slides={[\n      {\n        name: 'welcome',\n        content: () => (\n          <article style={{ padding: 24, color: '#111827', background: '#eaf2ff' }}>\n            <h3>Welcome</h3>\n            <p>Arbitrary slide content is supported, including headings and rich markup.</p>\n          </article>\n        ),\n      },\n      {\n        name: 'stats',\n        content: () => (\n          <article style={{ padding: 24, color: '#111827', background: '#f7f4ea' }}>\n            <h3>Quarterly stats</h3>\n            <ul>\n              <li>Revenue up 12%</li>\n              <li>Retention up 6%</li>\n            </ul>\n          </article>\n        ),\n      },\n      {\n        name: 'cta',\n        content: () => (\n          <article style={{ padding: 24, color: '#111827', background: '#ecf8ef' }}>\n            <h3>Get started</h3>\n            <button type=\"button\">Create account</button>\n          </article>\n        ),\n      },\n    ]}\n    aria-label=\"Featured content\"\n    transitionDuration={800}\n  />\n);",
+          "template": [
+            "const SlowTransition = () => (\n  <BaseCarousel",
+            {
+              "kind": "attr",
+              "arg": "slides",
+              "text": "\n    slides={[\n      {\n        name: 'welcome',\n        content: () => (\n          <article style={{ padding: 24, color: '#111827', background: '#eaf2ff' }}>\n            <h3>Welcome</h3>\n            <p>Arbitrary slide content is supported, including headings and rich markup.</p>\n          </article>\n        ),\n      },\n      {\n        name: 'stats',\n        content: () => (\n          <article style={{ padding: 24, color: '#111827', background: '#f7f4ea' }}>\n            <h3>Quarterly stats</h3>\n            <ul>\n              <li>Revenue up 12%</li>\n              <li>Retention up 6%</li>\n            </ul>\n          </article>\n        ),\n      },\n      {\n        name: 'cta',\n        content: () => (\n          <article style={{ padding: 24, color: '#111827', background: '#ecf8ef' }}>\n            <h3>Get started</h3>\n            <button type=\"button\">Create account</button>\n          </article>\n        ),\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Featured content\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "transitionDuration",
+              "text": "\n    transitionDuration={800}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "slides",
+                "aria-label",
+                "transitionDuration"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,227 @@
+{
+  "components": {
+    "landmarks-banner": {
+      "id": "landmarks-banner",
+      "path": "./src/landmarks/Banner/stories/Banner.stories.tsx",
+      "name": "Banner",
+      "description": "Styled banner landmark for site headers.\n\nRenders a `<header>` element with flex layout, default height, and border.\nCustomize via CSS custom properties:\n- `--landmark-banner-min-height`\n- `--landmark-banner-padding`\n- `--landmark-banner-bg`\n- `--landmark-banner-color`\n- `--landmark-banner-border`",
+      "jsDocTags": {
+        "example": [
+          "<Banner>\n  <Logo />\n  <Navigation label=\"Site\">...</Navigation>\n</Banner>"
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "Banner",
+        "exportName": "Banner",
+        "filePath": "src/landmarks/Banner/Banner.tsx",
+        "props": {
+          "label": {
+            "name": "label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Accessible label for the landmark (aria-label).\nUse when no visible heading exists for the landmark.\nDo NOT include the landmark role in the label (screen readers announce it).",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseLandmarkProps",
+              "fileName": "../ui-base/src/landmarks/BaseLandmarks.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseLandmarkProps",
+                "fileName": "../ui-base/src/landmarks/BaseLandmarks.tsx"
+              }
+            ]
+          },
+          "labelledBy": {
+            "name": "labelledBy",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "ID of element providing the accessible name (aria-labelledby).\nPreferred over `label` when a visible heading exists.\nCan reference multiple IDs separated by spaces for compound labels.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseLandmarkProps",
+              "fileName": "../ui-base/src/landmarks/BaseLandmarks.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseLandmarkProps",
+                "fileName": "../ui-base/src/landmarks/BaseLandmarks.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS class applied to the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseLandmarkProps",
+              "fileName": "../ui-base/src/landmarks/BaseLandmarks.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseLandmarkProps",
+                "fileName": "../ui-base/src/landmarks/BaseLandmarks.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "Inline styles.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseLandmarkProps",
+              "fileName": "../ui-base/src/landmarks/BaseLandmarks.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseLandmarkProps",
+                "fileName": "../ui-base/src/landmarks/BaseLandmarks.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Child content.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseLandmarkProps",
+              "fileName": "../ui-base/src/landmarks/BaseLandmarks.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseLandmarkProps",
+                "fileName": "../ui-base/src/landmarks/BaseLandmarks.tsx"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLElement> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../ui-base/src/utilities/forwardRef/index.ts"
+              }
+            ]
+          }
+        },
+        "hiddenProps": [
+          {
+            "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts",
+            "types": [
+              "DOMAttributes",
+              "AriaAttributes",
+              "HTMLAttributes",
+              "Attributes"
+            ],
+            "count": 261
+          }
+        ]
+      },
+      "argTypes": {
+        "label": {
+          "name": "label",
+          "description": "Accessible label for the landmark (aria-label).\nUse when no visible heading exists for the landmark.\nDo NOT include the landmark role in the label (screen readers announce it).",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "labelledBy": {
+          "name": "labelledBy",
+          "description": "ID of element providing the accessible name (aria-labelledby).\nPreferred over `label` when a visible heading exists.\nCan reference multiple IDs separated by spaces for compound labels.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "CSS class applied to the root element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "Inline styles.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "Child content.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "ref": {
+          "name": "ref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLElement> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

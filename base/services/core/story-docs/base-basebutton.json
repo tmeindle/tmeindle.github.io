@@ -1,0 +1,360 @@
+{
+  "components": {
+    "base-basebutton": {
+      "id": "base-basebutton",
+      "name": "BaseButton",
+      "path": "./src/components/BaseButton/stories/BaseButton.stories.tsx",
+      "import": "import { BaseButton } from 'ui-base';",
+      "stories": {
+        "base-basebutton--default": {
+          "id": "base-basebutton--default",
+          "name": "Default",
+          "snippet": "const Default = () => <BaseButton>Unstyled Button</BaseButton>;",
+          "template": [
+            "const Default = () => <BaseButton",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Unstyled Button"
+            },
+            "</BaseButton>;"
+          ],
+          "description": "Bare button with no styling — just native HTML and ARIA."
+        },
+        "base-basebutton--submit": {
+          "id": "base-basebutton--submit",
+          "name": "Submit",
+          "snippet": "const Submit = () => <BaseButton type=\"submit\">Submit Form</BaseButton>;",
+          "template": [
+            "const Submit = () => <BaseButton",
+            {
+              "kind": "attr",
+              "arg": "type",
+              "text": " type=\"submit\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "type",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Submit Form"
+            },
+            "</BaseButton>;"
+          ],
+          "description": "Button with type=\"submit\" for form submission."
+        },
+        "base-basebutton--disabled": {
+          "id": "base-basebutton--disabled",
+          "name": "Disabled",
+          "snippet": "const Disabled = () => <BaseButton disabled>Disabled</BaseButton>;",
+          "template": [
+            "const Disabled = () => <BaseButton",
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "disabled",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Disabled"
+            },
+            "</BaseButton>;"
+          ],
+          "description": "Disabled button — both native disabled and aria-disabled are set."
+        },
+        "base-basebutton--disclosure-expanded": {
+          "id": "base-basebutton--disclosure-expanded",
+          "name": "Disclosure (expanded)",
+          "snippet": "const DisclosureExpanded = () => (\n  <BaseButton aria-expanded aria-haspopup=\"menu\">\n    ☰ Menu (open)\n  </BaseButton>\n);",
+          "template": [
+            "const DisclosureExpanded = () => (\n  <BaseButton",
+            {
+              "kind": "attr",
+              "arg": "aria-expanded",
+              "text": " aria-expanded",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-haspopup",
+              "text": " aria-haspopup=\"menu\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-expanded",
+                "aria-haspopup",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    ☰ Menu (open)",
+              "space": "\n    "
+            },
+            "\n  </BaseButton>\n);"
+          ],
+          "description": "Button that controls a disclosure widget (e.g., dropdown menu).\naria-expanded toggles between true/false."
+        },
+        "base-basebutton--disclosure-collapsed": {
+          "id": "base-basebutton--disclosure-collapsed",
+          "name": "Disclosure (collapsed)",
+          "snippet": "const DisclosureCollapsed = () => (\n  <BaseButton aria-expanded={false} aria-haspopup=\"menu\">\n    ☰ Menu (closed)\n  </BaseButton>\n);",
+          "template": [
+            "const DisclosureCollapsed = () => (\n  <BaseButton",
+            {
+              "kind": "attr",
+              "arg": "aria-expanded",
+              "text": " aria-expanded={false}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-haspopup",
+              "text": " aria-haspopup=\"menu\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-expanded",
+                "aria-haspopup",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    ☰ Menu (closed)",
+              "space": "\n    "
+            },
+            "\n  </BaseButton>\n);"
+          ]
+        },
+        "base-basebutton--toggle-pressed": {
+          "id": "base-basebutton--toggle-pressed",
+          "name": "Toggle (pressed)",
+          "snippet": "const TogglePressed = () => <BaseButton aria-pressed>✔ Bold</BaseButton>;",
+          "template": [
+            "const TogglePressed = () => <BaseButton",
+            {
+              "kind": "attr",
+              "arg": "aria-pressed",
+              "text": " aria-pressed",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-pressed",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "✔ Bold"
+            },
+            "</BaseButton>;"
+          ],
+          "description": "Toggle button with aria-pressed.\nUseful for buttons that turn features on/off."
+        },
+        "base-basebutton--toggle-unpressed": {
+          "id": "base-basebutton--toggle-unpressed",
+          "name": "Toggle (unpressed)",
+          "snippet": "const ToggleUnpressed = () => (\n  <BaseButton aria-pressed={false}>\n    Bold\n  </BaseButton>\n);",
+          "template": [
+            "const ToggleUnpressed = () => (\n  <BaseButton",
+            {
+              "kind": "attr",
+              "arg": "aria-pressed",
+              "text": " aria-pressed={false}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-pressed",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Bold",
+              "space": "\n    "
+            },
+            "\n  </BaseButton>\n);"
+          ]
+        },
+        "base-basebutton--icon-button-with-label": {
+          "id": "base-basebutton--icon-button-with-label",
+          "name": "Icon Button With Label",
+          "snippet": "const IconButtonWithLabel = () => (\n  <BaseButton aria-label=\"Close dialog\">\n    ✕\n  </BaseButton>\n);",
+          "template": [
+            "const IconButtonWithLabel = () => (\n  <BaseButton",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Close dialog\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    ✕",
+              "space": "\n    "
+            },
+            "\n  </BaseButton>\n);"
+          ],
+          "description": "Button with aria-label for icon-only buttons."
+        },
+        "base-basebutton--busy": {
+          "id": "base-basebutton--busy",
+          "name": "Busy",
+          "snippet": "const Busy = () => <BaseButton aria-busy aria-disabled>Loading…</BaseButton>;",
+          "template": [
+            "const Busy = () => <BaseButton",
+            {
+              "kind": "attr",
+              "arg": "aria-busy",
+              "text": " aria-busy",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-disabled",
+              "text": " aria-disabled",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-busy",
+                "aria-disabled",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Loading…"
+            },
+            "</BaseButton>;"
+          ],
+          "description": "Busy button with aria-busy and aria-disabled.\nNo spinner — just the ARIA state. Use LoadingButton for visual spinner."
+        },
+        "base-basebutton--with-press-handler": {
+          "id": "base-basebutton--with-press-handler",
+          "name": "With Press Handler",
+          "snippet": "const WithPressHandler = () => (\n  <BaseButton onPress={() => alert('Button pressed!')}>\n    Press me\n  </BaseButton>\n);",
+          "template": [
+            "const WithPressHandler = () => (\n  <BaseButton",
+            {
+              "kind": "attr",
+              "arg": "onPress",
+              "text": " onPress={() => alert('Button pressed!')}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onPress",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Press me",
+              "space": "\n    "
+            },
+            "\n  </BaseButton>\n);"
+          ],
+          "description": "Button that shows press feedback via onPress handler."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

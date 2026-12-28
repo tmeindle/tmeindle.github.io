@@ -1,0 +1,375 @@
+{
+  "components": {
+    "components-togglebutton": {
+      "id": "components-togglebutton",
+      "name": "ToggleButton",
+      "path": "./src/components/ToggleButton/stories/ToggleButton.stories.tsx",
+      "import": "import { ExampleMatrix, FlexLayout, ToggleButton } from 'ui-components';",
+      "stories": {
+        "components-togglebutton--showcase": {
+          "id": "components-togglebutton--showcase",
+          "name": "Variants and sizes",
+          "snippet": "const Showcase = () => (\n  <ExampleMatrix\n    label=\"Toggle button comparison\"\n    rowHeading=\"Variant\"\n    rows={['default', 'outline'] as const}\n    columns={sizes}\n    cell={(variant, size) => (\n      <FlexLayout gap=\"xs\" wrap>\n        <ToggleButton size={size} variant={variant} defaultPressed>\n          Bold\n        </ToggleButton>\n        <ToggleButton size={size} variant={variant}>\n          Italic\n        </ToggleButton>\n      </FlexLayout>\n    )}\n  />\n);",
+          "template": [
+            "const Showcase = () => (\n  <ExampleMatrix\n    label=\"Toggle button comparison\"\n    rowHeading=\"Variant\"\n    rows={['default', 'outline'] as const}\n    columns={sizes}\n    cell={(variant, size) => (\n      <FlexLayout gap=\"xs\" wrap>\n        <ToggleButton size={size} variant={variant} defaultPressed>\n          Bold\n        </ToggleButton>\n        <ToggleButton size={size} variant={variant}>\n          Italic\n        </ToggleButton>\n      </FlexLayout>\n    )}\n  />\n);"
+          ]
+        },
+        "components-togglebutton--default": {
+          "id": "components-togglebutton--default",
+          "name": "Default",
+          "snippet": "const Default = () => <ToggleButton aria-label=\"Bold\" iconOnly>B</ToggleButton>;",
+          "template": [
+            "const Default = () => <ToggleButton",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Bold\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "iconOnly",
+              "text": " iconOnly",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "iconOnly",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "B"
+            },
+            "</ToggleButton>;"
+          ]
+        },
+        "components-togglebutton--outline": {
+          "id": "components-togglebutton--outline",
+          "name": "Outline",
+          "snippet": "const Outline = () => (\n  <ToggleButton aria-label=\"Bold\" iconOnly variant=\"outline\">\n    B\n  </ToggleButton>\n);",
+          "template": [
+            "const Outline = () => (\n  <ToggleButton",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Bold\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "iconOnly",
+              "text": " iconOnly",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"outline\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "iconOnly",
+                "variant",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    B",
+              "space": "\n    "
+            },
+            "\n  </ToggleButton>\n);"
+          ]
+        },
+        "components-togglebutton--pressed": {
+          "id": "components-togglebutton--pressed",
+          "name": "Pressed",
+          "snippet": "const Pressed = () => (\n  <ToggleButton aria-label=\"Bold\" iconOnly defaultPressed>\n    B\n  </ToggleButton>\n);",
+          "template": [
+            "const Pressed = () => (\n  <ToggleButton",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Bold\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "iconOnly",
+              "text": " iconOnly",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultPressed",
+              "text": " defaultPressed",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "iconOnly",
+                "defaultPressed",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    B",
+              "space": "\n    "
+            },
+            "\n  </ToggleButton>\n);"
+          ]
+        },
+        "components-togglebutton--small": {
+          "id": "components-togglebutton--small",
+          "name": "Small",
+          "snippet": "const Small = () => (\n  <ToggleButton aria-label=\"Bold\" iconOnly size=\"sm\">\n    B\n  </ToggleButton>\n);",
+          "template": [
+            "const Small = () => (\n  <ToggleButton",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Bold\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "iconOnly",
+              "text": " iconOnly",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"sm\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "iconOnly",
+                "size",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    B",
+              "space": "\n    "
+            },
+            "\n  </ToggleButton>\n);"
+          ]
+        },
+        "components-togglebutton--large": {
+          "id": "components-togglebutton--large",
+          "name": "Large",
+          "snippet": "const Large = () => (\n  <ToggleButton aria-label=\"Bold\" iconOnly size=\"lg\">\n    B\n  </ToggleButton>\n);",
+          "template": [
+            "const Large = () => (\n  <ToggleButton",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Bold\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "iconOnly",
+              "text": " iconOnly",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"lg\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "iconOnly",
+                "size",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    B",
+              "space": "\n    "
+            },
+            "\n  </ToggleButton>\n);"
+          ]
+        },
+        "components-togglebutton--disabled": {
+          "id": "components-togglebutton--disabled",
+          "name": "Disabled",
+          "snippet": "const Disabled = () => (\n  <ToggleButton aria-label=\"Bold\" iconOnly disabled>\n    B\n  </ToggleButton>\n);",
+          "template": [
+            "const Disabled = () => (\n  <ToggleButton",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Bold\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "iconOnly",
+              "text": " iconOnly",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "iconOnly",
+                "disabled",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    B",
+              "space": "\n    "
+            },
+            "\n  </ToggleButton>\n);"
+          ]
+        },
+        "components-togglebutton--light-mode": {
+          "id": "components-togglebutton--light-mode",
+          "name": "Light Mode",
+          "snippet": "const LightMode = () => (\n  <ToggleButton aria-label=\"Bold\" iconOnly>\n    B\n  </ToggleButton>\n);",
+          "template": [
+            "const LightMode = () => (\n  <ToggleButton",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Bold\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "iconOnly",
+              "text": " iconOnly",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "iconOnly",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    B",
+              "space": "\n    "
+            },
+            "\n  </ToggleButton>\n);"
+          ]
+        },
+        "components-togglebutton--dark-mode": {
+          "id": "components-togglebutton--dark-mode",
+          "name": "Dark Mode",
+          "snippet": "const DarkMode = () => (\n  <ToggleButton aria-label=\"Bold\" iconOnly>\n    B\n  </ToggleButton>\n);",
+          "template": [
+            "const DarkMode = () => (\n  <ToggleButton",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Bold\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "iconOnly",
+              "text": " iconOnly",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "iconOnly",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    B",
+              "space": "\n    "
+            },
+            "\n  </ToggleButton>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

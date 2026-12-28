@@ -1,0 +1,321 @@
+{
+  "components": {
+    "components-timerangepicker": {
+      "id": "components-timerangepicker",
+      "name": "TimeRangePicker",
+      "path": "./src/components/TimeRangePicker/stories/TimeRangePicker.stories.tsx",
+      "import": "import { Example, ExampleGrid, FormField, Text, TimeRangePicker } from 'ui-components';",
+      "stories": {
+        "components-timerangepicker--showcase": {
+          "id": "components-timerangepicker--showcase",
+          "name": "Time range sizes",
+          "snippet": "const Showcase = () => (\n  <ExampleGrid>\n    {sizes.map((size) => (\n      <Example key={size} title={exampleLabel(size)}>\n        <TimeRangePicker\n          fullWidth\n          size={size}\n          aria-label=\"Working hours\"\n          defaultStartTime=\"09:00\"\n          defaultEndTime=\"17:00\"\n        />\n      </Example>\n    ))}\n  </ExampleGrid>\n);",
+          "template": [
+            "const Showcase = () => (\n  <ExampleGrid>\n    {sizes.map((size) => (\n      <Example key={size} title={exampleLabel(size)}>\n        <TimeRangePicker\n          fullWidth\n          size={size}\n          aria-label=\"Working hours\"\n          defaultStartTime=\"09:00\"\n          defaultEndTime=\"17:00\"\n        />\n      </Example>\n    ))}\n  </ExampleGrid>\n);"
+          ]
+        },
+        "components-timerangepicker--default": {
+          "id": "components-timerangepicker--default",
+          "name": "Default",
+          "snippet": "const Default = () => <div>\n  <TimeRangePicker\n    aria-label=\"Working hours\"\n    defaultStartTime=\"09:00\"\n    defaultEndTime=\"17:00\"\n  />\n  <Text as=\"p\" size=\"sm\">\n    Focus either time field and press ↓ to open. Use ← and → to move between columns and Done. Use ↑ and ↓ to change\n    a value. On Done, press Enter or Space to confirm.\n  </Text>\n</div>;",
+          "template": [
+            "const Default = () => <div>\n  <TimeRangePicker",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Working hours\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultStartTime",
+              "text": "\n    defaultStartTime=\"09:00\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultEndTime",
+              "text": "\n    defaultEndTime=\"17:00\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "defaultStartTime",
+                "defaultEndTime"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n  <Text as=\"p\" size=\"sm\">\n    Focus either time field and press ↓ to open. Use ← and → to move between columns and Done. Use ↑ and ↓ to change\n    a value. On Done, press Enter or Space to confirm.\n  </Text>\n</div>;"
+          ]
+        },
+        "components-timerangepicker--with-helper-text": {
+          "id": "components-timerangepicker--with-helper-text",
+          "name": "With Helper Text",
+          "snippet": "const WithHelperText = () => (\n  <FormField\n    labelMode=\"aria\"\n    title={() => 'Availability'}\n    helper={() => 'Select your available hours.'}\n    control={({ controlProps }) => (\n      <TimeRangePicker {...controlProps} defaultStartTime=\"08:00\" defaultEndTime=\"12:00\" />\n    )}\n  />\n);",
+          "template": [
+            "const WithHelperText = () => (\n  <FormField\n    labelMode=\"aria\"\n    title={() => 'Availability'}\n    helper={() => 'Select your available hours.'}\n    control={({ controlProps }) => (\n      <TimeRangePicker {...controlProps} defaultStartTime=\"08:00\" defaultEndTime=\"12:00\" />\n    )}\n  />\n);"
+          ]
+        },
+        "components-timerangepicker--error-state": {
+          "id": "components-timerangepicker--error-state",
+          "name": "Error State",
+          "snippet": "const ErrorState = () => (\n  <FormField\n    labelMode=\"aria\"\n    title={() => 'Shift hours'}\n    aria-invalid\n    statusTone=\"error\"\n    status={() => 'End time must be after start time.'}\n    control={({ controlProps }) => (\n      <TimeRangePicker {...controlProps} defaultStartTime=\"17:00\" defaultEndTime=\"09:00\" />\n    )}\n  />\n);",
+          "template": [
+            "const ErrorState = () => (\n  <FormField\n    labelMode=\"aria\"\n    title={() => 'Shift hours'}\n    aria-invalid\n    statusTone=\"error\"\n    status={() => 'End time must be after start time.'}\n    control={({ controlProps }) => (\n      <TimeRangePicker {...controlProps} defaultStartTime=\"17:00\" defaultEndTime=\"09:00\" />\n    )}\n  />\n);"
+          ]
+        },
+        "components-timerangepicker--small": {
+          "id": "components-timerangepicker--small",
+          "name": "Small",
+          "snippet": "const Small = () => (\n  <TimeRangePicker\n    size=\"sm\"\n    aria-label=\"Time range (small)\"\n    defaultStartTime=\"10:00\"\n    defaultEndTime=\"11:00\"\n  />\n);",
+          "template": [
+            "const Small = () => (\n  <TimeRangePicker",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"sm\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Time range (small)\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultStartTime",
+              "text": "\n    defaultStartTime=\"10:00\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultEndTime",
+              "text": "\n    defaultEndTime=\"11:00\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "size",
+                "aria-label",
+                "defaultStartTime",
+                "defaultEndTime"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-timerangepicker--large": {
+          "id": "components-timerangepicker--large",
+          "name": "Large",
+          "snippet": "const Large = () => (\n  <TimeRangePicker\n    size=\"lg\"\n    aria-label=\"Time range (large)\"\n    defaultStartTime=\"14:00\"\n    defaultEndTime=\"18:00\"\n  />\n);",
+          "template": [
+            "const Large = () => (\n  <TimeRangePicker",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"lg\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Time range (large)\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultStartTime",
+              "text": "\n    defaultStartTime=\"14:00\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultEndTime",
+              "text": "\n    defaultEndTime=\"18:00\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "size",
+                "aria-label",
+                "defaultStartTime",
+                "defaultEndTime"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-timerangepicker--disabled": {
+          "id": "components-timerangepicker--disabled",
+          "name": "Disabled",
+          "snippet": "const Disabled = () => (\n  <TimeRangePicker\n    disabled\n    aria-label=\"Time range (disabled)\"\n    defaultStartTime=\"09:00\"\n    defaultEndTime=\"17:00\"\n  />\n);",
+          "template": [
+            "const Disabled = () => (\n  <TimeRangePicker",
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Time range (disabled)\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultStartTime",
+              "text": "\n    defaultStartTime=\"09:00\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultEndTime",
+              "text": "\n    defaultEndTime=\"17:00\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "disabled",
+                "aria-label",
+                "defaultStartTime",
+                "defaultEndTime"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-timerangepicker--seconds-precision": {
+          "id": "components-timerangepicker--seconds-precision",
+          "name": "Seconds Precision",
+          "snippet": "const SecondsPrecision = () => (\n  <TimeRangePicker\n    aria-label=\"Clip timing\"\n    defaultStartTime=\"09:00:30\"\n    defaultEndTime=\"09:10:30\"\n    step={30}\n    popupDescription={() => 'The chooser scrolls in a short viewport; both endpoints remain independent.'}\n  />\n);",
+          "template": [
+            "const SecondsPrecision = () => (\n  <TimeRangePicker",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Clip timing\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultStartTime",
+              "text": "\n    defaultStartTime=\"09:00:30\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultEndTime",
+              "text": "\n    defaultEndTime=\"09:10:30\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "step",
+              "text": "\n    step={30}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "popupDescription",
+              "text": "\n    popupDescription={() => 'The chooser scrolls in a short viewport; both endpoints remain independent.'}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "defaultStartTime",
+                "defaultEndTime",
+                "step",
+                "popupDescription"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-timerangepicker--inline-tokens": {
+          "id": "components-timerangepicker--inline-tokens",
+          "name": "Inline Tokens",
+          "snippet": "const InlineTokens = () => (\n  <TimeRangePicker\n    aria-label=\"Locally themed hours\"\n    defaultStartTime=\"09:00\"\n    defaultEndTime=\"17:00\"\n    style={{\n      '--ui-time-range-picker-selected-bg': 'rgb(3, 63, 83)',\n      '--ui-time-range-picker-selected-color': 'rgb(255, 255, 255)',\n    }}\n  />\n);",
+          "template": [
+            "const InlineTokens = () => (\n  <TimeRangePicker",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Locally themed hours\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultStartTime",
+              "text": "\n    defaultStartTime=\"09:00\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultEndTime",
+              "text": "\n    defaultEndTime=\"17:00\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "style",
+              "text": "\n    style={{\n      '--ui-time-range-picker-selected-bg': 'rgb(3, 63, 83)',\n      '--ui-time-range-picker-selected-color': 'rgb(255, 255, 255)',\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "defaultStartTime",
+                "defaultEndTime",
+                "style"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-timerangepicker--live-chooser-validation": {
+          "id": "components-timerangepicker--live-chooser-validation",
+          "name": "Live Chooser Validation",
+          "snippet": "const LiveChooserValidation = () => <ChooserValidationExample />;",
+          "template": [
+            "const LiveChooserValidation = () => <ChooserValidationExample />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

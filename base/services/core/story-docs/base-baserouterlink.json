@@ -1,0 +1,93 @@
+{
+  "components": {
+    "base-baserouterlink": {
+      "id": "base-baserouterlink",
+      "name": "BaseRouterLink",
+      "path": "./src/components/BaseRouterLink/stories/BaseRouterLink.stories.tsx",
+      "import": "import { BaseRouterLink } from 'ui-base';\nimport { RouterProvider } from '@tanstack/react-router';",
+      "stories": {
+        "base-baserouterlink--default": {
+          "id": "base-baserouterlink--default",
+          "name": "Default",
+          "snippet": "const Default = () => <BaseRouterLink href=\"#details\">Details</BaseRouterLink>;",
+          "template": [
+            "const Default = () => <BaseRouterLink",
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": " href=\"#details\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "href",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Details"
+            },
+            "</BaseRouterLink>;"
+          ]
+        },
+        "base-baserouterlink--disabled": {
+          "id": "base-baserouterlink--disabled",
+          "name": "Disabled",
+          "snippet": "const Disabled = () => (\n  <BaseRouterLink href=\"#details\" disabled>\n    Details\n  </BaseRouterLink>\n);",
+          "template": [
+            "const Disabled = () => (\n  <BaseRouterLink",
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": " href=\"#details\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "href",
+                "disabled",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Details",
+              "space": "\n    "
+            },
+            "\n  </BaseRouterLink>\n);"
+          ]
+        },
+        "base-baserouterlink--tan-stack-router": {
+          "id": "base-baserouterlink--tan-stack-router",
+          "name": "Tan Stack Router",
+          "snippet": "const TanStackRouter = () => <MemoryRouterExample />;",
+          "template": [
+            "const TanStackRouter = () => <MemoryRouterExample />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

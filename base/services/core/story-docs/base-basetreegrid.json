@@ -1,0 +1,315 @@
+{
+  "components": {
+    "base-basetreegrid": {
+      "id": "base-basetreegrid",
+      "name": "BaseTreeGrid",
+      "path": "./src/components/BaseTreeGrid/stories/BaseTreeGrid.stories.tsx",
+      "import": "import {\n  BaseTreeGrid,\n  LoadingExample,\n  RowPinningExample,\n  SavedViewExample,\n  SparseRowsExample,\n  VirtualGridExample,\n} from 'ui-base';",
+      "stories": {
+        "base-basetreegrid--default": {
+          "id": "base-basetreegrid--default",
+          "name": "Default",
+          "snippet": "const Default = () => <BaseTreeGrid\n  scrollable={{ x: true }}\n  aria-label=\"File browser\"\n  columns={fileColumns}\n  rows={createFileTreeRows()}\n/>;",
+          "template": [
+            "const Default = () => <BaseTreeGrid",
+            {
+              "kind": "attr",
+              "arg": "scrollable",
+              "text": "\n  scrollable={{ x: true }}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"File browser\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "columns",
+                "rows",
+                "scrollable",
+                "aria-label"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n  columns={fileColumns}\n  rows={createFileTreeRows()}\n/>;"
+          ],
+          "description": "Default treegrid with all branches collapsed."
+        },
+        "base-basetreegrid--default-expanded": {
+          "id": "base-basetreegrid--default-expanded",
+          "name": "Default expanded",
+          "snippet": "const DefaultExpanded = () => <BaseTreeGrid\n  scrollable={{ x: true }} aria-label=\"File browser\"\n  columns={fileColumns}\n  rows={createFileTreeRows()}\n  defaultExpandedRows={new Set(['documents', 'images'])}\n/>;",
+          "template": [
+            "const DefaultExpanded = () => <BaseTreeGrid",
+            {
+              "kind": "attr",
+              "arg": "scrollable",
+              "text": "\n  scrollable={{ x: true }}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"File browser\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "columns",
+                "rows",
+                "defaultExpandedRows",
+                "scrollable",
+                "aria-label"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n  columns={fileColumns}\n  rows={createFileTreeRows()}\n  defaultExpandedRows={new Set(['documents', 'images'])}\n/>;"
+          ],
+          "description": "With some branches expanded by default."
+        },
+        "base-basetreegrid--deep-expansion": {
+          "id": "base-basetreegrid--deep-expansion",
+          "name": "Deep expansion",
+          "snippet": "const DeepExpansion = () => <BaseTreeGrid\n  scrollable={{ x: true }} aria-label=\"File browser\"\n  columns={fileColumns}\n  rows={createFileTreeRows()}\n  defaultExpandedRows={new Set(['documents', 'images', 'presentations'])}\n/>;",
+          "template": [
+            "const DeepExpansion = () => <BaseTreeGrid",
+            {
+              "kind": "attr",
+              "arg": "scrollable",
+              "text": "\n  scrollable={{ x: true }}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"File browser\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "columns",
+                "rows",
+                "defaultExpandedRows",
+                "scrollable",
+                "aria-label"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n  columns={fileColumns}\n  rows={createFileTreeRows()}\n  defaultExpandedRows={new Set(['documents', 'images', 'presentations'])}\n/>;"
+          ],
+          "description": "All branches expanded, including nested branches."
+        },
+        "base-basetreegrid--controlled-expansion": {
+          "id": "base-basetreegrid--controlled-expansion",
+          "name": "Controlled expansion",
+          "snippet": "const ControlledExpansion = () => <ControlledTemplate\n  scrollable={{ x: true }}\n  aria-label=\"File browser\"\n/>;",
+          "template": [
+            "const ControlledExpansion = () => <ControlledTemplate",
+            {
+              "kind": "attr",
+              "arg": "scrollable",
+              "text": "\n  scrollable={{ x: true }}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"File browser\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "scrollable",
+                "aria-label"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "base-basetreegrid--with-activation": {
+          "id": "base-basetreegrid--with-activation",
+          "name": "With activation callback",
+          "snippet": "const WithActivation = () => <ActivationTemplate\n  scrollable={{ x: true }}\n  aria-label=\"File browser\"\n/>;",
+          "template": [
+            "const WithActivation = () => <ActivationTemplate",
+            {
+              "kind": "attr",
+              "arg": "scrollable",
+              "text": "\n  scrollable={{ x: true }}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"File browser\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "scrollable",
+                "aria-label"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "base-basetreegrid--flat-rows": {
+          "id": "base-basetreegrid--flat-rows",
+          "name": "Flat rows (no hierarchy)",
+          "snippet": "const FlatRows = () => {\n  const rows: TreeGridRowModel[] = [\n    treeGridRow<unknown>({\n      key: 'file-1',\n      data: {},\n      cells: [\n        treeGridCell({ columnKey: 'name', content: () => 'README.md' }),\n        treeGridCell({ columnKey: 'size', content: () => '4 KB' }),\n        treeGridCell({ columnKey: 'modified', content: () => '2026-03-20' }),\n      ],\n    }),\n    treeGridRow<unknown>({\n      key: 'file-2',\n      data: {},\n      cells: [\n        treeGridCell({ columnKey: 'name', content: () => 'package.json' }),\n        treeGridCell({ columnKey: 'size', content: () => '2 KB' }),\n        treeGridCell({ columnKey: 'modified', content: () => '2026-03-19' }),\n      ],\n    }),\n    treeGridRow<unknown>({\n      key: 'file-3',\n      data: {},\n      cells: [\n        treeGridCell({ columnKey: 'name', content: () => 'tsconfig.json' }),\n        treeGridCell({ columnKey: 'size', content: () => '1 KB' }),\n        treeGridCell({ columnKey: 'modified', content: () => '2026-03-18' }),\n      ],\n    }),\n  ];\n\n  return <BaseTreeGrid\n    scrollable={{ x: true }}\n    aria-label=\"File browser\"\n    columns={fileColumns}\n    rows={rows}\n  />;\n};",
+          "template": [
+            "const FlatRows = () => {\n  const rows: TreeGridRowModel[] = [\n    treeGridRow<unknown>({\n      key: 'file-1',\n      data: {},\n      cells: [\n        treeGridCell({ columnKey: 'name', content: () => 'README.md' }),\n        treeGridCell({ columnKey: 'size', content: () => '4 KB' }),\n        treeGridCell({ columnKey: 'modified', content: () => '2026-03-20' }),\n      ],\n    }),\n    treeGridRow<unknown>({\n      key: 'file-2',\n      data: {},\n      cells: [\n        treeGridCell({ columnKey: 'name', content: () => 'package.json' }),\n        treeGridCell({ columnKey: 'size', content: () => '2 KB' }),\n        treeGridCell({ columnKey: 'modified', content: () => '2026-03-19' }),\n      ],\n    }),\n    treeGridRow<unknown>({\n      key: 'file-3',\n      data: {},\n      cells: [\n        treeGridCell({ columnKey: 'name', content: () => 'tsconfig.json' }),\n        treeGridCell({ columnKey: 'size', content: () => '1 KB' }),\n        treeGridCell({ columnKey: 'modified', content: () => '2026-03-18' }),\n      ],\n    }),\n  ];\n\n  return <BaseTreeGrid",
+            {
+              "kind": "attr",
+              "arg": "scrollable",
+              "text": "\n    scrollable={{ x: true }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"File browser\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "columns",
+                "rows",
+                "scrollable",
+                "aria-label"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n    columns={fileColumns}\n    rows={rows}\n  />;\n};"
+          ],
+          "description": "Flat rows (no hierarchy)."
+        },
+        "base-basetreegrid--grouped-headers": {
+          "id": "base-basetreegrid--grouped-headers",
+          "name": "Grouped Headers",
+          "snippet": "const GroupedHeaders = () => <GroupedHeadersTemplate\n  scrollable={{ x: true }}\n  aria-label=\"File browser\"\n/>;",
+          "template": [
+            "const GroupedHeaders = () => <GroupedHeadersTemplate",
+            {
+              "kind": "attr",
+              "arg": "scrollable",
+              "text": "\n  scrollable={{ x: true }}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"File browser\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "scrollable",
+                "aria-label"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "base-basetreegrid--saved-view": {
+          "id": "base-basetreegrid--saved-view",
+          "name": "Controlled filters, visibility and saved views",
+          "snippet": "const SavedView = () => <SavedViewExample treeGrid={BaseTreeGrid} base />;",
+          "template": [
+            "const SavedView = () => <SavedViewExample treeGrid={BaseTreeGrid} base />;"
+          ]
+        },
+        "base-basetreegrid--uncontrolled-state": {
+          "id": "base-basetreegrid--uncontrolled-state",
+          "name": "Uncontrolled sorting, filters and visibility",
+          "snippet": "const UncontrolledState = () => <SavedViewExample controlled={false} treeGrid={BaseTreeGrid} base />;",
+          "template": [
+            "const UncontrolledState = () => <SavedViewExample controlled={false} treeGrid={BaseTreeGrid} base />;"
+          ]
+        },
+        "base-basetreegrid--virtualized-rows": {
+          "id": "base-basetreegrid--virtualized-rows",
+          "name": "Row virtualization",
+          "snippet": "const VirtualizedRows = () => <VirtualGridExample axis=\"rows\" treeGrid={BaseTreeGrid} base />;",
+          "template": [
+            "const VirtualizedRows = () => <VirtualGridExample axis=\"rows\" treeGrid={BaseTreeGrid} base />;"
+          ]
+        },
+        "base-basetreegrid--virtualized-columns": {
+          "id": "base-basetreegrid--virtualized-columns",
+          "name": "Column virtualization",
+          "snippet": "const VirtualizedColumns = () => <VirtualGridExample axis=\"columns\" treeGrid={BaseTreeGrid} base />;",
+          "template": [
+            "const VirtualizedColumns = () => <VirtualGridExample axis=\"columns\" treeGrid={BaseTreeGrid} base />;"
+          ]
+        },
+        "base-basetreegrid--virtualized-rows-and-columns": {
+          "id": "base-basetreegrid--virtualized-rows-and-columns",
+          "name": "Row and column virtualization",
+          "snippet": "const VirtualizedRowsAndColumns = () => <VirtualGridExample axis=\"both\" treeGrid={BaseTreeGrid} base />;",
+          "template": [
+            "const VirtualizedRowsAndColumns = () => <VirtualGridExample axis=\"both\" treeGrid={BaseTreeGrid} base />;"
+          ]
+        },
+        "base-basetreegrid--interactive-row-pinning": {
+          "id": "base-basetreegrid--interactive-row-pinning",
+          "name": "Row pinning controls and copies",
+          "snippet": "const InteractiveRowPinning = () => <RowPinningExample treeGrid={BaseTreeGrid} base />;",
+          "template": [
+            "const InteractiveRowPinning = () => <RowPinningExample treeGrid={BaseTreeGrid} base />;"
+          ]
+        },
+        "base-basetreegrid--loading": {
+          "id": "base-basetreegrid--loading",
+          "name": "Loading, refresh and append",
+          "snippet": "const Loading = () => <LoadingExample treeGrid={BaseTreeGrid} base />;",
+          "template": [
+            "const Loading = () => <LoadingExample treeGrid={BaseTreeGrid} base />;"
+          ]
+        },
+        "base-basetreegrid--sparse-rows": {
+          "id": "base-basetreegrid--sparse-rows",
+          "name": "Sparse cells, disabled rows and focus",
+          "snippet": "const SparseRows = () => <SparseRowsExample treeGrid={BaseTreeGrid} base />;",
+          "template": [
+            "const SparseRows = () => <SparseRowsExample treeGrid={BaseTreeGrid} base />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

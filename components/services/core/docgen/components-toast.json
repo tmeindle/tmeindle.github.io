@@ -1,0 +1,272 @@
+{
+  "components": {
+    "components-toast": {
+      "id": "components-toast",
+      "path": "./src/components/Toast/stories/Toast.stories.tsx",
+      "name": "ToastRegion",
+      "description": "Styled notification region with Sonner-like stacking behaviour.\n\nPlace one `<ToastRegion />` in your app root. Use `toast.*()` anywhere\nto add notifications imperatively.\n\n```tsx\n// In your app root:\n<ToastRegion />\n\n// Anywhere:\ntoast.success('File saved');\ntoast.error('Upload failed', { description: 'Server returned 500.' });\n```\n\n### Stacking behaviour (Sonner-like)\n- Collapsed (default): toasts stack with a 3D perspective peek.\n  Only the front toast is interactive.\n- Expanded (region hovered/focused): a viewport-bounded native scrolling\n  stack shows full-height cards with a gap. All are interactive, and native\n  Tab/Shift+Tab reveals their controls as focus moves through the queue.",
+      "jsDocTags": {
+        "see": [
+          "ADR-003 Toast Notification System"
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "ToastRegion",
+        "exportName": "ToastRegion",
+        "filePath": "src/components/Toast/ToastRegion.tsx",
+        "props": {
+          "position": {
+            "name": "position",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"top-left\" | \"top-center\" | \"top-right\" | \"bottom-left\" | \"bottom-center\" | \"bottom-right\"",
+              "value": [
+                {
+                  "value": "\"top-left\""
+                },
+                {
+                  "value": "\"top-center\""
+                },
+                {
+                  "value": "\"top-right\""
+                },
+                {
+                  "value": "\"bottom-left\""
+                },
+                {
+                  "value": "\"bottom-center\""
+                },
+                {
+                  "value": "\"bottom-right\""
+                }
+              ]
+            },
+            "description": "Position of the toast stack in the viewport.",
+            "defaultValue": {
+              "value": "'bottom-right'"
+            },
+            "parent": {
+              "name": "ToastRegionProps",
+              "fileName": "src/components/Toast/ToastRegion.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ToastRegionProps",
+                "fileName": "src/components/Toast/ToastRegion.tsx"
+              }
+            ]
+          },
+          "maxVisible": {
+            "name": "maxVisible",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Maximum number of toasts to show simultaneously. Finite values round down to an integer\nwith a minimum of 1. Non-finite values use the default.\nIn the collapsed stack, toasts beyond this limit are hidden and inert.\nHover or focus expands a viewport-bounded scrolling stack, making every queued toast available.",
+            "defaultValue": {
+              "value": "3"
+            },
+            "parent": {
+              "name": "ToastRegionProps",
+              "fileName": "src/components/Toast/ToastRegion.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ToastRegionProps",
+                "fileName": "src/components/Toast/ToastRegion.tsx"
+              }
+            ]
+          },
+          "defaultDuration": {
+            "name": "defaultDuration",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Default auto-dismiss duration in milliseconds for toasts that\ndon't specify their own `duration`.",
+            "defaultValue": {
+              "value": "5000"
+            },
+            "parent": {
+              "name": "ToastRegionProps",
+              "fileName": "src/components/Toast/ToastRegion.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ToastRegionProps",
+                "fileName": "src/components/Toast/ToastRegion.tsx"
+              }
+            ]
+          },
+          "gap": {
+            "name": "gap",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Gap (px) between toasts in expanded mode.",
+            "defaultValue": {
+              "value": "8"
+            },
+            "parent": {
+              "name": "ToastRegionProps",
+              "fileName": "src/components/Toast/ToastRegion.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ToastRegionProps",
+                "fileName": "src/components/Toast/ToastRegion.tsx"
+              }
+            ]
+          },
+          "aria-label": {
+            "name": "aria-label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Accessible label for the visual notification region.",
+            "defaultValue": {
+              "value": "'Notifications'"
+            },
+            "parent": {
+              "name": "ToastRegionProps",
+              "fileName": "src/components/Toast/ToastRegion.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ToastRegionProps",
+                "fileName": "src/components/Toast/ToastRegion.tsx"
+              }
+            ]
+          },
+          "portalTarget": {
+            "name": "portalTarget",
+            "required": false,
+            "type": {
+              "name": "HTMLElement"
+            },
+            "description": "Portal target element. Defaults to `document.body`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ToastRegionProps",
+              "fileName": "src/components/Toast/ToastRegion.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ToastRegionProps",
+                "fileName": "src/components/Toast/ToastRegion.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "position": {
+          "name": "position",
+          "description": "Position of the toast stack in the viewport.",
+          "type": {
+            "required": false,
+            "raw": "\"top-left\" | \"top-center\" | \"top-right\" | \"bottom-left\" | \"bottom-center\" | \"bottom-right\"",
+            "name": "enum",
+            "value": [
+              "top-left",
+              "top-center",
+              "top-right",
+              "bottom-left",
+              "bottom-center",
+              "bottom-right"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"top-left\" | \"top-center\" | \"top-right\" | \"bottom-left\" | \"bottom-center\" | \"bottom-right\""
+            },
+            "defaultValue": {
+              "summary": "'bottom-right'"
+            }
+          }
+        },
+        "maxVisible": {
+          "name": "maxVisible",
+          "description": "Maximum number of toasts to show simultaneously. Finite values round down to an integer\nwith a minimum of 1. Non-finite values use the default.\nIn the collapsed stack, toasts beyond this limit are hidden and inert.\nHover or focus expands a viewport-bounded scrolling stack, making every queued toast available.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "3"
+            }
+          }
+        },
+        "defaultDuration": {
+          "name": "defaultDuration",
+          "description": "Default auto-dismiss duration in milliseconds for toasts that\ndon't specify their own `duration`.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "5000"
+            }
+          }
+        },
+        "gap": {
+          "name": "gap",
+          "description": "Gap (px) between toasts in expanded mode.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "8"
+            }
+          }
+        },
+        "aria-label": {
+          "name": "aria-label",
+          "description": "Accessible label for the visual notification region.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'Notifications'"
+            }
+          }
+        },
+        "portalTarget": {
+          "name": "portalTarget",
+          "description": "Portal target element. Defaults to `document.body`.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "HTMLElement"
+          },
+          "table": {
+            "type": {
+              "summary": "HTMLElement"
+            }
+          }
+        }
+      }
+    }
+  }
+}

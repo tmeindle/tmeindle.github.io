@@ -1,0 +1,1158 @@
+{
+  "components": {
+    "components-routerlink": {
+      "id": "components-routerlink",
+      "path": "./src/components/RouterLink/stories/RouterLink.stories.tsx",
+      "name": "RouterLink",
+      "description": "Styled router host. Pass RouterLink to the application’s router factory, for example createLink(RouterLink).",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "RouterLink",
+        "exportName": "RouterLink",
+        "filePath": "src/components/RouterLink/index.ts",
+        "props": {
+          "href": {
+            "name": "href",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "URL destination.",
+            "defaultValue": null,
+            "parent": {
+              "name": "LinkAttributes",
+              "fileName": "../ui-base/src/components/BaseLink/internal/LinkAttributes.ts"
+            },
+            "declarations": [
+              {
+                "name": "LinkAttributes",
+                "fileName": "../ui-base/src/components/BaseLink/internal/LinkAttributes.ts"
+              }
+            ]
+          },
+          "external": {
+            "name": "external",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Opens an enabled link in a new tab and adds missing noopener and noreferrer tokens.",
+            "defaultValue": null,
+            "parent": {
+              "name": "LinkAttributes",
+              "fileName": "../ui-base/src/components/BaseLink/internal/LinkAttributes.ts"
+            },
+            "declarations": [
+              {
+                "name": "LinkAttributes",
+                "fileName": "../ui-base/src/components/BaseLink/internal/LinkAttributes.ts"
+              }
+            ]
+          },
+          "download": {
+            "name": "download",
+            "required": false,
+            "type": {
+              "name": "string | boolean | undefined"
+            },
+            "description": "File download — sets the `download` attribute.",
+            "defaultValue": null,
+            "parent": {
+              "name": "LinkAttributes",
+              "fileName": "../ui-base/src/components/BaseLink/internal/LinkAttributes.ts"
+            },
+            "declarations": [
+              {
+                "name": "LinkAttributes",
+                "fileName": "../ui-base/src/components/BaseLink/internal/LinkAttributes.ts"
+              }
+            ]
+          },
+          "disabled": {
+            "name": "disabled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Retains the named link in the accessibility tree while removing its\nnavigation metadata, suppressing hook interactions, and excluding it from\nsequential Tab navigation. Disabled native clicks are consumed before\ndelegated click handlers. Link semantics keep ancestor press hooks out of\nits gesture. Visual styling belongs to Link or consumer CSS.",
+            "defaultValue": null,
+            "parent": {
+              "name": "LinkAttributes",
+              "fileName": "../ui-base/src/components/BaseLink/internal/LinkAttributes.ts"
+            },
+            "declarations": [
+              {
+                "name": "LinkAttributes",
+                "fileName": "../ui-base/src/components/BaseLink/internal/LinkAttributes.ts"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "LinkAttributes",
+              "fileName": "../ui-base/src/components/BaseLink/internal/LinkAttributes.ts"
+            },
+            "declarations": [
+              {
+                "name": "LinkAttributes",
+                "fileName": "../ui-base/src/components/BaseLink/internal/LinkAttributes.ts"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS class appended to the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "LinkAttributes",
+              "fileName": "../ui-base/src/components/BaseLink/internal/LinkAttributes.ts"
+            },
+            "declarations": [
+              {
+                "name": "LinkAttributes",
+                "fileName": "../ui-base/src/components/BaseLink/internal/LinkAttributes.ts"
+              }
+            ]
+          },
+          "id": {
+            "name": "id",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "HTML `id` attribute.",
+            "defaultValue": null,
+            "parent": {
+              "name": "LinkAttributes",
+              "fileName": "../ui-base/src/components/BaseLink/internal/LinkAttributes.ts"
+            },
+            "declarations": [
+              {
+                "name": "LinkAttributes",
+                "fileName": "../ui-base/src/components/BaseLink/internal/LinkAttributes.ts"
+              }
+            ]
+          },
+          "tabIndex": {
+            "name": "tabIndex",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Tab index override.",
+            "defaultValue": null,
+            "parent": {
+              "name": "LinkAttributes",
+              "fileName": "../ui-base/src/components/BaseLink/internal/LinkAttributes.ts"
+            },
+            "declarations": [
+              {
+                "name": "LinkAttributes",
+                "fileName": "../ui-base/src/components/BaseLink/internal/LinkAttributes.ts"
+              }
+            ]
+          },
+          "rel": {
+            "name": "rel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Passed through verbatim unless external, which keeps the first spelling of each ASCII case-insensitive token.",
+            "defaultValue": null,
+            "parent": {
+              "name": "LinkAttributes",
+              "fileName": "../ui-base/src/components/BaseLink/internal/LinkAttributes.ts"
+            },
+            "declarations": [
+              {
+                "name": "LinkAttributes",
+                "fileName": "../ui-base/src/components/BaseLink/internal/LinkAttributes.ts"
+              }
+            ]
+          },
+          "target": {
+            "name": "target",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "HTML `target` attribute.",
+            "defaultValue": null,
+            "parent": {
+              "name": "LinkAttributes",
+              "fileName": "../ui-base/src/components/BaseLink/internal/LinkAttributes.ts"
+            },
+            "declarations": [
+              {
+                "name": "LinkAttributes",
+                "fileName": "../ui-base/src/components/BaseLink/internal/LinkAttributes.ts"
+              }
+            ]
+          },
+          "aria-label": {
+            "name": "aria-label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "LinkAttributes",
+              "fileName": "../ui-base/src/components/BaseLink/internal/LinkAttributes.ts"
+            },
+            "declarations": [
+              {
+                "name": "LinkAttributes",
+                "fileName": "../ui-base/src/components/BaseLink/internal/LinkAttributes.ts"
+              }
+            ]
+          },
+          "aria-labelledby": {
+            "name": "aria-labelledby",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "LinkAttributes",
+              "fileName": "../ui-base/src/components/BaseLink/internal/LinkAttributes.ts"
+            },
+            "declarations": [
+              {
+                "name": "LinkAttributes",
+                "fileName": "../ui-base/src/components/BaseLink/internal/LinkAttributes.ts"
+              }
+            ]
+          },
+          "aria-describedby": {
+            "name": "aria-describedby",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "LinkAttributes",
+              "fileName": "../ui-base/src/components/BaseLink/internal/LinkAttributes.ts"
+            },
+            "declarations": [
+              {
+                "name": "LinkAttributes",
+                "fileName": "../ui-base/src/components/BaseLink/internal/LinkAttributes.ts"
+              }
+            ]
+          },
+          "aria-current": {
+            "name": "aria-current",
+            "required": false,
+            "type": {
+              "name": "boolean | \"true\" | \"false\" | \"step\" | \"page\" | \"location\" | \"date\" | \"time\" | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "LinkAttributes",
+              "fileName": "../ui-base/src/components/BaseLink/internal/LinkAttributes.ts"
+            },
+            "declarations": [
+              {
+                "name": "LinkAttributes",
+                "fileName": "../ui-base/src/components/BaseLink/internal/LinkAttributes.ts"
+              }
+            ]
+          },
+          "onPressChange": {
+            "name": "onPressChange",
+            "required": false,
+            "type": {
+              "name": "(isPressed: boolean) => void"
+            },
+            "description": "Called when the pressed state changes.",
+            "defaultValue": null,
+            "parent": {
+              "name": "LinkAttributes",
+              "fileName": "../ui-base/src/components/BaseLink/internal/LinkAttributes.ts"
+            },
+            "declarations": [
+              {
+                "name": "LinkAttributes",
+                "fileName": "../ui-base/src/components/BaseLink/internal/LinkAttributes.ts"
+              }
+            ]
+          },
+          "onHoverChange": {
+            "name": "onHoverChange",
+            "required": false,
+            "type": {
+              "name": "(isHovering: boolean) => void"
+            },
+            "description": "Called when the hover state changes.",
+            "defaultValue": null,
+            "parent": {
+              "name": "LinkAttributes",
+              "fileName": "../ui-base/src/components/BaseLink/internal/LinkAttributes.ts"
+            },
+            "declarations": [
+              {
+                "name": "LinkAttributes",
+                "fileName": "../ui-base/src/components/BaseLink/internal/LinkAttributes.ts"
+              }
+            ]
+          },
+          "onFocusChange": {
+            "name": "onFocusChange",
+            "required": false,
+            "type": {
+              "name": "(isFocused: boolean) => void"
+            },
+            "description": "Called when the focus state changes.",
+            "defaultValue": null,
+            "parent": {
+              "name": "LinkAttributes",
+              "fileName": "../ui-base/src/components/BaseLink/internal/LinkAttributes.ts"
+            },
+            "declarations": [
+              {
+                "name": "LinkAttributes",
+                "fileName": "../ui-base/src/components/BaseLink/internal/LinkAttributes.ts"
+              }
+            ]
+          },
+          "onFocusVisibleChange": {
+            "name": "onFocusVisibleChange",
+            "required": false,
+            "type": {
+              "name": "(isFocusVisible: boolean) => void"
+            },
+            "description": "Called when focus-visible state changes (keyboard vs pointer focus).",
+            "defaultValue": null,
+            "parent": {
+              "name": "LinkAttributes",
+              "fileName": "../ui-base/src/components/BaseLink/internal/LinkAttributes.ts"
+            },
+            "declarations": [
+              {
+                "name": "LinkAttributes",
+                "fileName": "../ui-base/src/components/BaseLink/internal/LinkAttributes.ts"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HTMLAttributes",
+              "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "HTMLAttributes",
+                "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "title": {
+            "name": "title",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HTMLAttributes",
+              "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "HTMLAttributes",
+                "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "onFocus": {
+            "name": "onFocus",
+            "required": false,
+            "type": {
+              "name": "FocusEventHandler<HTMLAnchorElement>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DOMAttributes",
+              "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "DOMAttributes",
+                "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "onBlur": {
+            "name": "onBlur",
+            "required": false,
+            "type": {
+              "name": "FocusEventHandler<HTMLAnchorElement>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DOMAttributes",
+              "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "DOMAttributes",
+                "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "onClick": {
+            "name": "onClick",
+            "required": false,
+            "type": {
+              "name": "MouseEventHandler<HTMLAnchorElement>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DOMAttributes",
+              "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "DOMAttributes",
+                "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "onMouseEnter": {
+            "name": "onMouseEnter",
+            "required": false,
+            "type": {
+              "name": "MouseEventHandler<HTMLAnchorElement>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DOMAttributes",
+              "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "DOMAttributes",
+                "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "onMouseLeave": {
+            "name": "onMouseLeave",
+            "required": false,
+            "type": {
+              "name": "MouseEventHandler<HTMLAnchorElement>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DOMAttributes",
+              "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "DOMAttributes",
+                "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "onTouchStart": {
+            "name": "onTouchStart",
+            "required": false,
+            "type": {
+              "name": "TouchEventHandler<HTMLAnchorElement>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DOMAttributes",
+              "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "DOMAttributes",
+                "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "variant": {
+            "name": "variant",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"primary\" | \"secondary\" | \"underlined\" | \"standalone\"",
+              "value": [
+                {
+                  "value": "\"primary\""
+                },
+                {
+                  "value": "\"secondary\""
+                },
+                {
+                  "value": "\"underlined\""
+                },
+                {
+                  "value": "\"standalone\""
+                }
+              ]
+            },
+            "description": "Visual style of the link.",
+            "defaultValue": {
+              "value": "'primary'"
+            },
+            "parent": {
+              "name": "LinkAppearance",
+              "fileName": "src/components/Link/internal/getLinkProps.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LinkAppearance",
+                "fileName": "src/components/Link/internal/getLinkProps.tsx"
+              }
+            ]
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"sm\" | \"md\" | \"lg\"",
+              "value": [
+                {
+                  "value": "\"sm\""
+                },
+                {
+                  "value": "\"md\""
+                },
+                {
+                  "value": "\"lg\""
+                }
+              ]
+            },
+            "description": "Size of the link.",
+            "defaultValue": {
+              "value": "'md'"
+            },
+            "parent": {
+              "name": "LinkAppearance",
+              "fileName": "src/components/Link/internal/getLinkProps.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LinkAppearance",
+                "fileName": "src/components/Link/internal/getLinkProps.tsx"
+              }
+            ]
+          },
+          "showExternalIcon": {
+            "name": "showExternalIcon",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Shows a visual indicator for external links (↗).",
+            "defaultValue": null,
+            "parent": {
+              "name": "LinkAppearance",
+              "fileName": "src/components/Link/internal/getLinkProps.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LinkAppearance",
+                "fileName": "src/components/Link/internal/getLinkProps.tsx"
+              }
+            ]
+          },
+          "current": {
+            "name": "current",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Marks this link as the current/active location.",
+            "defaultValue": null,
+            "parent": {
+              "name": "LinkAppearance",
+              "fileName": "src/components/Link/internal/getLinkProps.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LinkAppearance",
+                "fileName": "src/components/Link/internal/getLinkProps.tsx"
+              }
+            ]
+          },
+          "icon": {
+            "name": "icon",
+            "required": false,
+            "type": {
+              "name": "() => ReactNode"
+            },
+            "description": "Icon placed before the link text.",
+            "defaultValue": null,
+            "parent": {
+              "name": "LinkAppearance",
+              "fileName": "src/components/Link/internal/getLinkProps.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LinkAppearance",
+                "fileName": "src/components/Link/internal/getLinkProps.tsx"
+              }
+            ]
+          },
+          "iconEnd": {
+            "name": "iconEnd",
+            "required": false,
+            "type": {
+              "name": "() => ReactNode"
+            },
+            "description": "Icon placed after the link text.",
+            "defaultValue": null,
+            "parent": {
+              "name": "LinkAppearance",
+              "fileName": "src/components/Link/internal/getLinkProps.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LinkAppearance",
+                "fileName": "src/components/Link/internal/getLinkProps.tsx"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLAnchorElement> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../ui-base/src/utilities/forwardRef/index.ts"
+              }
+            ]
+          },
+          "key": {
+            "name": "key",
+            "required": false,
+            "type": {
+              "name": "Key | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Attributes",
+              "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Attributes",
+                "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "href": {
+          "name": "href",
+          "description": "URL destination.",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "external": {
+          "name": "external",
+          "description": "Opens an enabled link in a new tab and adds missing noopener and noreferrer tokens.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "download": {
+          "name": "download",
+          "description": "File download — sets the `download` attribute.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "string | boolean | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "string | boolean | undefined"
+            }
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "description": "Retains the named link in the accessibility tree while removing its\nnavigation metadata, suppressing hook interactions, and excluding it from\nsequential Tab navigation. Disabled native clicks are consumed before\ndelegated click handlers. Link semantics keep ancestor press hooks out of\nits gesture. Visual styling belongs to Link or consumer CSS.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "CSS class appended to the root element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "id": {
+          "name": "id",
+          "description": "HTML `id` attribute.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "tabIndex": {
+          "name": "tabIndex",
+          "description": "Tab index override.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "rel": {
+          "name": "rel",
+          "description": "Passed through verbatim unless external, which keeps the first spelling of each ASCII case-insensitive token.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "target": {
+          "name": "target",
+          "description": "HTML `target` attribute.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-label": {
+          "name": "aria-label",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-labelledby": {
+          "name": "aria-labelledby",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-describedby": {
+          "name": "aria-describedby",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-current": {
+          "name": "aria-current",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "boolean | \"true\" | \"false\" | \"step\" | \"page\" | \"location\" | \"date\" | \"time\" | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean | \"true\" | \"false\" | \"step\" | \"page\" | \"location\" | \"date\" | \"time\" | undefined"
+            }
+          }
+        },
+        "onPressChange": {
+          "name": "onPressChange",
+          "description": "Called when the pressed state changes.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(isPressed: boolean) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(isPressed: boolean) => void"
+            }
+          }
+        },
+        "onHoverChange": {
+          "name": "onHoverChange",
+          "description": "Called when the hover state changes.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(isHovering: boolean) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(isHovering: boolean) => void"
+            }
+          }
+        },
+        "onFocusChange": {
+          "name": "onFocusChange",
+          "description": "Called when the focus state changes.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(isFocused: boolean) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(isFocused: boolean) => void"
+            }
+          }
+        },
+        "onFocusVisibleChange": {
+          "name": "onFocusVisibleChange",
+          "description": "Called when focus-visible state changes (keyboard vs pointer focus).",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(isFocusVisible: boolean) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(isFocusVisible: boolean) => void"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "title": {
+          "name": "title",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "onFocus": {
+          "name": "onFocus",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "FocusEventHandler<HTMLAnchorElement>"
+          },
+          "table": {
+            "type": {
+              "summary": "FocusEventHandler<HTMLAnchorElement>"
+            }
+          }
+        },
+        "onBlur": {
+          "name": "onBlur",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "FocusEventHandler<HTMLAnchorElement>"
+          },
+          "table": {
+            "type": {
+              "summary": "FocusEventHandler<HTMLAnchorElement>"
+            }
+          }
+        },
+        "onClick": {
+          "name": "onClick",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "MouseEventHandler<HTMLAnchorElement>"
+          },
+          "table": {
+            "type": {
+              "summary": "MouseEventHandler<HTMLAnchorElement>"
+            }
+          }
+        },
+        "onMouseEnter": {
+          "name": "onMouseEnter",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "MouseEventHandler<HTMLAnchorElement>"
+          },
+          "table": {
+            "type": {
+              "summary": "MouseEventHandler<HTMLAnchorElement>"
+            }
+          }
+        },
+        "onMouseLeave": {
+          "name": "onMouseLeave",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "MouseEventHandler<HTMLAnchorElement>"
+          },
+          "table": {
+            "type": {
+              "summary": "MouseEventHandler<HTMLAnchorElement>"
+            }
+          }
+        },
+        "onTouchStart": {
+          "name": "onTouchStart",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "TouchEventHandler<HTMLAnchorElement>"
+          },
+          "table": {
+            "type": {
+              "summary": "TouchEventHandler<HTMLAnchorElement>"
+            }
+          }
+        },
+        "variant": {
+          "name": "variant",
+          "description": "Visual style of the link.",
+          "type": {
+            "required": false,
+            "raw": "\"primary\" | \"secondary\" | \"underlined\" | \"standalone\"",
+            "name": "enum",
+            "value": [
+              "primary",
+              "secondary",
+              "underlined",
+              "standalone"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"primary\" | \"secondary\" | \"underlined\" | \"standalone\""
+            },
+            "defaultValue": {
+              "summary": "'primary'"
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "Size of the link.",
+          "type": {
+            "required": false,
+            "raw": "\"sm\" | \"md\" | \"lg\"",
+            "name": "enum",
+            "value": [
+              "sm",
+              "md",
+              "lg"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"sm\" | \"md\" | \"lg\""
+            },
+            "defaultValue": {
+              "summary": "'md'"
+            }
+          }
+        },
+        "showExternalIcon": {
+          "name": "showExternalIcon",
+          "description": "Shows a visual indicator for external links (↗).",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "current": {
+          "name": "current",
+          "description": "Marks this link as the current/active location.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "icon": {
+          "name": "icon",
+          "description": "Icon placed before the link text.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "() => ReactNode"
+            }
+          }
+        },
+        "iconEnd": {
+          "name": "iconEnd",
+          "description": "Icon placed after the link text.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "() => ReactNode"
+            }
+          }
+        },
+        "ref": {
+          "name": "ref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLAnchorElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLAnchorElement> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

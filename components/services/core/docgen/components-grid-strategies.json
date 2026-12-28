@@ -1,0 +1,1786 @@
+{
+  "components": {
+    "components-grid-strategies": {
+      "id": "components-grid-strategies",
+      "path": "./src/components/Grid/stories/Grid.strategies.stories.tsx",
+      "name": "Grid",
+      "description": "Pre-styled accessible data grid built on `BaseGrid`.\n\nAdds design-system tokens for header, row, cell, focus ring, and overlay\nscrollbar styling via CSS module classes. Renders the same ARIA structure\nas `BaseGrid`.\n\nAll `BaseGrid` props (columns, rows, scrollable, strategy, etc.) are\nforwarded unchanged.\n\nWhen you need full styling control use `BaseGrid` directly.",
+      "jsDocTags": {
+        "example": [
+          "```tsx\nimport { Grid, gridRow, gridCell, gridColumn, gridColumnGroup, cellSelectionStrategy } from 'ui-components/Grid';\n\ntype Member = { name: string; role: string };\nconst member: Member = { name: 'Alice', role: 'Engineer' };\nconst columns = [\n  gridColumnGroup<Member>({\n    key: 'member',\n    header: () => 'Team member',\n    columns: [\n      gridColumn<Member>({ key: 'name', header: () => 'Name', width: 200 }),\n      gridColumn<Member>({ key: 'role', header: () => 'Role', width: 150 }),\n    ],\n  }),\n];\nconst rows = [\n  gridRow<Member>({\n    key: '1',\n    data: member,\n    cells: [\n      gridCell<Member>({ columnKey: 'name', content: () => member.name }),\n      gridCell<Member>({ columnKey: 'role', content: () => member.role }),\n    ],\n  }),\n];\n\n<Grid columns={columns} rows={rows} strategy={cellSelectionStrategy<Member>()} aria-label=\"Team members\" />;\n```"
+        ],
+        "see": [
+          "ADR 0001 — Grid Component"
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "Grid",
+        "exportName": "Grid",
+        "filePath": "src/components/Grid/index.ts",
+        "props": {
+          "loading": {
+            "name": "loading",
+            "required": false,
+            "type": {
+              "name": "CollectionLoadingOptions | undefined"
+            },
+            "description": "Application-owned initial, refresh, or append loading operation.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseGridProps",
+              "fileName": "../ui-base/src/components/BaseGrid/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseGridProps",
+                "fileName": "../ui-base/src/components/BaseGrid/types.ts"
+              }
+            ]
+          },
+          "skeleton": {
+            "name": "skeleton",
+            "required": false,
+            "type": {
+              "name": "CollectionSkeleton"
+            },
+            "description": "Decorative content only; the owner supplies a noninteractive placeholder host.",
+            "defaultValue": {
+              "value": "renderDefaultSkeleton"
+            },
+            "parent": {
+              "name": "BaseGridProps",
+              "fileName": "../ui-base/src/components/BaseGrid/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseGridProps",
+                "fileName": "../ui-base/src/components/BaseGrid/types.ts"
+              }
+            ]
+          },
+          "virtualization": {
+            "name": "virtualization",
+            "required": false,
+            "type": {
+              "name": "VirtualCollectionOptions"
+            },
+            "description": "Measured vertical row windowing of supplied records.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseGridProps",
+              "fileName": "../ui-base/src/components/BaseGrid/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseGridProps",
+                "fileName": "../ui-base/src/components/BaseGrid/types.ts"
+              }
+            ]
+          },
+          "columnVirtualization": {
+            "name": "columnVirtualization",
+            "required": false,
+            "type": {
+              "name": "ColumnVirtualization"
+            },
+            "description": "Window unpinned leaves independently of row virtualization.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseGridProps",
+              "fileName": "../ui-base/src/components/BaseGrid/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseGridProps",
+                "fileName": "../ui-base/src/components/BaseGrid/types.ts"
+              }
+            ]
+          },
+          "initialColumnVisibility": {
+            "name": "initialColumnVisibility",
+            "required": false,
+            "type": {
+              "name": "Readonly<Record<string, boolean>>"
+            },
+            "description": "Initial visibility by leaf key. Only false hides a column.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseGridProps",
+              "fileName": "../ui-base/src/components/BaseGrid/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseGridProps",
+                "fileName": "../ui-base/src/components/BaseGrid/types.ts"
+              }
+            ]
+          },
+          "columnVisibility": {
+            "name": "columnVisibility",
+            "required": false,
+            "type": {
+              "name": "Readonly<Record<string, boolean>>"
+            },
+            "description": "Controlled visibility. Hidden leaves retain their sizing, order and pinning.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseGridProps",
+              "fileName": "../ui-base/src/components/BaseGrid/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseGridProps",
+                "fileName": "../ui-base/src/components/BaseGrid/types.ts"
+              }
+            ]
+          },
+          "onColumnVisibilityChange": {
+            "name": "onColumnVisibilityChange",
+            "required": false,
+            "type": {
+              "name": "(visibility: Readonly<Record<string, boolean>>) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseGridProps",
+              "fileName": "../ui-base/src/components/BaseGrid/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseGridProps",
+                "fileName": "../ui-base/src/components/BaseGrid/types.ts"
+              }
+            ]
+          },
+          "sorting": {
+            "name": "sorting",
+            "required": false,
+            "type": {
+              "name": "ActiveSorting",
+              "element": {
+                "name": "SortingEntry"
+              }
+            },
+            "description": "Consumer-owned metadata. The application supplies the resulting rows.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseGridProps",
+              "fileName": "../ui-base/src/components/BaseGrid/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseGridProps",
+                "fileName": "../ui-base/src/components/BaseGrid/types.ts"
+              }
+            ]
+          },
+          "grouping": {
+            "name": "grouping",
+            "required": false,
+            "type": {
+              "name": "ActiveGrouping",
+              "element": {
+                "name": "string"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseGridProps",
+              "fileName": "../ui-base/src/components/BaseGrid/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseGridProps",
+                "fileName": "../ui-base/src/components/BaseGrid/types.ts"
+              }
+            ]
+          },
+          "filters": {
+            "name": "filters",
+            "required": false,
+            "type": {
+              "name": "ActiveFilters",
+              "element": {
+                "name": "FilterEntry"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseGridProps",
+              "fileName": "../ui-base/src/components/BaseGrid/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseGridProps",
+                "fileName": "../ui-base/src/components/BaseGrid/types.ts"
+              }
+            ]
+          },
+          "selectedRows": {
+            "name": "selectedRows",
+            "required": false,
+            "type": {
+              "name": "Set<string | number>"
+            },
+            "description": "Controlled selected row keys.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseGridProps",
+              "fileName": "../ui-base/src/components/BaseGrid/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseGridProps",
+                "fileName": "../ui-base/src/components/BaseGrid/types.ts"
+              }
+            ]
+          },
+          "defaultSelectedRows": {
+            "name": "defaultSelectedRows",
+            "required": false,
+            "type": {
+              "name": "Set<string | number>"
+            },
+            "description": "Initial uncontrolled selection.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseGridProps",
+              "fileName": "../ui-base/src/components/BaseGrid/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseGridProps",
+                "fileName": "../ui-base/src/components/BaseGrid/types.ts"
+              }
+            ]
+          },
+          "rows": {
+            "name": "rows",
+            "required": true,
+            "type": {
+              "name": "GridRowModel<TData>[]",
+              "element": {
+                "name": "GridRowModel<TData>"
+              }
+            },
+            "description": "Row configurations defining the grid body.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseGridProps",
+              "fileName": "../ui-base/src/components/BaseGrid/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseGridProps",
+                "fileName": "../ui-base/src/components/BaseGrid/types.ts"
+              }
+            ]
+          },
+          "columns": {
+            "name": "columns",
+            "required": true,
+            "type": {
+              "name": "GridColumn<NoInfer<TData>>[]",
+              "element": {
+                "name": "GridColumn<NoInfer<TData>>"
+              }
+            },
+            "description": "Nested column definitions. Only leaves define body cells, widths and pinning.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseGridProps",
+              "fileName": "../ui-base/src/components/BaseGrid/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseGridProps",
+                "fileName": "../ui-base/src/components/BaseGrid/types.ts"
+              }
+            ]
+          },
+          "aria-label": {
+            "name": "aria-label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Accessible label for the grid.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseGridProps",
+              "fileName": "../ui-base/src/components/BaseGrid/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseGridProps",
+                "fileName": "../ui-base/src/components/BaseGrid/types.ts"
+              }
+            ]
+          },
+          "aria-labelledby": {
+            "name": "aria-labelledby",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "ID of element that labels the grid.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseGridProps",
+              "fileName": "../ui-base/src/components/BaseGrid/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseGridProps",
+                "fileName": "../ui-base/src/components/BaseGrid/types.ts"
+              }
+            ]
+          },
+          "aria-rowcount": {
+            "name": "aria-rowcount",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Total row count metadata. By default it includes all header rows and all supplied canonical rows.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseGridProps",
+              "fileName": "../ui-base/src/components/BaseGrid/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseGridProps",
+                "fileName": "../ui-base/src/components/BaseGrid/types.ts"
+              }
+            ]
+          },
+          "scrollable": {
+            "name": "scrollable",
+            "required": false,
+            "type": {
+              "name": "GridScrollableConfig | undefined"
+            },
+            "description": "Scrollable behavior configuration.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "BaseGridProps",
+              "fileName": "../ui-base/src/components/BaseGrid/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseGridProps",
+                "fileName": "../ui-base/src/components/BaseGrid/types.ts"
+              }
+            ]
+          },
+          "strategy": {
+            "name": "strategy",
+            "required": false,
+            "type": {
+              "name": "GridInteractionStrategy<TData>"
+            },
+            "description": "Custom interaction strategy. Replaces the default composed strategy.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseGridProps",
+              "fileName": "../ui-base/src/components/BaseGrid/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseGridProps",
+                "fileName": "../ui-base/src/components/BaseGrid/types.ts"
+              }
+            ]
+          },
+          "rovingFocus": {
+            "name": "rovingFocus",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Enable roving focus (single tabindex=\"0\").",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "BaseGridProps",
+              "fileName": "../ui-base/src/components/BaseGrid/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseGridProps",
+                "fileName": "../ui-base/src/components/BaseGrid/types.ts"
+              }
+            ]
+          },
+          "onRowActivate": {
+            "name": "onRowActivate",
+            "required": false,
+            "type": {
+              "name": "(rowKey: string | number) => void"
+            },
+            "description": "Called on row activation. Default Enter activates the row. The row and cell presets use Enter for selection.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseGridProps",
+              "fileName": "../ui-base/src/components/BaseGrid/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseGridProps",
+                "fileName": "../ui-base/src/components/BaseGrid/types.ts"
+              }
+            ]
+          },
+          "onSelectionChange": {
+            "name": "onSelectionChange",
+            "required": false,
+            "type": {
+              "name": "(selectedRows: Set<string | number>) => void"
+            },
+            "description": "Called when selection changes.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseGridProps",
+              "fileName": "../ui-base/src/components/BaseGrid/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseGridProps",
+                "fileName": "../ui-base/src/components/BaseGrid/types.ts"
+              }
+            ]
+          },
+          "initialColumnPinning": {
+            "name": "initialColumnPinning",
+            "required": false,
+            "type": {
+              "name": "ColumnPinning"
+            },
+            "description": "Initial column pinning state (uncontrolled).",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseGridProps",
+              "fileName": "../ui-base/src/components/BaseGrid/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseGridProps",
+                "fileName": "../ui-base/src/components/BaseGrid/types.ts"
+              }
+            ]
+          },
+          "columnPinning": {
+            "name": "columnPinning",
+            "required": false,
+            "type": {
+              "name": "ColumnPinning"
+            },
+            "description": "Controlled column pinning state; proposals notify without changing internal state.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseGridProps",
+              "fileName": "../ui-base/src/components/BaseGrid/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseGridProps",
+                "fileName": "../ui-base/src/components/BaseGrid/types.ts"
+              }
+            ]
+          },
+          "onColumnPinningChange": {
+            "name": "onColumnPinningChange",
+            "required": false,
+            "type": {
+              "name": "(pinning: ColumnPinning) => void"
+            },
+            "description": "Called when a column pin changes via grid UI.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseGridProps",
+              "fileName": "../ui-base/src/components/BaseGrid/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseGridProps",
+                "fileName": "../ui-base/src/components/BaseGrid/types.ts"
+              }
+            ]
+          },
+          "initialRowPinning": {
+            "name": "initialRowPinning",
+            "required": false,
+            "type": {
+              "name": "RowPinning"
+            },
+            "description": "Initial row pinning state (uncontrolled).",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseGridProps",
+              "fileName": "../ui-base/src/components/BaseGrid/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseGridProps",
+                "fileName": "../ui-base/src/components/BaseGrid/types.ts"
+              }
+            ]
+          },
+          "rowPinning": {
+            "name": "rowPinning",
+            "required": false,
+            "type": {
+              "name": "RowPinning"
+            },
+            "description": "Controlled row pinning state; proposals notify without changing internal state.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseGridProps",
+              "fileName": "../ui-base/src/components/BaseGrid/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseGridProps",
+                "fileName": "../ui-base/src/components/BaseGrid/types.ts"
+              }
+            ]
+          },
+          "onRowPinningChange": {
+            "name": "onRowPinningChange",
+            "required": false,
+            "type": {
+              "name": "(pinning: RowPinning) => void"
+            },
+            "description": "Called when a row pin changes via grid UI.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseGridProps",
+              "fileName": "../ui-base/src/components/BaseGrid/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseGridProps",
+                "fileName": "../ui-base/src/components/BaseGrid/types.ts"
+              }
+            ]
+          },
+          "enableRowPinning": {
+            "name": "enableRowPinning",
+            "required": false,
+            "type": {
+              "name": "boolean | ((row: GridRowModel<TData>) => boolean) | undefined"
+            },
+            "description": "Whether row pinning is enabled globally or per-row.\nWhen false, rowPinning state is ignored and no rows appear pinned.\nAs a function, return false for a given row to keep it in the center section\nregardless of rowPinning state.\n\nEquivalent to TanStack Table's `enableRowPinning` option.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseGridProps",
+              "fileName": "../ui-base/src/components/BaseGrid/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseGridProps",
+                "fileName": "../ui-base/src/components/BaseGrid/types.ts"
+              }
+            ]
+          },
+          "copyPinnedRows": {
+            "name": "copyPinnedRows",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "When true, pinned rows also appear in the main (center) section at their\nnatural position among unpinned rows — they are duplicated, not moved.\nCopied output is presentation-only: native controls become text, password\nvalues are omitted, IDs and form associations are removed, and custom cell\nelements are not mounted. Native audio/video hosts and their complete\nsource/track subtrees are omitted; canonical media stays unchanged.\nRenderers can return static text or a poster image when `isDecorativeCopy` is true.\n\nEquivalent to TanStack Table's `copyPinnedRows` / \"Keep Pinned Rows in main\ntable\" option.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "BaseGridProps",
+              "fileName": "../ui-base/src/components/BaseGrid/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseGridProps",
+                "fileName": "../ui-base/src/components/BaseGrid/types.ts"
+              }
+            ]
+          },
+          "initialColumnSizing": {
+            "name": "initialColumnSizing",
+            "required": false,
+            "type": {
+              "name": "ColumnSizing"
+            },
+            "description": "Initial column sizing state (key → width, uncontrolled).",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseGridProps",
+              "fileName": "../ui-base/src/components/BaseGrid/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseGridProps",
+                "fileName": "../ui-base/src/components/BaseGrid/types.ts"
+              }
+            ]
+          },
+          "columnSizing": {
+            "name": "columnSizing",
+            "required": false,
+            "type": {
+              "name": "ColumnSizing"
+            },
+            "description": "Controlled column sizing state; proposals notify without changing internal state.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseGridProps",
+              "fileName": "../ui-base/src/components/BaseGrid/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseGridProps",
+                "fileName": "../ui-base/src/components/BaseGrid/types.ts"
+              }
+            ]
+          },
+          "onColumnSizingChange": {
+            "name": "onColumnSizingChange",
+            "required": false,
+            "type": {
+              "name": "(sizing: ColumnSizing) => void"
+            },
+            "description": "Called when a column is resized via grid UI.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseGridProps",
+              "fileName": "../ui-base/src/components/BaseGrid/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseGridProps",
+                "fileName": "../ui-base/src/components/BaseGrid/types.ts"
+              }
+            ]
+          },
+          "initialColumnOrder": {
+            "name": "initialColumnOrder",
+            "required": false,
+            "type": {
+              "name": "ColumnOrder",
+              "element": {
+                "name": "string"
+              }
+            },
+            "description": "Initial priority order of leaf keys. An empty order follows the column tree.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseGridProps",
+              "fileName": "../ui-base/src/components/BaseGrid/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseGridProps",
+                "fileName": "../ui-base/src/components/BaseGrid/types.ts"
+              }
+            ]
+          },
+          "columnOrder": {
+            "name": "columnOrder",
+            "required": false,
+            "type": {
+              "name": "ColumnOrder",
+              "element": {
+                "name": "string"
+              }
+            },
+            "description": "Controlled column display order; proposals notify without changing internal state.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseGridProps",
+              "fileName": "../ui-base/src/components/BaseGrid/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseGridProps",
+                "fileName": "../ui-base/src/components/BaseGrid/types.ts"
+              }
+            ]
+          },
+          "onColumnOrderChange": {
+            "name": "onColumnOrderChange",
+            "required": false,
+            "type": {
+              "name": "(order: ColumnOrder) => void"
+            },
+            "description": "Called when column order changes via grid UI.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseGridProps",
+              "fileName": "../ui-base/src/components/BaseGrid/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseGridProps",
+                "fileName": "../ui-base/src/components/BaseGrid/types.ts"
+              }
+            ]
+          },
+          "initialSorting": {
+            "name": "initialSorting",
+            "required": false,
+            "type": {
+              "name": "ActiveSorting",
+              "element": {
+                "name": "SortingEntry"
+              }
+            },
+            "description": "Initial stored sorting metadata; changes after mount do not reset it.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseGridProps",
+              "fileName": "../ui-base/src/components/BaseGrid/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseGridProps",
+                "fileName": "../ui-base/src/components/BaseGrid/types.ts"
+              }
+            ]
+          },
+          "onSortingChange": {
+            "name": "onSortingChange",
+            "required": false,
+            "type": {
+              "name": "(sorting: ActiveSorting) => void"
+            },
+            "description": "Called when sorting changes via grid UI (e.g. header click).",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseGridProps",
+              "fileName": "../ui-base/src/components/BaseGrid/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseGridProps",
+                "fileName": "../ui-base/src/components/BaseGrid/types.ts"
+              }
+            ]
+          },
+          "initialGrouping": {
+            "name": "initialGrouping",
+            "required": false,
+            "type": {
+              "name": "ActiveGrouping",
+              "element": {
+                "name": "string"
+              }
+            },
+            "description": "Initial stored grouping metadata (column keys); changes after mount do not reset it.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseGridProps",
+              "fileName": "../ui-base/src/components/BaseGrid/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseGridProps",
+                "fileName": "../ui-base/src/components/BaseGrid/types.ts"
+              }
+            ]
+          },
+          "onGroupingChange": {
+            "name": "onGroupingChange",
+            "required": false,
+            "type": {
+              "name": "(grouping: ActiveGrouping) => void"
+            },
+            "description": "Called when grouping changes via grid UI.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseGridProps",
+              "fileName": "../ui-base/src/components/BaseGrid/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseGridProps",
+                "fileName": "../ui-base/src/components/BaseGrid/types.ts"
+              }
+            ]
+          },
+          "initialFilters": {
+            "name": "initialFilters",
+            "required": false,
+            "type": {
+              "name": "ActiveFilters",
+              "element": {
+                "name": "FilterEntry"
+              }
+            },
+            "description": "Initial stored filter metadata; changes after mount do not reset it.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseGridProps",
+              "fileName": "../ui-base/src/components/BaseGrid/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseGridProps",
+                "fileName": "../ui-base/src/components/BaseGrid/types.ts"
+              }
+            ]
+          },
+          "onFiltersChange": {
+            "name": "onFiltersChange",
+            "required": false,
+            "type": {
+              "name": "(filters: ActiveFilters) => void"
+            },
+            "description": "Called when filters change via grid UI.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseGridProps",
+              "fileName": "../ui-base/src/components/BaseGrid/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseGridProps",
+                "fileName": "../ui-base/src/components/BaseGrid/types.ts"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS class applied to the root grid element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseGridProps",
+              "fileName": "../ui-base/src/components/BaseGrid/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseGridProps",
+                "fileName": "../ui-base/src/components/BaseGrid/types.ts"
+              }
+            ]
+          },
+          "id": {
+            "name": "id",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "ID applied to the root grid element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseGridProps",
+              "fileName": "../ui-base/src/components/BaseGrid/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseGridProps",
+                "fileName": "../ui-base/src/components/BaseGrid/types.ts"
+              }
+            ]
+          },
+          "selectedCellRange": {
+            "name": "selectedCellRange",
+            "required": false,
+            "type": {
+              "name": "GridCellRange | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "GridCellSelectionProps",
+              "fileName": "../ui-base/src/internal/grid/useGridSelection.ts"
+            },
+            "declarations": [
+              {
+                "name": "GridCellSelectionProps",
+                "fileName": "../ui-base/src/internal/grid/useGridSelection.ts"
+              }
+            ]
+          },
+          "defaultSelectedCellRange": {
+            "name": "defaultSelectedCellRange",
+            "required": false,
+            "type": {
+              "name": "GridCellRange | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "GridCellSelectionProps",
+              "fileName": "../ui-base/src/internal/grid/useGridSelection.ts"
+            },
+            "declarations": [
+              {
+                "name": "GridCellSelectionProps",
+                "fileName": "../ui-base/src/internal/grid/useGridSelection.ts"
+              }
+            ]
+          },
+          "onCellRangeSelectionChange": {
+            "name": "onCellRangeSelectionChange",
+            "required": false,
+            "type": {
+              "name": "(range: GridCellRange | null) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "GridCellSelectionProps",
+              "fileName": "../ui-base/src/internal/grid/useGridSelection.ts"
+            },
+            "declarations": [
+              {
+                "name": "GridCellSelectionProps",
+                "fileName": "../ui-base/src/internal/grid/useGridSelection.ts"
+              }
+            ]
+          },
+          "selectedCell": {
+            "name": "selectedCell",
+            "required": false,
+            "type": {
+              "name": "GridCellIdentity | null | undefined"
+            },
+            "description": "Single selected cell in the cell selection strategy. Use null to control an empty selection.",
+            "defaultValue": null,
+            "parent": {
+              "name": "GridCellSelectionProps",
+              "fileName": "../ui-base/src/internal/grid/useGridSelection.ts"
+            },
+            "declarations": [
+              {
+                "name": "GridCellSelectionProps",
+                "fileName": "../ui-base/src/internal/grid/useGridSelection.ts"
+              }
+            ]
+          },
+          "defaultSelectedCell": {
+            "name": "defaultSelectedCell",
+            "required": false,
+            "type": {
+              "name": "GridCellIdentity | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "GridCellSelectionProps",
+              "fileName": "../ui-base/src/internal/grid/useGridSelection.ts"
+            },
+            "declarations": [
+              {
+                "name": "GridCellSelectionProps",
+                "fileName": "../ui-base/src/internal/grid/useGridSelection.ts"
+              }
+            ]
+          },
+          "onCellSelectionChange": {
+            "name": "onCellSelectionChange",
+            "required": false,
+            "type": {
+              "name": "(cell: GridCellIdentity | null) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "GridCellSelectionProps",
+              "fileName": "../ui-base/src/internal/grid/useGridSelection.ts"
+            },
+            "declarations": [
+              {
+                "name": "GridCellSelectionProps",
+                "fileName": "../ui-base/src/internal/grid/useGridSelection.ts"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLDivElement> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/Grid/Grid.tsx"
+              }
+            ]
+          }
+        },
+        "typeParams": "TData = unknown"
+      },
+      "argTypes": {
+        "loading": {
+          "name": "loading",
+          "description": "Application-owned initial, refresh, or append loading operation.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CollectionLoadingOptions | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "CollectionLoadingOptions | undefined"
+            }
+          }
+        },
+        "skeleton": {
+          "name": "skeleton",
+          "description": "Decorative content only; the owner supplies a noninteractive placeholder host.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CollectionSkeleton"
+          },
+          "table": {
+            "type": {
+              "summary": "CollectionSkeleton"
+            },
+            "defaultValue": {
+              "summary": "renderDefaultSkeleton"
+            }
+          }
+        },
+        "virtualization": {
+          "name": "virtualization",
+          "description": "Measured vertical row windowing of supplied records.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "VirtualCollectionOptions"
+          },
+          "table": {
+            "type": {
+              "summary": "VirtualCollectionOptions"
+            }
+          }
+        },
+        "columnVirtualization": {
+          "name": "columnVirtualization",
+          "description": "Window unpinned leaves independently of row virtualization.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ColumnVirtualization"
+          },
+          "table": {
+            "type": {
+              "summary": "ColumnVirtualization"
+            }
+          }
+        },
+        "initialColumnVisibility": {
+          "name": "initialColumnVisibility",
+          "description": "Initial visibility by leaf key. Only false hides a column.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Readonly<Record<string, boolean>>"
+          },
+          "table": {
+            "type": {
+              "summary": "Readonly<Record<string, boolean>>"
+            }
+          }
+        },
+        "columnVisibility": {
+          "name": "columnVisibility",
+          "description": "Controlled visibility. Hidden leaves retain their sizing, order and pinning.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Readonly<Record<string, boolean>>"
+          },
+          "table": {
+            "type": {
+              "summary": "Readonly<Record<string, boolean>>"
+            }
+          }
+        },
+        "onColumnVisibilityChange": {
+          "name": "onColumnVisibilityChange",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(visibility: Readonly<Record<string, boolean>>) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(visibility: Readonly<Record<string, boolean>>) => void"
+            }
+          }
+        },
+        "sorting": {
+          "name": "sorting",
+          "description": "Consumer-owned metadata. The application supplies the resulting rows.",
+          "type": {
+            "required": false,
+            "raw": "ActiveSorting",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "SortingEntry"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "ActiveSorting"
+            }
+          }
+        },
+        "grouping": {
+          "name": "grouping",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "ActiveGrouping",
+            "name": "array",
+            "value": {
+              "name": "string"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "ActiveGrouping"
+            }
+          }
+        },
+        "filters": {
+          "name": "filters",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "ActiveFilters",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "FilterEntry"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "ActiveFilters"
+            }
+          }
+        },
+        "selectedRows": {
+          "name": "selectedRows",
+          "description": "Controlled selected row keys.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Set<string | number>"
+          },
+          "table": {
+            "type": {
+              "summary": "Set<string | number>"
+            }
+          }
+        },
+        "defaultSelectedRows": {
+          "name": "defaultSelectedRows",
+          "description": "Initial uncontrolled selection.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Set<string | number>"
+          },
+          "table": {
+            "type": {
+              "summary": "Set<string | number>"
+            }
+          }
+        },
+        "rows": {
+          "name": "rows",
+          "description": "Row configurations defining the grid body.",
+          "type": {
+            "required": true,
+            "raw": "GridRowModel<TData>[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "GridRowModel<TData>"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "GridRowModel<TData>[]"
+            }
+          }
+        },
+        "columns": {
+          "name": "columns",
+          "description": "Nested column definitions. Only leaves define body cells, widths and pinning.",
+          "type": {
+            "required": true,
+            "raw": "GridColumn<NoInfer<TData>>[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "GridColumn<NoInfer<TData>>"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "GridColumn<NoInfer<TData>>[]"
+            }
+          }
+        },
+        "aria-label": {
+          "name": "aria-label",
+          "description": "Accessible label for the grid.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-labelledby": {
+          "name": "aria-labelledby",
+          "description": "ID of element that labels the grid.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-rowcount": {
+          "name": "aria-rowcount",
+          "description": "Total row count metadata. By default it includes all header rows and all supplied canonical rows.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "scrollable": {
+          "name": "scrollable",
+          "description": "Scrollable behavior configuration.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "GridScrollableConfig | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "GridScrollableConfig | undefined"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "strategy": {
+          "name": "strategy",
+          "description": "Custom interaction strategy. Replaces the default composed strategy.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "GridInteractionStrategy<TData>"
+          },
+          "table": {
+            "type": {
+              "summary": "GridInteractionStrategy<TData>"
+            }
+          }
+        },
+        "rovingFocus": {
+          "name": "rovingFocus",
+          "description": "Enable roving focus (single tabindex=\"0\").",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "onRowActivate": {
+          "name": "onRowActivate",
+          "description": "Called on row activation. Default Enter activates the row. The row and cell presets use Enter for selection.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(rowKey: string | number) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(rowKey: string | number) => void"
+            }
+          }
+        },
+        "onSelectionChange": {
+          "name": "onSelectionChange",
+          "description": "Called when selection changes.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(selectedRows: Set<string | number>) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(selectedRows: Set<string | number>) => void"
+            }
+          }
+        },
+        "initialColumnPinning": {
+          "name": "initialColumnPinning",
+          "description": "Initial column pinning state (uncontrolled).",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ColumnPinning"
+          },
+          "table": {
+            "type": {
+              "summary": "ColumnPinning"
+            }
+          }
+        },
+        "columnPinning": {
+          "name": "columnPinning",
+          "description": "Controlled column pinning state; proposals notify without changing internal state.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ColumnPinning"
+          },
+          "table": {
+            "type": {
+              "summary": "ColumnPinning"
+            }
+          }
+        },
+        "onColumnPinningChange": {
+          "name": "onColumnPinningChange",
+          "description": "Called when a column pin changes via grid UI.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(pinning: ColumnPinning) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(pinning: ColumnPinning) => void"
+            }
+          }
+        },
+        "initialRowPinning": {
+          "name": "initialRowPinning",
+          "description": "Initial row pinning state (uncontrolled).",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "RowPinning"
+          },
+          "table": {
+            "type": {
+              "summary": "RowPinning"
+            }
+          }
+        },
+        "rowPinning": {
+          "name": "rowPinning",
+          "description": "Controlled row pinning state; proposals notify without changing internal state.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "RowPinning"
+          },
+          "table": {
+            "type": {
+              "summary": "RowPinning"
+            }
+          }
+        },
+        "onRowPinningChange": {
+          "name": "onRowPinningChange",
+          "description": "Called when a row pin changes via grid UI.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(pinning: RowPinning) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(pinning: RowPinning) => void"
+            }
+          }
+        },
+        "enableRowPinning": {
+          "name": "enableRowPinning",
+          "description": "Whether row pinning is enabled globally or per-row.\nWhen false, rowPinning state is ignored and no rows appear pinned.\nAs a function, return false for a given row to keep it in the center section\nregardless of rowPinning state.\n\nEquivalent to TanStack Table's `enableRowPinning` option.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "boolean | ((row: GridRowModel<TData>) => boolean) | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean | ((row: GridRowModel<TData>) => boolean) | undefined"
+            }
+          }
+        },
+        "copyPinnedRows": {
+          "name": "copyPinnedRows",
+          "description": "When true, pinned rows also appear in the main (center) section at their\nnatural position among unpinned rows — they are duplicated, not moved.\nCopied output is presentation-only: native controls become text, password\nvalues are omitted, IDs and form associations are removed, and custom cell\nelements are not mounted. Native audio/video hosts and their complete\nsource/track subtrees are omitted; canonical media stays unchanged.\nRenderers can return static text or a poster image when `isDecorativeCopy` is true.\n\nEquivalent to TanStack Table's `copyPinnedRows` / \"Keep Pinned Rows in main\ntable\" option.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "initialColumnSizing": {
+          "name": "initialColumnSizing",
+          "description": "Initial column sizing state (key → width, uncontrolled).",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ColumnSizing"
+          },
+          "table": {
+            "type": {
+              "summary": "ColumnSizing"
+            }
+          }
+        },
+        "columnSizing": {
+          "name": "columnSizing",
+          "description": "Controlled column sizing state; proposals notify without changing internal state.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ColumnSizing"
+          },
+          "table": {
+            "type": {
+              "summary": "ColumnSizing"
+            }
+          }
+        },
+        "onColumnSizingChange": {
+          "name": "onColumnSizingChange",
+          "description": "Called when a column is resized via grid UI.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(sizing: ColumnSizing) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(sizing: ColumnSizing) => void"
+            }
+          }
+        },
+        "initialColumnOrder": {
+          "name": "initialColumnOrder",
+          "description": "Initial priority order of leaf keys. An empty order follows the column tree.",
+          "type": {
+            "required": false,
+            "raw": "ColumnOrder",
+            "name": "array",
+            "value": {
+              "name": "string"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "ColumnOrder"
+            }
+          }
+        },
+        "columnOrder": {
+          "name": "columnOrder",
+          "description": "Controlled column display order; proposals notify without changing internal state.",
+          "type": {
+            "required": false,
+            "raw": "ColumnOrder",
+            "name": "array",
+            "value": {
+              "name": "string"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "ColumnOrder"
+            }
+          }
+        },
+        "onColumnOrderChange": {
+          "name": "onColumnOrderChange",
+          "description": "Called when column order changes via grid UI.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(order: ColumnOrder) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(order: ColumnOrder) => void"
+            }
+          }
+        },
+        "initialSorting": {
+          "name": "initialSorting",
+          "description": "Initial stored sorting metadata; changes after mount do not reset it.",
+          "type": {
+            "required": false,
+            "raw": "ActiveSorting",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "SortingEntry"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "ActiveSorting"
+            }
+          }
+        },
+        "onSortingChange": {
+          "name": "onSortingChange",
+          "description": "Called when sorting changes via grid UI (e.g. header click).",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(sorting: ActiveSorting) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(sorting: ActiveSorting) => void"
+            }
+          }
+        },
+        "initialGrouping": {
+          "name": "initialGrouping",
+          "description": "Initial stored grouping metadata (column keys); changes after mount do not reset it.",
+          "type": {
+            "required": false,
+            "raw": "ActiveGrouping",
+            "name": "array",
+            "value": {
+              "name": "string"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "ActiveGrouping"
+            }
+          }
+        },
+        "onGroupingChange": {
+          "name": "onGroupingChange",
+          "description": "Called when grouping changes via grid UI.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(grouping: ActiveGrouping) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(grouping: ActiveGrouping) => void"
+            }
+          }
+        },
+        "initialFilters": {
+          "name": "initialFilters",
+          "description": "Initial stored filter metadata; changes after mount do not reset it.",
+          "type": {
+            "required": false,
+            "raw": "ActiveFilters",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "FilterEntry"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "ActiveFilters"
+            }
+          }
+        },
+        "onFiltersChange": {
+          "name": "onFiltersChange",
+          "description": "Called when filters change via grid UI.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(filters: ActiveFilters) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(filters: ActiveFilters) => void"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "CSS class applied to the root grid element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "id": {
+          "name": "id",
+          "description": "ID applied to the root grid element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "selectedCellRange": {
+          "name": "selectedCellRange",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "GridCellRange | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "GridCellRange | null | undefined"
+            }
+          }
+        },
+        "defaultSelectedCellRange": {
+          "name": "defaultSelectedCellRange",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "GridCellRange | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "GridCellRange | null | undefined"
+            }
+          }
+        },
+        "onCellRangeSelectionChange": {
+          "name": "onCellRangeSelectionChange",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(range: GridCellRange | null) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(range: GridCellRange | null) => void"
+            }
+          }
+        },
+        "selectedCell": {
+          "name": "selectedCell",
+          "description": "Single selected cell in the cell selection strategy. Use null to control an empty selection.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "GridCellIdentity | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "GridCellIdentity | null | undefined"
+            }
+          }
+        },
+        "defaultSelectedCell": {
+          "name": "defaultSelectedCell",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "GridCellIdentity | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "GridCellIdentity | null | undefined"
+            }
+          }
+        },
+        "onCellSelectionChange": {
+          "name": "onCellSelectionChange",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(cell: GridCellIdentity | null) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(cell: GridCellIdentity | null) => void"
+            }
+          }
+        },
+        "ref": {
+          "name": "ref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLDivElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLDivElement> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

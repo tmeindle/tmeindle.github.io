@@ -1,0 +1,309 @@
+{
+  "components": {
+    "components-progressbar": {
+      "id": "components-progressbar",
+      "name": "ProgressBar",
+      "path": "./src/components/ProgressBar/stories/ProgressBar.stories.tsx",
+      "import": "import {\n  Button,\n  Checkbox,\n  ExampleMatrix,\n  Heading,\n  Label,\n  ProgressAnnouncementDemo,\n  ProgressBar,\n  Select,\n} from 'ui-components';",
+      "stories": {
+        "components-progressbar--showcase": {
+          "id": "components-progressbar--showcase",
+          "name": "Variants and sizes",
+          "snippet": "const Showcase = () => (\n  <ExampleMatrix\n    pinRowHeaders\n    label=\"Progress bar comparison\"\n    rowHeading=\"Variant\"\n    rows={['primary', 'success', 'warning', 'danger'] as const}\n    columns={sizes}\n    cell={(variant, size) => (\n      <div style={{ minWidth: '8rem' }}>\n        <ProgressBar value={65} size={size} variant={variant} aria-label=\"Import progress\" />\n      </div>\n    )}\n  />\n);",
+          "template": [
+            "const Showcase = () => (\n  <ExampleMatrix\n    pinRowHeaders\n    label=\"Progress bar comparison\"\n    rowHeading=\"Variant\"\n    rows={['primary', 'success', 'warning', 'danger'] as const}\n    columns={sizes}\n    cell={(variant, size) => (\n      <div style={{ minWidth: '8rem' }}>\n        <ProgressBar value={65} size={size} variant={variant} aria-label=\"Import progress\" />\n      </div>\n    )}\n  />\n);"
+          ]
+        },
+        "components-progressbar--primary": {
+          "id": "components-progressbar--primary",
+          "name": "Primary",
+          "snippet": "const Primary = (args) => <ProgressBar {...progressStoryProps(args)} />;",
+          "template": [
+            "const Primary = (args) => <ProgressBar {...progressStoryProps(args)} />;"
+          ]
+        },
+        "components-progressbar--zero-completion": {
+          "id": "components-progressbar--zero-completion",
+          "name": "Zero Completion",
+          "snippet": "const ZeroCompletion = (args) => <ProgressBar {...progressStoryProps(args)} />;",
+          "template": [
+            "const ZeroCompletion = (args) => <ProgressBar {...progressStoryProps(args)} />;"
+          ]
+        },
+        "components-progressbar--success": {
+          "id": "components-progressbar--success",
+          "name": "Success",
+          "snippet": "const Success = (args) => <ProgressBar {...progressStoryProps(args)} />;",
+          "template": [
+            "const Success = (args) => <ProgressBar {...progressStoryProps(args)} />;"
+          ]
+        },
+        "components-progressbar--warning": {
+          "id": "components-progressbar--warning",
+          "name": "Upload with warning",
+          "snippet": "const Warning = (args) => {\n  const props = progressStoryProps(args);\n  const { value, max } = props;\n  const valueText =\n    value === undefined\n      ? undefined\n      : `${Math.round((value / max) * 100)}% of the upload is complete; low disk space warning`;\n  return <ProgressBar {...props} aria-valuetext={valueText} />;\n};",
+          "template": [
+            "const Warning = (args) => {\n  const props = progressStoryProps(args);\n  const { value, max } = props;\n  const valueText =\n    value === undefined\n      ? undefined\n      : `${Math.round((value / max) * 100)}% of the upload is complete; low disk space warning`;\n  return <ProgressBar {...props} aria-valuetext={valueText} />;\n};"
+          ]
+        },
+        "components-progressbar--danger": {
+          "id": "components-progressbar--danger",
+          "name": "Danger",
+          "snippet": "const Danger = (args) => <ProgressBar {...progressStoryProps(args)} />;",
+          "template": [
+            "const Danger = (args) => <ProgressBar {...progressStoryProps(args)} />;"
+          ]
+        },
+        "components-progressbar--small": {
+          "id": "components-progressbar--small",
+          "name": "Small",
+          "snippet": "const Small = (args) => <ProgressBar {...progressStoryProps(args)} />;",
+          "template": [
+            "const Small = (args) => <ProgressBar {...progressStoryProps(args)} />;"
+          ]
+        },
+        "components-progressbar--medium": {
+          "id": "components-progressbar--medium",
+          "name": "Medium",
+          "snippet": "const Medium = (args) => <ProgressBar {...progressStoryProps(args)} />;",
+          "template": [
+            "const Medium = (args) => <ProgressBar {...progressStoryProps(args)} />;"
+          ]
+        },
+        "components-progressbar--large": {
+          "id": "components-progressbar--large",
+          "name": "Large",
+          "snippet": "const Large = (args) => <ProgressBar {...progressStoryProps(args)} />;",
+          "template": [
+            "const Large = (args) => <ProgressBar {...progressStoryProps(args)} />;"
+          ]
+        },
+        "components-progressbar--all-sizes": {
+          "id": "components-progressbar--all-sizes",
+          "name": "All sizes",
+          "snippet": "const AllSizes = () => (\n  <div style={{ display: 'flex', flexDirection: 'column', gap: '24px', width: 'min(100%, 400px)' }}>\n    <ProgressBar aria-label=\"Small\" value={60} size=\"sm\" />\n    <ProgressBar aria-label=\"Medium\" value={60} size=\"md\" />\n    <ProgressBar aria-label=\"Large\" value={60} size=\"lg\" />\n  </div>\n);",
+          "template": [
+            "const AllSizes = () => (\n  <div style={{ display: 'flex', flexDirection: 'column', gap: '24px', width: 'min(100%, 400px)' }}>\n    <ProgressBar aria-label=\"Small\" value={60} size=\"sm\" />\n    <ProgressBar aria-label=\"Medium\" value={60} size=\"md\" />\n    <ProgressBar aria-label=\"Large\" value={60} size=\"lg\" />\n  </div>\n);"
+          ]
+        },
+        "components-progressbar--indeterminate": {
+          "id": "components-progressbar--indeterminate",
+          "name": "Indeterminate",
+          "snippet": "const Indeterminate = (args) => <ProgressBar {...progressStoryProps(args)} />;",
+          "template": [
+            "const Indeterminate = (args) => <ProgressBar {...progressStoryProps(args)} />;"
+          ]
+        },
+        "components-progressbar--indeterminate-primary": {
+          "id": "components-progressbar--indeterminate-primary",
+          "name": "Indeterminate — all variants",
+          "snippet": "const IndeterminatePrimary = () => (\n  <div style={{ display: 'flex', flexDirection: 'column', gap: '24px', width: 'min(100%, 400px)' }}>\n    <ProgressBar aria-label=\"Primary\" variant=\"primary\" />\n    <ProgressBar aria-label=\"Success\" variant=\"success\" />\n    <ProgressBar aria-label=\"Warning\" variant=\"warning\" />\n    <ProgressBar aria-label=\"Danger\" variant=\"danger\" />\n  </div>\n);",
+          "template": [
+            "const IndeterminatePrimary = () => (\n  <div style={{ display: 'flex', flexDirection: 'column', gap: '24px', width: 'min(100%, 400px)' }}>\n    <ProgressBar aria-label=\"Primary\" variant=\"primary\" />\n    <ProgressBar aria-label=\"Success\" variant=\"success\" />\n    <ProgressBar aria-label=\"Warning\" variant=\"warning\" />\n    <ProgressBar aria-label=\"Danger\" variant=\"danger\" />\n  </div>\n);"
+          ]
+        },
+        "components-progressbar--aria-label": {
+          "id": "components-progressbar--aria-label",
+          "name": "aria-label",
+          "snippet": "const AriaLabel = (args) => <ProgressBar {...progressStoryProps(args)} />;",
+          "template": [
+            "const AriaLabel = (args) => <ProgressBar {...progressStoryProps(args)} />;"
+          ]
+        },
+        "components-progressbar--aria-labelled-by": {
+          "id": "components-progressbar--aria-labelled-by",
+          "name": "aria-labelledby",
+          "snippet": "const AriaLabelledBy = () => (\n  <div>\n    <Heading level={3} id=\"pb-heading\" style={{ margin: '0 0 8px' }}>\n      File download\n    </Heading>\n    <ProgressBar aria-labelledby=\"pb-heading\" value={45} />\n  </div>\n);",
+          "template": [
+            "const AriaLabelledBy = () => (\n  <div>\n    <Heading level={3} id=\"pb-heading\" style={{ margin: '0 0 8px' }}>\n      File download\n    </Heading>\n    <ProgressBar aria-labelledby=\"pb-heading\" value={45} />\n  </div>\n);"
+          ]
+        },
+        "components-progressbar--native-label": {
+          "id": "components-progressbar--native-label",
+          "name": "Native Label",
+          "snippet": "const NativeLabel = () => <NativeLabelExample\n  max={100}\n  variant=\"primary\"\n  size=\"md\"\n  liveAnnouncements={false}\n  value={45}\n/>;",
+          "template": [
+            "const NativeLabel = () => <NativeLabelExample",
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": "\n  max={100}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n  variant=\"primary\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n  size=\"md\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "liveAnnouncements",
+              "text": "\n  liveAnnouncements={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n  value={45}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "max",
+                "variant",
+                "size",
+                "liveAnnouncements",
+                "value"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "components-progressbar--wrapping-label": {
+          "id": "components-progressbar--wrapping-label",
+          "name": "Wrapping Label",
+          "snippet": "const WrappingLabel = () => <WrappingLabelExample\n  max={100}\n  variant=\"primary\"\n  size=\"md\"\n  liveAnnouncements\n  value={25}\n/>;",
+          "template": [
+            "const WrappingLabel = () => <WrappingLabelExample",
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": "\n  max={100}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n  variant=\"primary\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n  size=\"md\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "liveAnnouncements",
+              "text": "\n  liveAnnouncements",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n  value={25}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "max",
+                "variant",
+                "size",
+                "liveAnnouncements",
+                "value"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "components-progressbar--live-announcements": {
+          "id": "components-progressbar--live-announcements",
+          "name": "Live Announcements",
+          "snippet": "const LiveAnnouncements = (args) => <ProgressBar {...progressStoryProps(args)} />;",
+          "template": [
+            "const LiveAnnouncements = (args) => <ProgressBar {...progressStoryProps(args)} />;"
+          ]
+        },
+        "components-progressbar--manual-announcements": {
+          "id": "components-progressbar--manual-announcements",
+          "name": "Manual Announcements",
+          "snippet": "const ManualAnnouncements = () => <ManualAnnouncementExample\n  max={100}\n  variant=\"primary\"\n  size=\"md\"\n  liveAnnouncements={false}\n/>;",
+          "template": [
+            "const ManualAnnouncements = () => <ManualAnnouncementExample",
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": "\n  max={100}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n  variant=\"primary\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n  size=\"md\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "liveAnnouncements",
+              "text": "\n  liveAnnouncements={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "max",
+                "variant",
+                "size",
+                "liveAnnouncements"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "components-progressbar--all-variants": {
+          "id": "components-progressbar--all-variants",
+          "name": "All variants",
+          "snippet": "const AllVariants = () => (\n  <div style={{ display: 'flex', flexDirection: 'column', gap: '24px', width: 'min(100%, 400px)' }}>\n    <ProgressBar aria-label=\"Primary\" value={60} variant=\"primary\" />\n    <ProgressBar aria-label=\"Success\" value={100} variant=\"success\" />\n    <ProgressBar aria-label=\"Warning\" value={80} variant=\"warning\" />\n    <ProgressBar aria-label=\"Danger\" value={95} variant=\"danger\" />\n  </div>\n);",
+          "template": [
+            "const AllVariants = () => (\n  <div style={{ display: 'flex', flexDirection: 'column', gap: '24px', width: 'min(100%, 400px)' }}>\n    <ProgressBar aria-label=\"Primary\" value={60} variant=\"primary\" />\n    <ProgressBar aria-label=\"Success\" value={100} variant=\"success\" />\n    <ProgressBar aria-label=\"Warning\" value={80} variant=\"warning\" />\n    <ProgressBar aria-label=\"Danger\" value={95} variant=\"danger\" />\n  </div>\n);"
+          ]
+        },
+        "components-progressbar--light-mode": {
+          "id": "components-progressbar--light-mode",
+          "name": "Light Mode",
+          "snippet": "const LightMode = (args) => <ProgressBar {...progressStoryProps(args)} />;",
+          "template": [
+            "const LightMode = (args) => <ProgressBar {...progressStoryProps(args)} />;"
+          ]
+        },
+        "components-progressbar--dark-mode": {
+          "id": "components-progressbar--dark-mode",
+          "name": "Dark Mode",
+          "snippet": "const DarkMode = (args) => <ProgressBar {...progressStoryProps(args)} />;",
+          "template": [
+            "const DarkMode = (args) => <ProgressBar {...progressStoryProps(args)} />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

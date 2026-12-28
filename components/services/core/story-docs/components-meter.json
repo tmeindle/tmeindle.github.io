@@ -1,0 +1,419 @@
+{
+  "components": {
+    "components-meter": {
+      "id": "components-meter",
+      "name": "Meter",
+      "path": "./src/components/Meter/stories/Meter.stories.tsx",
+      "import": "import { ExampleMatrix, Label, Meter } from 'ui-components';",
+      "stories": {
+        "components-meter--showcase": {
+          "id": "components-meter--showcase",
+          "name": "Variants and sizes",
+          "snippet": "const Showcase = () => (\n  <ExampleMatrix\n    pinRowHeaders\n    label=\"Meter comparison\"\n    rowHeading=\"Variant\"\n    rows={['primary', 'success', 'warning', 'danger'] as const}\n    columns={sizes}\n    cell={(variant, size) => (\n      <div style={{ minWidth: '8rem' }}>\n        <Meter value={65} variant={variant} size={size} aria-label=\"Disk space used\" />\n      </div>\n    )}\n  />\n);",
+          "template": [
+            "const Showcase = () => (\n  <ExampleMatrix\n    pinRowHeaders\n    label=\"Meter comparison\"\n    rowHeading=\"Variant\"\n    rows={['primary', 'success', 'warning', 'danger'] as const}\n    columns={sizes}\n    cell={(variant, size) => (\n      <div style={{ minWidth: '8rem' }}>\n        <Meter value={65} variant={variant} size={size} aria-label=\"Disk space used\" />\n      </div>\n    )}\n  />\n);"
+          ]
+        },
+        "components-meter--default": {
+          "id": "components-meter--default",
+          "name": "Default",
+          "snippet": "const Default = () => <Meter aria-label=\"Usage\" value={60} min={0} max={100} />;",
+          "template": [
+            "const Default = () => <Meter",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Usage\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": " value={60}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "min",
+              "text": " min={0}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": " max={100}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "value",
+                "min",
+                "max"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-meter--wrapping-label": {
+          "id": "components-meter--wrapping-label",
+          "name": "Wrapping Label",
+          "snippet": "const WrappingLabel = () => <WrappingLabelExample\n  aria-label={undefined}\n  value={25}\n  min={0}\n  max={100}\n/>;",
+          "template": [
+            "const WrappingLabel = () => <WrappingLabelExample",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label={undefined}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n  value={25}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "min",
+              "text": "\n  min={0}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": "\n  max={100}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "value",
+                "min",
+                "max"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "components-meter--variants": {
+          "id": "components-meter--variants",
+          "name": "All variants",
+          "snippet": "const Variants = () => (\n  <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem', width: '300px' }}>\n    <Meter value={60} variant=\"primary\" aria-label=\"Primary\" />\n    <Meter value={60} variant=\"success\" aria-label=\"Success\" />\n    <Meter value={60} variant=\"warning\" aria-label=\"Warning\" />\n    <Meter value={60} variant=\"danger\" aria-label=\"Danger\" />\n  </div>\n);",
+          "template": [
+            "const Variants = () => (\n  <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem', width: '300px' }}>\n    <Meter value={60} variant=\"primary\" aria-label=\"Primary\" />\n    <Meter value={60} variant=\"success\" aria-label=\"Success\" />\n    <Meter value={60} variant=\"warning\" aria-label=\"Warning\" />\n    <Meter value={60} variant=\"danger\" aria-label=\"Danger\" />\n  </div>\n);"
+          ]
+        },
+        "components-meter--sizes": {
+          "id": "components-meter--sizes",
+          "name": "All sizes",
+          "snippet": "const Sizes = () => (\n  <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem', width: '300px' }}>\n    <Meter value={60} size=\"sm\" aria-label=\"Small\" />\n    <Meter value={60} size=\"md\" aria-label=\"Medium\" />\n    <Meter value={60} size=\"lg\" aria-label=\"Large\" />\n  </div>\n);",
+          "template": [
+            "const Sizes = () => (\n  <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem', width: '300px' }}>\n    <Meter value={60} size=\"sm\" aria-label=\"Small\" />\n    <Meter value={60} size=\"md\" aria-label=\"Medium\" />\n    <Meter value={60} size=\"lg\" aria-label=\"Large\" />\n  </div>\n);"
+          ]
+        },
+        "components-meter--with-thresholds": {
+          "id": "components-meter--with-thresholds",
+          "name": "With thresholds",
+          "snippet": "const WithThresholds = () => (\n  <Meter\n    aria-label=\"Usage\"\n    value={80}\n    min={0}\n    max={100}\n    low={25}\n    high={75}\n    optimum={50}\n  />\n);",
+          "template": [
+            "const WithThresholds = () => (\n  <Meter",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Usage\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n    value={80}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "min",
+              "text": "\n    min={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": "\n    max={100}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "low",
+              "text": "\n    low={25}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "high",
+              "text": "\n    high={75}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "optimum",
+              "text": "\n    optimum={50}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "value",
+                "min",
+                "max",
+                "low",
+                "high",
+                "optimum"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-meter--low-value": {
+          "id": "components-meter--low-value",
+          "name": "Low value (danger)",
+          "snippet": "const LowValue = () => (\n  <Meter\n    aria-label=\"Usage\"\n    value={10}\n    min={0}\n    max={100}\n    low={25}\n    high={75}\n    optimum={50}\n    variant=\"danger\"\n  />\n);",
+          "template": [
+            "const LowValue = () => (\n  <Meter",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Usage\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n    value={10}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "min",
+              "text": "\n    min={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": "\n    max={100}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "low",
+              "text": "\n    low={25}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "high",
+              "text": "\n    high={75}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "optimum",
+              "text": "\n    optimum={50}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"danger\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "value",
+                "min",
+                "max",
+                "low",
+                "high",
+                "optimum",
+                "variant"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-meter--disk-usage": {
+          "id": "components-meter--disk-usage",
+          "name": "Disk usage example",
+          "snippet": "const DiskUsage = () => {\n  const max = Math.max(min, requestedMax);\n  const used = Math.min(max, Math.max(min, value));\n  const percent = max > min ? Math.round(((used - min) / (max - min)) * 100) : 0;\n  return <Meter\n    aria-label=\"Disk usage\"\n    low={50}\n    high={80}\n    optimum={30}\n    variant=\"warning\"\n    value={used}\n    min={min}\n    max={max}\n    aria-valuetext={`${percent}% of disk space used`}\n  />;\n};",
+          "template": [
+            "const DiskUsage = () => {\n  const max = Math.max(min, requestedMax);\n  const used = Math.min(max, Math.max(min, value));\n  const percent = max > min ? Math.round(((used - min) / (max - min)) * 100) : 0;\n  return <Meter",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Disk usage\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "low",
+              "text": "\n    low={50}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "high",
+              "text": "\n    high={80}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "optimum",
+              "text": "\n    optimum={30}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"warning\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "value",
+                "min",
+                "max",
+                "aria-valuetext",
+                "aria-label",
+                "low",
+                "high",
+                "optimum",
+                "variant"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n    value={used}\n    min={min}\n    max={max}\n    aria-valuetext={`${percent}% of disk space used`}\n  />;\n};"
+          ]
+        },
+        "components-meter--light-mode": {
+          "id": "components-meter--light-mode",
+          "name": "Light Mode",
+          "snippet": "const LightMode = () => (\n  <Meter aria-label=\"Usage\" value={60} min={0} max={100} />\n);",
+          "template": [
+            "const LightMode = () => (\n  <Meter",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Usage\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": " value={60}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "min",
+              "text": " min={0}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": " max={100}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "value",
+                "min",
+                "max"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "components-meter--dark-mode": {
+          "id": "components-meter--dark-mode",
+          "name": "Dark Mode",
+          "snippet": "const DarkMode = () => (\n  <Meter aria-label=\"Usage\" value={60} min={0} max={100} />\n);",
+          "template": [
+            "const DarkMode = () => (\n  <Meter",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Usage\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": " value={60}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "min",
+              "text": " min={0}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": " max={100}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "value",
+                "min",
+                "max"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

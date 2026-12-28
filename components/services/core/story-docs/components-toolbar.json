@@ -1,0 +1,191 @@
+{
+  "components": {
+    "components-toolbar": {
+      "id": "components-toolbar",
+      "name": "Toolbar",
+      "path": "./src/components/Toolbar/stories/Toolbar.stories.tsx",
+      "import": "import { Button, ExampleMatrix, MenuButton, ToggleButton, Toolbar } from 'ui-components';",
+      "stories": {
+        "components-toolbar--showcase": {
+          "id": "components-toolbar--showcase",
+          "name": "Formatting layouts",
+          "snippet": "const Showcase = () => (\n  <ExampleMatrix\n    label=\"Keyboard-navigable formatting controls\"\n    rowHeading=\"Variant\"\n    rows={['default', 'bordered'] as const}\n    columns={['horizontal', 'vertical'] as const}\n    cell={(variant, orientation) => (\n      <Toolbar variant={variant} orientation={orientation} aria-label=\"Text formatting\">\n        <ToggleButton defaultPressed>Bold</ToggleButton>\n        <ToggleButton>Italic</ToggleButton>\n        <ToggleButton>Underline</ToggleButton>\n      </Toolbar>\n    )}\n  />\n);",
+          "template": [
+            "const Showcase = () => (\n  <ExampleMatrix\n    label=\"Keyboard-navigable formatting controls\"\n    rowHeading=\"Variant\"\n    rows={['default', 'bordered'] as const}\n    columns={['horizontal', 'vertical'] as const}\n    cell={(variant, orientation) => (\n      <Toolbar variant={variant} orientation={orientation} aria-label=\"Text formatting\">\n        <ToggleButton defaultPressed>Bold</ToggleButton>\n        <ToggleButton>Italic</ToggleButton>\n        <ToggleButton>Underline</ToggleButton>\n      </Toolbar>\n    )}\n  />\n);"
+          ]
+        },
+        "components-toolbar--external-availability": {
+          "id": "components-toolbar--external-availability",
+          "name": "External Availability",
+          "snippet": "const ExternalAvailability = () => <ExternalAvailabilityExample />;",
+          "template": [
+            "const ExternalAvailability = () => <ExternalAvailabilityExample />;"
+          ],
+          "description": "An external stylesheet change commits the matching availability revision."
+        },
+        "components-toolbar--default": {
+          "id": "components-toolbar--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <Toolbar variant=\"bordered\" aria-label=\"Editor toolbar\">\n    <>\n      <Button>Cut</Button>\n      <Button>Copy</Button>\n      <Button>Paste</Button>\n    </>\n  </Toolbar>\n);",
+          "template": [
+            "const Default = () => (\n  <Toolbar",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"bordered\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Editor toolbar\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "aria-label",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <>\n      <Button>Cut</Button>\n      <Button>Copy</Button>\n      <Button>Paste</Button>\n    </>",
+              "space": "\n    "
+            },
+            "\n  </Toolbar>\n);"
+          ]
+        },
+        "components-toolbar--with-menu-button": {
+          "id": "components-toolbar--with-menu-button",
+          "name": "With Menu Button",
+          "snippet": "const WithMenuButton = () => (\n  <Toolbar variant=\"bordered\" aria-label=\"Formatting toolbar\">\n    <>\n      <Button>Undo</Button>\n      <Button>Redo</Button>\n      <MenuButton\n        trigger={({ ref, ...props }) => (\n          <Button ref={ref} {...props}>\n            Format\n          </Button>\n        )}\n        items={formatItems}\n      />\n      <Button>Insert Link</Button>\n    </>\n  </Toolbar>\n);",
+          "template": [
+            "const WithMenuButton = () => (\n  <Toolbar",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"bordered\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Formatting toolbar\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "aria-label",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <>\n      <Button>Undo</Button>\n      <Button>Redo</Button>\n      <MenuButton\n        trigger={({ ref, ...props }) => (\n          <Button ref={ref} {...props}>\n            Format\n          </Button>\n        )}\n        items={formatItems}\n      />\n      <Button>Insert Link</Button>\n    </>",
+              "space": "\n    "
+            },
+            "\n  </Toolbar>\n);"
+          ],
+          "warning": "Incomplete snippet: `formatItems` could not be resolved statically."
+        },
+        "components-toolbar--light-mode": {
+          "id": "components-toolbar--light-mode",
+          "name": "Light Mode",
+          "snippet": "const LightMode = () => (\n  <Toolbar variant=\"bordered\" aria-label=\"Editor toolbar\">\n    <>\n      <Button>Cut</Button>\n      <Button>Copy</Button>\n      <Button>Paste</Button>\n    </>\n  </Toolbar>\n);",
+          "template": [
+            "const LightMode = () => (\n  <Toolbar",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"bordered\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Editor toolbar\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "aria-label",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <>\n      <Button>Cut</Button>\n      <Button>Copy</Button>\n      <Button>Paste</Button>\n    </>",
+              "space": "\n    "
+            },
+            "\n  </Toolbar>\n);"
+          ]
+        },
+        "components-toolbar--dark-mode": {
+          "id": "components-toolbar--dark-mode",
+          "name": "Dark Mode",
+          "snippet": "const DarkMode = () => (\n  <Toolbar variant=\"bordered\" aria-label=\"Editor toolbar\">\n    <>\n      <Button>Cut</Button>\n      <Button>Copy</Button>\n      <Button>Paste</Button>\n    </>\n  </Toolbar>\n);",
+          "template": [
+            "const DarkMode = () => (\n  <Toolbar",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"bordered\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Editor toolbar\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "aria-label",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <>\n      <Button>Cut</Button>\n      <Button>Copy</Button>\n      <Button>Paste</Button>\n    </>",
+              "space": "\n    "
+            },
+            "\n  </Toolbar>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

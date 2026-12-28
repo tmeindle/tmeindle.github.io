@@ -1,0 +1,432 @@
+{
+  "components": {
+    "base-baseradiogroup": {
+      "id": "base-baseradiogroup",
+      "path": "./src/components/BaseRadioGroup/stories/BaseRadioGroup.stories.tsx",
+      "name": "BaseRadioGroup",
+      "description": "Structural grouping container for related form controls.\n\nRenders a native `<fieldset>` while preserving caller-owned children\nand selection. Callers provide radio names; native radio inputs keep\nbrowser-managed focus and keyboard navigation. This primitive adds no second\nfocus model.\n\nhttps://www.w3.org/WAI/ARIA/apg/patterns/radio/",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "BaseRadioGroup",
+        "exportName": "BaseRadioGroup",
+        "filePath": "src/components/BaseRadioGroup/BaseRadioGroup.tsx",
+        "props": {
+          "hidden": {
+            "name": "hidden",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Hides the fieldset while keeping its native form association. Hide groups without any radio children.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseRadioGroupProps",
+              "fileName": "src/components/BaseRadioGroup/BaseRadioGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseRadioGroupProps",
+                "fileName": "src/components/BaseRadioGroup/BaseRadioGroup.tsx"
+              }
+            ]
+          },
+          "disabled": {
+            "name": "disabled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Native fieldset disablement; controls in its first legend remain available.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "BaseRadioGroupProps",
+              "fileName": "src/components/BaseRadioGroup/BaseRadioGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseRadioGroupProps",
+                "fileName": "src/components/BaseRadioGroup/BaseRadioGroup.tsx"
+              }
+            ]
+          },
+          "readOnly": {
+            "name": "readOnly",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Locks descendant BaseRadio selection; false does not clear an ancestor's lock.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "BaseRadioGroupProps",
+              "fileName": "src/components/BaseRadioGroup/BaseRadioGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseRadioGroupProps",
+                "fileName": "src/components/BaseRadioGroup/BaseRadioGroup.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseRadioGroupProps",
+              "fileName": "src/components/BaseRadioGroup/BaseRadioGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseRadioGroupProps",
+                "fileName": "src/components/BaseRadioGroup/BaseRadioGroup.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS class appended to the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseRadioGroupProps",
+              "fileName": "src/components/BaseRadioGroup/BaseRadioGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseRadioGroupProps",
+                "fileName": "src/components/BaseRadioGroup/BaseRadioGroup.tsx"
+              }
+            ]
+          },
+          "id": {
+            "name": "id",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "HTML `id` attribute.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseRadioGroupProps",
+              "fileName": "src/components/BaseRadioGroup/BaseRadioGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseRadioGroupProps",
+                "fileName": "src/components/BaseRadioGroup/BaseRadioGroup.tsx"
+              }
+            ]
+          },
+          "data-ui-radio-group-owner": {
+            "name": "data-ui-radio-group-owner",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseRadioGroupProps",
+              "fileName": "src/components/BaseRadioGroup/BaseRadioGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseRadioGroupProps",
+                "fileName": "src/components/BaseRadioGroup/BaseRadioGroup.tsx"
+              }
+            ]
+          },
+          "aria-label": {
+            "name": "aria-label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseRadioGroupProps",
+              "fileName": "src/components/BaseRadioGroup/BaseRadioGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseRadioGroupProps",
+                "fileName": "src/components/BaseRadioGroup/BaseRadioGroup.tsx"
+              }
+            ]
+          },
+          "aria-labelledby": {
+            "name": "aria-labelledby",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseRadioGroupProps",
+              "fileName": "src/components/BaseRadioGroup/BaseRadioGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseRadioGroupProps",
+                "fileName": "src/components/BaseRadioGroup/BaseRadioGroup.tsx"
+              }
+            ]
+          },
+          "aria-describedby": {
+            "name": "aria-describedby",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseRadioGroupProps",
+              "fileName": "src/components/BaseRadioGroup/BaseRadioGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseRadioGroupProps",
+                "fileName": "src/components/BaseRadioGroup/BaseRadioGroup.tsx"
+              }
+            ]
+          },
+          "aria-invalid": {
+            "name": "aria-invalid",
+            "required": false,
+            "type": {
+              "name": "boolean | \"true\" | \"false\" | \"grammar\" | \"spelling\" | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseRadioGroupProps",
+              "fileName": "src/components/BaseRadioGroup/BaseRadioGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseRadioGroupProps",
+                "fileName": "src/components/BaseRadioGroup/BaseRadioGroup.tsx"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLFieldSetElement> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/utilities/forwardRef/index.ts"
+              }
+            ]
+          },
+          "key": {
+            "name": "key",
+            "required": false,
+            "type": {
+              "name": "Key | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Attributes",
+              "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Attributes",
+                "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "hidden": {
+          "name": "hidden",
+          "description": "Hides the fieldset while keeping its native form association. Hide groups without any radio children.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "description": "Native fieldset disablement; controls in its first legend remain available.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "readOnly": {
+          "name": "readOnly",
+          "description": "Locks descendant BaseRadio selection; false does not clear an ancestor's lock.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "CSS class appended to the root element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "id": {
+          "name": "id",
+          "description": "HTML `id` attribute.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "data-ui-radio-group-owner": {
+          "name": "data-ui-radio-group-owner",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-label": {
+          "name": "aria-label",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-labelledby": {
+          "name": "aria-labelledby",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-describedby": {
+          "name": "aria-describedby",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-invalid": {
+          "name": "aria-invalid",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "boolean | \"true\" | \"false\" | \"grammar\" | \"spelling\" | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean | \"true\" | \"false\" | \"grammar\" | \"spelling\" | undefined"
+            }
+          }
+        },
+        "ref": {
+          "name": "ref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLFieldSetElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLFieldSetElement> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

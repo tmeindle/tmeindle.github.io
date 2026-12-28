@@ -1,0 +1,130 @@
+{
+  "components": {
+    "base-baseswitch": {
+      "id": "base-baseswitch",
+      "name": "BaseSwitch",
+      "path": "./src/components/BaseSwitch/stories/BaseSwitch.stories.tsx",
+      "import": "import { BaseSwitch } from 'ui-base';",
+      "stories": {
+        "base-baseswitch--default": {
+          "id": "base-baseswitch--default",
+          "name": "Default",
+          "snippet": "const Default = () => <BaseSwitch aria-label=\"Unstyled switch\" />;",
+          "template": [
+            "const Default = () => <BaseSwitch",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Unstyled switch\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "base-baseswitch--checked": {
+          "id": "base-baseswitch--checked",
+          "name": "Checked",
+          "snippet": "const Checked = () => <BaseSwitch aria-label=\"Enabled switch\" defaultChecked />;",
+          "template": [
+            "const Checked = () => <BaseSwitch",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Enabled switch\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultChecked",
+              "text": " defaultChecked",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "defaultChecked"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "base-baseswitch--disabled": {
+          "id": "base-baseswitch--disabled",
+          "name": "Disabled",
+          "snippet": "const Disabled = () => <BaseSwitch aria-label=\"Disabled switch\" disabled />;",
+          "template": [
+            "const Disabled = () => <BaseSwitch",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Disabled switch\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "disabled"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "base-baseswitch--uncontrolled": {
+          "id": "base-baseswitch--uncontrolled",
+          "name": "Uncontrolled",
+          "snippet": "const Uncontrolled = () => (\n  <div style={{ display: 'flex', flexDirection: 'column', gap: '0.75rem' }}>\n    <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>\n      <BaseSwitch defaultChecked={false} id=\"switch-off\" />\n      <label htmlFor=\"switch-off\">Initially off (uncontrolled)</label>\n    </div>\n    <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>\n      <BaseSwitch defaultChecked id=\"switch-on\" />\n      <label htmlFor=\"switch-on\">Initially on (uncontrolled)</label>\n    </div>\n  </div>\n);",
+          "template": [
+            "const Uncontrolled = () => (\n  <div style={{ display: 'flex', flexDirection: 'column', gap: '0.75rem' }}>\n    <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>\n      <BaseSwitch defaultChecked={false} id=\"switch-off\" />\n      <label htmlFor=\"switch-off\">Initially off (uncontrolled)</label>\n    </div>\n    <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>\n      <BaseSwitch defaultChecked id=\"switch-on\" />\n      <label htmlFor=\"switch-on\">Initially on (uncontrolled)</label>\n    </div>\n  </div>\n);"
+          ]
+        },
+        "base-baseswitch--with-label": {
+          "id": "base-baseswitch--with-label",
+          "name": "With Label",
+          "snippet": "const WithLabel = () => <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>\n  <BaseSwitch id=\"with-label\" aria-label={undefined} />\n  <label htmlFor=\"with-label\">Enable notifications</label>\n</div>;",
+          "template": [
+            "const WithLabel = () => <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>\n  <BaseSwitch",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "id",
+                "aria-label"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " id=\"with-label\" aria-label={undefined} />\n  <label htmlFor=\"with-label\">Enable notifications</label>\n</div>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

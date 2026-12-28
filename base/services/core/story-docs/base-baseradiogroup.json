@@ -1,0 +1,29 @@
+{
+  "components": {
+    "base-baseradiogroup": {
+      "id": "base-baseradiogroup",
+      "name": "BaseRadioGroup",
+      "path": "./src/components/BaseRadioGroup/stories/BaseRadioGroup.stories.tsx",
+      "import": "import { BaseFormField, BaseRadio, BaseRadioGroup } from 'ui-base';",
+      "stories": {
+        "base-baseradiogroup--default": {
+          "id": "base-baseradiogroup--default",
+          "name": "Default",
+          "snippet": "const Default = ({ disabled, readOnly, ...args }) => (\n  <BaseFormField\n    labelMode=\"aria\"\n    title={() => 'Select a size'}\n    description={() => 'Choose the size you normally wear.'}\n    disabled={disabled}\n    readOnly={readOnly}\n    control={({ controlProps }) => (\n      <BaseRadioGroup {...controlProps} {...args}>\n        {['Small', 'Medium', 'Large'].map((size, index) => (\n          <label key={size} style={{ display: 'flex', gap: 8, marginBottom: 8 }}>\n            <BaseRadio\n              name={disabled ? 'base-rg-disabled' : 'base-rg-size'}\n              value={size}\n              defaultChecked={index === 0}\n            />\n            {size}\n          </label>\n        ))}\n      </BaseRadioGroup>\n    )}\n  />\n);",
+          "template": [
+            "const Default = ({ disabled, readOnly, ...args }) => (\n  <BaseFormField\n    labelMode=\"aria\"\n    title={() => 'Select a size'}\n    description={() => 'Choose the size you normally wear.'}\n    disabled={disabled}\n    readOnly={readOnly}\n    control={({ controlProps }) => (\n      <BaseRadioGroup {...controlProps} {...args}>\n        {['Small', 'Medium', 'Large'].map((size, index) => (\n          <label key={size} style={{ display: 'flex', gap: 8, marginBottom: 8 }}>\n            <BaseRadio\n              name={disabled ? 'base-rg-disabled' : 'base-rg-size'}\n              value={size}\n              defaultChecked={index === 0}\n            />\n            {size}\n          </label>\n        ))}\n      </BaseRadioGroup>\n    )}\n  />\n);"
+          ]
+        },
+        "base-baseradiogroup--disabled": {
+          "id": "base-baseradiogroup--disabled",
+          "name": "Disabled",
+          "snippet": "const Disabled = ({ disabled, readOnly, ...args }) => (\n  <BaseFormField\n    labelMode=\"aria\"\n    title={() => 'Select a size'}\n    description={() => 'Choose the size you normally wear.'}\n    disabled={disabled}\n    readOnly={readOnly}\n    control={({ controlProps }) => (\n      <BaseRadioGroup {...controlProps} {...args}>\n        {['Small', 'Medium', 'Large'].map((size, index) => (\n          <label key={size} style={{ display: 'flex', gap: 8, marginBottom: 8 }}>\n            <BaseRadio\n              name={disabled ? 'base-rg-disabled' : 'base-rg-size'}\n              value={size}\n              defaultChecked={index === 0}\n            />\n            {size}\n          </label>\n        ))}\n      </BaseRadioGroup>\n    )}\n  />\n);",
+          "template": [
+            "const Disabled = ({ disabled, readOnly, ...args }) => (\n  <BaseFormField\n    labelMode=\"aria\"\n    title={() => 'Select a size'}\n    description={() => 'Choose the size you normally wear.'}\n    disabled={disabled}\n    readOnly={readOnly}\n    control={({ controlProps }) => (\n      <BaseRadioGroup {...controlProps} {...args}>\n        {['Small', 'Medium', 'Large'].map((size, index) => (\n          <label key={size} style={{ display: 'flex', gap: 8, marginBottom: 8 }}>\n            <BaseRadio\n              name={disabled ? 'base-rg-disabled' : 'base-rg-size'}\n              value={size}\n              defaultChecked={index === 0}\n            />\n            {size}\n          </label>\n        ))}\n      </BaseRadioGroup>\n    )}\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,461 @@
+{
+  "components": {
+    "base-baseprogressbar": {
+      "id": "base-baseprogressbar",
+      "name": "BaseProgressBar",
+      "path": "./src/components/BaseProgressBar/stories/BaseProgressBar.stories.tsx",
+      "import": "import { BaseProgressBar, ProgressAnnouncementDemo } from 'ui-base';",
+      "stories": {
+        "base-baseprogressbar--determinate": {
+          "id": "base-baseprogressbar--determinate",
+          "name": "Determinate",
+          "snippet": "const Determinate = () => <ProgressExample\n  max={100}\n  liveAnnouncements={false}\n  aria-label=\"Document upload\"\n  value={70}\n/>;",
+          "template": [
+            "const Determinate = () => <ProgressExample",
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": "\n  max={100}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "liveAnnouncements",
+              "text": "\n  liveAnnouncements={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Document upload\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n  value={70}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "max",
+                "liveAnnouncements",
+                "aria-label",
+                "value"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "base-baseprogressbar--zero": {
+          "id": "base-baseprogressbar--zero",
+          "name": "Zero",
+          "snippet": "const Zero = () => <ProgressExample\n  max={100}\n  liveAnnouncements={false}\n  aria-label=\"Starting…\"\n  value={0}\n/>;",
+          "template": [
+            "const Zero = () => <ProgressExample",
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": "\n  max={100}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "liveAnnouncements",
+              "text": "\n  liveAnnouncements={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Starting…\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n  value={0}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "max",
+                "liveAnnouncements",
+                "aria-label",
+                "value"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "base-baseprogressbar--complete": {
+          "id": "base-baseprogressbar--complete",
+          "name": "Complete",
+          "snippet": "const Complete = () => <ProgressExample\n  max={100}\n  liveAnnouncements={false}\n  aria-label=\"Upload complete\"\n  value={100}\n/>;",
+          "template": [
+            "const Complete = () => <ProgressExample",
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": "\n  max={100}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "liveAnnouncements",
+              "text": "\n  liveAnnouncements={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Upload complete\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n  value={100}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "max",
+                "liveAnnouncements",
+                "aria-label",
+                "value"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "base-baseprogressbar--indeterminate": {
+          "id": "base-baseprogressbar--indeterminate",
+          "name": "Indeterminate",
+          "snippet": "const Indeterminate = () => <ProgressExample\n  max={100}\n  liveAnnouncements={false}\n  aria-label=\"Loading…\"\n/>;",
+          "template": [
+            "const Indeterminate = () => <ProgressExample",
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": "\n  max={100}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "liveAnnouncements",
+              "text": "\n  liveAnnouncements={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Loading…\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "max",
+                "liveAnnouncements",
+                "aria-label"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "base-baseprogressbar--aria-label": {
+          "id": "base-baseprogressbar--aria-label",
+          "name": "aria-label",
+          "snippet": "const AriaLabel = () => <ProgressExample\n  max={100}\n  liveAnnouncements={false}\n  aria-label=\"Page content loading\"\n  value={40}\n/>;",
+          "template": [
+            "const AriaLabel = () => <ProgressExample",
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": "\n  max={100}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "liveAnnouncements",
+              "text": "\n  liveAnnouncements={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Page content loading\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n  value={40}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "max",
+                "liveAnnouncements",
+                "aria-label",
+                "value"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "base-baseprogressbar--aria-labelled-by": {
+          "id": "base-baseprogressbar--aria-labelled-by",
+          "name": "aria-labelledby",
+          "snippet": "const AriaLabelledBy = () => (\n  <div>\n    <h3 id=\"upload-title\" style={{ margin: '0 0 8px' }}>\n      File upload\n    </h3>\n    <ProgressExample aria-labelledby=\"upload-title\" value={55} />\n  </div>\n);",
+          "template": [
+            "const AriaLabelledBy = () => (\n  <div>\n    <h3 id=\"upload-title\" style={{ margin: '0 0 8px' }}>\n      File upload\n    </h3>\n    <ProgressExample aria-labelledby=\"upload-title\" value={55} />\n  </div>\n);"
+          ]
+        },
+        "base-baseprogressbar--native-label": {
+          "id": "base-baseprogressbar--native-label",
+          "name": "Native Label",
+          "snippet": "const NativeLabel = () => <NativeLabelExample\n  max={100}\n  liveAnnouncements={false}\n  value={45}\n/>;",
+          "template": [
+            "const NativeLabel = () => <NativeLabelExample",
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": "\n  max={100}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "liveAnnouncements",
+              "text": "\n  liveAnnouncements={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n  value={45}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "max",
+                "liveAnnouncements",
+                "value"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "base-baseprogressbar--custom-scale": {
+          "id": "base-baseprogressbar--custom-scale",
+          "name": "Custom Scale",
+          "snippet": "const CustomScale = () => <ProgressExample\n  max={10}\n  liveAnnouncements={false}\n  aria-label=\"Processing records\"\n  value={3}\n  formatValueText={(value, max) => `${value} of ${max} records processed`}\n/>;",
+          "template": [
+            "const CustomScale = () => <ProgressExample",
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": "\n  max={10}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "liveAnnouncements",
+              "text": "\n  liveAnnouncements={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Processing records\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n  value={3}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "formatValueText",
+                "max",
+                "liveAnnouncements",
+                "aria-label",
+                "value"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n  formatValueText={(value, max) => `${value} of ${max} records processed`}\n/>;"
+          ]
+        },
+        "base-baseprogressbar--live-announcements": {
+          "id": "base-baseprogressbar--live-announcements",
+          "name": "Live Announcements",
+          "snippet": "const LiveAnnouncements = () => <ProgressExample\n  max={100}\n  liveAnnouncements\n  aria-label=\"Uploading\"\n  value={45}\n/>;",
+          "template": [
+            "const LiveAnnouncements = () => <ProgressExample",
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": "\n  max={100}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "liveAnnouncements",
+              "text": "\n  liveAnnouncements",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Uploading\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n  value={45}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "max",
+                "liveAnnouncements",
+                "aria-label",
+                "value"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "base-baseprogressbar--live-announcements-custom-formatter": {
+          "id": "base-baseprogressbar--live-announcements-custom-formatter",
+          "name": "Live announcements (custom formatter)",
+          "snippet": "const LiveAnnouncementsCustomFormatter = () => <ProgressExample\n  max={10}\n  liveAnnouncements\n  aria-label=\"Uploading files\"\n  value={3}\n  announceFormatter={(v, m) => `${v} of ${m} files uploaded`}\n/>;",
+          "template": [
+            "const LiveAnnouncementsCustomFormatter = () => <ProgressExample",
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": "\n  max={10}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "liveAnnouncements",
+              "text": "\n  liveAnnouncements",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Uploading files\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n  value={3}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "announceFormatter",
+              "text": "\n  announceFormatter={(v, m) => `${v} of ${m} files uploaded`}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "max",
+                "liveAnnouncements",
+                "aria-label",
+                "value",
+                "announceFormatter"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "base-baseprogressbar--manual-announcements": {
+          "id": "base-baseprogressbar--manual-announcements",
+          "name": "Manual Announcements",
+          "snippet": "const ManualAnnouncements = () => <ManualAnnouncementExample\n  max={100}\n  liveAnnouncements={false}\n/>;",
+          "template": [
+            "const ManualAnnouncements = () => <ManualAnnouncementExample",
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": "\n  max={100}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "liveAnnouncements",
+              "text": "\n  liveAnnouncements={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "max",
+                "liveAnnouncements"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

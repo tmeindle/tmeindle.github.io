@@ -1,0 +1,759 @@
+{
+  "components": {
+    "base-basesplitter": {
+      "id": "base-basesplitter",
+      "path": "./src/components/BaseSplitter/stories/BaseSplitter.stories.tsx",
+      "name": "BaseSplitter",
+      "description": "Unstyled window splitter primitive implementing APG separator semantics.\nA pointer drag owns separator focus; moving focus elsewhere ends the gesture.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "BaseSplitter",
+        "exportName": "BaseSplitter",
+        "filePath": "src/components/BaseSplitter/BaseSplitter.tsx",
+        "props": {
+          "primary": {
+            "name": "primary",
+            "required": true,
+            "type": {
+              "name": "() => ReactNode"
+            },
+            "description": "Render the first pane (left in LTR or right in RTL for horizontal splits, top for vertical).",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseSplitterProps",
+              "fileName": "src/components/BaseSplitter/BaseSplitter.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSplitterProps",
+                "fileName": "src/components/BaseSplitter/BaseSplitter.tsx"
+              }
+            ]
+          },
+          "secondary": {
+            "name": "secondary",
+            "required": true,
+            "type": {
+              "name": "() => ReactNode"
+            },
+            "description": "Render the second pane (right in LTR or left in RTL for horizontal splits, bottom for vertical).",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseSplitterProps",
+              "fileName": "src/components/BaseSplitter/BaseSplitter.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSplitterProps",
+                "fileName": "src/components/BaseSplitter/BaseSplitter.tsx"
+              }
+            ]
+          },
+          "orientation": {
+            "name": "orientation",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"horizontal\" | \"vertical\"",
+              "value": [
+                {
+                  "value": "\"horizontal\""
+                },
+                {
+                  "value": "\"vertical\""
+                }
+              ]
+            },
+            "description": "Physical split axis: horizontal places panes side by side; vertical stacks them.",
+            "defaultValue": {
+              "value": "'horizontal'"
+            },
+            "parent": {
+              "name": "BaseSplitterProps",
+              "fileName": "src/components/BaseSplitter/BaseSplitter.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSplitterProps",
+                "fileName": "src/components/BaseSplitter/BaseSplitter.tsx"
+              }
+            ]
+          },
+          "value": {
+            "name": "value",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Controlled split percentage for primary pane.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseSplitterProps",
+              "fileName": "src/components/BaseSplitter/BaseSplitter.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSplitterProps",
+                "fileName": "src/components/BaseSplitter/BaseSplitter.tsx"
+              }
+            ]
+          },
+          "defaultValue": {
+            "name": "defaultValue",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Initial split percentage for uncontrolled usage.",
+            "defaultValue": {
+              "value": "50"
+            },
+            "parent": {
+              "name": "BaseSplitterProps",
+              "fileName": "src/components/BaseSplitter/BaseSplitter.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSplitterProps",
+                "fileName": "src/components/BaseSplitter/BaseSplitter.tsx"
+              }
+            ]
+          },
+          "min": {
+            "name": "min",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Minimum split percentage in a finite 0–100 interval.",
+            "defaultValue": {
+              "value": "10"
+            },
+            "parent": {
+              "name": "BaseSplitterProps",
+              "fileName": "src/components/BaseSplitter/BaseSplitter.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSplitterProps",
+                "fileName": "src/components/BaseSplitter/BaseSplitter.tsx"
+              }
+            ]
+          },
+          "max": {
+            "name": "max",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Maximum split percentage, at least min and at most 100.",
+            "defaultValue": {
+              "value": "90"
+            },
+            "parent": {
+              "name": "BaseSplitterProps",
+              "fileName": "src/components/BaseSplitter/BaseSplitter.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSplitterProps",
+                "fileName": "src/components/BaseSplitter/BaseSplitter.tsx"
+              }
+            ]
+          },
+          "step": {
+            "name": "step",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Positive finite keyboard adjustment step percentage.",
+            "defaultValue": {
+              "value": "2"
+            },
+            "parent": {
+              "name": "BaseSplitterProps",
+              "fileName": "src/components/BaseSplitter/BaseSplitter.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSplitterProps",
+                "fileName": "src/components/BaseSplitter/BaseSplitter.tsx"
+              }
+            ]
+          },
+          "onChange": {
+            "name": "onChange",
+            "required": false,
+            "type": {
+              "name": "(value: number) => void"
+            },
+            "description": "Called when split value changes.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseSplitterProps",
+              "fileName": "src/components/BaseSplitter/BaseSplitter.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSplitterProps",
+                "fileName": "src/components/BaseSplitter/BaseSplitter.tsx"
+              }
+            ]
+          },
+          "interactionRoots": {
+            "name": "interactionRoots",
+            "required": false,
+            "type": {
+              "name": "readonly ShadowRoot[]",
+              "element": {
+                "name": "ShadowRoot"
+              }
+            },
+            "description": "Closed slot owners provide their actual shadow roots for gesture availability observation.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseSplitterProps",
+              "fileName": "src/components/BaseSplitter/BaseSplitter.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSplitterProps",
+                "fileName": "src/components/BaseSplitter/BaseSplitter.tsx"
+              }
+            ]
+          },
+          "dragCancellationRef": {
+            "name": "dragCancellationRef",
+            "required": false,
+            "type": {
+              "name": "Ref<{ cancelDrag(): void; }> | undefined"
+            },
+            "description": "Handle for a manual slot owner to end a drag before an unobservable availability change.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseSplitterProps",
+              "fileName": "src/components/BaseSplitter/BaseSplitter.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSplitterProps",
+                "fileName": "src/components/BaseSplitter/BaseSplitter.tsx"
+              }
+            ]
+          },
+          "id": {
+            "name": "id",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Optional id root.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseSplitterProps",
+              "fileName": "src/components/BaseSplitter/BaseSplitter.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSplitterProps",
+                "fileName": "src/components/BaseSplitter/BaseSplitter.tsx"
+              }
+            ]
+          },
+          "aria-label": {
+            "name": "aria-label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Accessible label for splitter separator.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseSplitterProps",
+              "fileName": "src/components/BaseSplitter/BaseSplitter.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSplitterProps",
+                "fileName": "src/components/BaseSplitter/BaseSplitter.tsx"
+              }
+            ]
+          },
+          "aria-labelledby": {
+            "name": "aria-labelledby",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "ID of external label for separator.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseSplitterProps",
+              "fileName": "src/components/BaseSplitter/BaseSplitter.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSplitterProps",
+                "fileName": "src/components/BaseSplitter/BaseSplitter.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS class applied to root.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseSplitterProps",
+              "fileName": "src/components/BaseSplitter/BaseSplitter.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSplitterProps",
+                "fileName": "src/components/BaseSplitter/BaseSplitter.tsx"
+              }
+            ]
+          },
+          "separatorClassName": {
+            "name": "separatorClassName",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS class applied to separator.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseSplitterProps",
+              "fileName": "src/components/BaseSplitter/BaseSplitter.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSplitterProps",
+                "fileName": "src/components/BaseSplitter/BaseSplitter.tsx"
+              }
+            ]
+          },
+          "primaryClassName": {
+            "name": "primaryClassName",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS class applied to primary pane.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseSplitterProps",
+              "fileName": "src/components/BaseSplitter/BaseSplitter.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSplitterProps",
+                "fileName": "src/components/BaseSplitter/BaseSplitter.tsx"
+              }
+            ]
+          },
+          "secondaryClassName": {
+            "name": "secondaryClassName",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS class applied to secondary pane.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseSplitterProps",
+              "fileName": "src/components/BaseSplitter/BaseSplitter.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSplitterProps",
+                "fileName": "src/components/BaseSplitter/BaseSplitter.tsx"
+              }
+            ]
+          },
+          "primaryContentClassName": {
+            "name": "primaryContentClassName",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS class applied to the primary pane content box.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseSplitterProps",
+              "fileName": "src/components/BaseSplitter/BaseSplitter.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSplitterProps",
+                "fileName": "src/components/BaseSplitter/BaseSplitter.tsx"
+              }
+            ]
+          },
+          "secondaryContentClassName": {
+            "name": "secondaryContentClassName",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS class applied to the secondary pane content box.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseSplitterProps",
+              "fileName": "src/components/BaseSplitter/BaseSplitter.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSplitterProps",
+                "fileName": "src/components/BaseSplitter/BaseSplitter.tsx"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLDivElement> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/utilities/forwardRef/index.ts"
+              }
+            ]
+          },
+          "key": {
+            "name": "key",
+            "required": false,
+            "type": {
+              "name": "Key | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Attributes",
+              "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Attributes",
+                "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "primary": {
+          "name": "primary",
+          "description": "Render the first pane (left in LTR or right in RTL for horizontal splits, top for vertical).",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "() => ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "() => ReactNode"
+            }
+          }
+        },
+        "secondary": {
+          "name": "secondary",
+          "description": "Render the second pane (right in LTR or left in RTL for horizontal splits, bottom for vertical).",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "() => ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "() => ReactNode"
+            }
+          }
+        },
+        "orientation": {
+          "name": "orientation",
+          "description": "Physical split axis: horizontal places panes side by side; vertical stacks them.",
+          "type": {
+            "required": false,
+            "raw": "\"horizontal\" | \"vertical\"",
+            "name": "enum",
+            "value": [
+              "horizontal",
+              "vertical"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"horizontal\" | \"vertical\""
+            },
+            "defaultValue": {
+              "summary": "'horizontal'"
+            }
+          }
+        },
+        "value": {
+          "name": "value",
+          "description": "Controlled split percentage for primary pane.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "defaultValue": {
+          "name": "defaultValue",
+          "description": "Initial split percentage for uncontrolled usage.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "50"
+            }
+          }
+        },
+        "min": {
+          "name": "min",
+          "description": "Minimum split percentage in a finite 0–100 interval.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "10"
+            }
+          }
+        },
+        "max": {
+          "name": "max",
+          "description": "Maximum split percentage, at least min and at most 100.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "90"
+            }
+          }
+        },
+        "step": {
+          "name": "step",
+          "description": "Positive finite keyboard adjustment step percentage.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "2"
+            }
+          }
+        },
+        "onChange": {
+          "name": "onChange",
+          "description": "Called when split value changes.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(value: number) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(value: number) => void"
+            }
+          }
+        },
+        "interactionRoots": {
+          "name": "interactionRoots",
+          "description": "Closed slot owners provide their actual shadow roots for gesture availability observation.",
+          "type": {
+            "required": false,
+            "raw": "readonly ShadowRoot[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "ShadowRoot"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "readonly ShadowRoot[]"
+            }
+          }
+        },
+        "dragCancellationRef": {
+          "name": "dragCancellationRef",
+          "description": "Handle for a manual slot owner to end a drag before an unobservable availability change.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<{ cancelDrag(): void; }> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<{ cancelDrag(): void; }> | undefined"
+            }
+          }
+        },
+        "id": {
+          "name": "id",
+          "description": "Optional id root.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-label": {
+          "name": "aria-label",
+          "description": "Accessible label for splitter separator.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-labelledby": {
+          "name": "aria-labelledby",
+          "description": "ID of external label for separator.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "CSS class applied to root.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "separatorClassName": {
+          "name": "separatorClassName",
+          "description": "CSS class applied to separator.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "primaryClassName": {
+          "name": "primaryClassName",
+          "description": "CSS class applied to primary pane.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "secondaryClassName": {
+          "name": "secondaryClassName",
+          "description": "CSS class applied to secondary pane.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "primaryContentClassName": {
+          "name": "primaryContentClassName",
+          "description": "CSS class applied to the primary pane content box.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "secondaryContentClassName": {
+          "name": "secondaryContentClassName",
+          "description": "CSS class applied to the secondary pane content box.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "ref": {
+          "name": "ref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLDivElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLDivElement> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

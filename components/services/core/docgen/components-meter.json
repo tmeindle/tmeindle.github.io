@@ -1,0 +1,577 @@
+{
+  "components": {
+    "components-meter": {
+      "id": "components-meter",
+      "path": "./src/components/Meter/stories/Meter.stories.tsx",
+      "name": "Meter",
+      "description": "Styled meter component — wraps `BaseMeter` and adds size and color variants.\nThe block-styled wrapper span supports wrapping labels. The native meter\nfills horizontally in the inherited direction and receives the ref and id.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Meter",
+        "exportName": "Meter",
+        "filePath": "src/components/Meter/Meter.tsx",
+        "props": {
+          "variant": {
+            "name": "variant",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"primary\" | \"success\" | \"warning\" | \"danger\"",
+              "value": [
+                {
+                  "value": "\"primary\""
+                },
+                {
+                  "value": "\"success\""
+                },
+                {
+                  "value": "\"warning\""
+                },
+                {
+                  "value": "\"danger\""
+                }
+              ]
+            },
+            "description": "Color variant.",
+            "defaultValue": {
+              "value": "'primary'"
+            },
+            "parent": {
+              "name": "MeterProps",
+              "fileName": "src/components/Meter/Meter.tsx"
+            },
+            "declarations": [
+              {
+                "name": "MeterProps",
+                "fileName": "src/components/Meter/Meter.tsx"
+              }
+            ]
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"sm\" | \"md\" | \"lg\"",
+              "value": [
+                {
+                  "value": "\"sm\""
+                },
+                {
+                  "value": "\"md\""
+                },
+                {
+                  "value": "\"lg\""
+                }
+              ]
+            },
+            "description": "Size variant.",
+            "defaultValue": {
+              "value": "'md'"
+            },
+            "parent": {
+              "name": "MeterProps",
+              "fileName": "src/components/Meter/Meter.tsx"
+            },
+            "declarations": [
+              {
+                "name": "MeterProps",
+                "fileName": "src/components/Meter/Meter.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS class applied to the outer wrapper.",
+            "defaultValue": null,
+            "parent": {
+              "name": "MeterProps",
+              "fileName": "src/components/Meter/Meter.tsx"
+            },
+            "declarations": [
+              {
+                "name": "MeterProps",
+                "fileName": "src/components/Meter/Meter.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "Inline styles applied to the outer wrapper.",
+            "defaultValue": null,
+            "parent": {
+              "name": "MeterProps",
+              "fileName": "src/components/Meter/Meter.tsx"
+            },
+            "declarations": [
+              {
+                "name": "MeterProps",
+                "fileName": "src/components/Meter/Meter.tsx"
+              }
+            ]
+          },
+          "value": {
+            "name": "value",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "Current value. Must be between `min` and `max`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseMeterProps",
+              "fileName": "../ui-base/src/components/BaseMeter/BaseMeter.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseMeterProps",
+                "fileName": "../ui-base/src/components/BaseMeter/BaseMeter.tsx"
+              }
+            ]
+          },
+          "min": {
+            "name": "min",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Minimum value.",
+            "defaultValue": {
+              "value": "0"
+            },
+            "parent": {
+              "name": "BaseMeterProps",
+              "fileName": "../ui-base/src/components/BaseMeter/BaseMeter.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseMeterProps",
+                "fileName": "../ui-base/src/components/BaseMeter/BaseMeter.tsx"
+              }
+            ]
+          },
+          "max": {
+            "name": "max",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Maximum value.",
+            "defaultValue": {
+              "value": "100"
+            },
+            "parent": {
+              "name": "BaseMeterProps",
+              "fileName": "../ui-base/src/components/BaseMeter/BaseMeter.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseMeterProps",
+                "fileName": "../ui-base/src/components/BaseMeter/BaseMeter.tsx"
+              }
+            ]
+          },
+          "low": {
+            "name": "low",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Low threshold — values at or below are considered low.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseMeterProps",
+              "fileName": "../ui-base/src/components/BaseMeter/BaseMeter.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseMeterProps",
+                "fileName": "../ui-base/src/components/BaseMeter/BaseMeter.tsx"
+              }
+            ]
+          },
+          "high": {
+            "name": "high",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "High threshold — values at or above are considered high.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseMeterProps",
+              "fileName": "../ui-base/src/components/BaseMeter/BaseMeter.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseMeterProps",
+                "fileName": "../ui-base/src/components/BaseMeter/BaseMeter.tsx"
+              }
+            ]
+          },
+          "optimum": {
+            "name": "optimum",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Optimum value — indicates the preferred region.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseMeterProps",
+              "fileName": "../ui-base/src/components/BaseMeter/BaseMeter.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseMeterProps",
+                "fileName": "../ui-base/src/components/BaseMeter/BaseMeter.tsx"
+              }
+            ]
+          },
+          "aria-label": {
+            "name": "aria-label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Accessible name for the meter. An associated native `<label>` is also supported.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseMeterProps",
+              "fileName": "../ui-base/src/components/BaseMeter/BaseMeter.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseMeterProps",
+                "fileName": "../ui-base/src/components/BaseMeter/BaseMeter.tsx"
+              }
+            ]
+          },
+          "aria-labelledby": {
+            "name": "aria-labelledby",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "ID of an element that labels this meter.\nRequired unless `aria-label` or an associated native label supplies the name.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseMeterProps",
+              "fileName": "../ui-base/src/components/BaseMeter/BaseMeter.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseMeterProps",
+                "fileName": "../ui-base/src/components/BaseMeter/BaseMeter.tsx"
+              }
+            ]
+          },
+          "aria-valuetext": {
+            "name": "aria-valuetext",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Human-readable value text announced by screen readers.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseMeterProps",
+              "fileName": "../ui-base/src/components/BaseMeter/BaseMeter.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseMeterProps",
+                "fileName": "../ui-base/src/components/BaseMeter/BaseMeter.tsx"
+              }
+            ]
+          },
+          "id": {
+            "name": "id",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "HTML `id` applied to the `<meter>` element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseMeterProps",
+              "fileName": "../ui-base/src/components/BaseMeter/BaseMeter.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseMeterProps",
+                "fileName": "../ui-base/src/components/BaseMeter/BaseMeter.tsx"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLMeterElement> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../ui-base/src/utilities/forwardRef/index.ts"
+              }
+            ]
+          },
+          "key": {
+            "name": "key",
+            "required": false,
+            "type": {
+              "name": "Key | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Attributes",
+              "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Attributes",
+                "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "variant": {
+          "name": "variant",
+          "description": "Color variant.",
+          "type": {
+            "required": false,
+            "raw": "\"primary\" | \"success\" | \"warning\" | \"danger\"",
+            "name": "enum",
+            "value": [
+              "primary",
+              "success",
+              "warning",
+              "danger"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"primary\" | \"success\" | \"warning\" | \"danger\""
+            },
+            "defaultValue": {
+              "summary": "'primary'"
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "Size variant.",
+          "type": {
+            "required": false,
+            "raw": "\"sm\" | \"md\" | \"lg\"",
+            "name": "enum",
+            "value": [
+              "sm",
+              "md",
+              "lg"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"sm\" | \"md\" | \"lg\""
+            },
+            "defaultValue": {
+              "summary": "'md'"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "CSS class applied to the outer wrapper.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "Inline styles applied to the outer wrapper.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "value": {
+          "name": "value",
+          "description": "Current value. Must be between `min` and `max`.",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "min": {
+          "name": "min",
+          "description": "Minimum value.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "0"
+            }
+          }
+        },
+        "max": {
+          "name": "max",
+          "description": "Maximum value.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "100"
+            }
+          }
+        },
+        "low": {
+          "name": "low",
+          "description": "Low threshold — values at or below are considered low.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "high": {
+          "name": "high",
+          "description": "High threshold — values at or above are considered high.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "optimum": {
+          "name": "optimum",
+          "description": "Optimum value — indicates the preferred region.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "aria-label": {
+          "name": "aria-label",
+          "description": "Accessible name for the meter. An associated native `<label>` is also supported.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-labelledby": {
+          "name": "aria-labelledby",
+          "description": "ID of an element that labels this meter.\nRequired unless `aria-label` or an associated native label supplies the name.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-valuetext": {
+          "name": "aria-valuetext",
+          "description": "Human-readable value text announced by screen readers.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "id": {
+          "name": "id",
+          "description": "HTML `id` applied to the `<meter>` element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "ref": {
+          "name": "ref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLMeterElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLMeterElement> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

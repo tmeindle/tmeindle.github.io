@@ -1,0 +1,598 @@
+{
+  "components": {
+    "components-scrollarea": {
+      "id": "components-scrollarea",
+      "name": "ScrollArea",
+      "path": "./src/components/ScrollArea/stories/ScrollArea.stories.tsx",
+      "import": "import { Example, ExampleGrid, FlexLayout, ScrollArea } from 'ui-components';",
+      "stories": {
+        "components-scrollarea--showcase": {
+          "id": "components-scrollarea--showcase",
+          "name": "Scrollbar visibility",
+          "snippet": "const Showcase = () => (\n  <ExampleGrid>\n    <Example title=\"Always visible\">\n      <ScrollArea type=\"always\" maxHeight={180} maxWidth=\"min(100%, 260px)\" aria-label=\"Always visible scrollbars\">\n        <VerticalContent paragraphs={5} />\n      </ScrollArea>\n    </Example>\n    <Example title=\"Reveal on hover\">\n      <ScrollArea type=\"hover\" maxHeight={180} maxWidth=\"min(100%, 260px)\" aria-label=\"Reveal scrollbars on hover\">\n        <VerticalContent paragraphs={5} />\n      </ScrollArea>\n    </Example>\n    <Example title=\"Reveal while scrolling\">\n      <ScrollArea\n        type=\"scroll\"\n        maxHeight={180}\n        maxWidth=\"min(100%, 260px)\"\n        aria-label=\"Reveal scrollbars while scrolling\"\n      >\n        <VerticalContent paragraphs={5} />\n      </ScrollArea>\n    </Example>\n    <Example title=\"Scroll both axes\">\n      <ScrollArea type=\"auto\" maxHeight={180} maxWidth=\"min(100%, 320px)\" aria-label=\"Scroll both axes\">\n        <BothAxesContent rows={6} cols={8} />\n      </ScrollArea>\n    </Example>\n  </ExampleGrid>\n);",
+          "template": [
+            "const Showcase = () => (\n  <ExampleGrid>\n    <Example title=\"Always visible\">\n      <ScrollArea type=\"always\" maxHeight={180} maxWidth=\"min(100%, 260px)\" aria-label=\"Always visible scrollbars\">\n        <VerticalContent paragraphs={5} />\n      </ScrollArea>\n    </Example>\n    <Example title=\"Reveal on hover\">\n      <ScrollArea type=\"hover\" maxHeight={180} maxWidth=\"min(100%, 260px)\" aria-label=\"Reveal scrollbars on hover\">\n        <VerticalContent paragraphs={5} />\n      </ScrollArea>\n    </Example>\n    <Example title=\"Reveal while scrolling\">\n      <ScrollArea\n        type=\"scroll\"\n        maxHeight={180}\n        maxWidth=\"min(100%, 260px)\"\n        aria-label=\"Reveal scrollbars while scrolling\"\n      >\n        <VerticalContent paragraphs={5} />\n      </ScrollArea>\n    </Example>\n    <Example title=\"Scroll both axes\">\n      <ScrollArea type=\"auto\" maxHeight={180} maxWidth=\"min(100%, 320px)\" aria-label=\"Scroll both axes\">\n        <BothAxesContent rows={6} cols={8} />\n      </ScrollArea>\n    </Example>\n  </ExampleGrid>\n);"
+          ]
+        },
+        "components-scrollarea--default": {
+          "id": "components-scrollarea--default",
+          "name": "Default",
+          "snippet": "const Default = () => <div style={{ padding: 24 }}>\n  <ScrollAreaExample maxHeight={260} maxWidth={400}>\n    <div style={{ padding: '0 12px' }}>\n      <VerticalContent />\n    </div>\n  </ScrollAreaExample>\n</div>;",
+          "template": [
+            "const Default = () => <div style={{ padding: 24 }}>\n  <ScrollAreaExample",
+            {
+              "kind": "attr",
+              "arg": "maxHeight",
+              "text": " maxHeight={260}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "maxWidth",
+              "text": " maxWidth={400}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "maxHeight",
+                "maxWidth",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">\n    <div style={{ padding: '0 12px' }}>\n      <VerticalContent />\n    </div>\n  </ScrollAreaExample>\n</div>;"
+          ],
+          "description": "Default vertical scroll area. Hover the area to reveal the scrollbar."
+        },
+        "components-scrollarea--horizontal-scroll": {
+          "id": "components-scrollarea--horizontal-scroll",
+          "name": "Horizontal Scroll",
+          "snippet": "const HorizontalScroll = () => <div style={{ padding: 24 }}>\n  <ScrollAreaExample maxWidth={400} overflowY=\"hidden\">\n    <div style={{ padding: '8px 0' }}>\n      <HorizontalContent />\n    </div>\n  </ScrollAreaExample>\n</div>;",
+          "template": [
+            "const HorizontalScroll = () => <div style={{ padding: 24 }}>\n  <ScrollAreaExample",
+            {
+              "kind": "attr",
+              "arg": "maxWidth",
+              "text": " maxWidth={400}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "overflowY",
+              "text": " overflowY=\"hidden\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "maxWidth",
+                "overflowY",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">\n    <div style={{ padding: '8px 0' }}>\n      <HorizontalContent />\n    </div>\n  </ScrollAreaExample>\n</div>;"
+          ],
+          "description": "Horizontal overflow with a row of content items wider than the container."
+        },
+        "components-scrollarea--both-axes": {
+          "id": "components-scrollarea--both-axes",
+          "name": "Both Axes",
+          "snippet": "const BothAxes = () => <div style={{ padding: 24 }}>\n  <ScrollAreaExample maxHeight={260} maxWidth={400}>\n    <div style={{ padding: 8 }}>\n      <BothAxesContent />\n    </div>\n  </ScrollAreaExample>\n</div>;",
+          "template": [
+            "const BothAxes = () => <div style={{ padding: 24 }}>\n  <ScrollAreaExample",
+            {
+              "kind": "attr",
+              "arg": "maxHeight",
+              "text": " maxHeight={260}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "maxWidth",
+              "text": " maxWidth={400}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "maxHeight",
+                "maxWidth",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">\n    <div style={{ padding: 8 }}>\n      <BothAxesContent />\n    </div>\n  </ScrollAreaExample>\n</div>;"
+          ],
+          "description": "Both horizontal and vertical overflow. A corner element is shown where\nthe two scrollbars meet."
+        },
+        "components-scrollarea--type-always": {
+          "id": "components-scrollarea--type-always",
+          "name": "Type: Always",
+          "snippet": "const TypeAlways = () => <div style={{ padding: 24 }}>\n  <ScrollAreaExample type=\"always\" maxHeight={260} maxWidth={400}>\n    <div style={{ padding: '0 12px' }}>\n      <VerticalContent />\n    </div>\n  </ScrollAreaExample>\n</div>;",
+          "template": [
+            "const TypeAlways = () => <div style={{ padding: 24 }}>\n  <ScrollAreaExample",
+            {
+              "kind": "attr",
+              "arg": "type",
+              "text": " type=\"always\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "maxHeight",
+              "text": " maxHeight={260}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "maxWidth",
+              "text": " maxWidth={400}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "type",
+                "maxHeight",
+                "maxWidth",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">\n    <div style={{ padding: '0 12px' }}>\n      <VerticalContent />\n    </div>\n  </ScrollAreaExample>\n</div>;"
+          ],
+          "description": "`type=\"always\"` — scrollbars are permanently visible whenever the content\noverflows, matching the behaviour of a traditional always-on scrollbar."
+        },
+        "components-scrollarea--type-scroll": {
+          "id": "components-scrollarea--type-scroll",
+          "name": "Type: Scroll",
+          "snippet": "const TypeScroll = () => <div style={{ padding: 24 }}>\n  <ScrollAreaExample type=\"scroll\" maxHeight={260} maxWidth={400}>\n    <div style={{ padding: '0 12px' }}>\n      <VerticalContent />\n    </div>\n  </ScrollAreaExample>\n</div>;",
+          "template": [
+            "const TypeScroll = () => <div style={{ padding: 24 }}>\n  <ScrollAreaExample",
+            {
+              "kind": "attr",
+              "arg": "type",
+              "text": " type=\"scroll\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "maxHeight",
+              "text": " maxHeight={260}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "maxWidth",
+              "text": " maxWidth={400}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "type",
+                "maxHeight",
+                "maxWidth",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">\n    <div style={{ padding: '0 12px' }}>\n      <VerticalContent />\n    </div>\n  </ScrollAreaExample>\n</div>;"
+          ],
+          "description": "`type=\"scroll\"` — scrollbars appear only while scrolling and then hide\nafter the `scrollHideDelay` (default 600ms)."
+        },
+        "components-scrollarea--type-auto": {
+          "id": "components-scrollarea--type-auto",
+          "name": "Type: Auto",
+          "snippet": "const TypeAuto = () => <div style={{ padding: 24 }}>\n  <ScrollAreaExample type=\"auto\" maxHeight={260} maxWidth={400}>\n    <div style={{ padding: '0 12px' }}>\n      <VerticalContent />\n    </div>\n  </ScrollAreaExample>\n</div>;",
+          "template": [
+            "const TypeAuto = () => <div style={{ padding: 24 }}>\n  <ScrollAreaExample",
+            {
+              "kind": "attr",
+              "arg": "type",
+              "text": " type=\"auto\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "maxHeight",
+              "text": " maxHeight={260}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "maxWidth",
+              "text": " maxWidth={400}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "type",
+                "maxHeight",
+                "maxWidth",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">\n    <div style={{ padding: '0 12px' }}>\n      <VerticalContent />\n    </div>\n  </ScrollAreaExample>\n</div>;"
+          ],
+          "description": "`type=\"auto\"` — visible on hover AND while scrolling."
+        },
+        "components-scrollarea--variant-dark": {
+          "id": "components-scrollarea--variant-dark",
+          "name": "Variant: Dark",
+          "snippet": "const VariantDark = () => <div\n  data-theme=\"dark\"\n  style={{ padding: 24, background: colorBackground, color: colorTextPrimary, borderRadius: 8 }}\n>\n  <ScrollAreaExample variant=\"dark\" maxHeight={260} maxWidth={400}>\n    <div style={{ padding: '0 12px' }}>\n      {Array.from({ length: 12 }, (_, i) => (\n        <p\n          key={i}\n          style={{\n            margin: '0 0 10px',\n            padding: '8px 12px',\n            background: colorSurface,\n            borderRadius: 4,\n            fontFamily: 'monospace',\n            fontSize: 13,\n            color: colorTextPrimary,\n            whiteSpace: 'nowrap',\n          }}\n        >\n          {`Dark item ${i + 1}`}\n        </p>\n      ))}\n    </div>\n  </ScrollAreaExample>\n</div>;",
+          "template": [
+            "const VariantDark = () => <div\n  data-theme=\"dark\"\n  style={{ padding: 24, background: colorBackground, color: colorTextPrimary, borderRadius: 8 }}\n>\n  <ScrollAreaExample",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"dark\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "maxHeight",
+              "text": " maxHeight={260}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "maxWidth",
+              "text": " maxWidth={400}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "maxHeight",
+                "maxWidth",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">\n    <div style={{ padding: '0 12px' }}>\n      {Array.from({ length: 12 }, (_, i) => (\n        <p\n          key={i}\n          style={{\n            margin: '0 0 10px',\n            padding: '8px 12px',\n            background: colorSurface,\n            borderRadius: 4,\n            fontFamily: 'monospace',\n            fontSize: 13,\n            color: colorTextPrimary,\n            whiteSpace: 'nowrap',\n          }}\n        >\n          {`Dark item ${i + 1}`}\n        </p>\n      ))}\n    </div>\n  </ScrollAreaExample>\n</div>;"
+          ],
+          "description": "`variant=\"dark\"` — white thumbs for use on dark backgrounds."
+        },
+        "components-scrollarea--variant-light": {
+          "id": "components-scrollarea--variant-light",
+          "name": "Variant: Light",
+          "snippet": "const VariantLight = () => <div\n  data-theme=\"light\"\n  style={{\n    padding: 24,\n    background: colorBackground,\n    color: colorTextPrimary,\n    borderRadius: 8,\n    border: `1px solid ${colorBorder}`,\n  }}\n>\n  <ScrollAreaExample variant=\"light\" maxHeight={260} maxWidth={400}>\n    <div style={{ padding: '0 12px' }}>\n      <VerticalContent />\n    </div>\n  </ScrollAreaExample>\n</div>;",
+          "template": [
+            "const VariantLight = () => <div\n  data-theme=\"light\"\n  style={{\n    padding: 24,\n    background: colorBackground,\n    color: colorTextPrimary,\n    borderRadius: 8,\n    border: `1px solid ${colorBorder}`,\n  }}\n>\n  <ScrollAreaExample",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"light\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "maxHeight",
+              "text": " maxHeight={260}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "maxWidth",
+              "text": " maxWidth={400}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "maxHeight",
+                "maxWidth",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">\n    <div style={{ padding: '0 12px' }}>\n      <VerticalContent />\n    </div>\n  </ScrollAreaExample>\n</div>;"
+          ],
+          "description": "`variant=\"light\"` — contrasting black thumbs for use on light/white backgrounds."
+        },
+        "components-scrollarea--with-max-height": {
+          "id": "components-scrollarea--with-max-height",
+          "name": "With maxHeight",
+          "snippet": "const WithMaxHeight = () => <div style={{ padding: 24 }}>\n  <ScrollAreaExample maxHeight={180} maxWidth={400}>\n    <div style={{ padding: '0 12px' }}>\n      <VerticalContent paragraphs={20} />\n    </div>\n  </ScrollAreaExample>\n</div>;",
+          "template": [
+            "const WithMaxHeight = () => <div style={{ padding: 24 }}>\n  <ScrollAreaExample",
+            {
+              "kind": "attr",
+              "arg": "maxHeight",
+              "text": " maxHeight={180}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "maxWidth",
+              "text": " maxWidth={400}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "maxHeight",
+                "maxWidth",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">\n    <div style={{ padding: '0 12px' }}>\n      <VerticalContent paragraphs={20} />\n    </div>\n  </ScrollAreaExample>\n</div>;"
+          ],
+          "description": "`maxHeight` constrains the scroll area to a pixel height. Content taller\nthan this will scroll vertically."
+        },
+        "components-scrollarea--with-max-width": {
+          "id": "components-scrollarea--with-max-width",
+          "name": "With maxWidth",
+          "snippet": "const WithMaxWidth = () => <div style={{ padding: 24 }}>\n  <ScrollAreaExample maxWidth={320} overflowY=\"hidden\">\n    <div style={{ padding: '8px 0' }}>\n      <HorizontalContent columns={30} />\n    </div>\n  </ScrollAreaExample>\n</div>;",
+          "template": [
+            "const WithMaxWidth = () => <div style={{ padding: 24 }}>\n  <ScrollAreaExample",
+            {
+              "kind": "attr",
+              "arg": "maxWidth",
+              "text": " maxWidth={320}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "overflowY",
+              "text": " overflowY=\"hidden\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "maxWidth",
+                "overflowY",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">\n    <div style={{ padding: '8px 0' }}>\n      <HorizontalContent columns={30} />\n    </div>\n  </ScrollAreaExample>\n</div>;"
+          ],
+          "description": "`maxWidth` constrains the scroll area to a pixel width. Content wider than\nthis will scroll horizontally."
+        },
+        "components-scrollarea--rtl": {
+          "id": "components-scrollarea--rtl",
+          "name": "RTL Direction",
+          "snippet": "const RTL = (args) => <div style={{ padding: 24, direction: args.dir === 'rtl' ? 'rtl' : 'ltr' }}>\n  <ScrollAreaExample dir=\"rtl\" maxWidth={400} overflowY=\"hidden\">\n    <div style={{ padding: '8px 0' }}>\n      <HorizontalContent columns={25} />\n    </div>\n  </ScrollAreaExample>\n</div>;",
+          "template": [
+            "const RTL = (args) => <div style={{ padding: 24, direction: args.dir === 'rtl' ? 'rtl' : 'ltr' }}>\n  <ScrollAreaExample",
+            {
+              "kind": "attr",
+              "arg": "dir",
+              "text": " dir=\"rtl\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "maxWidth",
+              "text": " maxWidth={400}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "overflowY",
+              "text": " overflowY=\"hidden\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "dir",
+                "maxWidth",
+                "overflowY",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">\n    <div style={{ padding: '8px 0' }}>\n      <HorizontalContent columns={25} />\n    </div>\n  </ScrollAreaExample>\n</div>;"
+          ],
+          "description": "`dir=\"rtl\"` — horizontal offset calculations are mirrored for right-to-left\ncontent."
+        },
+        "components-scrollarea--nested": {
+          "id": "components-scrollarea--nested",
+          "name": "Nested Scroll Areas",
+          "snippet": "const Nested = () => <div style={{ padding: 24 }}>\n  <p>Wheel over the inner scrollbar. At its boundary, keep scrolling to move the outer view.</p>\n  <ScrollAreaExample\n    maxHeight={400}\n    maxWidth={500}\n    aria-label=\"Outer scroll area\"\n  >\n    <div style={{ padding: '0 12px' }}>\n      <p style={{ margin: '0 0 8px', font: 'bold 13px/1 sans-serif' }}>Outer scroll area</p>\n      <VerticalContent paragraphs={4} />\n\n      <div style={{ margin: '12px 0', border: '1px solid #d1d5db', borderRadius: 6 }}>\n        <p\n          style={{\n            margin: 0,\n            padding: '8px 12px',\n            font: 'bold 12px/1 sans-serif',\n            borderBottom: '1px solid #e5e7eb',\n          }}\n        >\n          Inner scroll area\n        </p>\n        <ScrollArea type=\"always\" maxHeight={120} aria-label=\"Inner scroll area\">\n          <div style={{ padding: '4px 12px' }}>\n            <VerticalContent paragraphs={10} />\n          </div>\n        </ScrollArea>\n      </div>\n\n      <VerticalContent paragraphs={8} />\n    </div>\n  </ScrollAreaExample>\n</div>;",
+          "template": [
+            "const Nested = () => <div style={{ padding: 24 }}>\n  <p>Wheel over the inner scrollbar. At its boundary, keep scrolling to move the outer view.</p>\n  <ScrollAreaExample",
+            {
+              "kind": "attr",
+              "arg": "maxHeight",
+              "text": "\n    maxHeight={400}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "maxWidth",
+              "text": "\n    maxWidth={500}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Outer scroll area\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "maxHeight",
+                "maxWidth",
+                "aria-label",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >\n    <div style={{ padding: '0 12px' }}>\n      <p style={{ margin: '0 0 8px', font: 'bold 13px/1 sans-serif' }}>Outer scroll area</p>\n      <VerticalContent paragraphs={4} />\n\n      <div style={{ margin: '12px 0', border: '1px solid #d1d5db', borderRadius: 6 }}>\n        <p\n          style={{\n            margin: 0,\n            padding: '8px 12px',\n            font: 'bold 12px/1 sans-serif',\n            borderBottom: '1px solid #e5e7eb',\n          }}\n        >\n          Inner scroll area\n        </p>\n        <ScrollArea type=\"always\" maxHeight={120} aria-label=\"Inner scroll area\">\n          <div style={{ padding: '4px 12px' }}>\n            <VerticalContent paragraphs={10} />\n          </div>\n        </ScrollArea>\n      </div>\n\n      <VerticalContent paragraphs={8} />\n    </div>\n  </ScrollAreaExample>\n</div>;"
+          ],
+          "description": "Two nested scroll areas, each with independent overflow tracking."
+        },
+        "components-scrollarea--orthogonal-wheel-chaining": {
+          "id": "components-scrollarea--orthogonal-wheel-chaining",
+          "name": "Horizontal track inside vertical content",
+          "snippet": "const OrthogonalWheelChaining = () => <ScrollAreaExample\n  type=\"always\"\n  maxHeight={280}\n  maxWidth={420}\n  overflowX=\"hidden\"\n  aria-label=\"Article\"\n>\n  <VerticalContent paragraphs={3} />\n  <p>Scroll the row sideways, then use a vertical wheel over its horizontal track.</p>\n  <ScrollArea type=\"always\" maxHeight={100} maxWidth=\"100%\" overflowY=\"hidden\" aria-label=\"Horizontal results\">\n    <HorizontalContent />\n  </ScrollArea>\n  <VerticalContent paragraphs={8} />\n</ScrollAreaExample>;",
+          "template": [
+            "const OrthogonalWheelChaining = () => <ScrollAreaExample",
+            {
+              "kind": "attr",
+              "arg": "type",
+              "text": "\n  type=\"always\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "maxHeight",
+              "text": "\n  maxHeight={280}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "maxWidth",
+              "text": "\n  maxWidth={420}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "overflowX",
+              "text": "\n  overflowX=\"hidden\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Article\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "type",
+                "maxHeight",
+                "maxWidth",
+                "overflowX",
+                "aria-label",
+                "children"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n>\n  <VerticalContent paragraphs={3} />\n  <p>Scroll the row sideways, then use a vertical wheel over its horizontal track.</p>\n  <ScrollArea type=\"always\" maxHeight={100} maxWidth=\"100%\" overflowY=\"hidden\" aria-label=\"Horizontal results\">\n    <HorizontalContent />\n  </ScrollArea>\n  <VerticalContent paragraphs={8} />\n</ScrollAreaExample>;"
+          ]
+        },
+        "components-scrollarea--light-mode": {
+          "id": "components-scrollarea--light-mode",
+          "name": "Light Mode",
+          "snippet": "const LightMode = () => <div style={{ padding: 24 }}>\n  <ScrollAreaExample maxHeight={260} maxWidth={400}>\n    <div style={{ padding: '0 12px' }}>\n      <VerticalContent />\n    </div>\n  </ScrollAreaExample>\n</div>;",
+          "template": [
+            "const LightMode = () => <div style={{ padding: 24 }}>\n  <ScrollAreaExample",
+            {
+              "kind": "attr",
+              "arg": "maxHeight",
+              "text": " maxHeight={260}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "maxWidth",
+              "text": " maxWidth={400}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "maxHeight",
+                "maxWidth",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">\n    <div style={{ padding: '0 12px' }}>\n      <VerticalContent />\n    </div>\n  </ScrollAreaExample>\n</div>;"
+          ]
+        },
+        "components-scrollarea--dark-mode": {
+          "id": "components-scrollarea--dark-mode",
+          "name": "Dark Mode",
+          "snippet": "const DarkMode = () => <div style={{ padding: 24 }}>\n  <ScrollAreaExample maxHeight={260} maxWidth={400}>\n    <div style={{ padding: '0 12px' }}>\n      <VerticalContent />\n    </div>\n  </ScrollAreaExample>\n</div>;",
+          "template": [
+            "const DarkMode = () => <div style={{ padding: 24 }}>\n  <ScrollAreaExample",
+            {
+              "kind": "attr",
+              "arg": "maxHeight",
+              "text": " maxHeight={260}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "maxWidth",
+              "text": " maxWidth={400}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "maxHeight",
+                "maxWidth",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">\n    <div style={{ padding: '0 12px' }}>\n      <VerticalContent />\n    </div>\n  </ScrollAreaExample>\n</div>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

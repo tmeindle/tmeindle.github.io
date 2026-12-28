@@ -1,0 +1,409 @@
+{
+  "components": {
+    "base-baseinput": {
+      "id": "base-baseinput",
+      "path": "./src/components/BaseInput/stories/BaseInput.stories.tsx",
+      "name": "BaseInput",
+      "description": "Unstyled accessible input primitive for text-like input types.\n\nOwns all ARIA responsibilities for single-line text inputs:\nhttps://www.w3.org/TR/accname-1.1/\n\n- Native `<input>` element — keyboard, focus, and autofill work automatically.\n- Supports controlled and uncontrolled usage via `value` / `defaultValue`.\n- Forwards explicit ARIA states only when the corresponding native state is inactive.\n- Ships with a CSS reset so styled layers (TextInput, SearchInput, etc.)\n  always start from a blank slate.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "BaseInput",
+        "exportName": "BaseInput",
+        "filePath": "src/components/BaseInput/BaseInput.tsx",
+        "props": {
+          "type": {
+            "name": "type",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"text\" | \"email\" | \"tel\" | \"url\" | \"search\" | \"password\" | \"number\"",
+              "value": [
+                {
+                  "value": "\"text\""
+                },
+                {
+                  "value": "\"email\""
+                },
+                {
+                  "value": "\"tel\""
+                },
+                {
+                  "value": "\"url\""
+                },
+                {
+                  "value": "\"search\""
+                },
+                {
+                  "value": "\"password\""
+                },
+                {
+                  "value": "\"number\""
+                }
+              ]
+            },
+            "description": "Native input type — constrained to text-like types.",
+            "defaultValue": {
+              "value": "'text'"
+            },
+            "parent": {
+              "name": "BaseInputProps",
+              "fileName": "src/components/BaseInput/BaseInput.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseInputProps",
+                "fileName": "src/components/BaseInput/BaseInput.tsx"
+              }
+            ]
+          },
+          "disabled": {
+            "name": "disabled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Disables the native input and suppresses any explicit `aria-disabled`.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "BaseInputProps",
+              "fileName": "src/components/BaseInput/BaseInput.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseInputProps",
+                "fileName": "src/components/BaseInput/BaseInput.tsx"
+              }
+            ]
+          },
+          "required": {
+            "name": "required",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Applies the native required constraint and suppresses any explicit `aria-required`.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "BaseInputProps",
+              "fileName": "src/components/BaseInput/BaseInput.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseInputProps",
+                "fileName": "src/components/BaseInput/BaseInput.tsx"
+              }
+            ]
+          },
+          "readOnly": {
+            "name": "readOnly",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Prevents editing while retaining focusability and suppresses any explicit `aria-readonly`.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "BaseInputProps",
+              "fileName": "src/components/BaseInput/BaseInput.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseInputProps",
+                "fileName": "src/components/BaseInput/BaseInput.tsx"
+              }
+            ]
+          },
+          "onHoverStart": {
+            "name": "onHoverStart",
+            "required": false,
+            "type": {
+              "name": "(e: HoverEvent) => void"
+            },
+            "description": "Called when a hover interaction starts (filtered on touch devices).",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseInputProps",
+              "fileName": "src/components/BaseInput/BaseInput.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseInputProps",
+                "fileName": "src/components/BaseInput/BaseInput.tsx"
+              }
+            ]
+          },
+          "onHoverEnd": {
+            "name": "onHoverEnd",
+            "required": false,
+            "type": {
+              "name": "(e: HoverEvent) => void"
+            },
+            "description": "Called when a hover interaction ends.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseInputProps",
+              "fileName": "src/components/BaseInput/BaseInput.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseInputProps",
+                "fileName": "src/components/BaseInput/BaseInput.tsx"
+              }
+            ]
+          },
+          "onHoverChange": {
+            "name": "onHoverChange",
+            "required": false,
+            "type": {
+              "name": "(isHovering: boolean) => void"
+            },
+            "description": "Called when the hover state changes.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseInputProps",
+              "fileName": "src/components/BaseInput/BaseInput.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseInputProps",
+                "fileName": "src/components/BaseInput/BaseInput.tsx"
+              }
+            ]
+          },
+          "onFocusChange": {
+            "name": "onFocusChange",
+            "required": false,
+            "type": {
+              "name": "(isFocused: boolean) => void"
+            },
+            "description": "Called when the focus state changes.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseInputProps",
+              "fileName": "src/components/BaseInput/BaseInput.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseInputProps",
+                "fileName": "src/components/BaseInput/BaseInput.tsx"
+              }
+            ]
+          },
+          "onFocusVisibleChange": {
+            "name": "onFocusVisibleChange",
+            "required": false,
+            "type": {
+              "name": "(isFocusVisible: boolean) => void"
+            },
+            "description": "Called when focus-visible state changes (keyboard vs pointer focus).",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseInputProps",
+              "fileName": "src/components/BaseInput/BaseInput.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseInputProps",
+                "fileName": "src/components/BaseInput/BaseInput.tsx"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLInputElement> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/utilities/forwardRef/index.ts"
+              }
+            ]
+          }
+        },
+        "hiddenProps": [
+          {
+            "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts",
+            "types": [
+              "DOMAttributes",
+              "AriaAttributes",
+              "HTMLAttributes",
+              "InputHTMLAttributes",
+              "Attributes"
+            ],
+            "count": 288
+          }
+        ]
+      },
+      "argTypes": {
+        "type": {
+          "name": "type",
+          "description": "Native input type — constrained to text-like types.",
+          "type": {
+            "required": false,
+            "raw": "\"text\" | \"email\" | \"tel\" | \"url\" | \"search\" | \"password\" | \"number\"",
+            "name": "enum",
+            "value": [
+              "text",
+              "email",
+              "tel",
+              "url",
+              "search",
+              "password",
+              "number"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"text\" | \"email\" | \"tel\" | \"url\" | \"search\" | \"password\" | \"number\""
+            },
+            "defaultValue": {
+              "summary": "'text'"
+            }
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "description": "Disables the native input and suppresses any explicit `aria-disabled`.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "required": {
+          "name": "required",
+          "description": "Applies the native required constraint and suppresses any explicit `aria-required`.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "readOnly": {
+          "name": "readOnly",
+          "description": "Prevents editing while retaining focusability and suppresses any explicit `aria-readonly`.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "onHoverStart": {
+          "name": "onHoverStart",
+          "description": "Called when a hover interaction starts (filtered on touch devices).",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(e: HoverEvent) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(e: HoverEvent) => void"
+            }
+          }
+        },
+        "onHoverEnd": {
+          "name": "onHoverEnd",
+          "description": "Called when a hover interaction ends.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(e: HoverEvent) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(e: HoverEvent) => void"
+            }
+          }
+        },
+        "onHoverChange": {
+          "name": "onHoverChange",
+          "description": "Called when the hover state changes.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(isHovering: boolean) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(isHovering: boolean) => void"
+            }
+          }
+        },
+        "onFocusChange": {
+          "name": "onFocusChange",
+          "description": "Called when the focus state changes.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(isFocused: boolean) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(isFocused: boolean) => void"
+            }
+          }
+        },
+        "onFocusVisibleChange": {
+          "name": "onFocusVisibleChange",
+          "description": "Called when focus-visible state changes (keyboard vs pointer focus).",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(isFocusVisible: boolean) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(isFocusVisible: boolean) => void"
+            }
+          }
+        },
+        "ref": {
+          "name": "ref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLInputElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLInputElement> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

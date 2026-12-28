@@ -1,0 +1,361 @@
+{
+  "components": {
+    "components-carousel": {
+      "id": "components-carousel",
+      "name": "Carousel",
+      "path": "./src/components/Carousel/stories/Carousel.stories.tsx",
+      "import": "import { Carousel, ExampleMatrix } from 'ui-components';\nimport { colorSurface, colorTextPrimary, colorSurfaceSunken, colorSurfaceElevated } from 'ui-theme/colors';",
+      "stories": {
+        "components-carousel--showcase": {
+          "id": "components-carousel--showcase",
+          "name": "Variants and orientations",
+          "snippet": "const Showcase = () => (\n  <ExampleMatrix\n    label=\"Carousel look and direction\"\n    rowHeading=\"Variant\"\n    rows={['default', 'bordered'] as const}\n    columns={['horizontal', 'vertical'] as const}\n    cell={(variant, orientation) => (\n      <div style={{ width: '16rem' }}>\n        <Carousel slides={slides} variant={variant} orientation={orientation} aria-label=\"Workspace updates\" />\n      </div>\n    )}\n  />\n);",
+          "template": [
+            "const Showcase = () => (\n  <ExampleMatrix\n    label=\"Carousel look and direction\"\n    rowHeading=\"Variant\"\n    rows={['default', 'bordered'] as const}\n    columns={['horizontal', 'vertical'] as const}\n    cell={(variant, orientation) => (\n      <div style={{ width: '16rem' }}>\n        <Carousel slides={slides} variant={variant} orientation={orientation} aria-label=\"Workspace updates\" />\n      </div>\n    )}\n  />\n);"
+          ]
+        },
+        "components-carousel--default": {
+          "id": "components-carousel--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <Carousel\n    slides={[\n      {\n        name: 'promo',\n        content: () => (\n          <div style={{ padding: 24, background: colorSurface, color: colorTextPrimary }}>Promotional content</div>\n        ),\n      },\n      {\n        name: 'guides',\n        content: () => (\n          <div style={{ padding: 24, background: colorSurfaceSunken, color: colorTextPrimary }}>Docs and guides</div>\n        ),\n      },\n      {\n        name: 'launch',\n        content: () => (\n          <div style={{ padding: 24, background: colorSurfaceElevated, color: colorTextPrimary }}>Launch checklist</div>\n        ),\n      },\n    ]}\n    aria-label=\"Announcements\"\n  />\n);",
+          "template": [
+            "const Default = () => (\n  <Carousel",
+            {
+              "kind": "attr",
+              "arg": "slides",
+              "text": "\n    slides={[\n      {\n        name: 'promo',\n        content: () => (\n          <div style={{ padding: 24, background: colorSurface, color: colorTextPrimary }}>Promotional content</div>\n        ),\n      },\n      {\n        name: 'guides',\n        content: () => (\n          <div style={{ padding: 24, background: colorSurfaceSunken, color: colorTextPrimary }}>Docs and guides</div>\n        ),\n      },\n      {\n        name: 'launch',\n        content: () => (\n          <div style={{ padding: 24, background: colorSurfaceElevated, color: colorTextPrimary }}>Launch checklist</div>\n        ),\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Announcements\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "slides",
+                "aria-label"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-carousel--bordered": {
+          "id": "components-carousel--bordered",
+          "name": "Bordered",
+          "snippet": "const Bordered = () => (\n  <Carousel\n    slides={[\n      {\n        name: 'promo',\n        content: () => (\n          <div style={{ padding: 24, background: colorSurface, color: colorTextPrimary }}>Promotional content</div>\n        ),\n      },\n      {\n        name: 'guides',\n        content: () => (\n          <div style={{ padding: 24, background: colorSurfaceSunken, color: colorTextPrimary }}>Docs and guides</div>\n        ),\n      },\n      {\n        name: 'launch',\n        content: () => (\n          <div style={{ padding: 24, background: colorSurfaceElevated, color: colorTextPrimary }}>Launch checklist</div>\n        ),\n      },\n    ]}\n    aria-label=\"Announcements\"\n    variant=\"bordered\"\n  />\n);",
+          "template": [
+            "const Bordered = () => (\n  <Carousel",
+            {
+              "kind": "attr",
+              "arg": "slides",
+              "text": "\n    slides={[\n      {\n        name: 'promo',\n        content: () => (\n          <div style={{ padding: 24, background: colorSurface, color: colorTextPrimary }}>Promotional content</div>\n        ),\n      },\n      {\n        name: 'guides',\n        content: () => (\n          <div style={{ padding: 24, background: colorSurfaceSunken, color: colorTextPrimary }}>Docs and guides</div>\n        ),\n      },\n      {\n        name: 'launch',\n        content: () => (\n          <div style={{ padding: 24, background: colorSurfaceElevated, color: colorTextPrimary }}>Launch checklist</div>\n        ),\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Announcements\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"bordered\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "slides",
+                "aria-label",
+                "variant"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-carousel--disabled-fieldset": {
+          "id": "components-carousel--disabled-fieldset",
+          "name": "Disabled Fieldset",
+          "snippet": "const DisabledFieldset = () => <fieldset disabled>\n  <legend>Updates</legend>\n  <Carousel\n    slides={[\n      {\n        name: 'promo',\n        content: () => (\n          <div style={{ padding: 24, background: colorSurface, color: colorTextPrimary }}>Promotional content</div>\n        ),\n      },\n      {\n        name: 'guides',\n        content: () => (\n          <div style={{ padding: 24, background: colorSurfaceSunken, color: colorTextPrimary }}>Docs and guides</div>\n        ),\n      },\n      {\n        name: 'launch',\n        content: () => (\n          <div style={{ padding: 24, background: colorSurfaceElevated, color: colorTextPrimary }}>Launch checklist</div>\n        ),\n      },\n    ]}\n    aria-label=\"Announcements\"\n    autoRotate\n  />\n</fieldset>;",
+          "template": [
+            "const DisabledFieldset = () => <fieldset disabled>\n  <legend>Updates</legend>\n  <Carousel",
+            {
+              "kind": "attr",
+              "arg": "slides",
+              "text": "\n    slides={[\n      {\n        name: 'promo',\n        content: () => (\n          <div style={{ padding: 24, background: colorSurface, color: colorTextPrimary }}>Promotional content</div>\n        ),\n      },\n      {\n        name: 'guides',\n        content: () => (\n          <div style={{ padding: 24, background: colorSurfaceSunken, color: colorTextPrimary }}>Docs and guides</div>\n        ),\n      },\n      {\n        name: 'launch',\n        content: () => (\n          <div style={{ padding: 24, background: colorSurfaceElevated, color: colorTextPrimary }}>Launch checklist</div>\n        ),\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Announcements\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "autoRotate",
+              "text": "\n    autoRotate",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "slides",
+                "aria-label",
+                "autoRotate"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</fieldset>;"
+          ]
+        },
+        "components-carousel--localized-controls": {
+          "id": "components-carousel--localized-controls",
+          "name": "Localized Controls",
+          "snippet": "const LocalizedControls = () => (\n  <Carousel\n    slides={[\n      {\n        name: 'promo',\n        content: () => (\n          <div style={{ padding: 24, background: colorSurface, color: colorTextPrimary }}>Promotional content</div>\n        ),\n      },\n      {\n        name: 'guides',\n        content: () => (\n          <div style={{ padding: 24, background: colorSurfaceSunken, color: colorTextPrimary }}>Docs and guides</div>\n        ),\n      },\n      {\n        name: 'launch',\n        content: () => (\n          <div style={{ padding: 24, background: colorSurfaceElevated, color: colorTextPrimary }}>Launch checklist</div>\n        ),\n      },\n    ]}\n    aria-label=\"Anuncios\"\n    variant=\"bordered\"\n    autoRotate\n    previousLabel=\"Anterior\"\n    nextLabel=\"Siguiente\"\n    startRotationLabel=\"Iniciar rotación\"\n    stopRotationLabel=\"Detener rotación\"\n  />\n);",
+          "template": [
+            "const LocalizedControls = () => (\n  <Carousel",
+            {
+              "kind": "attr",
+              "arg": "slides",
+              "text": "\n    slides={[\n      {\n        name: 'promo',\n        content: () => (\n          <div style={{ padding: 24, background: colorSurface, color: colorTextPrimary }}>Promotional content</div>\n        ),\n      },\n      {\n        name: 'guides',\n        content: () => (\n          <div style={{ padding: 24, background: colorSurfaceSunken, color: colorTextPrimary }}>Docs and guides</div>\n        ),\n      },\n      {\n        name: 'launch',\n        content: () => (\n          <div style={{ padding: 24, background: colorSurfaceElevated, color: colorTextPrimary }}>Launch checklist</div>\n        ),\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Anuncios\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"bordered\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "autoRotate",
+              "text": "\n    autoRotate",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "previousLabel",
+              "text": "\n    previousLabel=\"Anterior\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "nextLabel",
+              "text": "\n    nextLabel=\"Siguiente\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "startRotationLabel",
+              "text": "\n    startRotationLabel=\"Iniciar rotación\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "stopRotationLabel",
+              "text": "\n    stopRotationLabel=\"Detener rotación\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "slides",
+                "aria-label",
+                "variant",
+                "autoRotate",
+                "previousLabel",
+                "nextLabel",
+                "startRotationLabel",
+                "stopRotationLabel"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-carousel--vertical": {
+          "id": "components-carousel--vertical",
+          "name": "Vertical",
+          "snippet": "const Vertical = () => (\n  <Carousel\n    slides={[\n      {\n        name: 'promo',\n        content: () => (\n          <div style={{ padding: 24, background: colorSurface, color: colorTextPrimary }}>Promotional content</div>\n        ),\n      },\n      {\n        name: 'guides',\n        content: () => (\n          <div style={{ padding: 24, background: colorSurfaceSunken, color: colorTextPrimary }}>Docs and guides</div>\n        ),\n      },\n      {\n        name: 'launch',\n        content: () => (\n          <div style={{ padding: 24, background: colorSurfaceElevated, color: colorTextPrimary }}>Launch checklist</div>\n        ),\n      },\n    ]}\n    aria-label=\"Announcements\"\n    orientation=\"vertical\"\n    variant=\"bordered\"\n  />\n);",
+          "template": [
+            "const Vertical = () => (\n  <Carousel",
+            {
+              "kind": "attr",
+              "arg": "slides",
+              "text": "\n    slides={[\n      {\n        name: 'promo',\n        content: () => (\n          <div style={{ padding: 24, background: colorSurface, color: colorTextPrimary }}>Promotional content</div>\n        ),\n      },\n      {\n        name: 'guides',\n        content: () => (\n          <div style={{ padding: 24, background: colorSurfaceSunken, color: colorTextPrimary }}>Docs and guides</div>\n        ),\n      },\n      {\n        name: 'launch',\n        content: () => (\n          <div style={{ padding: 24, background: colorSurfaceElevated, color: colorTextPrimary }}>Launch checklist</div>\n        ),\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Announcements\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "orientation",
+              "text": "\n    orientation=\"vertical\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"bordered\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "slides",
+                "aria-label",
+                "orientation",
+                "variant"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-carousel--inverted": {
+          "id": "components-carousel--inverted",
+          "name": "Inverted",
+          "snippet": "const Inverted = () => (\n  <Carousel\n    slides={[\n      {\n        name: 'promo',\n        content: () => (\n          <div style={{ padding: 24, background: colorSurface, color: colorTextPrimary }}>Promotional content</div>\n        ),\n      },\n      {\n        name: 'guides',\n        content: () => (\n          <div style={{ padding: 24, background: colorSurfaceSunken, color: colorTextPrimary }}>Docs and guides</div>\n        ),\n      },\n      {\n        name: 'launch',\n        content: () => (\n          <div style={{ padding: 24, background: colorSurfaceElevated, color: colorTextPrimary }}>Launch checklist</div>\n        ),\n      },\n    ]}\n    aria-label=\"Announcements\"\n    invertAnimation\n    variant=\"bordered\"\n  />\n);",
+          "template": [
+            "const Inverted = () => (\n  <Carousel",
+            {
+              "kind": "attr",
+              "arg": "slides",
+              "text": "\n    slides={[\n      {\n        name: 'promo',\n        content: () => (\n          <div style={{ padding: 24, background: colorSurface, color: colorTextPrimary }}>Promotional content</div>\n        ),\n      },\n      {\n        name: 'guides',\n        content: () => (\n          <div style={{ padding: 24, background: colorSurfaceSunken, color: colorTextPrimary }}>Docs and guides</div>\n        ),\n      },\n      {\n        name: 'launch',\n        content: () => (\n          <div style={{ padding: 24, background: colorSurfaceElevated, color: colorTextPrimary }}>Launch checklist</div>\n        ),\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Announcements\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "invertAnimation",
+              "text": "\n    invertAnimation",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"bordered\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "slides",
+                "aria-label",
+                "invertAnimation",
+                "variant"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-carousel--light-mode": {
+          "id": "components-carousel--light-mode",
+          "name": "Light Mode",
+          "snippet": "const LightMode = () => (\n  <Carousel\n    slides={[\n      {\n        name: 'promo',\n        content: () => (\n          <div style={{ padding: 24, background: colorSurface, color: colorTextPrimary }}>Promotional content</div>\n        ),\n      },\n      {\n        name: 'guides',\n        content: () => (\n          <div style={{ padding: 24, background: colorSurfaceSunken, color: colorTextPrimary }}>Docs and guides</div>\n        ),\n      },\n      {\n        name: 'launch',\n        content: () => (\n          <div style={{ padding: 24, background: colorSurfaceElevated, color: colorTextPrimary }}>Launch checklist</div>\n        ),\n      },\n    ]}\n    aria-label=\"Announcements\"\n  />\n);",
+          "template": [
+            "const LightMode = () => (\n  <Carousel",
+            {
+              "kind": "attr",
+              "arg": "slides",
+              "text": "\n    slides={[\n      {\n        name: 'promo',\n        content: () => (\n          <div style={{ padding: 24, background: colorSurface, color: colorTextPrimary }}>Promotional content</div>\n        ),\n      },\n      {\n        name: 'guides',\n        content: () => (\n          <div style={{ padding: 24, background: colorSurfaceSunken, color: colorTextPrimary }}>Docs and guides</div>\n        ),\n      },\n      {\n        name: 'launch',\n        content: () => (\n          <div style={{ padding: 24, background: colorSurfaceElevated, color: colorTextPrimary }}>Launch checklist</div>\n        ),\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Announcements\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "slides",
+                "aria-label"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-carousel--dark-mode": {
+          "id": "components-carousel--dark-mode",
+          "name": "Dark Mode",
+          "snippet": "const DarkMode = () => (\n  <Carousel\n    slides={[\n      {\n        name: 'promo',\n        content: () => (\n          <div style={{ padding: 24, background: colorSurface, color: colorTextPrimary }}>Promotional content</div>\n        ),\n      },\n      {\n        name: 'guides',\n        content: () => (\n          <div style={{ padding: 24, background: colorSurfaceSunken, color: colorTextPrimary }}>Docs and guides</div>\n        ),\n      },\n      {\n        name: 'launch',\n        content: () => (\n          <div style={{ padding: 24, background: colorSurfaceElevated, color: colorTextPrimary }}>Launch checklist</div>\n        ),\n      },\n    ]}\n    aria-label=\"Announcements\"\n  />\n);",
+          "template": [
+            "const DarkMode = () => (\n  <Carousel",
+            {
+              "kind": "attr",
+              "arg": "slides",
+              "text": "\n    slides={[\n      {\n        name: 'promo',\n        content: () => (\n          <div style={{ padding: 24, background: colorSurface, color: colorTextPrimary }}>Promotional content</div>\n        ),\n      },\n      {\n        name: 'guides',\n        content: () => (\n          <div style={{ padding: 24, background: colorSurfaceSunken, color: colorTextPrimary }}>Docs and guides</div>\n        ),\n      },\n      {\n        name: 'launch',\n        content: () => (\n          <div style={{ padding: 24, background: colorSurfaceElevated, color: colorTextPrimary }}>Launch checklist</div>\n        ),\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Announcements\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "slides",
+                "aria-label"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,1081 @@
+{
+  "components": {
+    "base-baseslider": {
+      "id": "base-baseslider",
+      "path": "./src/components/BaseSlider/stories/BaseSlider.stories.tsx",
+      "name": "BaseSlider",
+      "description": "Unstyled accessible slider primitive.\n\nOwns all ARIA responsibilities for the slider pattern:\nhttps://www.w3.org/WAI/ARIA/apg/patterns/slider/\n\n- Native `<input type=\"range\">` — keyboard arrow keys adjust value,\n  Home/End set min/max.\n- Native value, min and max supply the accessible value and bounds.\n- Mirrors `disabled` onto `aria-disabled` for screen reader announcements.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "BaseSlider",
+        "exportName": "BaseSlider",
+        "filePath": "src/components/BaseSlider/BaseSlider.tsx",
+        "props": {
+          "min": {
+            "name": "min",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Minimum value.",
+            "defaultValue": {
+              "value": "0"
+            },
+            "parent": {
+              "name": "BaseSliderProps",
+              "fileName": "src/components/BaseSlider/BaseSlider.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSliderProps",
+                "fileName": "src/components/BaseSlider/BaseSlider.tsx"
+              }
+            ]
+          },
+          "max": {
+            "name": "max",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Maximum value.",
+            "defaultValue": {
+              "value": "100"
+            },
+            "parent": {
+              "name": "BaseSliderProps",
+              "fileName": "src/components/BaseSlider/BaseSlider.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSliderProps",
+                "fileName": "src/components/BaseSlider/BaseSlider.tsx"
+              }
+            ]
+          },
+          "value": {
+            "name": "value",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Controlled current value. Omit (or pass `defaultValue`) for uncontrolled usage.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseSliderProps",
+              "fileName": "src/components/BaseSlider/BaseSlider.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSliderProps",
+                "fileName": "src/components/BaseSlider/BaseSlider.tsx"
+              }
+            ]
+          },
+          "defaultValue": {
+            "name": "defaultValue",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Initial uncontrolled value and native form-reset default. When omitted in uncontrolled mode, the browser applies\nthe native range default (50 with the default min, max, and step).",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseSliderProps",
+              "fileName": "src/components/BaseSlider/BaseSlider.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSliderProps",
+                "fileName": "src/components/BaseSlider/BaseSlider.tsx"
+              }
+            ]
+          },
+          "step": {
+            "name": "step",
+            "required": false,
+            "type": {
+              "name": "number | \"any\" | undefined"
+            },
+            "description": "Step granularity. Use `'any'` for continuous.",
+            "defaultValue": {
+              "value": "1"
+            },
+            "parent": {
+              "name": "BaseSliderProps",
+              "fileName": "src/components/BaseSlider/BaseSlider.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSliderProps",
+                "fileName": "src/components/BaseSlider/BaseSlider.tsx"
+              }
+            ]
+          },
+          "disabled": {
+            "name": "disabled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Disables the slider.\nSets both the native `disabled` attribute and `aria-disabled`.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "BaseSliderProps",
+              "fileName": "src/components/BaseSlider/BaseSlider.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSliderProps",
+                "fileName": "src/components/BaseSlider/BaseSlider.tsx"
+              }
+            ]
+          },
+          "readOnly": {
+            "name": "readOnly",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Prevents user edits while retaining focus and native form participation.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "BaseSliderProps",
+              "fileName": "src/components/BaseSlider/BaseSlider.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSliderProps",
+                "fileName": "src/components/BaseSlider/BaseSlider.tsx"
+              }
+            ]
+          },
+          "aria-valuetext": {
+            "name": "aria-valuetext",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Human-readable text for the current value announced to screen readers.\nE.g. \"50 miles\" instead of just \"50\".",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseSliderProps",
+              "fileName": "src/components/BaseSlider/BaseSlider.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSliderProps",
+                "fileName": "src/components/BaseSlider/BaseSlider.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "Inline styles — forwarded directly to the underlying `<input>`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseSliderProps",
+              "fileName": "src/components/BaseSlider/BaseSlider.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSliderProps",
+                "fileName": "src/components/BaseSlider/BaseSlider.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS class appended to the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseSliderProps",
+              "fileName": "src/components/BaseSlider/BaseSlider.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSliderProps",
+                "fileName": "src/components/BaseSlider/BaseSlider.tsx"
+              }
+            ]
+          },
+          "id": {
+            "name": "id",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "HTML `id` attribute.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseSliderProps",
+              "fileName": "src/components/BaseSlider/BaseSlider.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSliderProps",
+                "fileName": "src/components/BaseSlider/BaseSlider.tsx"
+              }
+            ]
+          },
+          "name": {
+            "name": "name",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "HTML `name` attribute.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseSliderProps",
+              "fileName": "src/components/BaseSlider/BaseSlider.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSliderProps",
+                "fileName": "src/components/BaseSlider/BaseSlider.tsx"
+              }
+            ]
+          },
+          "form": {
+            "name": "form",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Associates the input with a `<form>` by ID.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseSliderProps",
+              "fileName": "src/components/BaseSlider/BaseSlider.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSliderProps",
+                "fileName": "src/components/BaseSlider/BaseSlider.tsx"
+              }
+            ]
+          },
+          "tabIndex": {
+            "name": "tabIndex",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Tab index override.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseSliderProps",
+              "fileName": "src/components/BaseSlider/BaseSlider.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSliderProps",
+                "fileName": "src/components/BaseSlider/BaseSlider.tsx"
+              }
+            ]
+          },
+          "onChange": {
+            "name": "onChange",
+            "required": false,
+            "type": {
+              "name": "ChangeEventHandler<HTMLInputElement>"
+            },
+            "description": "Native change handler.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseSliderProps",
+              "fileName": "src/components/BaseSlider/BaseSlider.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSliderProps",
+                "fileName": "src/components/BaseSlider/BaseSlider.tsx"
+              }
+            ]
+          },
+          "onInput": {
+            "name": "onInput",
+            "required": false,
+            "type": {
+              "name": "FormEventHandler<HTMLInputElement>"
+            },
+            "description": "Native input handler.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseSliderProps",
+              "fileName": "src/components/BaseSlider/BaseSlider.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSliderProps",
+                "fileName": "src/components/BaseSlider/BaseSlider.tsx"
+              }
+            ]
+          },
+          "onClick": {
+            "name": "onClick",
+            "required": false,
+            "type": {
+              "name": "MouseEventHandler<HTMLInputElement>"
+            },
+            "description": "Native click handler.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseSliderProps",
+              "fileName": "src/components/BaseSlider/BaseSlider.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSliderProps",
+                "fileName": "src/components/BaseSlider/BaseSlider.tsx"
+              }
+            ]
+          },
+          "onKeyDown": {
+            "name": "onKeyDown",
+            "required": false,
+            "type": {
+              "name": "KeyboardEventHandler<HTMLInputElement>"
+            },
+            "description": "Native keydown handler.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseSliderProps",
+              "fileName": "src/components/BaseSlider/BaseSlider.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSliderProps",
+                "fileName": "src/components/BaseSlider/BaseSlider.tsx"
+              }
+            ]
+          },
+          "onFocus": {
+            "name": "onFocus",
+            "required": false,
+            "type": {
+              "name": "FocusEventHandler<HTMLInputElement>"
+            },
+            "description": "Native focus handler.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseSliderProps",
+              "fileName": "src/components/BaseSlider/BaseSlider.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSliderProps",
+                "fileName": "src/components/BaseSlider/BaseSlider.tsx"
+              }
+            ]
+          },
+          "onBlur": {
+            "name": "onBlur",
+            "required": false,
+            "type": {
+              "name": "FocusEventHandler<HTMLInputElement>"
+            },
+            "description": "Native blur handler.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseSliderProps",
+              "fileName": "src/components/BaseSlider/BaseSlider.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSliderProps",
+                "fileName": "src/components/BaseSlider/BaseSlider.tsx"
+              }
+            ]
+          },
+          "aria-label": {
+            "name": "aria-label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseSliderProps",
+              "fileName": "src/components/BaseSlider/BaseSlider.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSliderProps",
+                "fileName": "src/components/BaseSlider/BaseSlider.tsx"
+              }
+            ]
+          },
+          "aria-labelledby": {
+            "name": "aria-labelledby",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseSliderProps",
+              "fileName": "src/components/BaseSlider/BaseSlider.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSliderProps",
+                "fileName": "src/components/BaseSlider/BaseSlider.tsx"
+              }
+            ]
+          },
+          "aria-describedby": {
+            "name": "aria-describedby",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseSliderProps",
+              "fileName": "src/components/BaseSlider/BaseSlider.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSliderProps",
+                "fileName": "src/components/BaseSlider/BaseSlider.tsx"
+              }
+            ]
+          },
+          "aria-invalid": {
+            "name": "aria-invalid",
+            "required": false,
+            "type": {
+              "name": "boolean | \"true\" | \"false\" | \"grammar\" | \"spelling\" | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseSliderProps",
+              "fileName": "src/components/BaseSlider/BaseSlider.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSliderProps",
+                "fileName": "src/components/BaseSlider/BaseSlider.tsx"
+              }
+            ]
+          },
+          "aria-orientation": {
+            "name": "aria-orientation",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"horizontal\" | \"vertical\"",
+              "value": [
+                {
+                  "value": "\"horizontal\""
+                },
+                {
+                  "value": "\"vertical\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseSliderProps",
+              "fileName": "src/components/BaseSlider/BaseSlider.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSliderProps",
+                "fileName": "src/components/BaseSlider/BaseSlider.tsx"
+              }
+            ]
+          },
+          "onHoverStart": {
+            "name": "onHoverStart",
+            "required": false,
+            "type": {
+              "name": "(e: HoverEvent) => void"
+            },
+            "description": "Called when a hover interaction starts (filtered on touch devices).",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseSliderProps",
+              "fileName": "src/components/BaseSlider/BaseSlider.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSliderProps",
+                "fileName": "src/components/BaseSlider/BaseSlider.tsx"
+              }
+            ]
+          },
+          "onHoverEnd": {
+            "name": "onHoverEnd",
+            "required": false,
+            "type": {
+              "name": "(e: HoverEvent) => void"
+            },
+            "description": "Called when a hover interaction ends.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseSliderProps",
+              "fileName": "src/components/BaseSlider/BaseSlider.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSliderProps",
+                "fileName": "src/components/BaseSlider/BaseSlider.tsx"
+              }
+            ]
+          },
+          "onHoverChange": {
+            "name": "onHoverChange",
+            "required": false,
+            "type": {
+              "name": "(isHovering: boolean) => void"
+            },
+            "description": "Called when the hover state changes.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseSliderProps",
+              "fileName": "src/components/BaseSlider/BaseSlider.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSliderProps",
+                "fileName": "src/components/BaseSlider/BaseSlider.tsx"
+              }
+            ]
+          },
+          "onFocusChange": {
+            "name": "onFocusChange",
+            "required": false,
+            "type": {
+              "name": "(isFocused: boolean) => void"
+            },
+            "description": "Called when the focus state changes.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseSliderProps",
+              "fileName": "src/components/BaseSlider/BaseSlider.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSliderProps",
+                "fileName": "src/components/BaseSlider/BaseSlider.tsx"
+              }
+            ]
+          },
+          "onFocusVisibleChange": {
+            "name": "onFocusVisibleChange",
+            "required": false,
+            "type": {
+              "name": "(isFocusVisible: boolean) => void"
+            },
+            "description": "Called when focus-visible state changes (keyboard vs pointer focus).",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseSliderProps",
+              "fileName": "src/components/BaseSlider/BaseSlider.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSliderProps",
+                "fileName": "src/components/BaseSlider/BaseSlider.tsx"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLInputElement> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/utilities/forwardRef/index.ts"
+              }
+            ]
+          },
+          "key": {
+            "name": "key",
+            "required": false,
+            "type": {
+              "name": "Key | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Attributes",
+              "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Attributes",
+                "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "min": {
+          "name": "min",
+          "description": "Minimum value.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "0"
+            }
+          }
+        },
+        "max": {
+          "name": "max",
+          "description": "Maximum value.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "100"
+            }
+          }
+        },
+        "value": {
+          "name": "value",
+          "description": "Controlled current value. Omit (or pass `defaultValue`) for uncontrolled usage.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "defaultValue": {
+          "name": "defaultValue",
+          "description": "Initial uncontrolled value and native form-reset default. When omitted in uncontrolled mode, the browser applies\nthe native range default (50 with the default min, max, and step).",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "step": {
+          "name": "step",
+          "description": "Step granularity. Use `'any'` for continuous.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "number | \"any\" | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "number | \"any\" | undefined"
+            },
+            "defaultValue": {
+              "summary": "1"
+            }
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "description": "Disables the slider.\nSets both the native `disabled` attribute and `aria-disabled`.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "readOnly": {
+          "name": "readOnly",
+          "description": "Prevents user edits while retaining focus and native form participation.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "aria-valuetext": {
+          "name": "aria-valuetext",
+          "description": "Human-readable text for the current value announced to screen readers.\nE.g. \"50 miles\" instead of just \"50\".",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "Inline styles — forwarded directly to the underlying `<input>`.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "CSS class appended to the root element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "id": {
+          "name": "id",
+          "description": "HTML `id` attribute.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "name": {
+          "name": "name",
+          "description": "HTML `name` attribute.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "form": {
+          "name": "form",
+          "description": "Associates the input with a `<form>` by ID.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "tabIndex": {
+          "name": "tabIndex",
+          "description": "Tab index override.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "onChange": {
+          "name": "onChange",
+          "description": "Native change handler.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ChangeEventHandler<HTMLInputElement>"
+          },
+          "table": {
+            "type": {
+              "summary": "ChangeEventHandler<HTMLInputElement>"
+            }
+          }
+        },
+        "onInput": {
+          "name": "onInput",
+          "description": "Native input handler.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "FormEventHandler<HTMLInputElement>"
+          },
+          "table": {
+            "type": {
+              "summary": "FormEventHandler<HTMLInputElement>"
+            }
+          }
+        },
+        "onClick": {
+          "name": "onClick",
+          "description": "Native click handler.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "MouseEventHandler<HTMLInputElement>"
+          },
+          "table": {
+            "type": {
+              "summary": "MouseEventHandler<HTMLInputElement>"
+            }
+          }
+        },
+        "onKeyDown": {
+          "name": "onKeyDown",
+          "description": "Native keydown handler.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "KeyboardEventHandler<HTMLInputElement>"
+          },
+          "table": {
+            "type": {
+              "summary": "KeyboardEventHandler<HTMLInputElement>"
+            }
+          }
+        },
+        "onFocus": {
+          "name": "onFocus",
+          "description": "Native focus handler.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "FocusEventHandler<HTMLInputElement>"
+          },
+          "table": {
+            "type": {
+              "summary": "FocusEventHandler<HTMLInputElement>"
+            }
+          }
+        },
+        "onBlur": {
+          "name": "onBlur",
+          "description": "Native blur handler.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "FocusEventHandler<HTMLInputElement>"
+          },
+          "table": {
+            "type": {
+              "summary": "FocusEventHandler<HTMLInputElement>"
+            }
+          }
+        },
+        "aria-label": {
+          "name": "aria-label",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-labelledby": {
+          "name": "aria-labelledby",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-describedby": {
+          "name": "aria-describedby",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-invalid": {
+          "name": "aria-invalid",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "boolean | \"true\" | \"false\" | \"grammar\" | \"spelling\" | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean | \"true\" | \"false\" | \"grammar\" | \"spelling\" | undefined"
+            }
+          }
+        },
+        "aria-orientation": {
+          "name": "aria-orientation",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"horizontal\" | \"vertical\"",
+            "name": "enum",
+            "value": [
+              "horizontal",
+              "vertical"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"horizontal\" | \"vertical\""
+            }
+          }
+        },
+        "onHoverStart": {
+          "name": "onHoverStart",
+          "description": "Called when a hover interaction starts (filtered on touch devices).",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(e: HoverEvent) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(e: HoverEvent) => void"
+            }
+          }
+        },
+        "onHoverEnd": {
+          "name": "onHoverEnd",
+          "description": "Called when a hover interaction ends.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(e: HoverEvent) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(e: HoverEvent) => void"
+            }
+          }
+        },
+        "onHoverChange": {
+          "name": "onHoverChange",
+          "description": "Called when the hover state changes.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(isHovering: boolean) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(isHovering: boolean) => void"
+            }
+          }
+        },
+        "onFocusChange": {
+          "name": "onFocusChange",
+          "description": "Called when the focus state changes.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(isFocused: boolean) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(isFocused: boolean) => void"
+            }
+          }
+        },
+        "onFocusVisibleChange": {
+          "name": "onFocusVisibleChange",
+          "description": "Called when focus-visible state changes (keyboard vs pointer focus).",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(isFocusVisible: boolean) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(isFocusVisible: boolean) => void"
+            }
+          }
+        },
+        "ref": {
+          "name": "ref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLInputElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLInputElement> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

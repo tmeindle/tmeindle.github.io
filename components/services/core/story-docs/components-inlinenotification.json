@@ -1,0 +1,77 @@
+{
+  "components": {
+    "components-inlinenotification": {
+      "id": "components-inlinenotification",
+      "name": "InlineNotification",
+      "path": "./src/components/InlineNotification/stories/InlineNotification.stories.tsx",
+      "import": "import { Button, FlexLayout, InlineNotification } from 'ui-components';",
+      "stories": {
+        "components-inlinenotification--showcase": {
+          "id": "components-inlinenotification--showcase",
+          "name": "Notification variants",
+          "snippet": "const Showcase = () => (\n  <FlexLayout direction=\"column\" gap=\"md\">\n    <InlineNotification title={() => 'Report scheduled'}>\n      We’ll email you when the export is ready.\n    </InlineNotification>\n    <InlineNotification variant=\"success\" title={() => 'Changes saved'}>\n      Your team can now see the updated report.\n    </InlineNotification>\n    <InlineNotification variant=\"warning\" title={() => 'Storage almost full'}>\n      You have 250 MB left. Archive old reports to free up space.\n    </InlineNotification>\n    <InlineNotification variant=\"error\" title={() => 'Upload failed'}>\n      The file exceeds the 10 MB limit. Choose a smaller file.\n    </InlineNotification>\n  </FlexLayout>\n);",
+          "template": [
+            "const Showcase = () => (\n  <FlexLayout direction=\"column\" gap=\"md\">\n    <InlineNotification title={() => 'Report scheduled'}>\n      We’ll email you when the export is ready.\n    </InlineNotification>\n    <InlineNotification variant=\"success\" title={() => 'Changes saved'}>\n      Your team can now see the updated report.\n    </InlineNotification>\n    <InlineNotification variant=\"warning\" title={() => 'Storage almost full'}>\n      You have 250 MB left. Archive old reports to free up space.\n    </InlineNotification>\n    <InlineNotification variant=\"error\" title={() => 'Upload failed'}>\n      The file exceeds the 10 MB limit. Choose a smaller file.\n    </InlineNotification>\n  </FlexLayout>\n);"
+          ]
+        },
+        "components-inlinenotification--default": {
+          "id": "components-inlinenotification--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <InlineNotification variant=\"info\" politeness=\"polite\">\n    Changes are saved automatically.\n  </InlineNotification>\n);",
+          "template": [
+            "const Default = () => (\n  <InlineNotification",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"info\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "politeness",
+              "text": " politeness=\"polite\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "politeness",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Changes are saved automatically.",
+              "space": "\n    "
+            },
+            "\n  </InlineNotification>\n);"
+          ]
+        },
+        "components-inlinenotification--with-retry": {
+          "id": "components-inlinenotification--with-retry",
+          "name": "With Retry",
+          "snippet": "const WithRetry = () => <RetryExample />;",
+          "template": [
+            "const WithRetry = () => <RetryExample />;"
+          ]
+        },
+        "components-inlinenotification--dismissible": {
+          "id": "components-inlinenotification--dismissible",
+          "name": "Dismissible",
+          "snippet": "const Dismissible = () => <DismissibleExample />;",
+          "template": [
+            "const Dismissible = () => <DismissibleExample />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,160 @@
+{
+  "components": {
+    "components-contextmenu": {
+      "id": "components-contextmenu",
+      "name": "ContextMenu",
+      "path": "./src/components/ContextMenu/stories/ContextMenu.stories.tsx",
+      "import": "import { Button, ContextMenu, Example, ExampleGrid } from 'ui-components';\nimport { menuItem, subMenu, menuSeparator, menuItemCheckbox } from '../../Menu';",
+      "stories": {
+        "components-contextmenu--showcase": {
+          "id": "components-contextmenu--showcase",
+          "name": "File actions",
+          "snippet": "const Showcase = () => <ExampleGrid>\n  <Example title=\"Document actions\">\n    <FileActions\n      items={[\n        menuItem({ name: 'rename', content: 'Rename' }),\n        subMenu({\n          name: 'move',\n          content: 'Move to',\n          items: [menuItem({ name: 'archive', content: 'Archive' }), menuItem({ name: 'drafts', content: 'Drafts' })],\n        }),\n        menuSeparator(),\n        menuItemCheckbox({ name: 'starred', content: 'Starred' }),\n      ]}\n      trigger={(props) => (\n        <div\n          {...props}\n          role=\"group\"\n          aria-label=\"Project brief\"\n          style={{ padding: '1.5rem', border: '1px solid var(--ui-color-border)', borderRadius: '0.5rem' }}\n        >\n          <strong>Project brief</strong>\n          <p>Right-click or focus this card and press Shift+F10 for file actions.</p>\n        </div>\n      )}\n    />\n  </Example>\n  <Example title=\"Unavailable actions\">\n    <ContextMenu\n      items={[\n        menuItem({ name: 'rename', content: 'Rename' }),\n        subMenu({\n          name: 'move',\n          content: 'Move to',\n          items: [menuItem({ name: 'archive', content: 'Archive' }), menuItem({ name: 'drafts', content: 'Drafts' })],\n        }),\n        menuSeparator(),\n        menuItemCheckbox({ name: 'starred', content: 'Starred' }),\n      ]}\n      isDisabled\n      trigger={(props) => (\n        <div {...props} role=\"group\" aria-label=\"Archived budget\">\n          <strong>Archived budget</strong>\n          <p>This archive is read-only.</p>\n        </div>\n      )}\n    />\n  </Example>\n</ExampleGrid>;",
+          "template": [
+            "const Showcase = () => <ExampleGrid>\n  <Example title=\"Document actions\">\n    <FileActions",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n      items={[\n        menuItem({ name: 'rename', content: 'Rename' }),\n        subMenu({\n          name: 'move',\n          content: 'Move to',\n          items: [menuItem({ name: 'archive', content: 'Archive' }), menuItem({ name: 'drafts', content: 'Drafts' })],\n        }),\n        menuSeparator(),\n        menuItemCheckbox({ name: 'starred', content: 'Starred' }),\n      ]}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "trigger",
+              "text": "\n      trigger={(props) => (\n        <div\n          {...props}\n          role=\"group\"\n          aria-label=\"Project brief\"\n          style={{ padding: '1.5rem', border: '1px solid var(--ui-color-border)', borderRadius: '0.5rem' }}\n        >\n          <strong>Project brief</strong>\n          <p>Right-click or focus this card and press Shift+F10 for file actions.</p>\n        </div>\n      )}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items",
+                "trigger"
+              ],
+              "separator": "\n      ",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n    />\n  </Example>\n  <Example title=\"Unavailable actions\">\n    <ContextMenu",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n      items={[\n        menuItem({ name: 'rename', content: 'Rename' }),\n        subMenu({\n          name: 'move',\n          content: 'Move to',\n          items: [menuItem({ name: 'archive', content: 'Archive' }), menuItem({ name: 'drafts', content: 'Drafts' })],\n        }),\n        menuSeparator(),\n        menuItemCheckbox({ name: 'starred', content: 'Starred' }),\n      ]}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "isDisabled",
+                "trigger",
+                "items"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n      isDisabled\n      trigger={(props) => (\n        <div {...props} role=\"group\" aria-label=\"Archived budget\">\n          <strong>Archived budget</strong>\n          <p>This archive is read-only.</p>\n        </div>\n      )}\n    />\n  </Example>\n</ExampleGrid>;"
+          ]
+        },
+        "components-contextmenu--default": {
+          "id": "components-contextmenu--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <ContextMenu\n    items={[\n      menuItem({ name: 'rename', content: 'Rename' }),\n      subMenu({\n        name: 'move',\n        content: 'Move to',\n        items: [menuItem({ name: 'archive', content: 'Archive' }), menuItem({ name: 'drafts', content: 'Drafts' })],\n      }),\n      menuSeparator(),\n      menuItemCheckbox({ name: 'starred', content: 'Starred' }),\n    ]}\n    trigger={(props) => (\n      <div\n        {...props}\n        role=\"group\"\n        aria-label=\"Project brief\"\n        style={{ padding: '1.5rem', border: '1px solid var(--ui-color-border)', borderRadius: '0.5rem' }}\n      >\n        <strong>Project brief</strong>\n        <p>Right-click or focus this card and press Shift+F10 for file actions.</p>\n      </div>\n    )}\n  />\n);",
+          "template": [
+            "const Default = () => (\n  <ContextMenu",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[\n      menuItem({ name: 'rename', content: 'Rename' }),\n      subMenu({\n        name: 'move',\n        content: 'Move to',\n        items: [menuItem({ name: 'archive', content: 'Archive' }), menuItem({ name: 'drafts', content: 'Drafts' })],\n      }),\n      menuSeparator(),\n      menuItemCheckbox({ name: 'starred', content: 'Starred' }),\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "trigger",
+              "text": "\n    trigger={(props) => (\n      <div\n        {...props}\n        role=\"group\"\n        aria-label=\"Project brief\"\n        style={{ padding: '1.5rem', border: '1px solid var(--ui-color-border)', borderRadius: '0.5rem' }}\n      >\n        <strong>Project brief</strong>\n        <p>Right-click or focus this card and press Shift+F10 for file actions.</p>\n      </div>\n    )}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items",
+                "trigger"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-contextmenu--button-trigger": {
+          "id": "components-contextmenu--button-trigger",
+          "name": "Button Trigger",
+          "snippet": "const ButtonTrigger = () => <BriefPreview\n  items={[\n    menuItem({ name: 'rename', content: 'Rename' }),\n    subMenu({\n      name: 'move',\n      content: 'Move to',\n      items: [menuItem({ name: 'archive', content: 'Archive' }), menuItem({ name: 'drafts', content: 'Drafts' })],\n    }),\n    menuSeparator(),\n    menuItemCheckbox({ name: 'starred', content: 'Starred' }),\n  ]}\n  trigger={(props) => (\n    <div\n      {...props}\n      role=\"group\"\n      aria-label=\"Project brief\"\n      style={{ padding: '1.5rem', border: '1px solid var(--ui-color-border)', borderRadius: '0.5rem' }}\n    >\n      <strong>Project brief</strong>\n      <p>Right-click or focus this card and press Shift+F10 for file actions.</p>\n    </div>\n  )}\n/>;",
+          "template": [
+            "const ButtonTrigger = () => <BriefPreview",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n  items={[\n    menuItem({ name: 'rename', content: 'Rename' }),\n    subMenu({\n      name: 'move',\n      content: 'Move to',\n      items: [menuItem({ name: 'archive', content: 'Archive' }), menuItem({ name: 'drafts', content: 'Drafts' })],\n    }),\n    menuSeparator(),\n    menuItemCheckbox({ name: 'starred', content: 'Starred' }),\n  ]}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "trigger",
+              "text": "\n  trigger={(props) => (\n    <div\n      {...props}\n      role=\"group\"\n      aria-label=\"Project brief\"\n      style={{ padding: '1.5rem', border: '1px solid var(--ui-color-border)', borderRadius: '0.5rem' }}\n    >\n      <strong>Project brief</strong>\n      <p>Right-click or focus this card and press Shift+F10 for file actions.</p>\n    </div>\n  )}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items",
+                "trigger"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "components-contextmenu--file-actions-in-dark-mode": {
+          "id": "components-contextmenu--file-actions-in-dark-mode",
+          "name": "File Actions In Dark Mode",
+          "snippet": "const FileActionsInDarkMode = () => <FileActions\n  items={[\n    menuItem({ name: 'rename', content: 'Rename' }),\n    subMenu({\n      name: 'move',\n      content: 'Move to',\n      items: [menuItem({ name: 'archive', content: 'Archive' }), menuItem({ name: 'drafts', content: 'Drafts' })],\n    }),\n    menuSeparator(),\n    menuItemCheckbox({ name: 'starred', content: 'Starred' }),\n  ]}\n  trigger={(props) => (\n    <div\n      {...props}\n      role=\"group\"\n      aria-label=\"Project brief\"\n      style={{ padding: '1.5rem', border: '1px solid var(--ui-color-border)', borderRadius: '0.5rem' }}\n    >\n      <strong>Project brief</strong>\n      <p>Right-click or focus this card and press Shift+F10 for file actions.</p>\n    </div>\n  )}\n/>;",
+          "template": [
+            "const FileActionsInDarkMode = () => <FileActions",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n  items={[\n    menuItem({ name: 'rename', content: 'Rename' }),\n    subMenu({\n      name: 'move',\n      content: 'Move to',\n      items: [menuItem({ name: 'archive', content: 'Archive' }), menuItem({ name: 'drafts', content: 'Drafts' })],\n    }),\n    menuSeparator(),\n    menuItemCheckbox({ name: 'starred', content: 'Starred' }),\n  ]}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "trigger",
+              "text": "\n  trigger={(props) => (\n    <div\n      {...props}\n      role=\"group\"\n      aria-label=\"Project brief\"\n      style={{ padding: '1.5rem', border: '1px solid var(--ui-color-border)', borderRadius: '0.5rem' }}\n    >\n      <strong>Project brief</strong>\n      <p>Right-click or focus this card and press Shift+F10 for file actions.</p>\n    </div>\n  )}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items",
+                "trigger"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

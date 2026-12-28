@@ -1,0 +1,375 @@
+{
+  "components": {
+    "components-select": {
+      "id": "components-select",
+      "name": "Select",
+      "path": "./src/components/Select/stories/Select.stories.tsx",
+      "import": "import { ExampleMatrix, FlexLayout, FormField, Label, Select } from 'ui-components';",
+      "stories": {
+        "components-select--showcase": {
+          "id": "components-select--showcase",
+          "name": "States and sizes",
+          "snippet": "const Showcase = () => (\n  <ExampleMatrix\n    label=\"Delivery method\"\n    rowHeading=\"State\"\n    rows={['optional', 'required', 'invalid', 'disabled'] as const}\n    columns={sizes}\n    cell={(state, size) => (\n      <Select\n        size={size}\n        aria-label=\"Delivery method\"\n        defaultValue={state === 'invalid' ? '' : 'standard'}\n        required={state === 'required' || state === 'invalid'}\n        aria-invalid={state === 'invalid'}\n        disabled={state === 'disabled'}\n      >\n        <option value=\"\">Choose a method</option>\n        <optgroup label=\"Delivery\">\n          <option value=\"standard\">Standard</option>\n          <option value=\"express\">Express</option>\n        </optgroup>\n        <option value=\"pickup\">Pickup</option>\n      </Select>\n    )}\n  />\n);",
+          "template": [
+            "const Showcase = () => (\n  <ExampleMatrix\n    label=\"Delivery method\"\n    rowHeading=\"State\"\n    rows={['optional', 'required', 'invalid', 'disabled'] as const}\n    columns={sizes}\n    cell={(state, size) => (\n      <Select\n        size={size}\n        aria-label=\"Delivery method\"\n        defaultValue={state === 'invalid' ? '' : 'standard'}\n        required={state === 'required' || state === 'invalid'}\n        aria-invalid={state === 'invalid'}\n        disabled={state === 'disabled'}\n      >\n        <option value=\"\">Choose a method</option>\n        <optgroup label=\"Delivery\">\n          <option value=\"standard\">Standard</option>\n          <option value=\"express\">Express</option>\n        </optgroup>\n        <option value=\"pickup\">Pickup</option>\n      </Select>\n    )}\n  />\n);"
+          ]
+        },
+        "components-select--default": {
+          "id": "components-select--default",
+          "name": "Default",
+          "snippet": "const Default = () => <Select aria-label=\"Color\" id=\"select-demo\">\n  <option value=\"\">Select a color…</option>\n  <option value=\"red\">Red</option>\n  <option value=\"green\">Green</option>\n  <option value=\"blue\">Blue</option>\n</Select>;",
+          "template": [
+            "const Default = () => <Select",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Color\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": " id=\"select-demo\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "id",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">\n  <option value=\"\">Select a color…</option>\n  <option value=\"red\">Red</option>\n  <option value=\"green\">Green</option>\n  <option value=\"blue\">Blue</option>\n</Select>;"
+          ]
+        },
+        "components-select--with-helper-text": {
+          "id": "components-select--with-helper-text",
+          "name": "With helper text",
+          "snippet": "const WithHelperText = function FieldExample() {\n  const helperText = 'Select your country of residence.';\n  const field = useFormField({ id: 'story-select-country', helperText });\n  return (\n    <FlexLayout direction=\"column\" gap=\"3xs\">\n      <Label {...field.labelProps}>Country</Label>\n      <Select {...field.controlProps}>\n        <option value=\"\">Choose a country…</option>\n        <option value=\"us\">United States</option>\n        <option value=\"uk\">United Kingdom</option>\n        <option value=\"ca\">Canada</option>\n      </Select>\n      {field.helperId && (\n        <span {...field.helperProps} style={{ fontSize: '0.875rem', color: 'var(--ui-color-text-secondary)' }}>\n          {helperText}\n        </span>\n      )}\n    </FlexLayout>\n  );\n};",
+          "template": [
+            "const WithHelperText = function FieldExample() {\n  const helperText = 'Select your country of residence.';\n  const field = useFormField({ id: 'story-select-country', helperText });\n  return (\n    <FlexLayout direction=\"column\" gap=\"3xs\">\n      <Label {...field.labelProps}>Country</Label>\n      <Select {...field.controlProps}>\n        <option value=\"\">Choose a country…</option>\n        <option value=\"us\">United States</option>\n        <option value=\"uk\">United Kingdom</option>\n        <option value=\"ca\">Canada</option>\n      </Select>\n      {field.helperId && (\n        <span {...field.helperProps} style={{ fontSize: '0.875rem', color: 'var(--ui-color-text-secondary)' }}>\n          {helperText}\n        </span>\n      )}\n    </FlexLayout>\n  );\n};"
+          ]
+        },
+        "components-select--with-error": {
+          "id": "components-select--with-error",
+          "name": "With error message",
+          "snippet": "const WithError = function FieldExample() {\n  return (\n    <FormField\n      title={() => 'Category'}\n      status={() => <span role=\"alert\">Please select a category.</span>}\n      statusTone=\"error\"\n      aria-invalid\n      control={({ controlProps }) => (\n        <Select {...controlProps}>\n          <option value=\"\">Choose...</option>\n          <option value=\"a\">Category A</option>\n          <option value=\"b\">Category B</option>\n        </Select>\n      )}\n    />\n  );\n};",
+          "template": [
+            "const WithError = function FieldExample() {\n  return (\n    <FormField\n      title={() => 'Category'}\n      status={() => <span role=\"alert\">Please select a category.</span>}\n      statusTone=\"error\"\n      aria-invalid\n      control={({ controlProps }) => (\n        <Select {...controlProps}>\n          <option value=\"\">Choose...</option>\n          <option value=\"a\">Category A</option>\n          <option value=\"b\">Category B</option>\n        </Select>\n      )}\n    />\n  );\n};"
+          ]
+        },
+        "components-select--disabled": {
+          "id": "components-select--disabled",
+          "name": "Disabled",
+          "snippet": "const Disabled = () => <Select aria-label=\"Locked\" id=\"select-demo\" disabled>\n  <option value=\"locked\">Cannot change</option>\n</Select>;",
+          "template": [
+            "const Disabled = () => <Select",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Locked\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": " id=\"select-demo\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "id",
+                "disabled",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">\n  <option value=\"locked\">Cannot change</option>\n</Select>;"
+          ]
+        },
+        "components-select--required": {
+          "id": "components-select--required",
+          "name": "Required",
+          "snippet": "const Required = () => <Select aria-label=\"Priority\" id=\"select-demo\" required>\n  <option value=\"\">Select priority…</option>\n  <option value=\"low\">Low</option>\n  <option value=\"medium\">Medium</option>\n  <option value=\"high\">High</option>\n</Select>;",
+          "template": [
+            "const Required = () => <Select",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Priority\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": " id=\"select-demo\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "required",
+              "text": " required",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "id",
+                "required",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">\n  <option value=\"\">Select priority…</option>\n  <option value=\"low\">Low</option>\n  <option value=\"medium\">Medium</option>\n  <option value=\"high\">High</option>\n</Select>;"
+          ]
+        },
+        "components-select--with-optgroups": {
+          "id": "components-select--with-optgroups",
+          "name": "With optgroups",
+          "snippet": "const WithOptgroups = () => <Select aria-label=\"Vehicle\" id=\"select-demo\">\n  <option value=\"\">Choose a vehicle…</option>\n  <optgroup label=\"Cars\">\n    <option value=\"sedan\">Sedan</option>\n    <option value=\"suv\">SUV</option>\n  </optgroup>\n  <optgroup label=\"Trucks\">\n    <option value=\"pickup\">Pickup</option>\n    <option value=\"semi\">Semi</option>\n  </optgroup>\n</Select>;",
+          "template": [
+            "const WithOptgroups = () => <Select",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Vehicle\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": " id=\"select-demo\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "id",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">\n  <option value=\"\">Choose a vehicle…</option>\n  <optgroup label=\"Cars\">\n    <option value=\"sedan\">Sedan</option>\n    <option value=\"suv\">SUV</option>\n  </optgroup>\n  <optgroup label=\"Trucks\">\n    <option value=\"pickup\">Pickup</option>\n    <option value=\"semi\">Semi</option>\n  </optgroup>\n</Select>;"
+          ]
+        },
+        "components-select--small": {
+          "id": "components-select--small",
+          "name": "Small",
+          "snippet": "const Small = () => <Select aria-label=\"Small\" id=\"select-demo\" size=\"sm\">\n  <option value=\"a\">Option A</option>\n  <option value=\"b\">Option B</option>\n</Select>;",
+          "template": [
+            "const Small = () => <Select",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Small\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": " id=\"select-demo\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"sm\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "id",
+                "size",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">\n  <option value=\"a\">Option A</option>\n  <option value=\"b\">Option B</option>\n</Select>;"
+          ]
+        },
+        "components-select--large": {
+          "id": "components-select--large",
+          "name": "Large",
+          "snippet": "const Large = () => <Select aria-label=\"Large\" id=\"select-demo\" size=\"lg\">\n  <option value=\"a\">Option A</option>\n  <option value=\"b\">Option B</option>\n</Select>;",
+          "template": [
+            "const Large = () => <Select",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Large\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": " id=\"select-demo\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"lg\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "id",
+                "size",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">\n  <option value=\"a\">Option A</option>\n  <option value=\"b\">Option B</option>\n</Select>;"
+          ]
+        },
+        "components-select--all-sizes": {
+          "id": "components-select--all-sizes",
+          "name": "All sizes",
+          "snippet": "const AllSizes = () => (\n  <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem', width: '280px' }}>\n    <Select size=\"sm\" aria-label=\"Small\" id=\"sizes-sm\">\n      <option value=\"a\">Option A</option>\n      <option value=\"b\">Option B</option>\n    </Select>\n    <Select size=\"md\" aria-label=\"Medium\" id=\"sizes-md\">\n      <option value=\"a\">Option A</option>\n      <option value=\"b\">Option B</option>\n    </Select>\n    <Select size=\"lg\" aria-label=\"Large\" id=\"sizes-lg\">\n      <option value=\"a\">Option A</option>\n      <option value=\"b\">Option B</option>\n    </Select>\n  </div>\n);",
+          "template": [
+            "const AllSizes = () => (\n  <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem', width: '280px' }}>\n    <Select size=\"sm\" aria-label=\"Small\" id=\"sizes-sm\">\n      <option value=\"a\">Option A</option>\n      <option value=\"b\">Option B</option>\n    </Select>\n    <Select size=\"md\" aria-label=\"Medium\" id=\"sizes-md\">\n      <option value=\"a\">Option A</option>\n      <option value=\"b\">Option B</option>\n    </Select>\n    <Select size=\"lg\" aria-label=\"Large\" id=\"sizes-lg\">\n      <option value=\"a\">Option A</option>\n      <option value=\"b\">Option B</option>\n    </Select>\n  </div>\n);"
+          ]
+        },
+        "components-select--full-width": {
+          "id": "components-select--full-width",
+          "name": "Full width",
+          "snippet": "const FullWidth = () => <Select\n  aria-label=\"Full-width select\"\n  id=\"select-demo\"\n  fullWidth\n>\n  <option value=\"\">Choose…</option>\n  <option value=\"a\">Option A</option>\n  <option value=\"b\">Option B</option>\n</Select>;",
+          "template": [
+            "const FullWidth = () => <Select",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Full-width select\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": "\n  id=\"select-demo\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "fullWidth",
+              "text": "\n  fullWidth",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "id",
+                "fullWidth",
+                "children"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n>\n  <option value=\"\">Choose…</option>\n  <option value=\"a\">Option A</option>\n  <option value=\"b\">Option B</option>\n</Select>;"
+          ]
+        },
+        "components-select--no-label": {
+          "id": "components-select--no-label",
+          "name": "Without label (aria-labelledby)",
+          "snippet": "const NoLabel = () => <div>\n  <span id=\"external-select-label\" style={{ display: 'block', marginBottom: '0.25rem' }}>\n    Color\n  </span>\n  <Select\n    aria-label={undefined}\n    id=\"select-demo\"\n    aria-labelledby=\"external-select-label\"\n  >\n    <option value=\"\">Pick a color…</option>\n    <option value=\"red\">Red</option>\n    <option value=\"green\">Green</option>\n  </Select>\n</div>;",
+          "template": [
+            "const NoLabel = () => <div>\n  <span id=\"external-select-label\" style={{ display: 'block', marginBottom: '0.25rem' }}>\n    Color\n  </span>\n  <Select",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label={undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": "\n    id=\"select-demo\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-labelledby",
+              "text": "\n    aria-labelledby=\"external-select-label\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "id",
+                "aria-labelledby",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >\n    <option value=\"\">Pick a color…</option>\n    <option value=\"red\">Red</option>\n    <option value=\"green\">Green</option>\n  </Select>\n</div>;"
+          ]
+        },
+        "components-select--light-and-dark": {
+          "id": "components-select--light-and-dark",
+          "name": "Light & Dark",
+          "snippet": "const LightAndDark = () => (\n  <FlexLayout gap=\"2xl\" wrap>\n    <div\n      data-theme=\"light\"\n      style={{\n        padding: '2rem',\n        background: '#ffffff',\n        color: '#111827',\n        borderRadius: '8px',\n        display: 'flex',\n        flexDirection: 'column',\n        gap: '1rem',\n        minWidth: '260px',\n      }}\n    >\n      <span style={{ fontWeight: 600, marginBottom: '0.5rem' }}>Light</span>\n      <Select aria-label=\"Default\" id=\"ld-light-1\">\n        <option value=\"a\">Option A</option>\n        <option value=\"b\">Option B</option>\n      </Select>\n      <FlexLayout direction=\"column\" gap=\"3xs\">\n        <Select aria-label=\"Error\" aria-invalid id=\"ld-light-2\" aria-describedby=\"ld-light-2-error\">\n          <option value=\"\">Choose…</option>\n        </Select>\n        <span id=\"ld-light-2-error\" role=\"alert\" style={{ fontSize: '0.875rem', color: 'var(--ui-color-error-text)' }}>\n          Required\n        </span>\n      </FlexLayout>\n      <Select aria-label=\"Disabled\" disabled id=\"ld-light-3\">\n        <option value=\"a\">Locked</option>\n      </Select>\n    </div>\n    <div\n      data-theme=\"dark\"\n      style={{\n        padding: '2rem',\n        background: '#111827',\n        color: '#f9fafb',\n        borderRadius: '8px',\n        display: 'flex',\n        flexDirection: 'column',\n        gap: '1rem',\n        minWidth: '260px',\n      }}\n    >\n      <span style={{ fontWeight: 600, marginBottom: '0.5rem' }}>Dark</span>\n      <Select aria-label=\"Default\" id=\"ld-dark-1\">\n        <option value=\"a\">Option A</option>\n        <option value=\"b\">Option B</option>\n      </Select>\n      <FlexLayout direction=\"column\" gap=\"3xs\">\n        <Select aria-label=\"Error\" aria-invalid id=\"ld-dark-2\" aria-describedby=\"ld-dark-2-error\">\n          <option value=\"\">Choose…</option>\n        </Select>\n        <span id=\"ld-dark-2-error\" role=\"alert\" style={{ fontSize: '0.875rem', color: 'var(--ui-color-error-text)' }}>\n          Required\n        </span>\n      </FlexLayout>\n      <Select aria-label=\"Disabled\" disabled id=\"ld-dark-3\">\n        <option value=\"a\">Locked</option>\n      </Select>\n    </div>\n  </FlexLayout>\n);",
+          "template": [
+            "const LightAndDark = () => (\n  <FlexLayout gap=\"2xl\" wrap>\n    <div\n      data-theme=\"light\"\n      style={{\n        padding: '2rem',\n        background: '#ffffff',\n        color: '#111827',\n        borderRadius: '8px',\n        display: 'flex',\n        flexDirection: 'column',\n        gap: '1rem',\n        minWidth: '260px',\n      }}\n    >\n      <span style={{ fontWeight: 600, marginBottom: '0.5rem' }}>Light</span>\n      <Select aria-label=\"Default\" id=\"ld-light-1\">\n        <option value=\"a\">Option A</option>\n        <option value=\"b\">Option B</option>\n      </Select>\n      <FlexLayout direction=\"column\" gap=\"3xs\">\n        <Select aria-label=\"Error\" aria-invalid id=\"ld-light-2\" aria-describedby=\"ld-light-2-error\">\n          <option value=\"\">Choose…</option>\n        </Select>\n        <span id=\"ld-light-2-error\" role=\"alert\" style={{ fontSize: '0.875rem', color: 'var(--ui-color-error-text)' }}>\n          Required\n        </span>\n      </FlexLayout>\n      <Select aria-label=\"Disabled\" disabled id=\"ld-light-3\">\n        <option value=\"a\">Locked</option>\n      </Select>\n    </div>\n    <div\n      data-theme=\"dark\"\n      style={{\n        padding: '2rem',\n        background: '#111827',\n        color: '#f9fafb',\n        borderRadius: '8px',\n        display: 'flex',\n        flexDirection: 'column',\n        gap: '1rem',\n        minWidth: '260px',\n      }}\n    >\n      <span style={{ fontWeight: 600, marginBottom: '0.5rem' }}>Dark</span>\n      <Select aria-label=\"Default\" id=\"ld-dark-1\">\n        <option value=\"a\">Option A</option>\n        <option value=\"b\">Option B</option>\n      </Select>\n      <FlexLayout direction=\"column\" gap=\"3xs\">\n        <Select aria-label=\"Error\" aria-invalid id=\"ld-dark-2\" aria-describedby=\"ld-dark-2-error\">\n          <option value=\"\">Choose…</option>\n        </Select>\n        <span id=\"ld-dark-2-error\" role=\"alert\" style={{ fontSize: '0.875rem', color: 'var(--ui-color-error-text)' }}>\n          Required\n        </span>\n      </FlexLayout>\n      <Select aria-label=\"Disabled\" disabled id=\"ld-dark-3\">\n        <option value=\"a\">Locked</option>\n      </Select>\n    </div>\n  </FlexLayout>\n);"
+          ]
+        },
+        "components-select--light-mode": {
+          "id": "components-select--light-mode",
+          "name": "Light Mode",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected render to be an arrow function or function expression\nsrc/components/Select/stories/Select.stories.tsx: (314:10)\n> 314 |   render: Default.render,\n      |           ^"
+          }
+        },
+        "components-select--dark-mode": {
+          "id": "components-select--dark-mode",
+          "name": "Dark Mode",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected render to be an arrow function or function expression\nsrc/components/Select/stories/Select.stories.tsx: (330:10)\n> 330 |   render: Default.render,\n      |           ^"
+          }
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

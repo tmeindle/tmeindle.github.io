@@ -1,0 +1,503 @@
+{
+  "components": {
+    "base-baseselect": {
+      "id": "base-baseselect",
+      "path": "./src/components/BaseSelect/stories/BaseSelect.stories.tsx",
+      "name": "BaseSelect",
+      "description": "Unstyled accessible select primitive.\n\nRenders a native `<select>` element. Accepts `<option>` and `<optgroup>`\nchildren directly. Single-select only — `multiple` is intentionally excluded.\n\nInteraction hooks (hover, focus, focus-visible) expose data attributes for\nstyling in consuming components.\n\nAn accessible name (`aria-label` or `aria-labelledby`) is required unless a\nvisible `<label htmlFor={id}>` is used.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "BaseSelect",
+        "exportName": "BaseSelect",
+        "filePath": "src/components/BaseSelect/BaseSelect.tsx",
+        "props": {
+          "multiple": {
+            "name": "multiple",
+            "required": false,
+            "type": {
+              "name": "undefined"
+            },
+            "description": "The native control supports only single selection.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseSelectProps",
+              "fileName": "src/components/BaseSelect/BaseSelect.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSelectProps",
+                "fileName": "src/components/BaseSelect/BaseSelect.tsx"
+              }
+            ]
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "undefined"
+            },
+            "description": "Native listbox geometry is outside the single-select contract.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseSelectProps",
+              "fileName": "src/components/BaseSelect/BaseSelect.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSelectProps",
+                "fileName": "src/components/BaseSelect/BaseSelect.tsx"
+              }
+            ]
+          },
+          "value": {
+            "name": "value",
+            "required": false,
+            "type": {
+              "name": "string | number | undefined"
+            },
+            "description": "Controlled single option value.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseSelectProps",
+              "fileName": "src/components/BaseSelect/BaseSelect.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSelectProps",
+                "fileName": "src/components/BaseSelect/BaseSelect.tsx"
+              }
+            ]
+          },
+          "defaultValue": {
+            "name": "defaultValue",
+            "required": false,
+            "type": {
+              "name": "string | number | undefined"
+            },
+            "description": "Initial uncontrolled single option value and native reset default.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseSelectProps",
+              "fileName": "src/components/BaseSelect/BaseSelect.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSelectProps",
+                "fileName": "src/components/BaseSelect/BaseSelect.tsx"
+              }
+            ]
+          },
+          "formResetRoot": {
+            "name": "formResetRoot",
+            "required": false,
+            "type": {
+              "name": "Document | ShadowRoot | undefined"
+            },
+            "description": "Native tree for reset capture before the first ref in hidden Activity. Defaults to the current document.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseSelectProps",
+              "fileName": "src/components/BaseSelect/BaseSelect.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSelectProps",
+                "fileName": "src/components/BaseSelect/BaseSelect.tsx"
+              }
+            ]
+          },
+          "disabled": {
+            "name": "disabled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Disables the native select and suppresses any explicit `aria-disabled`.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "BaseSelectProps",
+              "fileName": "src/components/BaseSelect/BaseSelect.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSelectProps",
+                "fileName": "src/components/BaseSelect/BaseSelect.tsx"
+              }
+            ]
+          },
+          "readOnly": {
+            "name": "readOnly",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Prevents user selection while retaining focus and native form participation.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "BaseSelectProps",
+              "fileName": "src/components/BaseSelect/BaseSelect.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSelectProps",
+                "fileName": "src/components/BaseSelect/BaseSelect.tsx"
+              }
+            ]
+          },
+          "required": {
+            "name": "required",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Applies the native required constraint and suppresses any explicit `aria-required`.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "BaseSelectProps",
+              "fileName": "src/components/BaseSelect/BaseSelect.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSelectProps",
+                "fileName": "src/components/BaseSelect/BaseSelect.tsx"
+              }
+            ]
+          },
+          "onHoverStart": {
+            "name": "onHoverStart",
+            "required": false,
+            "type": {
+              "name": "(e: HoverEvent) => void"
+            },
+            "description": "Called when hover begins.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseSelectProps",
+              "fileName": "src/components/BaseSelect/BaseSelect.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSelectProps",
+                "fileName": "src/components/BaseSelect/BaseSelect.tsx"
+              }
+            ]
+          },
+          "onHoverEnd": {
+            "name": "onHoverEnd",
+            "required": false,
+            "type": {
+              "name": "(e: HoverEvent) => void"
+            },
+            "description": "Called when hover ends.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseSelectProps",
+              "fileName": "src/components/BaseSelect/BaseSelect.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSelectProps",
+                "fileName": "src/components/BaseSelect/BaseSelect.tsx"
+              }
+            ]
+          },
+          "onHoverChange": {
+            "name": "onHoverChange",
+            "required": false,
+            "type": {
+              "name": "(isHovering: boolean) => void"
+            },
+            "description": "Called when hover state changes.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseSelectProps",
+              "fileName": "src/components/BaseSelect/BaseSelect.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSelectProps",
+                "fileName": "src/components/BaseSelect/BaseSelect.tsx"
+              }
+            ]
+          },
+          "onFocusChange": {
+            "name": "onFocusChange",
+            "required": false,
+            "type": {
+              "name": "(isFocused: boolean) => void"
+            },
+            "description": "Called when focus state changes.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseSelectProps",
+              "fileName": "src/components/BaseSelect/BaseSelect.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSelectProps",
+                "fileName": "src/components/BaseSelect/BaseSelect.tsx"
+              }
+            ]
+          },
+          "onFocusVisibleChange": {
+            "name": "onFocusVisibleChange",
+            "required": false,
+            "type": {
+              "name": "(isFocusVisible: boolean) => void"
+            },
+            "description": "Called when focus-visible state changes.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseSelectProps",
+              "fileName": "src/components/BaseSelect/BaseSelect.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSelectProps",
+                "fileName": "src/components/BaseSelect/BaseSelect.tsx"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLSelectElement> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/utilities/forwardRef/index.ts"
+              }
+            ]
+          }
+        },
+        "hiddenProps": [
+          {
+            "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts",
+            "types": [
+              "DOMAttributes",
+              "AriaAttributes",
+              "HTMLAttributes",
+              "SelectHTMLAttributes",
+              "Attributes"
+            ],
+            "count": 267
+          }
+        ]
+      },
+      "argTypes": {
+        "multiple": {
+          "name": "multiple",
+          "description": "The native control supports only single selection.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "undefined"
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "Native listbox geometry is outside the single-select contract.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "undefined"
+            }
+          }
+        },
+        "value": {
+          "name": "value",
+          "description": "Controlled single option value.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "string | number | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "string | number | undefined"
+            }
+          }
+        },
+        "defaultValue": {
+          "name": "defaultValue",
+          "description": "Initial uncontrolled single option value and native reset default.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "string | number | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "string | number | undefined"
+            }
+          }
+        },
+        "formResetRoot": {
+          "name": "formResetRoot",
+          "description": "Native tree for reset capture before the first ref in hidden Activity. Defaults to the current document.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Document | ShadowRoot | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Document | ShadowRoot | undefined"
+            }
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "description": "Disables the native select and suppresses any explicit `aria-disabled`.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "readOnly": {
+          "name": "readOnly",
+          "description": "Prevents user selection while retaining focus and native form participation.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "required": {
+          "name": "required",
+          "description": "Applies the native required constraint and suppresses any explicit `aria-required`.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "onHoverStart": {
+          "name": "onHoverStart",
+          "description": "Called when hover begins.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(e: HoverEvent) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(e: HoverEvent) => void"
+            }
+          }
+        },
+        "onHoverEnd": {
+          "name": "onHoverEnd",
+          "description": "Called when hover ends.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(e: HoverEvent) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(e: HoverEvent) => void"
+            }
+          }
+        },
+        "onHoverChange": {
+          "name": "onHoverChange",
+          "description": "Called when hover state changes.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(isHovering: boolean) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(isHovering: boolean) => void"
+            }
+          }
+        },
+        "onFocusChange": {
+          "name": "onFocusChange",
+          "description": "Called when focus state changes.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(isFocused: boolean) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(isFocused: boolean) => void"
+            }
+          }
+        },
+        "onFocusVisibleChange": {
+          "name": "onFocusVisibleChange",
+          "description": "Called when focus-visible state changes.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(isFocusVisible: boolean) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(isFocusVisible: boolean) => void"
+            }
+          }
+        },
+        "ref": {
+          "name": "ref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLSelectElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLSelectElement> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

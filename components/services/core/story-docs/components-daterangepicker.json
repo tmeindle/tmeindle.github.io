@@ -1,0 +1,542 @@
+{
+  "components": {
+    "components-daterangepicker": {
+      "id": "components-daterangepicker",
+      "name": "DateRangePicker",
+      "path": "./src/components/DateRangePicker/stories/DateRangePicker.stories.tsx",
+      "import": "import { Button, DateRangePicker, Dialog, Example, ExampleGrid, FormField, Text } from 'ui-components';",
+      "stories": {
+        "components-daterangepicker--showcase": {
+          "id": "components-daterangepicker--showcase",
+          "name": "Date range sizes",
+          "snippet": "const Showcase = () => (\n  <ExampleGrid minColumnWidth=\"23rem\">\n    {sizes.map((size) => (\n      <Example key={size} title={exampleLabel(size)}>\n        <DateRangePicker size={size} fullWidth defaultStartDate=\"2026-03-10\" defaultEndDate=\"2026-03-20\" />\n      </Example>\n    ))}\n  </ExampleGrid>\n);",
+          "template": [
+            "const Showcase = () => (\n  <ExampleGrid minColumnWidth=\"23rem\">\n    {sizes.map((size) => (\n      <Example key={size} title={exampleLabel(size)}>\n        <DateRangePicker size={size} fullWidth defaultStartDate=\"2026-03-10\" defaultEndDate=\"2026-03-20\" />\n      </Example>\n    ))}\n  </ExampleGrid>\n);"
+          ]
+        },
+        "components-daterangepicker--default": {
+          "id": "components-daterangepicker--default",
+          "name": "Default",
+          "snippet": "const Default = () => <div>\n  <DateRangePicker\n    size=\"md\"\n    aria-label=\"Date range\"\n    endAriaLabel=\"End date\"\n    defaultStartDate=\"2026-03-10\"\n    defaultEndDate=\"2026-03-20\"\n  />\n  <Text as=\"p\" size=\"sm\">\n    Press ↓ in either field to open. Use the arrows to browse dates. From the first week, press ↑ for the month\n    buttons and ← or → to switch buttons. From the last week, press ↓ for Cancel. Enter selects each endpoint. Tab\n    exits.\n  </Text>\n</div>;",
+          "template": [
+            "const Default = () => <div>\n  <DateRangePicker",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"md\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Date range\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "endAriaLabel",
+              "text": "\n    endAriaLabel=\"End date\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultStartDate",
+              "text": "\n    defaultStartDate=\"2026-03-10\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultEndDate",
+              "text": "\n    defaultEndDate=\"2026-03-20\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "size",
+                "aria-label",
+                "endAriaLabel",
+                "defaultStartDate",
+                "defaultEndDate"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n  <Text as=\"p\" size=\"sm\">\n    Press ↓ in either field to open. Use the arrows to browse dates. From the first week, press ↑ for the month\n    buttons and ← or → to switch buttons. From the last week, press ↓ for Cancel. Enter selects each endpoint. Tab\n    exits.\n  </Text>\n</div>;"
+          ]
+        },
+        "components-daterangepicker--inside-dialog": {
+          "id": "components-daterangepicker--inside-dialog",
+          "name": "Inside Dialog",
+          "snippet": "const InsideDialog = () => <RangeDialogExample\n  size=\"md\"\n  aria-label=\"Date range\"\n  endAriaLabel=\"End date\"\n  defaultStartDate=\"2026-03-10\"\n  defaultEndDate=\"2026-03-20\"\n/>;",
+          "template": [
+            "const InsideDialog = () => <RangeDialogExample",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n  size=\"md\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Date range\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "endAriaLabel",
+              "text": "\n  endAriaLabel=\"End date\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultStartDate",
+              "text": "\n  defaultStartDate=\"2026-03-10\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultEndDate",
+              "text": "\n  defaultEndDate=\"2026-03-20\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "size",
+                "aria-label",
+                "endAriaLabel",
+                "defaultStartDate",
+                "defaultEndDate"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "components-daterangepicker--small": {
+          "id": "components-daterangepicker--small",
+          "name": "Small",
+          "snippet": "const Small = () => (\n  <DateRangePicker\n    size=\"sm\"\n    aria-label=\"Date range\"\n    endAriaLabel=\"End date\"\n    defaultStartDate=\"2026-03-10\"\n    defaultEndDate=\"2026-03-20\"\n  />\n);",
+          "template": [
+            "const Small = () => (\n  <DateRangePicker",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"sm\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Date range\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "endAriaLabel",
+              "text": "\n    endAriaLabel=\"End date\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultStartDate",
+              "text": "\n    defaultStartDate=\"2026-03-10\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultEndDate",
+              "text": "\n    defaultEndDate=\"2026-03-20\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "size",
+                "aria-label",
+                "endAriaLabel",
+                "defaultStartDate",
+                "defaultEndDate"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-daterangepicker--large": {
+          "id": "components-daterangepicker--large",
+          "name": "Large",
+          "snippet": "const Large = () => (\n  <DateRangePicker\n    size=\"lg\"\n    aria-label=\"Date range\"\n    endAriaLabel=\"End date\"\n    defaultStartDate=\"2026-03-10\"\n    defaultEndDate=\"2026-03-20\"\n  />\n);",
+          "template": [
+            "const Large = () => (\n  <DateRangePicker",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"lg\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Date range\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "endAriaLabel",
+              "text": "\n    endAriaLabel=\"End date\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultStartDate",
+              "text": "\n    defaultStartDate=\"2026-03-10\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultEndDate",
+              "text": "\n    defaultEndDate=\"2026-03-20\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "size",
+                "aria-label",
+                "endAriaLabel",
+                "defaultStartDate",
+                "defaultEndDate"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-daterangepicker--with-helper-text": {
+          "id": "components-daterangepicker--with-helper-text",
+          "name": "With Helper Text",
+          "snippet": "const WithHelperText = () => (\n  <FormField\n    labelMode=\"aria\"\n    title={() => 'Date range'}\n    helper={() => 'Select a check-in and check-out date.'}\n    control={({ controlProps }) => (\n      <DateRangePicker {...controlProps} defaultStartDate=\"2026-03-10\" defaultEndDate=\"2026-03-20\" />\n    )}\n  />\n);",
+          "template": [
+            "const WithHelperText = () => (\n  <FormField\n    labelMode=\"aria\"\n    title={() => 'Date range'}\n    helper={() => 'Select a check-in and check-out date.'}\n    control={({ controlProps }) => (\n      <DateRangePicker {...controlProps} defaultStartDate=\"2026-03-10\" defaultEndDate=\"2026-03-20\" />\n    )}\n  />\n);"
+          ]
+        },
+        "components-daterangepicker--with-error": {
+          "id": "components-daterangepicker--with-error",
+          "name": "With Error",
+          "snippet": "const WithError = () => (\n  <FormField\n    labelMode=\"aria\"\n    title={() => 'Date range'}\n    aria-invalid\n    statusTone=\"error\"\n    status={() => 'Both dates are required.'}\n    control={({ controlProps }) => <DateRangePicker {...controlProps} required defaultStartDate=\"2026-03-10\" />}\n  />\n);",
+          "template": [
+            "const WithError = () => (\n  <FormField\n    labelMode=\"aria\"\n    title={() => 'Date range'}\n    aria-invalid\n    statusTone=\"error\"\n    status={() => 'Both dates are required.'}\n    control={({ controlProps }) => <DateRangePicker {...controlProps} required defaultStartDate=\"2026-03-10\" />}\n  />\n);"
+          ]
+        },
+        "components-daterangepicker--disabled": {
+          "id": "components-daterangepicker--disabled",
+          "name": "Disabled",
+          "snippet": "const Disabled = () => (\n  <DateRangePicker\n    size=\"md\"\n    aria-label=\"Date range\"\n    endAriaLabel=\"End date\"\n    defaultStartDate=\"2026-03-10\"\n    defaultEndDate=\"2026-03-20\"\n    disabled\n  />\n);",
+          "template": [
+            "const Disabled = () => (\n  <DateRangePicker",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"md\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Date range\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "endAriaLabel",
+              "text": "\n    endAriaLabel=\"End date\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultStartDate",
+              "text": "\n    defaultStartDate=\"2026-03-10\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultEndDate",
+              "text": "\n    defaultEndDate=\"2026-03-20\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "size",
+                "aria-label",
+                "endAriaLabel",
+                "defaultStartDate",
+                "defaultEndDate",
+                "disabled"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-daterangepicker--full-width": {
+          "id": "components-daterangepicker--full-width",
+          "name": "Full Width",
+          "snippet": "const FullWidth = () => (\n  <DateRangePicker\n    size=\"md\"\n    aria-label=\"Date range\"\n    endAriaLabel=\"End date\"\n    defaultStartDate=\"2026-03-10\"\n    defaultEndDate=\"2026-03-20\"\n    fullWidth\n  />\n);",
+          "template": [
+            "const FullWidth = () => (\n  <DateRangePicker",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"md\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Date range\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "endAriaLabel",
+              "text": "\n    endAriaLabel=\"End date\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultStartDate",
+              "text": "\n    defaultStartDate=\"2026-03-10\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultEndDate",
+              "text": "\n    defaultEndDate=\"2026-03-20\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fullWidth",
+              "text": "\n    fullWidth",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "size",
+                "aria-label",
+                "endAriaLabel",
+                "defaultStartDate",
+                "defaultEndDate",
+                "fullWidth"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-daterangepicker--with-min-max": {
+          "id": "components-daterangepicker--with-min-max",
+          "name": "With Min Max",
+          "snippet": "const WithMinMax = () => (\n  <DateRangePicker\n    size=\"md\"\n    aria-label=\"Date range\"\n    endAriaLabel=\"End date\"\n    defaultStartDate=\"2026-03-10\"\n    defaultEndDate=\"2026-03-20\"\n    minDate=\"2026-03-01\"\n    maxDate=\"2026-03-31\"\n  />\n);",
+          "template": [
+            "const WithMinMax = () => (\n  <DateRangePicker",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"md\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Date range\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "endAriaLabel",
+              "text": "\n    endAriaLabel=\"End date\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultStartDate",
+              "text": "\n    defaultStartDate=\"2026-03-10\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultEndDate",
+              "text": "\n    defaultEndDate=\"2026-03-20\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "minDate",
+              "text": "\n    minDate=\"2026-03-01\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "maxDate",
+              "text": "\n    maxDate=\"2026-03-31\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "size",
+                "aria-label",
+                "endAriaLabel",
+                "defaultStartDate",
+                "defaultEndDate",
+                "minDate",
+                "maxDate"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-daterangepicker--light-mode": {
+          "id": "components-daterangepicker--light-mode",
+          "name": "Light Mode",
+          "snippet": "const LightMode = () => (\n  <DateRangePicker\n    size=\"md\"\n    aria-label=\"Date range\"\n    endAriaLabel=\"End date\"\n    defaultStartDate=\"2026-03-10\"\n    defaultEndDate=\"2026-03-20\"\n  />\n);",
+          "template": [
+            "const LightMode = () => (\n  <DateRangePicker",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"md\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Date range\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "endAriaLabel",
+              "text": "\n    endAriaLabel=\"End date\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultStartDate",
+              "text": "\n    defaultStartDate=\"2026-03-10\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultEndDate",
+              "text": "\n    defaultEndDate=\"2026-03-20\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "size",
+                "aria-label",
+                "endAriaLabel",
+                "defaultStartDate",
+                "defaultEndDate"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-daterangepicker--dark-mode": {
+          "id": "components-daterangepicker--dark-mode",
+          "name": "Dark Mode",
+          "snippet": "const DarkMode = () => (\n  <DateRangePicker\n    size=\"md\"\n    aria-label=\"Date range\"\n    endAriaLabel=\"End date\"\n    defaultStartDate=\"2026-03-10\"\n    defaultEndDate=\"2026-03-20\"\n  />\n);",
+          "template": [
+            "const DarkMode = () => (\n  <DateRangePicker",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"md\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Date range\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "endAriaLabel",
+              "text": "\n    endAriaLabel=\"End date\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultStartDate",
+              "text": "\n    defaultStartDate=\"2026-03-10\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultEndDate",
+              "text": "\n    defaultEndDate=\"2026-03-20\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "size",
+                "aria-label",
+                "endAriaLabel",
+                "defaultStartDate",
+                "defaultEndDate"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

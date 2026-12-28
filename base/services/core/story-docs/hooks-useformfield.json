@@ -1,0 +1,30 @@
+{
+  "components": {
+    "hooks-useformfield": {
+      "id": "hooks-useformfield",
+      "name": "CallerOwnedField",
+      "path": "./src/hooks/useFormField/stories/useFormField.stories.tsx",
+      "import": "import { BaseButton, BaseInput, FieldLabel, FieldStatus, FieldText } from 'ui-base';",
+      "stories": {
+        "hooks-useformfield--caller-owned-validation": {
+          "id": "hooks-useformfield--caller-owned-validation",
+          "name": "Caller Owned Validation",
+          "snippet": "const CallerOwnedValidation = () => <CallerOwnedField />;",
+          "template": [
+            "const CallerOwnedValidation = () => <CallerOwnedField",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

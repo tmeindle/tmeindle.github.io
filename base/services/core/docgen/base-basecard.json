@@ -1,0 +1,460 @@
+{
+  "components": {
+    "base-basecard": {
+      "id": "base-basecard",
+      "path": "./src/components/BaseCard/stories/BaseCard.stories.tsx",
+      "name": "BaseCard",
+      "description": "Unstyled accessible card primitive.\n\nRenders an `<article>` element with `aria-labelledby` linked to the heading\ninside the card. Provides `header`, `children` (body), and `footer` slots.\n\nConsumers control the heading level by rendering their own heading element\ninside the `header` render function and applying the provided `headingId`.",
+      "jsDocTags": {
+        "see": [
+          "https://inclusive-components.design/cards/"
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "BaseCard",
+        "exportName": "BaseCard",
+        "filePath": "src/components/BaseCard/BaseCard.tsx",
+        "props": {
+          "header": {
+            "name": "header",
+            "required": false,
+            "type": {
+              "name": "(props: BaseCardHeaderProps) => ReactNode"
+            },
+            "description": "Render function for the card header. Receives `{ headingId }` which must\nbe applied to the heading element so the card is labelled by its title.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseCardProps",
+              "fileName": "src/components/BaseCard/BaseCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseCardProps",
+                "fileName": "src/components/BaseCard/BaseCard.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Card body content.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseCardProps",
+              "fileName": "src/components/BaseCard/BaseCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseCardProps",
+                "fileName": "src/components/BaseCard/BaseCard.tsx"
+              }
+            ]
+          },
+          "footer": {
+            "name": "footer",
+            "required": false,
+            "type": {
+              "name": "() => ReactNode"
+            },
+            "description": "Render function for optional footer content (actions, metadata).",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseCardProps",
+              "fileName": "src/components/BaseCard/BaseCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseCardProps",
+                "fileName": "src/components/BaseCard/BaseCard.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS class applied to the `<article>` element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseCardProps",
+              "fileName": "src/components/BaseCard/BaseCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseCardProps",
+                "fileName": "src/components/BaseCard/BaseCard.tsx"
+              }
+            ]
+          },
+          "headerClassName": {
+            "name": "headerClassName",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS class applied to the header wrapper.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseCardProps",
+              "fileName": "src/components/BaseCard/BaseCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseCardProps",
+                "fileName": "src/components/BaseCard/BaseCard.tsx"
+              }
+            ]
+          },
+          "bodyClassName": {
+            "name": "bodyClassName",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS class applied to the body wrapper.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseCardProps",
+              "fileName": "src/components/BaseCard/BaseCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseCardProps",
+                "fileName": "src/components/BaseCard/BaseCard.tsx"
+              }
+            ]
+          },
+          "footerClassName": {
+            "name": "footerClassName",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS class applied to the footer wrapper.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseCardProps",
+              "fileName": "src/components/BaseCard/BaseCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseCardProps",
+                "fileName": "src/components/BaseCard/BaseCard.tsx"
+              }
+            ]
+          },
+          "id": {
+            "name": "id",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "HTML `id` attribute.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseCardProps",
+              "fileName": "src/components/BaseCard/BaseCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseCardProps",
+                "fileName": "src/components/BaseCard/BaseCard.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "Inline styles applied to the `<article>` element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseCardProps",
+              "fileName": "src/components/BaseCard/BaseCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseCardProps",
+                "fileName": "src/components/BaseCard/BaseCard.tsx"
+              }
+            ]
+          },
+          "aria-label": {
+            "name": "aria-label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseCardProps",
+              "fileName": "src/components/BaseCard/BaseCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseCardProps",
+                "fileName": "src/components/BaseCard/BaseCard.tsx"
+              }
+            ]
+          },
+          "aria-labelledby": {
+            "name": "aria-labelledby",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseCardProps",
+              "fileName": "src/components/BaseCard/BaseCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseCardProps",
+                "fileName": "src/components/BaseCard/BaseCard.tsx"
+              }
+            ]
+          },
+          "aria-describedby": {
+            "name": "aria-describedby",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseCardProps",
+              "fileName": "src/components/BaseCard/BaseCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseCardProps",
+                "fileName": "src/components/BaseCard/BaseCard.tsx"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLElement> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/utilities/forwardRef/index.ts"
+              }
+            ]
+          },
+          "key": {
+            "name": "key",
+            "required": false,
+            "type": {
+              "name": "Key | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Attributes",
+              "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Attributes",
+                "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "header": {
+          "name": "header",
+          "description": "Render function for the card header. Receives `{ headingId }` which must\nbe applied to the heading element so the card is labelled by its title.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(props: BaseCardHeaderProps) => ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "(props: BaseCardHeaderProps) => ReactNode"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "Card body content.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "footer": {
+          "name": "footer",
+          "description": "Render function for optional footer content (actions, metadata).",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "() => ReactNode"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "CSS class applied to the `<article>` element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "headerClassName": {
+          "name": "headerClassName",
+          "description": "CSS class applied to the header wrapper.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "bodyClassName": {
+          "name": "bodyClassName",
+          "description": "CSS class applied to the body wrapper.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "footerClassName": {
+          "name": "footerClassName",
+          "description": "CSS class applied to the footer wrapper.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "id": {
+          "name": "id",
+          "description": "HTML `id` attribute.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "Inline styles applied to the `<article>` element.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "aria-label": {
+          "name": "aria-label",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-labelledby": {
+          "name": "aria-labelledby",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-describedby": {
+          "name": "aria-describedby",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "ref": {
+          "name": "ref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLElement> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

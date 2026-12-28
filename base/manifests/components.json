@@ -1,0 +1,892 @@
+{
+  "v": 1,
+  "components": {
+    "base-baseaccordion": {
+      "id": "base-baseaccordion",
+      "name": "BaseAccordion",
+      "description": "Unstyled, accessible accordion primitive.\n\nImplements the [WAI-ARIA Accordion Pattern](https://www.w3.org/WAI/ARIA/apg/patterns/accordion/).\n\nRenders a set of heading+button pairs with collapsible panels.\nSupports single or multiple expand modes, keyboard navigation between headers,\nand controlled/uncontrolled expanded state.",
+      "docgen": {
+        "$ref": "../services/core/docgen/base-baseaccordion.json#/components/base-baseaccordion"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/base-baseaccordion.json#/components/base-baseaccordion"
+      }
+    },
+    "base-baseavatar": {
+      "id": "base-baseavatar",
+      "name": "BaseAvatar",
+      "description": "Unstyled accessible avatar primitive.\n\nRenders a named image when `name` is meaningful and a decorative avatar\notherwise. Displays an image when `src` is provided, falling back to initials\non error or when omitted.",
+      "docgen": {
+        "$ref": "../services/core/docgen/base-baseavatar.json#/components/base-baseavatar"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/base-baseavatar.json#/components/base-baseavatar"
+      }
+    },
+    "base-basebadge": {
+      "id": "base-basebadge",
+      "name": "BaseBadge",
+      "description": "Unstyled accessible badge primitive.\n\nRenders a `<div>` element for non-interactive status indicators such as\nunread counts, colored status dots, and trending arrows.\nPlace it where flow content is allowed, such as a div or list item.\n\n- Non-interactive: does not accept focus or respond to pointer events.\n- Use `role=\"status\"` for dynamic badges that update (implies `aria-live=\"polite\"`).\n- Use `aria-hidden=\"true\"` for decorative badges that duplicate text content.\n- Use `aria-label` when badge content is non-text (icons, dots).",
+      "docgen": {
+        "$ref": "../services/core/docgen/base-basebadge.json#/components/base-basebadge"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/base-basebadge.json#/components/base-basebadge"
+      }
+    },
+    "base-basebreadcrumb": {
+      "id": "base-basebreadcrumb",
+      "name": "BaseBreadcrumb",
+      "description": "Unstyled, accessible breadcrumb primitive.\n\nImplements the [WAI-ARIA Breadcrumb Pattern](https://www.w3.org/WAI/ARIA/apg/patterns/breadcrumb/).\n\nRenders a `<nav>` landmark containing an ordered list of links.\nThe first explicitly current item receives `aria-current=\"page\"`. Otherwise the last\nitem receives it unless that item has `current: false`.",
+      "docgen": {
+        "$ref": "../services/core/docgen/base-basebreadcrumb.json#/components/base-basebreadcrumb"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/base-basebreadcrumb.json#/components/base-basebreadcrumb"
+      }
+    },
+    "base-basebutton": {
+      "id": "base-basebutton",
+      "name": "BaseButton",
+      "description": "Unstyled accessible button primitive.\n\nOwns all ARIA responsibilities for the button pattern:\nhttps://www.w3.org/WAI/ARIA/apg/patterns/button/\n\nPowered by the interaction hooks:\n- `usePress` — consistent press handling across pointer, touch, and keyboard.\n- `useHover` — hover detection that filters touch-emulated events.\n- `useFocus` — non-bubbling focus/blur.\n- `useFocusVisible` — keyboard-vs-pointer focus distinction (`:focus-visible`).\n\nConsumers receive structured interaction callbacks (`onPress`, `onHoverStart`,\netc.) plus boolean state via data attributes for CSS-driven styling. Native\nclick/keydown callbacks are also available for composite trigger contracts.",
+      "docgen": {
+        "$ref": "../services/core/docgen/base-basebutton.json#/components/base-basebutton"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/base-basebutton.json#/components/base-basebutton"
+      }
+    },
+    "base-basecalendar": {
+      "id": "base-basecalendar",
+      "name": "BaseCalendar",
+      "description": "Unstyled accessible calendar grid primitive.\nImplements the WAI-ARIA Grid pattern for date selection.\n\nKeyboard navigation:\n- Arrow keys: move focus between days\n- Home/End: first/last day of week\n- Page Up/Down: previous/next month\n- Shift+Page Up/Down: previous/next year\n- Enter/Space: select focused date",
+      "docgen": {
+        "$ref": "../services/core/docgen/base-basecalendar.json#/components/base-basecalendar"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/base-basecalendar.json#/components/base-basecalendar"
+      }
+    },
+    "base-basecard": {
+      "id": "base-basecard",
+      "name": "BaseCard",
+      "description": "Unstyled accessible card primitive.\n\nRenders an `<article>` element with `aria-labelledby` linked to the heading\ninside the card. Provides `header`, `children` (body), and `footer` slots.\n\nConsumers control the heading level by rendering their own heading element\ninside the `header` render function and applying the provided `headingId`.",
+      "docgen": {
+        "$ref": "../services/core/docgen/base-basecard.json#/components/base-basecard"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/base-basecard.json#/components/base-basecard"
+      }
+    },
+    "base-basecardgroup": {
+      "id": "base-basecardgroup",
+      "name": "BaseCardGroup",
+      "description": "Unstyled card group primitive.\n\nWraps card children in a named `<ul role=\"list\">` with each child in an `<li>`, so\nscreen readers retain list context when list markers are visually suppressed.\n\nRequires either `aria-label` or `aria-labelledby` for an accessible name.",
+      "docgen": {
+        "$ref": "../services/core/docgen/base-basecardgroup.json#/components/base-basecardgroup"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/base-basecardgroup.json#/components/base-basecardgroup"
+      }
+    },
+    "base-basecarousel": {
+      "id": "base-basecarousel",
+      "name": "BaseCarousel",
+      "description": "Unstyled carousel primitive implementing APG carousel semantics.\n\n- Region with `aria-roledescription=\"carousel\"`\n- Slide groups with `aria-roledescription=\"slide\"`\n- Prev/next controls and optional auto-rotation\n- Animated slide transitions with configurable orientation",
+      "docgen": {
+        "$ref": "../services/core/docgen/base-basecarousel.json#/components/base-basecarousel"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/base-basecarousel.json#/components/base-basecarousel"
+      }
+    },
+    "base-basecheckbox": {
+      "id": "base-basecheckbox",
+      "name": "BaseCheckbox",
+      "description": "Unstyled accessible checkbox primitive.\n\nOwns all ARIA responsibilities for the checkbox pattern:\nhttps://www.w3.org/WAI/ARIA/apg/patterns/checkbox/\n\n- Native `<input type=\"checkbox\">` — keyboard activation (Space) and focus\n  management work without extra JavaScript.\n- Supports tri-state: `checked` can be `true`, `false`, or `'indeterminate'`.\n- Mirrors `disabled` onto `aria-disabled` for screen reader announcements.\n- Syncs the DOM `indeterminate` property via a ref + effect.",
+      "docgen": {
+        "$ref": "../services/core/docgen/base-basecheckbox.json#/components/base-basecheckbox"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/base-basecheckbox.json#/components/base-basecheckbox"
+      }
+    },
+    "base-basecheckboxgroup": {
+      "id": "base-basecheckboxgroup",
+      "name": "BaseCheckboxGroup",
+      "description": "A named set of independent native checkboxes with shared value and validation ownership.",
+      "docgen": {
+        "$ref": "../services/core/docgen/base-basecheckboxgroup.json#/components/base-basecheckboxgroup"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/base-basecheckboxgroup.json#/components/base-basecheckboxgroup"
+      }
+    },
+    "base-basecolorpicker": {
+      "id": "base-basecolorpicker",
+      "name": "BaseColorPicker",
+      "description": "Unstyled color-picker primitive.\n\nRenders a custom swatch with a text input for entering hex color values.\nText entry reports raw drafts. Valid blur values and chooser output use `\"#rrggbb\"`.",
+      "docgen": {
+        "$ref": "../services/core/docgen/base-basecolorpicker.json#/components/base-basecolorpicker"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/base-basecolorpicker.json#/components/base-basecolorpicker"
+      }
+    },
+    "base-basecombobox": {
+      "id": "base-basecombobox",
+      "name": "BaseCombobox",
+      "description": "Unstyled combobox primitive implementing the W3C APG Combobox pattern.\n\nHandles:\n- Editable text input by default, with an explicit select-only mode\n- Opt-in multi-select membership with removable selected tags\n- `aria-activedescendant` focus management (DOM focus stays on combobox)\n- Popup listbox via BasePopup\n- Keyboard navigation (arrows, Home/End, Enter, Escape, type-ahead)\n- Controlled and uncontrolled value, input text, and open state\n- Autocomplete modes (none, list, both)\n- Pluggable interaction strategies",
+      "docgen": {
+        "$ref": "../services/core/docgen/base-basecombobox.json#/components/base-basecombobox"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/base-basecombobox.json#/components/base-basecombobox"
+      }
+    },
+    "base-basecontextmenu": {
+      "id": "base-basecontextmenu",
+      "name": "BaseContextMenu",
+      "description": "Composes a context-menu trigger with the shared vertical menu and positioned popup.",
+      "docgen": {
+        "$ref": "../services/core/docgen/base-basecontextmenu.json#/components/base-basecontextmenu"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/base-basecontextmenu.json#/components/base-basecontextmenu"
+      }
+    },
+    "base-basedatepicker": {
+      "id": "base-basedatepicker",
+      "name": "BaseDatePicker",
+      "description": "Editable Gregorian date with an anchored calendar.",
+      "docgen": {
+        "$ref": "../services/core/docgen/base-basedatepicker.json#/components/base-basedatepicker"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/base-basedatepicker.json#/components/base-basedatepicker"
+      }
+    },
+    "base-basedaterangepicker": {
+      "id": "base-basedaterangepicker",
+      "name": "BaseDateRangePicker",
+      "description": "Unstyled accessible date range picker primitive.\nImplements two text inputs and a shared non-modal calendar for selecting a date range.\n\nSelection model:\n- First click sets the start date\n- Second click sets the end date\n- If second date precedes first, they are swapped\n- Hover preview highlights the range between start and hovered date",
+      "docgen": {
+        "$ref": "../services/core/docgen/base-basedaterangepicker.json#/components/base-basedaterangepicker"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/base-basedaterangepicker.json#/components/base-basedaterangepicker"
+      }
+    },
+    "base-basedatetimepicker": {
+      "id": "base-basedatetimepicker",
+      "name": "BaseDateTimePicker",
+      "description": "One editable local date and time with an anchored, single-commit chooser.",
+      "docgen": {
+        "$ref": "../services/core/docgen/base-basedatetimepicker.json#/components/base-basedatetimepicker"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/base-basedatetimepicker.json#/components/base-basedatetimepicker"
+      }
+    },
+    "base-basedialog": {
+      "id": "base-basedialog",
+      "name": "BaseDialog",
+      "description": "Unstyled modal dialog primitive.\n\nHandles:\n- Portal rendering via `usePortalOverlay`\n- Focus containment via `useFocusTrap` — native Tab order stays within the modal branch and wraps at its boundary\n- Inert management — background content is made inert, stacked dialogs\n  clean up only what they marked\n- Escape key dismissal\n- Optional backdrop click dismissal\n- `role=\"dialog\"` or `role=\"alertdialog\"` with `aria-modal=\"true\"`\n- Accessible labelling via `aria-labelledby` or `aria-label`\n- Optional description via `aria-describedby`\n- Focus restoration on close\n\nUse the styled `Dialog` wrapper for standard modal dialogs, `AlertDialog`\nfor urgent interruptions that require an explicit response, or compose\n`BaseDialog` directly for fully custom styling.",
+      "docgen": {
+        "$ref": "../services/core/docgen/base-basedialog.json#/components/base-basedialog"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/base-basedialog.json#/components/base-basedialog"
+      }
+    },
+    "base-basedisclosure": {
+      "id": "base-basedisclosure",
+      "name": "BaseDisclosure",
+      "description": "Unstyled, accessible disclosure (show/hide) primitive.\n\nImplements the [WAI-ARIA Disclosure (Show/Hide) pattern](https://www.w3.org/WAI/ARIA/apg/patterns/disclosure/).\n\nRenders a native `<button>` (with `aria-expanded` / `aria-controls`) followed\nby a `<div>` panel controlled by the HTML `hidden` attribute. A structural\nbase rule keeps the panel collapsed when its custom class sets an ordinary\nlayout display mode.\nNo layout wrapper is added — the two siblings are rendered directly.",
+      "docgen": {
+        "$ref": "../services/core/docgen/base-basedisclosure.json#/components/base-basedisclosure"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/base-basedisclosure.json#/components/base-basedisclosure"
+      }
+    },
+    "base-basedivider": {
+      "id": "base-basedivider",
+      "name": "BaseDivider",
+      "description": "Unstyled accessible divider / separator primitive.\n\nRenders a visual rule between sections of content.\n\nARIA notes:\n- Horizontal dividers use a native `<hr>` which carries the implicit\n  `role=\"separator\"`. When decorative, `aria-hidden=\"true\"` is added.\n- Meaningful vertical dividers use a `<div>` with an explicit\n  `role=\"separator\"` and `aria-orientation=\"vertical\"`.\n- For decorative dividers (the common case), assistive technology skips the\n  element entirely.\n- When `decorative={false}`, an optional `label` names the semantic\n  boundary when that context benefits from one.",
+      "docgen": {
+        "$ref": "../services/core/docgen/base-basedivider.json#/components/base-basedivider"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/base-basedivider.json#/components/base-basedivider"
+      }
+    },
+    "base-basedrawer": {
+      "id": "base-basedrawer",
+      "name": "BaseDrawer",
+      "description": "Unstyled accessible drawer primitive.\n\nWraps `BaseDialog` and positions the dialog panel at a screen edge.\nInherits all focus trapping, portal, and inert management from BaseDialog.",
+      "docgen": {
+        "$ref": "../services/core/docgen/base-basedrawer.json#/components/base-basedrawer"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/base-basedrawer.json#/components/base-basedrawer"
+      }
+    },
+    "base-baseemptystate": {
+      "id": "base-baseemptystate",
+      "name": "BaseEmptyState",
+      "description": "Unstyled empty-state primitive.\n\nRenders a `<section>` element intended for zero-data / no-result displays.\nSlots: illustration, heading, description, action — all render functions\nfollowing the library's slot convention.\n\nThe component exposes polite, atomic status semantics without moving focus.\nKeep the status container mounted before updating its message for live updates;\ninitial-mount speech delivery depends on the browser and assistive technology.",
+      "docgen": {
+        "$ref": "../services/core/docgen/base-baseemptystate.json#/components/base-baseemptystate"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/base-baseemptystate.json#/components/base-baseemptystate"
+      }
+    },
+    "base-basefileupload": {
+      "id": "base-basefileupload",
+      "name": "BaseFileUpload",
+      "description": "Unstyled file-upload primitive with drag-and-drop support.\n\nRenders a structural drop zone, native chooser button and hidden file input.\nClicking the button opens the native file dialog. Dropping files updates the\nretained native selection directly.",
+      "docgen": {
+        "$ref": "../services/core/docgen/base-basefileupload.json#/components/base-basefileupload"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/base-basefileupload.json#/components/base-basefileupload"
+      }
+    },
+    "base-baseformerrorsummary": {
+      "id": "base-baseformerrorsummary",
+      "name": "BaseFormErrorSummary",
+      "description": "Focus the forwarded section ref after a failed submit to introduce the errors.",
+      "docgen": {
+        "$ref": "../services/core/docgen/base-baseformerrorsummary.json#/components/base-baseformerrorsummary"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/base-baseformerrorsummary.json#/components/base-baseformerrorsummary"
+      }
+    },
+    "base-baseformfield": {
+      "id": "base-baseformfield",
+      "name": "BaseFormField",
+      "docgen": {
+        "$ref": "../services/core/docgen/base-baseformfield.json#/components/base-baseformfield"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/base-baseformfield.json#/components/base-baseformfield"
+      }
+    },
+    "base-basegrid": {
+      "id": "base-basegrid",
+      "name": "BaseGrid",
+      "description": "Unstyled grid primitive implementing the W3C ARIA Grid pattern.\n\nHandles:\n- Div-based ARIA grid structure (`grid`, `rowgroup`, `row`, `gridcell`, `columnheader`)\n- Roving tabindex focus management\n- Keyboard navigation (arrows, Home/End, PageUp/PageDown)\n- Mouse interaction (click focus)\n- Scrollable body viewport with synchronized header/body horizontal scrolling\n- Overlay scrollbar support\n- Grouped headers with leaf-based sizing, pinning and ordering\n- Keyboard and pointer strategies for row or cell selection\n\nRenders a `grid` with structural styles and a labelled `group` when there are no columns.\nUse the styled `Grid` wrapper for production use, or compose `BaseGrid`\ndirectly for fully custom styling.",
+      "docgen": {
+        "$ref": "../services/core/docgen/base-basegrid.json#/components/base-basegrid"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/base-basegrid.json#/components/base-basegrid"
+      }
+    },
+    "base-basegrid-strategies": {
+      "id": "base-basegrid-strategies",
+      "name": "BaseGrid",
+      "description": "Unstyled grid primitive implementing the W3C ARIA Grid pattern.\n\nHandles:\n- Div-based ARIA grid structure (`grid`, `rowgroup`, `row`, `gridcell`, `columnheader`)\n- Roving tabindex focus management\n- Keyboard navigation (arrows, Home/End, PageUp/PageDown)\n- Mouse interaction (click focus)\n- Scrollable body viewport with synchronized header/body horizontal scrolling\n- Overlay scrollbar support\n- Grouped headers with leaf-based sizing, pinning and ordering\n- Keyboard and pointer strategies for row or cell selection\n\nRenders a `grid` with structural styles and a labelled `group` when there are no columns.\nUse the styled `Grid` wrapper for production use, or compose `BaseGrid`\ndirectly for fully custom styling.",
+      "docgen": {
+        "$ref": "../services/core/docgen/base-basegrid-strategies.json#/components/base-basegrid-strategies"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/base-basegrid-strategies.json#/components/base-basegrid-strategies"
+      }
+    },
+    "base-baseheading": {
+      "id": "base-baseheading",
+      "name": "BaseHeading",
+      "description": "Unstyled accessible heading primitive.\n\nRenders a native `<h1>`–`<h6>` element, which carries the implicit\n`role=\"heading\"` and `aria-level` automatically — no extra ARIA markup\nis required.\n\n### Accessibility\n- **Visible text** is the preferred accessible name; avoid `aria-label` when\n  children already convey the meaning.\n- **`id` + `aria-labelledby`** lets sibling landmark regions (`<section>`,\n  `<nav>`, etc.) declare this heading as their label.\n- **`tabIndex={-1}`** enables programmatic focus for skip-link targets so\n  keyboard users land at the correct heading after activation.\n- **Do not skip heading levels** in the document outline (h1 → h2 → h3, not\n  h1 → h3). Visual styling is decoupled from semantic level in the styled\n  `Heading` component.",
+      "docgen": {
+        "$ref": "../services/core/docgen/base-baseheading.json#/components/base-baseheading"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/base-baseheading.json#/components/base-baseheading"
+      }
+    },
+    "base-baseinput": {
+      "id": "base-baseinput",
+      "name": "BaseInput",
+      "description": "Unstyled accessible input primitive for text-like input types.\n\nOwns all ARIA responsibilities for single-line text inputs:\nhttps://www.w3.org/TR/accname-1.1/\n\n- Native `<input>` element — keyboard, focus, and autofill work automatically.\n- Supports controlled and uncontrolled usage via `value` / `defaultValue`.\n- Forwards explicit ARIA states only when the corresponding native state is inactive.\n- Ships with a CSS reset so styled layers (TextInput, SearchInput, etc.)\n  always start from a blank slate.",
+      "docgen": {
+        "$ref": "../services/core/docgen/base-baseinput.json#/components/base-baseinput"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/base-baseinput.json#/components/base-baseinput"
+      }
+    },
+    "base-baselabel": {
+      "id": "base-baselabel",
+      "name": "BaseLabel",
+      "description": "Unstyled `<label>` primitive for associating a visible label with a native\nlabelable element in the same tree via `htmlFor`.\n\n- Renders a single `<label>` element — no wrapper `<div>`.\n- Label activation follows the browser's native behavior for the target and\n  the part of the label clicked.\n- Children and slot output must be valid phrasing content for a label; do\n  not include another label or an unrelated labelable element.\n- The required indicator is `aria-hidden`. The associated control owns its\n  required semantics: use native `required` where supported, or follow the\n  actual widget's required-state contract. Native required state takes\n  precedence over `aria-required` when both are present.\n- Visible labels are the preferred labelling mechanism for form controls (WCAG 1.3.1).",
+      "docgen": {
+        "$ref": "../services/core/docgen/base-baselabel.json#/components/base-baselabel"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/base-baselabel.json#/components/base-baselabel"
+      }
+    },
+    "base-baselink": {
+      "id": "base-baselink",
+      "name": "BaseLink",
+      "description": "Native link with the library's press, hover and focus interactions.",
+      "docgen": {
+        "$ref": "../services/core/docgen/base-baselink.json#/components/base-baselink"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/base-baselink.json#/components/base-baselink"
+      }
+    },
+    "base-baselistbox": {
+      "id": "base-baselistbox",
+      "name": "BaseListbox",
+      "description": "Unstyled listbox primitive implementing the W3C APG Listbox pattern.\n\nHandles:\n- Roving tabindex focus management\n- Keyboard navigation (arrows, Home/End, type-ahead, Enter/Space)\n- Mouse interaction (click to select, hover intent)\n- Controlled and uncontrolled selection state\n- Single and multi-select modes\n- Optional grouped options\n- ARIA roles (`listbox`, `option`, `group`)\n- Pluggable interaction strategies\n\nKeeps a structurally reset `<ul>` and exposes a named listbox when it has\noptions or an active loading operation.",
+      "docgen": {
+        "$ref": "../services/core/docgen/base-baselistbox.json#/components/base-baselistbox"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/base-baselistbox.json#/components/base-baselistbox"
+      }
+    },
+    "base-basemenu": {
+      "id": "base-basemenu",
+      "name": "BaseMenu",
+      "description": "Unstyled menu primitive implementing the W3C APG Menu and Menubar pattern.\n\nHandles:\n- Roving tabindex focus management\n- Keyboard navigation (arrows, Home/End, Enter/Space, Escape, Tab, type-ahead)\n- Mouse interaction (click, hover-to-open, intent tracking)\n- Controlled and uncontrolled open/checked state\n- ARIA roles (`menubar`, `menu`, `menuitem`, `menuitemcheckbox`, `menuitemradio`)\n- Pluggable interaction strategies\n\nRenders a `<ul role=\"menubar|menu\">` with only structural CSS resets.\nUse the styled `Menu` wrapper for production use, or compose `BaseMenu`\ndirectly for fully custom styling.",
+      "docgen": {
+        "$ref": "../services/core/docgen/base-basemenu.json#/components/base-basemenu"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/base-basemenu.json#/components/base-basemenu"
+      }
+    },
+    "base-basemenubutton": {
+      "id": "base-basemenubutton",
+      "name": "BaseMenuButton",
+      "description": "Unstyled APG menu button primitive.\n\nReuses `BaseMenu` for menu semantics and accepts arbitrary trigger elements.",
+      "docgen": {
+        "$ref": "../services/core/docgen/base-basemenubutton.json#/components/base-basemenubutton"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/base-basemenubutton.json#/components/base-basemenubutton"
+      }
+    },
+    "base-basemeter": {
+      "id": "base-basemeter",
+      "name": "BaseMeter",
+      "description": "Unstyled accessible meter primitive.\n\nRenders a native `<meter>` element with `low`, `high`, and `optimum`\nthreshold support. Exposes a `data-meter-status` attribute for styling.\n\nAlways determinate — `value` is required.\n\nAn accessible name (`aria-label`, `aria-labelledby`, or an associated native label) is required.\nCompose a visible label separately using `<label htmlFor={id}>`.",
+      "docgen": {
+        "$ref": "../services/core/docgen/base-basemeter.json#/components/base-basemeter"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/base-basemeter.json#/components/base-basemeter"
+      }
+    },
+    "base-basenumberinput": {
+      "id": "base-basenumberinput",
+      "name": "BaseNumberInput",
+      "description": "Unstyled number input primitive.\n\nWraps `BaseSpinButton` with optional prefix/suffix adornments and\nincrement/decrement buttons. Implements the W3C APG Spinbutton pattern.\nButton availability follows the editor's visible finite draft, and activation\nconsumes any remaining draft before stepping from the accepted number.\n\nPrefix and suffix elements are `aria-hidden=\"true\"` — the `aria-label` or\n`aria-valuetext` on the spinbutton conveys the semantic meaning.",
+      "docgen": {
+        "$ref": "../services/core/docgen/base-basenumberinput.json#/components/base-basenumberinput"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/base-basenumberinput.json#/components/base-basenumberinput"
+      }
+    },
+    "base-basepagination": {
+      "id": "base-basepagination",
+      "name": "BasePagination",
+      "description": "Unstyled accessible pagination primitive.\n\nImplements `role=\"navigation\"` with `aria-label=\"Pagination\"`, marking the\ncurrent page with `aria-current=\"page\"`.\n\nRenders Previous / page items / Next controls. By default renders `<button>`\nelements; use `renderItem` for custom rendering (e.g. `<a>` links).",
+      "docgen": {
+        "$ref": "../services/core/docgen/base-basepagination.json#/components/base-basepagination"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/base-basepagination.json#/components/base-basepagination"
+      }
+    },
+    "base-basepasswordinput": {
+      "id": "base-basepasswordinput",
+      "name": "BasePasswordInput",
+      "description": "A single native password editor and a separately focusable visibility toggle.",
+      "docgen": {
+        "$ref": "../services/core/docgen/base-basepasswordinput.json#/components/base-basepasswordinput"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/base-basepasswordinput.json#/components/base-basepasswordinput"
+      }
+    },
+    "base-basepopover": {
+      "id": "base-basepopover",
+      "name": "BasePopover",
+      "description": "Button-owned, nonmodal dialog for interactive content.",
+      "docgen": {
+        "$ref": "../services/core/docgen/base-basepopover.json#/components/base-basepopover"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/base-basepopover.json#/components/base-basepopover"
+      }
+    },
+    "base-basepopup": {
+      "id": "base-basepopup",
+      "name": "BasePopup",
+      "description": "Unstyled popup primitive positioned by Popper.js.\n\nHandles:\n- Smart positioning (flip, shift, offset) via `@popperjs/core`\n- Optional directional arrow (`<div data-popper-arrow>`)\n- Click-outside and Escape key dismissal\n- ARIA role attribute\n- Portal rendering via `usePortalOverlay`\n\nUse the styled `Popup` wrapper for production use, or compose `BasePopup`\ndirectly for fully custom styling.",
+      "docgen": {
+        "$ref": "../services/core/docgen/base-basepopup.json#/components/base-basepopup"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/base-basepopup.json#/components/base-basepopup"
+      }
+    },
+    "base-baseprogressbar": {
+      "id": "base-baseprogressbar",
+      "name": "BaseProgressBar",
+      "description": "Unstyled accessible progress-bar primitive.\n\nRenders a native `<progress>` element. The browser derives `aria-valuenow`,\n`aria-valuemin`, and `aria-valuemax` automatically from `value` / `max`\nattributes — never set these manually on `<progress>`.\n\n- `value` present   → determinate (CSS `:not(:indeterminate)`)\n- `value` undefined → indeterminate (CSS `:indeterminate`)\n- `liveAnnouncements` opt-in renders a sibling `aria-live=\"polite\"` region.\n\nAn accessible name (`aria-label`, `aria-labelledby`, or an associated native label) is required.\nCompose a visible label separately — e.g. `<label htmlFor={id}>` pointing at\nthe `id` prop, or an external label associated with `aria-labelledby`.\n\nRef is forwarded to the `<progress>` element.",
+      "docgen": {
+        "$ref": "../services/core/docgen/base-baseprogressbar.json#/components/base-baseprogressbar"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/base-baseprogressbar.json#/components/base-baseprogressbar"
+      }
+    },
+    "base-baseradio": {
+      "id": "base-baseradio",
+      "name": "BaseRadio",
+      "description": "Unstyled accessible radio button primitive.\n\nOwns all ARIA responsibilities for the radio pattern:\nhttps://www.w3.org/WAI/ARIA/apg/patterns/radio/\n\n- Native `<input type=\"radio\">` — keyboard activation and arrow key\n  navigation work without extra JavaScript.\n- Requires `name` to group radios (same `name` = same group).\n- Distinct `value` props distinguish submitted choices; omitted `value` uses `on`.\n- Mirrors `disabled` onto `aria-disabled` for screen reader announcements.",
+      "docgen": {
+        "$ref": "../services/core/docgen/base-baseradio.json#/components/base-baseradio"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/base-baseradio.json#/components/base-baseradio"
+      }
+    },
+    "base-baseradiogroup": {
+      "id": "base-baseradiogroup",
+      "name": "BaseRadioGroup",
+      "description": "Structural grouping container for related form controls.\n\nRenders a native `<fieldset>` while preserving caller-owned children\nand selection. Callers provide radio names; native radio inputs keep\nbrowser-managed focus and keyboard navigation. This primitive adds no second\nfocus model.\n\nhttps://www.w3.org/WAI/ARIA/apg/patterns/radio/",
+      "docgen": {
+        "$ref": "../services/core/docgen/base-baseradiogroup.json#/components/base-baseradiogroup"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/base-baseradiogroup.json#/components/base-baseradiogroup"
+      }
+    },
+    "base-baserating": {
+      "id": "base-baserating",
+      "name": "BaseRating",
+      "description": "Unstyled rating input primitive.\n\nImplements the **W3C APG Slider pattern** as recommended for rating inputs:\nhttps://www.w3.org/WAI/ARIA/apg/patterns/slider/examples/slider-rating/\n\nRenders as a `<div>` with `role=\"slider\"` and provides:\n- `aria-valuenow`, `aria-valuemin`, `aria-valuemax`, `aria-valuetext`\n- Arrow Left/Down to decrease, Arrow Right/Up to increase\n- Page Up/Down to move by two rating steps\n- Home to jump to min, End to jump to max\n- Click/tap step segments within stars to set value\n\nVisual stars are `aria-hidden=\"true\"` — the slider's value attributes\ncommunicate the rating to screen readers.",
+      "docgen": {
+        "$ref": "../services/core/docgen/base-baserating.json#/components/base-baserating"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/base-baserating.json#/components/base-baserating"
+      }
+    },
+    "base-baserouterlink": {
+      "id": "base-baserouterlink",
+      "name": "BaseRouterLink",
+      "description": "Native anchor for routers that resolve href and provide React event handlers.",
+      "docgen": {
+        "$ref": "../services/core/docgen/base-baserouterlink.json#/components/base-baserouterlink"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/base-baserouterlink.json#/components/base-baserouterlink"
+      }
+    },
+    "base-basescrollarea": {
+      "id": "base-basescrollarea",
+      "name": "BaseScrollArea",
+      "description": "Unstyled scroll area primitive. Composes `useScrollArea` and renders the\nrequired DOM structure for overlay scrollbars. All visual styling is\ncontrolled through consumer classes/root styles and the CSS custom properties\nset by the hook.",
+      "docgen": {
+        "$ref": "../services/core/docgen/base-basescrollarea.json#/components/base-basescrollarea"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/base-basescrollarea.json#/components/base-basescrollarea"
+      }
+    },
+    "base-basesearchinput": {
+      "id": "base-basesearchinput",
+      "name": "BaseSearchInput",
+      "description": "Theme-free native search field with a shared clear transaction.",
+      "docgen": {
+        "$ref": "../services/core/docgen/base-basesearchinput.json#/components/base-basesearchinput"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/base-basesearchinput.json#/components/base-basesearchinput"
+      }
+    },
+    "base-baseselect": {
+      "id": "base-baseselect",
+      "name": "BaseSelect",
+      "description": "Unstyled accessible select primitive.\n\nRenders a native `<select>` element. Accepts `<option>` and `<optgroup>`\nchildren directly. Single-select only — `multiple` is intentionally excluded.\n\nInteraction hooks (hover, focus, focus-visible) expose data attributes for\nstyling in consuming components.\n\nAn accessible name (`aria-label` or `aria-labelledby`) is required unless a\nvisible `<label htmlFor={id}>` is used.",
+      "docgen": {
+        "$ref": "../services/core/docgen/base-baseselect.json#/components/base-baseselect"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/base-baseselect.json#/components/base-baseselect"
+      }
+    },
+    "base-baseslider": {
+      "id": "base-baseslider",
+      "name": "BaseSlider",
+      "description": "Unstyled accessible slider primitive.\n\nOwns all ARIA responsibilities for the slider pattern:\nhttps://www.w3.org/WAI/ARIA/apg/patterns/slider/\n\n- Native `<input type=\"range\">` — keyboard arrow keys adjust value,\n  Home/End set min/max.\n- Native value, min and max supply the accessible value and bounds.\n- Mirrors `disabled` onto `aria-disabled` for screen reader announcements.",
+      "docgen": {
+        "$ref": "../services/core/docgen/base-baseslider.json#/components/base-baseslider"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/base-baseslider.json#/components/base-baseslider"
+      }
+    },
+    "base-basespinbutton": {
+      "id": "base-basespinbutton",
+      "name": "BaseSpinButton",
+      "description": "Unstyled accessible spin button primitive.\n\nImplements the W3C APG Spinbutton pattern:\nhttps://www.w3.org/WAI/ARIA/apg/patterns/spinbutton/\n\nRenders as a text `<input>` with `role=\"spinbutton\"` and provides:\n- `aria-valuenow`, `aria-valuemin`, `aria-valuemax`\n- Arrow Up/Down to increment/decrement by `step`\n- Page Up/Down to increment/decrement by `pageStep`\n- Unmodified Home/End to jump to min/max; modified keys retain native editing\n- Optional value formatting and parsing for display\n\nDoes **not** render increment/decrement buttons — compose those yourself\naround this primitive, or use `BaseNumberInput`. The forwarded ref points to\nthe editable text input; native number-input step methods do not apply.",
+      "docgen": {
+        "$ref": "../services/core/docgen/base-basespinbutton.json#/components/base-basespinbutton"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/base-basespinbutton.json#/components/base-basespinbutton"
+      }
+    },
+    "base-basesplitter": {
+      "id": "base-basesplitter",
+      "name": "BaseSplitter",
+      "description": "Unstyled window splitter primitive implementing APG separator semantics.\nA pointer drag owns separator focus; moving focus elsewhere ends the gesture.",
+      "docgen": {
+        "$ref": "../services/core/docgen/base-basesplitter.json#/components/base-basesplitter"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/base-basesplitter.json#/components/base-basesplitter"
+      }
+    },
+    "base-basestatistic": {
+      "id": "base-basestatistic",
+      "name": "BaseStatistic",
+      "description": "Unstyled statistic/KPI display primitive.\n\nUses a `<dl>` (description list) structure for semantic label–value pairing.\nAuthored interactive content retains its native behavior.\nBase styling supplies structural layout and visually clips text-only trend narration. Themed typography,\ncolors, and nonzero spacing belong to the styled Statistic.\n\nTrend indicators are `aria-hidden=\"true\"` — the trend information is\nconveyed via the caller-localized `trendDescription` render function.",
+      "docgen": {
+        "$ref": "../services/core/docgen/base-basestatistic.json#/components/base-basestatistic"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/base-basestatistic.json#/components/base-basestatistic"
+      }
+    },
+    "base-basesteptracker": {
+      "id": "base-basesteptracker",
+      "name": "BaseStepTracker",
+      "description": "Unstyled accessible step tracker primitive.\n\nRenders a `<nav>` landmark containing an ordered list of steps. Each step\nhas one of three statuses — completed, current, or upcoming — conveyed\nthrough `aria-current=\"step\"`, `data-status` attributes, and SR-only text.\n\nBy default all steps are non-interactive display elements. Setting\n`clickable={true}` together with `onStepChange` promotes completed,\nnon-disabled steps to native `<button>` elements so users can navigate back.\n\nARIA pattern (per https://www.w3.org/TR/wai-aria-1.2/#aria-current):\n- Root: `<nav aria-label=\"Steps\">`\n- List: native `<ol>`\n- Current step `<li>`: `aria-current=\"step\"`\n- Status communicated via SR-only text: \"Step N: {label} (completed|current step|not started)\"",
+      "docgen": {
+        "$ref": "../services/core/docgen/base-basesteptracker.json#/components/base-basesteptracker"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/base-basesteptracker.json#/components/base-basesteptracker"
+      }
+    },
+    "base-baseswitch": {
+      "id": "base-baseswitch",
+      "name": "BaseSwitch",
+      "description": "Unstyled accessible switch primitive.\n\nOwns all ARIA responsibilities for the switch pattern:\nhttps://www.w3.org/WAI/ARIA/apg/patterns/switch/\n\n- Native `<input type=\"checkbox\">` with `role=\"switch\"` for semantic distinction.\n- Native checkedness supplies the binary state, including for assistive technology.\n- Mirrors `disabled` onto `aria-disabled` for screen reader announcements.",
+      "docgen": {
+        "$ref": "../services/core/docgen/base-baseswitch.json#/components/base-baseswitch"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/base-baseswitch.json#/components/base-baseswitch"
+      }
+    },
+    "base-basetable": {
+      "id": "base-basetable",
+      "name": "BaseTable",
+      "description": "Semantic data table primitive (`role=\"table\"` via native `<table>`).\n\nUse this for tabular data with native links, buttons, and cell controls.\nFor composite cell navigation and selection, use `BaseGrid` instead.\n\nRenders a native `<table>` element with proper ARIA semantics.\nA visible caption, `aria-label`, or `aria-labelledby` can identify the table.",
+      "docgen": {
+        "$ref": "../services/core/docgen/base-basetable.json#/components/base-basetable"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/base-basetable.json#/components/base-basetable"
+      }
+    },
+    "base-basetabs": {
+      "id": "base-basetabs",
+      "name": "BaseTabs",
+      "description": "Unstyled accessible tab list primitive.\n\nImplements all keyboard interaction and ARIA semantics for the tabs pattern —\nexcluding tabpanels, which are intentionally left to the consumer. Panels can\nbe connected to their tabs via the generated tab element ids\n(`getBaseTabId(id, value)`) using `aria-labelledby`, and vice-versa via each\nitem's optional `panelId` field which sets `aria-controls`.\n\nKeyboard interaction (per https://www.w3.org/WAI/ARIA/apg/patterns/tabs/):\n- Left / Right: navigate in the rendered horizontal direction, wrapping.\n- Up / Down in vertical orientation: navigate previous / next tabs, wrapping.\n- Home / End: jump to first / last tab.\n- Space / Enter: native button activation selects the focused tab. Space\n  completes on release and can be canceled by blur, disabling or unmount.\n- Tab / Shift+Tab: native sequential traversal from the focused tab. The\n  available selected tab has tabindex=0, so manual navigation to another tab\n  can visit the selected tab before leaving the list. For example, with Beta\n  selected: ArrowLeft focuses Alpha, Tab returns to Beta, then Tab exits.\n  An unavailable selected host gives entry to the first available tab without\n  changing selection or moving focus; selected entry returns with availability.",
+      "docgen": {
+        "$ref": "../services/core/docgen/base-basetabs.json#/components/base-basetabs"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/base-basetabs.json#/components/base-basetabs"
+      }
+    },
+    "base-basetag": {
+      "id": "base-basetag",
+      "name": "BaseTag",
+      "description": "Unstyled accessible tag primitive.\n\nRenders a `<span>` element for categorization labels — keywords used for\nfiltering and content organization (e.g., \"urgent,\" \"project A\").\n\n- Non-interactive by default: the tag itself does not accept focus.\n- Optional `onRemove` renders an embedded `<button>` for dismissing the tag.\n  The button is independently focusable and requires a `removeLabel` for\n  screen reader clarity.\n- Use `aria-label` when tag content is non-text (icons only).",
+      "docgen": {
+        "$ref": "../services/core/docgen/base-basetag.json#/components/base-basetag"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/base-basetag.json#/components/base-basetag"
+      }
+    },
+    "base-basetaggroup": {
+      "id": "base-basetaggroup",
+      "name": "BaseTagGroup",
+      "description": "Unstyled accessible tag group primitive.\n\n**Non-selectable mode** (`selectionMode=\"none\"`, default):\n- Static collections render `role=\"group\"`; collections with removal controls render `role=\"toolbar\"`.\n- Roving tabindex across remove buttons.\n- Focus management on tag removal.\n\n**Selectable modes** (`selectionMode=\"single\"` | `\"multiple\"`):\n- Require `aria-label` or `aria-labelledby`. An empty collection remains a named group.\n- Renders a horizontal `role=\"listbox\"` + `aria-multiselectable` for multiple.\n- Each child `BaseTag` with a `value` prop receives `role=\"option\"`,\n  `aria-selected`, and participates in roving tabindex.\n- Arrow keys navigate between tags; Space / Enter toggle selection.\n- Groups with remove actions use a layout grid with separate selection and\n  removal cells; arrows navigate its actions without nesting buttons in options.\n- Controlled via `selectedKeys` / `onSelectionChange`; uncontrolled via\n  `defaultSelectedKeys`.",
+      "docgen": {
+        "$ref": "../services/core/docgen/base-basetaggroup.json#/components/base-basetaggroup"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/base-basetaggroup.json#/components/base-basetaggroup"
+      }
+    },
+    "base-basetext": {
+      "id": "base-basetext",
+      "name": "BaseText",
+      "description": "Unstyled text primitive.\n\nRenders a `<span>`, `<p>`, or `<div>` element depending on the `as` prop.\nAn explicit spacing and typography reset preserves native display and hidden state.\n\n### Usage\n- `as=\"span\"` (default) — inline text fragment inside a sentence or label.\n- `as=\"p\"` — block paragraph; use for standalone prose content.\n- `as=\"div\"` — generic block container when paragraph semantics are incorrect.\n\n### Inline element styling\nThis component does not style inline children (`<strong>`, `<em>`, `<code>`).\nUse the `Text` styled component, which provides scoped CSS rules for those\nelements via design tokens.",
+      "docgen": {
+        "$ref": "../services/core/docgen/base-basetext.json#/components/base-basetext"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/base-basetext.json#/components/base-basetext"
+      }
+    },
+    "base-basetextarea": {
+      "id": "base-basetextarea",
+      "name": "BaseTextarea",
+      "description": "Unstyled accessible textarea primitive for multi-line text input.\n\n- Native `<textarea>` element — keyboard, focus, resize, and autofill work\n  automatically.\n- Supports controlled and uncontrolled usage via `value` / `defaultValue`.\n- Forwards explicit ARIA states only when the corresponding native state is inactive.\n- Ships with a CSS reset so styled layers start from a blank slate.",
+      "docgen": {
+        "$ref": "../services/core/docgen/base-basetextarea.json#/components/base-basetextarea"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/base-basetextarea.json#/components/base-basetextarea"
+      }
+    },
+    "base-basetimepicker": {
+      "id": "base-basetimepicker",
+      "name": "BaseTimePicker",
+      "description": "Unstyled time-picker primitive.\n\nRenders a text-based time input with controlled/uncontrolled support,\ninteraction hooks, and ARIA attributes.\n\nValues are ISO 8601 time strings: `HH:mm` or `HH:mm:ss`.",
+      "docgen": {
+        "$ref": "../services/core/docgen/base-basetimepicker.json#/components/base-basetimepicker"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/base-basetimepicker.json#/components/base-basetimepicker"
+      }
+    },
+    "base-basetimerangepicker": {
+      "id": "base-basetimerangepicker",
+      "name": "BaseTimeRangePicker",
+      "description": "Unstyled time-range-picker primitive.\n\nRenders two text-based time inputs (start + end) wrapped in a `<fieldset>`\nwith `role=\"group\"`. Supports controlled and uncontrolled modes via\n`startTime`/`endTime` or `defaultStartTime`/`defaultEndTime`.\n\nValues are ISO 8601 time strings: `HH:mm` or `HH:mm:ss`.",
+      "docgen": {
+        "$ref": "../services/core/docgen/base-basetimerangepicker.json#/components/base-basetimerangepicker"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/base-basetimerangepicker.json#/components/base-basetimerangepicker"
+      }
+    },
+    "base-basetogglebutton": {
+      "id": "base-basetogglebutton",
+      "name": "BaseToggleButton",
+      "description": "Unstyled accessible toggle button primitive.\n\nRenders a `<button>` with `aria-pressed` per the W3C APG toggle button pattern.\nSpace and Enter toggle the pressed state via native button behavior.",
+      "docgen": {
+        "$ref": "../services/core/docgen/base-basetogglebutton.json#/components/base-basetogglebutton"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/base-basetogglebutton.json#/components/base-basetogglebutton"
+      }
+    },
+    "base-basetogglegroup": {
+      "id": "base-basetogglegroup",
+      "name": "BaseToggleGroup",
+      "description": "Unstyled toggle button group with roving tabindex.\n\nRenders a `<div>` with `role=\"group\"` containing toggle buttons.\nManages single or multiple selection and keyboard navigation.",
+      "docgen": {
+        "$ref": "../services/core/docgen/base-basetogglegroup.json#/components/base-basetogglegroup"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/base-basetogglegroup.json#/components/base-basetogglegroup"
+      }
+    },
+    "base-basetoolbar": {
+      "id": "base-basetoolbar",
+      "name": "BaseToolbar",
+      "description": "Unstyled APG toolbar with roving focus. Editors, media and composite widgets retain\ntheir native keys, as do controls inside scrollers on the toolbar's axis. Press Escape\nwithin one to use toolbar arrows/Home/End, then Enter to resume interaction.",
+      "docgen": {
+        "$ref": "../services/core/docgen/base-basetoolbar.json#/components/base-basetoolbar"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/base-basetoolbar.json#/components/base-basetoolbar"
+      }
+    },
+    "base-basetooltip": {
+      "id": "base-basetooltip",
+      "name": "BaseTooltip",
+      "description": "Unstyled tooltip primitive built on `BasePopup`.\n\nHandles:\n- Hover (pointer) and focus (keyboard) triggers via imperative event\n  listeners on the anchor element — no DOM wrapper needed around the trigger\n- Configurable `openDelay` for uncontrolled hover (default 600 ms);\n  uncontrolled focus opens immediately\n- Configurable `closeDelay` (default 100 ms) after the final interaction reason ends\n- `sticky` mode: the connecting pointer corridor and tooltip content retain hover\n- Escape key dismissal (via `BasePopup`)\n- `aria-describedby` wired from anchor to tooltip automatically\n- Auto-generated `id` via `useId` when not provided\n- Controlled/uncontrolled modes: provide `open` and `onOpenChange` for\n  parent-owned visibility and dismissal requests. Omit `open` to enable\n  automatic hover/focus visibility, optionally observing `onOpenChange`.",
+      "docgen": {
+        "$ref": "../services/core/docgen/base-basetooltip.json#/components/base-basetooltip"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/base-basetooltip.json#/components/base-basetooltip"
+      }
+    },
+    "base-basetree": {
+      "id": "base-basetree",
+      "name": "BaseTree",
+      "description": "Unstyled tree primitive implementing the W3C APG TreeView pattern.\n\nHandles:\n- Roving tabindex focus management\n- Keyboard navigation (arrows, Home/End, Enter/Space, type-ahead)\n- Mouse interaction (click, intent tracking)\n- Controlled and uncontrolled expansion state\n- Flat treeitem rows with explicit hierarchy metadata\n- Pluggable interaction strategies\n\nRenders a `<ul role=\"tree\">` with only structural CSS resets.\nUse the styled `Tree` wrapper for production use, or compose `BaseTree`\ndirectly for fully custom styling.",
+      "docgen": {
+        "$ref": "../services/core/docgen/base-basetree.json#/components/base-basetree"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/base-basetree.json#/components/base-basetree"
+      }
+    },
+    "base-basetreegrid": {
+      "id": "base-basetreegrid",
+      "name": "BaseTreeGrid",
+      "description": "Unstyled treegrid primitive implementing the W3C ARIA TreeGrid pattern.\n\nCombines tree-style expand/collapse of hierarchical rows with grid-style\n2D cell navigation. Uses div-based ARIA structure with `treegrid`, `row`,\n`rowgroup`, `columnheader`, and `gridcell` roles.\n\nHandles:\n- Hierarchical rows with parent/child expand/collapse\n- Roving tabindex focus management (cell-level)\n- 2D keyboard navigation (arrows, Home/End, Ctrl+Home/End, PageUp/PageDown)\n- Tree keyboard navigation (Right to expand, Left to collapse/go to parent)\n- Mouse interaction (click focus, click to toggle expansion)\n- Controlled and uncontrolled expansion state\n- Scrollable body viewport with synchronized header/body horizontal scrolling\n- Overlay scrollbar support\n- Column pinning (left/right sticky positioning)\n- Column sizing and reordering\n- Sorting, grouping, and filter passthrough state\n- Grouped headers with leaf-based sizing, pinning and ordering\n- Keyboard and pointer strategies for row or cell selection\n\nRenders a `treegrid` with structural styles and a labelled `group` when there are no columns.\nUse the styled `TreeGrid` wrapper for production use, or compose `BaseTreeGrid`\ndirectly for fully custom styling.",
+      "docgen": {
+        "$ref": "../services/core/docgen/base-basetreegrid.json#/components/base-basetreegrid"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/base-basetreegrid.json#/components/base-basetreegrid"
+      }
+    },
+    "base-basetreegrid-strategies": {
+      "id": "base-basetreegrid-strategies",
+      "name": "BaseTreeGrid",
+      "description": "Unstyled treegrid primitive implementing the W3C ARIA TreeGrid pattern.\n\nCombines tree-style expand/collapse of hierarchical rows with grid-style\n2D cell navigation. Uses div-based ARIA structure with `treegrid`, `row`,\n`rowgroup`, `columnheader`, and `gridcell` roles.\n\nHandles:\n- Hierarchical rows with parent/child expand/collapse\n- Roving tabindex focus management (cell-level)\n- 2D keyboard navigation (arrows, Home/End, Ctrl+Home/End, PageUp/PageDown)\n- Tree keyboard navigation (Right to expand, Left to collapse/go to parent)\n- Mouse interaction (click focus, click to toggle expansion)\n- Controlled and uncontrolled expansion state\n- Scrollable body viewport with synchronized header/body horizontal scrolling\n- Overlay scrollbar support\n- Column pinning (left/right sticky positioning)\n- Column sizing and reordering\n- Sorting, grouping, and filter passthrough state\n- Grouped headers with leaf-based sizing, pinning and ordering\n- Keyboard and pointer strategies for row or cell selection\n\nRenders a `treegrid` with structural styles and a labelled `group` when there are no columns.\nUse the styled `TreeGrid` wrapper for production use, or compose `BaseTreeGrid`\ndirectly for fully custom styling.",
+      "docgen": {
+        "$ref": "../services/core/docgen/base-basetreegrid-strategies.json#/components/base-basetreegrid-strategies"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/base-basetreegrid-strategies.json#/components/base-basetreegrid-strategies"
+      }
+    },
+    "base-fieldlabel": {
+      "id": "base-fieldlabel",
+      "name": "FieldLabel",
+      "docgen": {
+        "$ref": "../services/core/docgen/base-fieldlabel.json#/components/base-fieldlabel"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/base-fieldlabel.json#/components/base-fieldlabel"
+      }
+    },
+    "base-fieldstatus": {
+      "id": "base-fieldstatus",
+      "name": "FieldStatus",
+      "docgen": {
+        "$ref": "../services/core/docgen/base-fieldstatus.json#/components/base-fieldstatus"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/base-fieldstatus.json#/components/base-fieldstatus"
+      }
+    },
+    "base-fieldtext": {
+      "id": "base-fieldtext",
+      "name": "FieldText",
+      "docgen": {
+        "$ref": "../services/core/docgen/base-fieldtext.json#/components/base-fieldtext"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/base-fieldtext.json#/components/base-fieldtext"
+      }
+    },
+    "components-liveregion": {
+      "id": "components-liveregion",
+      "name": "LiveRegion",
+      "description": "Declarative ARIA live region that requests announcements of content changes.\nKeyboard focus stays at its current location.\n\nUse this for dynamic status messages, async result counts, loading states,\nform validation summaries, and route / SPA navigation announcements.\n\n### Politeness\n- Use `politeness=\"polite\"` (default) for most cases to request an announcement\n  at the next suitable opportunity.\n- Use `politeness=\"assertive\"` only for critical errors or urgent messages\n  to request the highest announcement priority. Whether and when it interrupts\n  speech depend on the browser and assistive technology.\n\n### Re-announcing the same text\nA changing counter or timestamp in `children` creates a distinct DOM content\nupdate when React commits the message. The browser and assistive technology\ndetermine whether and when they announce that update.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-liveregion.json#/components/components-liveregion"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-liveregion.json#/components/components-liveregion"
+      }
+    },
+    "components-sizer": {
+      "id": "components-sizer",
+      "name": "Sizer",
+      "description": "Declarative auto-sizer backed by `useBounds`. Renders a full-size container\nand passes the measured `width` and `height` to a function child.\n\nUses the familiar onResize + function-child contract. Dimensions follow useBounds visual-box semantics.\n\n```tsx\n<Sizer onResize={({ width, height }) => console.log(width, height)}>\n  {({ width, height }) => (\n    <VirtualList width={width} height={height} itemCount={100} itemSize={35} />\n  )}\n</Sizer>\n```",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-sizer.json#/components/components-sizer"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-sizer.json#/components/components-sizer"
+      }
+    },
+    "components-visuallyhidden": {
+      "id": "components-visuallyhidden",
+      "name": "VisuallyHidden",
+      "description": "Hides its children visually while keeping them in the accessibility tree.\n\nScreen readers announce the content normally; sighted users do not see it.\nThis is useful when an icon conveys meaning that must also be communicated\nvia text, or when a native form control needs to be hidden but remain\nfunctional.\n\n### Positioning constraint\nThe element uses `position: absolute`. Its nearest ancestor with\n`position: relative` or `position: absolute` acts as the containing block.\nEnsure such an ancestor exists to prevent unintended scrollbars.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-visuallyhidden.json#/components/components-visuallyhidden"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-visuallyhidden.json#/components/components-visuallyhidden"
+      }
+    },
+    "hooks-usecollectionloading": {
+      "id": "hooks-usecollectionloading",
+      "name": "NativeCollectionExample",
+      "docgen": {
+        "$ref": "../services/core/docgen/hooks-usecollectionloading.json#/components/hooks-usecollectionloading"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/hooks-usecollectionloading.json#/components/hooks-usecollectionloading"
+      }
+    },
+    "hooks-useformfield": {
+      "id": "hooks-useformfield",
+      "name": "CallerOwnedField",
+      "docgen": {
+        "$ref": "../services/core/docgen/hooks-useformfield.json#/components/hooks-useformfield"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/hooks-useformfield.json#/components/hooks-useformfield"
+      }
+    },
+    "hooks-usevirtualcollection": {
+      "id": "hooks-usevirtualcollection",
+      "name": "NativeListExample",
+      "docgen": {
+        "$ref": "../services/core/docgen/hooks-usevirtualcollection.json#/components/hooks-usevirtualcollection"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/hooks-usevirtualcollection.json#/components/hooks-usevirtualcollection"
+      }
+    },
+    "base-baseform": {
+      "id": "base-baseform",
+      "name": "BaseForm",
+      "description": "Unstyled form landmark (`<form>` with optional accessible name).\n\nIdentifies a region containing a collection of items and objects that\ncombine to create a form.\n\n**Usage notes:**\n- Use `<BaseSearch>` instead when the form is for search functionality\n- Only becomes a form landmark when it has an accessible name\n- Not every form needs to be a form landmark — only significant forms warrant it\n- A label should be visible to all users (prefer `labelledBy` with a heading)",
+      "docgen": {
+        "$ref": "../services/core/docgen/base-baseform.json#/components/base-baseform"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/base-baseform.json#/components/base-baseform"
+      }
+    },
+    "base-baselandmarks": {
+      "id": "base-baselandmarks",
+      "name": "BaseMain",
+      "description": "Unstyled main landmark (`<main>` with implicit `role=\"main\"`).\n\nIdentifies the primary content of the page.\n\n**Usage notes:**\n- Each page should have exactly one main landmark\n- Should be a top-level landmark\n- Is the conventional target for \"skip to main content\" links\n- Defaults to `id=\"main-content\"` and `tabIndex={-1}` for skip link support",
+      "docgen": {
+        "$ref": "../services/core/docgen/base-baselandmarks.json#/components/base-baselandmarks"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/base-baselandmarks.json#/components/base-baselandmarks"
+      }
+    },
+    "hooks-hooks": {
+      "id": "hooks-hooks",
+      "name": "Hooks",
+      "docgen": {
+        "$ref": "../services/core/docgen/hooks-hooks.json#/components/hooks-hooks"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/hooks-hooks.json#/components/hooks-hooks"
+      }
+    }
+  },
+  "meta": {
+    "docgen": "react-component-meta",
+    "durationMs": 0
+  }
+}

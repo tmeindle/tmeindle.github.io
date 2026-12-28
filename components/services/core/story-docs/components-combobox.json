@@ -1,0 +1,351 @@
+{
+  "components": {
+    "components-combobox": {
+      "id": "components-combobox",
+      "name": "Combobox",
+      "path": "./src/components/Combobox/stories/Combobox.stories.tsx",
+      "import": "import { Button, Combobox, ExampleMatrix, FlexLayout, Form, FormField } from 'ui-components';",
+      "stories": {
+        "components-combobox--showcase": {
+          "id": "components-combobox--showcase",
+          "name": "Variants and sizes",
+          "snippet": "const Showcase = () => (\n  <ExampleMatrix\n    label=\"Combobox comparison\"\n    rowHeading=\"Variant\"\n    rows={['default', 'bordered'] as const}\n    columns={sizes}\n    cell={(variant, size) => (\n      <Combobox\n        items={createItems()}\n        size={size}\n        variant={variant}\n        aria-label=\"Choose a fruit\"\n        placeholder=\"Type or choose a fruit…\"\n      />\n    )}\n  />\n);",
+          "template": [
+            "const Showcase = () => (\n  <ExampleMatrix\n    label=\"Combobox comparison\"\n    rowHeading=\"Variant\"\n    rows={['default', 'bordered'] as const}\n    columns={sizes}\n    cell={(variant, size) => (\n      <Combobox\n        items={createItems()}\n        size={size}\n        variant={variant}\n        aria-label=\"Choose a fruit\"\n        placeholder=\"Type or choose a fruit…\"\n      />\n    )}\n  />\n);"
+          ]
+        },
+        "components-combobox--default": {
+          "id": "components-combobox--default",
+          "name": "Default",
+          "snippet": "const Default = () => <Combobox\n  aria-label=\"Choose a fruit\"\n  items={createItems()}\n  placeholder=\"Type or choose a fruit…\"\n/>;",
+          "template": [
+            "const Default = () => <Combobox",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Choose a fruit\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items",
+                "placeholder",
+                "aria-label"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n  items={createItems()}\n  placeholder=\"Type or choose a fruit…\"\n/>;"
+          ]
+        },
+        "components-combobox--select-only": {
+          "id": "components-combobox--select-only",
+          "name": "Select-only",
+          "snippet": "const SelectOnly = () => <Combobox\n  aria-label=\"Choose a fruit\"\n  editable={false}\n  items={createItems()}\n  variant=\"bordered\"\n  placeholder=\"Select a fruit…\"\n/>;",
+          "template": [
+            "const SelectOnly = () => <Combobox",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Choose a fruit\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "editable",
+              "text": "\n  editable={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items",
+                "variant",
+                "placeholder",
+                "aria-label",
+                "editable"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n  items={createItems()}\n  variant=\"bordered\"\n  placeholder=\"Select a fruit…\"\n/>;"
+          ]
+        },
+        "components-combobox--multi-select": {
+          "id": "components-combobox--multi-select",
+          "name": "Filter and select several",
+          "snippet": "const MultiSelect = () => <FruitMultiSelect\n  aria-label=\"Choose fruits\"\n  multiSelect\n  autocomplete=\"list\"\n/>;",
+          "template": [
+            "const MultiSelect = () => <FruitMultiSelect",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Choose fruits\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "multiSelect",
+              "text": "\n  multiSelect",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "autocomplete",
+              "text": "\n  autocomplete=\"list\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "multiSelect",
+                "autocomplete"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "components-combobox--bordered": {
+          "id": "components-combobox--bordered",
+          "name": "Bordered",
+          "snippet": "const Bordered = () => <Combobox\n  aria-label=\"Choose a fruit\"\n  variant=\"bordered\"\n  items={createItems()}\n  placeholder=\"Select a fruit…\"\n/>;",
+          "template": [
+            "const Bordered = () => <Combobox",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Choose a fruit\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n  variant=\"bordered\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items",
+                "placeholder",
+                "aria-label",
+                "variant"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n  items={createItems()}\n  placeholder=\"Select a fruit…\"\n/>;"
+          ]
+        },
+        "components-combobox--sizes": {
+          "id": "components-combobox--sizes",
+          "name": "Sizes",
+          "snippet": "const Sizes = () => (\n  <FlexLayout align=\"start\" gap=\"xl\">\n    <div>\n      <h4>Small</h4>\n      <Combobox items={createItems()} size=\"sm\" variant=\"bordered\" aria-label=\"Small\" placeholder=\"Select…\" />\n    </div>\n    <div>\n      <h4>Medium</h4>\n      <Combobox items={createItems()} size=\"md\" variant=\"bordered\" aria-label=\"Medium\" placeholder=\"Select…\" />\n    </div>\n    <div>\n      <h4>Large</h4>\n      <Combobox items={createItems()} size=\"lg\" variant=\"bordered\" aria-label=\"Large\" placeholder=\"Select…\" />\n    </div>\n  </FlexLayout>\n);",
+          "template": [
+            "const Sizes = () => (\n  <FlexLayout align=\"start\" gap=\"xl\">\n    <div>\n      <h4>Small</h4>\n      <Combobox items={createItems()} size=\"sm\" variant=\"bordered\" aria-label=\"Small\" placeholder=\"Select…\" />\n    </div>\n    <div>\n      <h4>Medium</h4>\n      <Combobox items={createItems()} size=\"md\" variant=\"bordered\" aria-label=\"Medium\" placeholder=\"Select…\" />\n    </div>\n    <div>\n      <h4>Large</h4>\n      <Combobox items={createItems()} size=\"lg\" variant=\"bordered\" aria-label=\"Large\" placeholder=\"Select…\" />\n    </div>\n  </FlexLayout>\n);"
+          ]
+        },
+        "components-combobox--grouped": {
+          "id": "components-combobox--grouped",
+          "name": "Grouped",
+          "snippet": "const Grouped = () => <Combobox\n  items={createGroupedItems()}\n  variant=\"bordered\"\n  aria-label=\"Choose an item\"\n  placeholder=\"Select…\"\n/>;",
+          "template": [
+            "const Grouped = () => <Combobox",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items",
+                "variant",
+                "aria-label",
+                "placeholder"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n  items={createGroupedItems()}\n  variant=\"bordered\"\n  aria-label=\"Choose an item\"\n  placeholder=\"Select…\"\n/>;"
+          ]
+        },
+        "components-combobox--controlled": {
+          "id": "components-combobox--controlled",
+          "name": "Controlled",
+          "snippet": "const Controlled = () => <ControlledTemplate aria-label=\"Choose a fruit\" />;",
+          "template": [
+            "const Controlled = () => <ControlledTemplate",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Choose a fruit\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-combobox--field-submission": {
+          "id": "components-combobox--field-submission",
+          "name": "Field Submission",
+          "snippet": "const FieldSubmission = () => <ShippingFormExample />;",
+          "template": [
+            "const FieldSubmission = () => <ShippingFormExample />;"
+          ]
+        },
+        "components-combobox--editable-with-filter": {
+          "id": "components-combobox--editable-with-filter",
+          "name": "Editable with filter",
+          "snippet": "const EditableWithFilter = () => <EditableFilterTemplate\n  aria-label=\"Choose a fruit\"\n  autocomplete=\"both\"\n/>;",
+          "template": [
+            "const EditableWithFilter = () => <EditableFilterTemplate",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Choose a fruit\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "autocomplete",
+              "text": "\n  autocomplete=\"both\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "autocomplete"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "components-combobox--with-disabled-option": {
+          "id": "components-combobox--with-disabled-option",
+          "name": "Disabled option",
+          "snippet": "const WithDisabledOption = () => {\n  const items: ComboboxItemConfig[] = [\n    comboboxOption({ name: 'apple', content: 'Apple' }),\n    comboboxOption({ name: 'banana', content: 'Banana', disabled: true }),\n    comboboxOption({ name: 'cherry', content: 'Cherry' }),\n  ];\n  return <Combobox\n    aria-label=\"Choose a fruit\"\n    items={items}\n    variant=\"bordered\"\n    placeholder=\"Select…\"\n  />;\n};",
+          "template": [
+            "const WithDisabledOption = () => {\n  const items: ComboboxItemConfig[] = [\n    comboboxOption({ name: 'apple', content: 'Apple' }),\n    comboboxOption({ name: 'banana', content: 'Banana', disabled: true }),\n    comboboxOption({ name: 'cherry', content: 'Cherry' }),\n  ];\n  return <Combobox",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Choose a fruit\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items",
+                "variant",
+                "placeholder",
+                "aria-label"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n    items={items}\n    variant=\"bordered\"\n    placeholder=\"Select…\"\n  />;\n};"
+          ]
+        },
+        "components-combobox--with-default-value": {
+          "id": "components-combobox--with-default-value",
+          "name": "Default value",
+          "snippet": "const WithDefaultValue = () => <Combobox\n  aria-label=\"Choose a fruit\"\n  items={createItems()}\n  variant=\"bordered\"\n  defaultValue=\"cherry\"\n/>;",
+          "template": [
+            "const WithDefaultValue = () => <Combobox",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Choose a fruit\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items",
+                "variant",
+                "defaultValue",
+                "aria-label"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n  items={createItems()}\n  variant=\"bordered\"\n  defaultValue=\"cherry\"\n/>;"
+          ]
+        },
+        "components-combobox--long-option-labels": {
+          "id": "components-combobox--long-option-labels",
+          "name": "Long option labels (text truncation)",
+          "snippet": "const LongOptionLabels = () => {\n  const items = [\n    comboboxOption({ name: 'short', content: 'Short' }),\n    comboboxOption({ name: 'medium', content: 'A moderately long option label' }),\n    comboboxOption({\n      name: 'long',\n      content: 'An extremely long option label that demonstrates ellipsis truncation within the dropdown list',\n    }),\n    comboboxOption({ name: 'normal', content: 'Normal option' }),\n  ];\n  return (\n    <div style={{ width: 240 }}>\n      <Combobox\n        aria-label=\"Choose a fruit\"\n        items={items}\n        variant=\"bordered\"\n        placeholder=\"Select…\"\n      />\n    </div>\n  );\n};",
+          "template": [
+            "const LongOptionLabels = () => {\n  const items = [\n    comboboxOption({ name: 'short', content: 'Short' }),\n    comboboxOption({ name: 'medium', content: 'A moderately long option label' }),\n    comboboxOption({\n      name: 'long',\n      content: 'An extremely long option label that demonstrates ellipsis truncation within the dropdown list',\n    }),\n    comboboxOption({ name: 'normal', content: 'Normal option' }),\n  ];\n  return (\n    <div style={{ width: 240 }}>\n      <Combobox",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n        aria-label=\"Choose a fruit\"",
+              "space": "\n        "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items",
+                "variant",
+                "placeholder",
+                "aria-label"
+              ],
+              "separator": "\n        ",
+              "text": "",
+              "space": "\n        "
+            },
+            "\n        items={items}\n        variant=\"bordered\"\n        placeholder=\"Select…\"\n      />\n    </div>\n  );\n};"
+          ]
+        },
+        "components-combobox--light-mode": {
+          "id": "components-combobox--light-mode",
+          "name": "Light Mode",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected render to be an arrow function or function expression\nsrc/components/Combobox/stories/Combobox.stories.tsx: (349:10)\n> 349 |   render: Default.render,\n      |           ^"
+          }
+        },
+        "components-combobox--dark-mode": {
+          "id": "components-combobox--dark-mode",
+          "name": "Dark Mode",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected render to be an arrow function or function expression\nsrc/components/Combobox/stories/Combobox.stories.tsx: (364:10)\n> 364 |   render: Default.render,\n      |           ^"
+          }
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

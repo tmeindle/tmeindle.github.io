@@ -1,0 +1,573 @@
+{
+  "components": {
+    "components-spinbutton": {
+      "id": "components-spinbutton",
+      "name": "SpinButton",
+      "path": "./src/components/SpinButton/stories/SpinButton.stories.tsx",
+      "import": "import { Example, ExampleGrid, FormField, SpinButton } from 'ui-components';",
+      "stories": {
+        "components-spinbutton--showcase": {
+          "id": "components-spinbutton--showcase",
+          "name": "Spin button sizes",
+          "snippet": "const Showcase = () => (\n  <ExampleGrid>\n    {sizes.map((size) => (\n      <Example key={size} title={exampleLabel(size)}>\n        <SpinButton size={size} aria-label=\"Weight in kg\" min={0} max={50} step={0.25} defaultValue={2.5} />\n      </Example>\n    ))}\n  </ExampleGrid>\n);",
+          "template": [
+            "const Showcase = () => (\n  <ExampleGrid>\n    {sizes.map((size) => (\n      <Example key={size} title={exampleLabel(size)}>\n        <SpinButton size={size} aria-label=\"Weight in kg\" min={0} max={50} step={0.25} defaultValue={2.5} />\n      </Example>\n    ))}\n  </ExampleGrid>\n);"
+          ]
+        },
+        "components-spinbutton--default": {
+          "id": "components-spinbutton--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <SpinButton\n    aria-label=\"Quantity\"\n    defaultValue={0}\n    min={0}\n    max={100}\n    step={1}\n    size=\"md\"\n  />\n);",
+          "template": [
+            "const Default = () => (\n  <SpinButton",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Quantity\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "min",
+              "text": "\n    min={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": "\n    max={100}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "step",
+              "text": "\n    step={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"md\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "defaultValue",
+                "min",
+                "max",
+                "step",
+                "size"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-spinbutton--small": {
+          "id": "components-spinbutton--small",
+          "name": "Small",
+          "snippet": "const Small = () => (\n  <SpinButton\n    aria-label=\"Small spin button\"\n    defaultValue={5}\n    min={0}\n    max={50}\n    step={1}\n    size=\"sm\"\n  />\n);",
+          "template": [
+            "const Small = () => (\n  <SpinButton",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Small spin button\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue={5}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "min",
+              "text": "\n    min={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": "\n    max={50}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "step",
+              "text": "\n    step={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"sm\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "defaultValue",
+                "min",
+                "max",
+                "step",
+                "size"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-spinbutton--large": {
+          "id": "components-spinbutton--large",
+          "name": "Large",
+          "snippet": "const Large = () => (\n  <SpinButton\n    aria-label=\"Large spin button\"\n    defaultValue={10}\n    min={0}\n    max={100}\n    step={5}\n    size=\"lg\"\n  />\n);",
+          "template": [
+            "const Large = () => (\n  <SpinButton",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Large spin button\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue={10}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "min",
+              "text": "\n    min={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": "\n    max={100}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "step",
+              "text": "\n    step={5}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"lg\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "defaultValue",
+                "min",
+                "max",
+                "step",
+                "size"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-spinbutton--disabled-state": {
+          "id": "components-spinbutton--disabled-state",
+          "name": "Disabled State",
+          "snippet": "const DisabledState = () => (\n  <SpinButton\n    aria-label=\"Disabled field\"\n    defaultValue={42}\n    disabled\n    size=\"md\"\n  />\n);",
+          "template": [
+            "const DisabledState = () => (\n  <SpinButton",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Disabled field\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue={42}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"md\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "defaultValue",
+                "disabled",
+                "size"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-spinbutton--decimal-step": {
+          "id": "components-spinbutton--decimal-step",
+          "name": "Decimal Step",
+          "snippet": "const DecimalStep = () => (\n  <SpinButton\n    aria-label=\"Weight (kg)\"\n    defaultValue={1.0}\n    min={0}\n    max={10}\n    step={0.1}\n    inputMode=\"decimal\"\n    size=\"md\"\n  />\n);",
+          "template": [
+            "const DecimalStep = () => (\n  <SpinButton",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Weight (kg)\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue={1.0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "min",
+              "text": "\n    min={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": "\n    max={10}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "step",
+              "text": "\n    step={0.1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "inputMode",
+              "text": "\n    inputMode=\"decimal\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"md\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "defaultValue",
+                "min",
+                "max",
+                "step",
+                "inputMode",
+                "size"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-spinbutton--controlled": {
+          "id": "components-spinbutton--controlled",
+          "name": "Controlled",
+          "snippet": "const Controlled = () => <ControlledTemplate\n  aria-label=\"Controlled quantity\"\n  value={25}\n  min={0}\n  max={100}\n  step={1}\n/>;",
+          "template": [
+            "const Controlled = () => <ControlledTemplate",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Controlled quantity\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n  value={25}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "min",
+              "text": "\n  min={0}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": "\n  max={100}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "step",
+              "text": "\n  step={1}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "value",
+                "min",
+                "max",
+                "step"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "components-spinbutton--native-label": {
+          "id": "components-spinbutton--native-label",
+          "name": "Native Label",
+          "snippet": "const NativeLabel = (args) => (\n  <FormField\n    title={() => 'Credit balance'}\n    disabled={args.disabled}\n    readOnly={args.readOnly}\n    required={args.required}\n    aria-invalid={args['aria-invalid']}\n    control={({ controlProps }) => <SpinButton {...args} {...controlProps} />}\n  />\n);",
+          "template": [
+            "const NativeLabel = (args) => (\n  <FormField\n    title={() => 'Credit balance'}",
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled={args.disabled}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "readOnly",
+              "text": "\n    readOnly={args.readOnly}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "required",
+              "text": "\n    required={args.required}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-invalid",
+              "text": "\n    aria-invalid={args['aria-invalid']}",
+              "space": "\n    "
+            },
+            "\n    control={({ controlProps }) => <SpinButton {...args} {...controlProps} />}\n  />\n);"
+          ]
+        },
+        "components-spinbutton--signed-exponent-entry": {
+          "id": "components-spinbutton--signed-exponent-entry",
+          "name": "Signed Exponent Entry",
+          "snippet": "const SignedExponentEntry = () => (\n  <SpinButton\n    aria-label=\"Scientific value\"\n    defaultValue={-2.5}\n    step={0.25}\n    inputMode=\"text\"\n    parseValue={Number}\n  />\n);",
+          "template": [
+            "const SignedExponentEntry = () => (\n  <SpinButton",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Scientific value\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue={-2.5}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "step",
+              "text": "\n    step={0.25}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "inputMode",
+              "text": "\n    inputMode=\"text\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "parseValue",
+              "text": "\n    parseValue={Number}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "defaultValue",
+                "step",
+                "inputMode",
+                "parseValue"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-spinbutton--light-mode": {
+          "id": "components-spinbutton--light-mode",
+          "name": "Light Mode",
+          "snippet": "const LightMode = () => (\n  <SpinButton\n    aria-label=\"Quantity\"\n    defaultValue={0}\n    min={0}\n    max={100}\n    step={1}\n    size=\"md\"\n  />\n);",
+          "template": [
+            "const LightMode = () => (\n  <SpinButton",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Quantity\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "min",
+              "text": "\n    min={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": "\n    max={100}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "step",
+              "text": "\n    step={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"md\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "defaultValue",
+                "min",
+                "max",
+                "step",
+                "size"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-spinbutton--dark-mode": {
+          "id": "components-spinbutton--dark-mode",
+          "name": "Dark Mode",
+          "snippet": "const DarkMode = () => (\n  <SpinButton\n    aria-label=\"Quantity\"\n    defaultValue={0}\n    min={0}\n    max={100}\n    step={1}\n    size=\"md\"\n  />\n);",
+          "template": [
+            "const DarkMode = () => (\n  <SpinButton",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Quantity\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "min",
+              "text": "\n    min={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": "\n    max={100}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "step",
+              "text": "\n    step={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"md\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "defaultValue",
+                "min",
+                "max",
+                "step",
+                "size"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

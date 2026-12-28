@@ -1,0 +1,300 @@
+{
+  "components": {
+    "base-basebadge": {
+      "id": "base-basebadge",
+      "path": "./src/components/BaseBadge/stories/BaseBadge.stories.tsx",
+      "name": "BaseBadge",
+      "description": "Unstyled accessible badge primitive.\n\nRenders a `<div>` element for non-interactive status indicators such as\nunread counts, colored status dots, and trending arrows.\nPlace it where flow content is allowed, such as a div or list item.\n\n- Non-interactive: does not accept focus or respond to pointer events.\n- Use `role=\"status\"` for dynamic badges that update (implies `aria-live=\"polite\"`).\n- Use `aria-hidden=\"true\"` for decorative badges that duplicate text content.\n- Use `aria-label` when badge content is non-text (icons, dots).",
+      "jsDocTags": {
+        "see": [
+          "https://www.w3.org/WAI/ARIA/apg/patterns/alert/",
+          "https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Roles/status_role"
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "BaseBadge",
+        "exportName": "BaseBadge",
+        "filePath": "src/components/BaseBadge/BaseBadge.tsx",
+        "props": {
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Badge content (number, text, icon, or status dot).",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseBadgeProps",
+              "fileName": "src/components/BaseBadge/BaseBadge.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseBadgeProps",
+                "fileName": "src/components/BaseBadge/BaseBadge.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS class applied to the `<div>` element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseBadgeProps",
+              "fileName": "src/components/BaseBadge/BaseBadge.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseBadgeProps",
+                "fileName": "src/components/BaseBadge/BaseBadge.tsx"
+              }
+            ]
+          },
+          "id": {
+            "name": "id",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "HTML `id` attribute.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseBadgeProps",
+              "fileName": "src/components/BaseBadge/BaseBadge.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseBadgeProps",
+                "fileName": "src/components/BaseBadge/BaseBadge.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "Inline styles applied to the `<div>` element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseBadgeProps",
+              "fileName": "src/components/BaseBadge/BaseBadge.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseBadgeProps",
+                "fileName": "src/components/BaseBadge/BaseBadge.tsx"
+              }
+            ]
+          },
+          "aria-label": {
+            "name": "aria-label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Accessible label for non-text badge content (icons, dots).\nWhen badge content is a visible number or text, omit this — the content\nitself serves as the label. A labelled static badge gets `role=\"img\"`\nunless an explicit role (such as `status`) is supplied. Blank labels are\nomitted and do not generate an image role.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseBadgeProps",
+              "fileName": "src/components/BaseBadge/BaseBadge.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseBadgeProps",
+                "fileName": "src/components/BaseBadge/BaseBadge.tsx"
+              }
+            ]
+          },
+          "aria-hidden": {
+            "name": "aria-hidden",
+            "required": false,
+            "type": {
+              "name": "boolean | \"true\" | \"false\" | undefined"
+            },
+            "description": "Hides the badge from the accessibility tree.\nUse for purely decorative indicators that duplicate information\nalready available in text.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseBadgeProps",
+              "fileName": "src/components/BaseBadge/BaseBadge.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseBadgeProps",
+                "fileName": "src/components/BaseBadge/BaseBadge.tsx"
+              }
+            ]
+          },
+          "role": {
+            "name": "role",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "ARIA role. Set to `\"status\"` for badges whose content updates dynamically\n(e.g., unread counts) to expose polite live-region semantics. Delivered\nannouncements depend on the browser and assistive technology.\nOmit for static badges.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseBadgeProps",
+              "fileName": "src/components/BaseBadge/BaseBadge.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseBadgeProps",
+                "fileName": "src/components/BaseBadge/BaseBadge.tsx"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLDivElement> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/utilities/forwardRef/index.ts"
+              }
+            ]
+          },
+          "key": {
+            "name": "key",
+            "required": false,
+            "type": {
+              "name": "Key | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Attributes",
+              "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Attributes",
+                "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "children": {
+          "name": "children",
+          "description": "Badge content (number, text, icon, or status dot).",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "CSS class applied to the `<div>` element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "id": {
+          "name": "id",
+          "description": "HTML `id` attribute.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "Inline styles applied to the `<div>` element.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "aria-label": {
+          "name": "aria-label",
+          "description": "Accessible label for non-text badge content (icons, dots).\nWhen badge content is a visible number or text, omit this — the content\nitself serves as the label. A labelled static badge gets `role=\"img\"`\nunless an explicit role (such as `status`) is supplied. Blank labels are\nomitted and do not generate an image role.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-hidden": {
+          "name": "aria-hidden",
+          "description": "Hides the badge from the accessibility tree.\nUse for purely decorative indicators that duplicate information\nalready available in text.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "boolean | \"true\" | \"false\" | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean | \"true\" | \"false\" | undefined"
+            }
+          }
+        },
+        "role": {
+          "name": "role",
+          "description": "ARIA role. Set to `\"status\"` for badges whose content updates dynamically\n(e.g., unread counts) to expose polite live-region semantics. Delivered\nannouncements depend on the browser and assistive technology.\nOmit for static badges.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "ref": {
+          "name": "ref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLDivElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLDivElement> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

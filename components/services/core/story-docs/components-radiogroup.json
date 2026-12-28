@@ -1,0 +1,518 @@
+{
+  "components": {
+    "components-radiogroup": {
+      "id": "components-radiogroup",
+      "name": "RadioGroup",
+      "path": "./src/components/RadioGroup/stories/RadioGroup.stories.tsx",
+      "import": "import { ExampleMatrix, FormField, RadioGroup } from 'ui-components';",
+      "stories": {
+        "components-radiogroup--showcase": {
+          "id": "components-radiogroup--showcase",
+          "name": "Layouts and sizes",
+          "snippet": "const Showcase = () => (\n  <ExampleMatrix\n    label=\"Radio group comparison\"\n    rowHeading=\"Layout\"\n    rows={['vertical', 'horizontal'] as const}\n    columns={sizes}\n    cell={(layout, size) => (\n      <RadioField\n        title=\"Delivery speed\"\n        name={`${layout}-${size}`}\n        options={[\n          { value: 'standard', label: () => 'Standard' },\n          { value: 'express', label: () => 'Express' },\n        ]}\n        layout={layout}\n        size={size}\n        defaultValue={size === 'lg' ? 'express' : 'standard'}\n      />\n    )}\n  />\n);",
+          "template": [
+            "const Showcase = () => (\n  <ExampleMatrix\n    label=\"Radio group comparison\"\n    rowHeading=\"Layout\"\n    rows={['vertical', 'horizontal'] as const}\n    columns={sizes}\n    cell={(layout, size) => (\n      <RadioField\n        title=\"Delivery speed\"\n        name={`${layout}-${size}`}\n        options={[\n          { value: 'standard', label: () => 'Standard' },\n          { value: 'express', label: () => 'Express' },\n        ]}\n        layout={layout}\n        size={size}\n        defaultValue={size === 'lg' ? 'express' : 'standard'}\n      />\n    )}\n  />\n);"
+          ]
+        },
+        "components-radiogroup--default": {
+          "id": "components-radiogroup--default",
+          "name": "Default",
+          "snippet": "const Default = () => <RadioField\n  name=\"default-color\"\n  options={[\n    { value: 'red', label: () => 'Red' },\n    { value: 'green', label: () => 'Green' },\n    { value: 'blue', label: () => 'Blue' },\n  ]}\n/>;",
+          "template": [
+            "const Default = () => <RadioField",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n  name=\"default-color\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "options",
+              "text": "\n  options={[\n    { value: 'red', label: () => 'Red' },\n    { value: 'green', label: () => 'Green' },\n    { value: 'blue', label: () => 'Blue' },\n  ]}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "options"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "components-radiogroup--with-selection": {
+          "id": "components-radiogroup--with-selection",
+          "name": "With selection",
+          "snippet": "const WithSelection = () => <RadioField\n  name=\"selected-color\"\n  options={[\n    { value: 'red', label: () => 'Red' },\n    { value: 'green', label: () => 'Green' },\n    { value: 'blue', label: () => 'Blue' },\n  ]}\n  defaultValue=\"green\"\n/>;",
+          "template": [
+            "const WithSelection = () => <RadioField",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n  name=\"selected-color\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "options",
+              "text": "\n  options={[\n    { value: 'red', label: () => 'Red' },\n    { value: 'green', label: () => 'Green' },\n    { value: 'blue', label: () => 'Blue' },\n  ]}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n  defaultValue=\"green\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "options",
+                "defaultValue"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "components-radiogroup--empty-options": {
+          "id": "components-radiogroup--empty-options",
+          "name": "Waiting for choices",
+          "snippet": "const EmptyOptions = (args) => <>\n  {args.options.length === 0 && <p role=\"status\">Loading colors…</p>}\n  <RadioGroup name=\"pending-color\" options={[]} aria-label=\"Choose a color\" />\n</>;",
+          "template": [
+            "const EmptyOptions = (args) => <>\n  {args.options.length === 0 && <p role=\"status\">Loading colors…</p>}\n  <RadioGroup",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"pending-color\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "options",
+              "text": " options={[]}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "name",
+                "options"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " aria-label=\"Choose a color\" />\n</>;"
+          ]
+        },
+        "components-radiogroup--with-description": {
+          "id": "components-radiogroup--with-description",
+          "name": "With description",
+          "snippet": "const WithDescription = () => <RadioField\n  name=\"described-color\"\n  options={[\n    { value: 'red', label: () => 'Red' },\n    { value: 'green', label: () => 'Green' },\n    { value: 'blue', label: () => 'Blue' },\n  ]}\n  id=\"color-group\"\n  description={() => 'Select your preferred color for the dashboard theme.'}\n/>;",
+          "template": [
+            "const WithDescription = () => <RadioField",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n  name=\"described-color\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "options",
+              "text": "\n  options={[\n    { value: 'red', label: () => 'Red' },\n    { value: 'green', label: () => 'Green' },\n    { value: 'blue', label: () => 'Blue' },\n  ]}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": "\n  id=\"color-group\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "description",
+                "name",
+                "options",
+                "id"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n  description={() => 'Select your preferred color for the dashboard theme.'}\n/>;"
+          ]
+        },
+        "components-radiogroup--horizontal": {
+          "id": "components-radiogroup--horizontal",
+          "name": "Horizontal",
+          "snippet": "const Horizontal = () => <RadioField\n  name=\"horizontal-color\"\n  options={[\n    { value: 'red', label: () => 'Red' },\n    { value: 'green', label: () => 'Green' },\n    { value: 'blue', label: () => 'Blue' },\n  ]}\n  layout=\"horizontal\"\n/>;",
+          "template": [
+            "const Horizontal = () => <RadioField",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n  name=\"horizontal-color\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "options",
+              "text": "\n  options={[\n    { value: 'red', label: () => 'Red' },\n    { value: 'green', label: () => 'Green' },\n    { value: 'blue', label: () => 'Blue' },\n  ]}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "layout",
+              "text": "\n  layout=\"horizontal\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "options",
+                "layout"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "components-radiogroup--disabled": {
+          "id": "components-radiogroup--disabled",
+          "name": "Disabled",
+          "snippet": "const Disabled = () => <RadioField\n  name=\"disabled-color\"\n  options={[\n    { value: 'red', label: () => 'Red' },\n    { value: 'green', label: () => 'Green' },\n    { value: 'blue', label: () => 'Blue' },\n  ]}\n  disabled\n  value=\"red\"\n/>;",
+          "template": [
+            "const Disabled = () => <RadioField",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n  name=\"disabled-color\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "options",
+              "text": "\n  options={[\n    { value: 'red', label: () => 'Red' },\n    { value: 'green', label: () => 'Green' },\n    { value: 'blue', label: () => 'Blue' },\n  ]}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n  disabled",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n  value=\"red\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "options",
+                "disabled",
+                "value"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "components-radiogroup--read-only": {
+          "id": "components-radiogroup--read-only",
+          "name": "Read Only",
+          "snippet": "const ReadOnly = () => <RadioField\n  name=\"readonly-color\"\n  options={[\n    { value: 'red', label: () => 'Red' },\n    { value: 'green', label: () => 'Green' },\n    { value: 'blue', label: () => 'Blue' },\n  ]}\n  readOnly\n  defaultValue=\"green\"\n/>;",
+          "template": [
+            "const ReadOnly = () => <RadioField",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n  name=\"readonly-color\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "options",
+              "text": "\n  options={[\n    { value: 'red', label: () => 'Red' },\n    { value: 'green', label: () => 'Green' },\n    { value: 'blue', label: () => 'Blue' },\n  ]}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "readOnly",
+              "text": "\n  readOnly",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n  defaultValue=\"green\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "options",
+                "readOnly",
+                "defaultValue"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "components-radiogroup--with-disabled-option": {
+          "id": "components-radiogroup--with-disabled-option",
+          "name": "With disabled option",
+          "snippet": "const WithDisabledOption = () => <RadioField\n  name=\"partial-disabled\"\n  options={[\n    { value: 'red', label: () => 'Red' },\n    { value: 'green', label: () => 'Green', disabled: true },\n    { value: 'blue', label: () => 'Blue' },\n  ]}\n/>;",
+          "template": [
+            "const WithDisabledOption = () => <RadioField",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n  name=\"partial-disabled\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "options",
+              "text": "\n  options={[\n    { value: 'red', label: () => 'Red' },\n    { value: 'green', label: () => 'Green', disabled: true },\n    { value: 'blue', label: () => 'Blue' },\n  ]}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "options"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "components-radiogroup--uncontrolled": {
+          "id": "components-radiogroup--uncontrolled",
+          "name": "Uncontrolled",
+          "snippet": "const Uncontrolled = () => <RadioField\n  name=\"uncontrolled-color\"\n  options={[\n    { value: 'red', label: () => 'Red' },\n    { value: 'green', label: () => 'Green' },\n    { value: 'blue', label: () => 'Blue' },\n  ]}\n  defaultValue=\"green\"\n/>;",
+          "template": [
+            "const Uncontrolled = () => <RadioField",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n  name=\"uncontrolled-color\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "options",
+              "text": "\n  options={[\n    { value: 'red', label: () => 'Red' },\n    { value: 'green', label: () => 'Green' },\n    { value: 'blue', label: () => 'Blue' },\n  ]}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n  defaultValue=\"green\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "options",
+                "defaultValue"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ],
+          "description": "Uncontrolled — no `value` or `onChange` props.\n`defaultValue` initializes one group-owned value, and each radio's checkedness\nfollows that value. The native radios retain browser-managed keyboard navigation."
+        },
+        "components-radiogroup--small": {
+          "id": "components-radiogroup--small",
+          "name": "Small",
+          "snippet": "const Small = () => <RadioField\n  name=\"small-color\"\n  options={[\n    { value: 'red', label: () => 'Red' },\n    { value: 'green', label: () => 'Green' },\n    { value: 'blue', label: () => 'Blue' },\n  ]}\n  size=\"sm\"\n/>;",
+          "template": [
+            "const Small = () => <RadioField",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n  name=\"small-color\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "options",
+              "text": "\n  options={[\n    { value: 'red', label: () => 'Red' },\n    { value: 'green', label: () => 'Green' },\n    { value: 'blue', label: () => 'Blue' },\n  ]}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n  size=\"sm\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "options",
+                "size"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "components-radiogroup--large": {
+          "id": "components-radiogroup--large",
+          "name": "Large",
+          "snippet": "const Large = () => <RadioField\n  name=\"large-color\"\n  options={[\n    { value: 'red', label: () => 'Red' },\n    { value: 'green', label: () => 'Green' },\n    { value: 'blue', label: () => 'Blue' },\n  ]}\n  size=\"lg\"\n/>;",
+          "template": [
+            "const Large = () => <RadioField",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n  name=\"large-color\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "options",
+              "text": "\n  options={[\n    { value: 'red', label: () => 'Red' },\n    { value: 'green', label: () => 'Green' },\n    { value: 'blue', label: () => 'Blue' },\n  ]}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n  size=\"lg\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "options",
+                "size"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "components-radiogroup--light-and-dark-side-by-side": {
+          "id": "components-radiogroup--light-and-dark-side-by-side",
+          "name": "Light & Dark (side by side)",
+          "snippet": "const LightAndDarkSideBySide = () => (\n  <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', minHeight: '100vh' }}>\n    <div\n      data-theme=\"light\"\n      style={{\n        display: 'flex',\n        flexDirection: 'column',\n        gap: '1.5rem',\n        padding: '2rem',\n        background: 'var(--ui-color-background)',\n      }}\n    >\n      <p\n        style={{\n          color: 'var(--ui-color-text-secondary)',\n          fontSize: '0.75rem',\n          fontWeight: 600,\n          textTransform: 'uppercase',\n          letterSpacing: '0.05em',\n          margin: 0,\n        }}\n      >\n        Light Mode\n      </p>\n      <RadioField name=\"light-color\" title=\"Vertical\" options={colorOptions} defaultValue=\"green\" />\n      <RadioField name=\"light-h\" title=\"Horizontal\" options={colorOptions} layout=\"horizontal\" defaultValue=\"blue\" />\n      <RadioField name=\"light-sm\" title=\"Small\" options={colorOptions} size=\"sm\" />\n      <RadioField name=\"light-lg\" title=\"Large\" options={colorOptions} size=\"lg\" />\n      <RadioField name=\"light-dis\" title=\"Disabled\" options={colorOptions} disabled value=\"red\" />\n    </div>\n    <div\n      data-theme=\"dark\"\n      style={{\n        display: 'flex',\n        flexDirection: 'column',\n        gap: '1.5rem',\n        padding: '2rem',\n        background: 'var(--ui-color-background)',\n      }}\n    >\n      <p\n        style={{\n          color: 'var(--ui-color-text-secondary)',\n          fontSize: '0.75rem',\n          fontWeight: 600,\n          textTransform: 'uppercase',\n          letterSpacing: '0.05em',\n          margin: 0,\n        }}\n      >\n        Dark Mode\n      </p>\n      <RadioField name=\"dark-color\" title=\"Vertical\" options={colorOptions} defaultValue=\"green\" />\n      <RadioField name=\"dark-h\" title=\"Horizontal\" options={colorOptions} layout=\"horizontal\" defaultValue=\"blue\" />\n      <RadioField name=\"dark-sm\" title=\"Small\" options={colorOptions} size=\"sm\" />\n      <RadioField name=\"dark-lg\" title=\"Large\" options={colorOptions} size=\"lg\" />\n      <RadioField name=\"dark-dis\" title=\"Disabled\" options={colorOptions} disabled value=\"red\" />\n    </div>\n  </div>\n);",
+          "template": [
+            "const LightAndDarkSideBySide = () => (\n  <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', minHeight: '100vh' }}>\n    <div\n      data-theme=\"light\"\n      style={{\n        display: 'flex',\n        flexDirection: 'column',\n        gap: '1.5rem',\n        padding: '2rem',\n        background: 'var(--ui-color-background)',\n      }}\n    >\n      <p\n        style={{\n          color: 'var(--ui-color-text-secondary)',\n          fontSize: '0.75rem',\n          fontWeight: 600,\n          textTransform: 'uppercase',\n          letterSpacing: '0.05em',\n          margin: 0,\n        }}\n      >\n        Light Mode\n      </p>\n      <RadioField name=\"light-color\" title=\"Vertical\" options={colorOptions} defaultValue=\"green\" />\n      <RadioField name=\"light-h\" title=\"Horizontal\" options={colorOptions} layout=\"horizontal\" defaultValue=\"blue\" />\n      <RadioField name=\"light-sm\" title=\"Small\" options={colorOptions} size=\"sm\" />\n      <RadioField name=\"light-lg\" title=\"Large\" options={colorOptions} size=\"lg\" />\n      <RadioField name=\"light-dis\" title=\"Disabled\" options={colorOptions} disabled value=\"red\" />\n    </div>\n    <div\n      data-theme=\"dark\"\n      style={{\n        display: 'flex',\n        flexDirection: 'column',\n        gap: '1.5rem',\n        padding: '2rem',\n        background: 'var(--ui-color-background)',\n      }}\n    >\n      <p\n        style={{\n          color: 'var(--ui-color-text-secondary)',\n          fontSize: '0.75rem',\n          fontWeight: 600,\n          textTransform: 'uppercase',\n          letterSpacing: '0.05em',\n          margin: 0,\n        }}\n      >\n        Dark Mode\n      </p>\n      <RadioField name=\"dark-color\" title=\"Vertical\" options={colorOptions} defaultValue=\"green\" />\n      <RadioField name=\"dark-h\" title=\"Horizontal\" options={colorOptions} layout=\"horizontal\" defaultValue=\"blue\" />\n      <RadioField name=\"dark-sm\" title=\"Small\" options={colorOptions} size=\"sm\" />\n      <RadioField name=\"dark-lg\" title=\"Large\" options={colorOptions} size=\"lg\" />\n      <RadioField name=\"dark-dis\" title=\"Disabled\" options={colorOptions} disabled value=\"red\" />\n    </div>\n  </div>\n);"
+          ]
+        },
+        "components-radiogroup--light-mode": {
+          "id": "components-radiogroup--light-mode",
+          "name": "Light Mode",
+          "snippet": "const LightMode = () => <RadioField\n  name=\"light-mode-color\"\n  options={[\n    { value: 'red', label: () => 'Red' },\n    { value: 'green', label: () => 'Green' },\n    { value: 'blue', label: () => 'Blue' },\n  ]}\n/>;",
+          "template": [
+            "const LightMode = () => <RadioField",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n  name=\"light-mode-color\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "options",
+              "text": "\n  options={[\n    { value: 'red', label: () => 'Red' },\n    { value: 'green', label: () => 'Green' },\n    { value: 'blue', label: () => 'Blue' },\n  ]}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "options"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "components-radiogroup--dark-mode": {
+          "id": "components-radiogroup--dark-mode",
+          "name": "Dark Mode",
+          "snippet": "const DarkMode = () => <RadioField\n  name=\"dark-mode-color\"\n  options={[\n    { value: 'red', label: () => 'Red' },\n    { value: 'green', label: () => 'Green' },\n    { value: 'blue', label: () => 'Blue' },\n  ]}\n/>;",
+          "template": [
+            "const DarkMode = () => <RadioField",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n  name=\"dark-mode-color\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "options",
+              "text": "\n  options={[\n    { value: 'red', label: () => 'Red' },\n    { value: 'green', label: () => 'Green' },\n    { value: 'blue', label: () => 'Blue' },\n  ]}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "options"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,858 @@
+{
+  "components": {
+    "base-baseradio": {
+      "id": "base-baseradio",
+      "path": "./src/components/BaseRadio/stories/BaseRadio.stories.tsx",
+      "name": "BaseRadio",
+      "description": "Unstyled accessible radio button primitive.\n\nOwns all ARIA responsibilities for the radio pattern:\nhttps://www.w3.org/WAI/ARIA/apg/patterns/radio/\n\n- Native `<input type=\"radio\">` — keyboard activation and arrow key\n  navigation work without extra JavaScript.\n- Requires `name` to group radios (same `name` = same group).\n- Distinct `value` props distinguish submitted choices; omitted `value` uses `on`.\n- Mirrors `disabled` onto `aria-disabled` for screen reader announcements.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "BaseRadio",
+        "exportName": "BaseRadio",
+        "filePath": "src/components/BaseRadio/BaseRadio.tsx",
+        "props": {
+          "checked": {
+            "name": "checked",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Controlled checked state. Omit (or pass `defaultChecked`) for uncontrolled usage.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseRadioProps",
+              "fileName": "src/components/BaseRadio/BaseRadio.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseRadioProps",
+                "fileName": "src/components/BaseRadio/BaseRadio.tsx"
+              }
+            ]
+          },
+          "defaultChecked": {
+            "name": "defaultChecked",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Initial native default and subsequent committed default changes for uncontrolled usage. Defaults to false.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseRadioProps",
+              "fileName": "src/components/BaseRadio/BaseRadio.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseRadioProps",
+                "fileName": "src/components/BaseRadio/BaseRadio.tsx"
+              }
+            ]
+          },
+          "disabled": {
+            "name": "disabled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Disables the radio.\nSets both the native `disabled` attribute and `aria-disabled`.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "BaseRadioProps",
+              "fileName": "src/components/BaseRadio/BaseRadio.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseRadioProps",
+                "fileName": "src/components/BaseRadio/BaseRadio.tsx"
+              }
+            ]
+          },
+          "readOnly": {
+            "name": "readOnly",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Keeps the input focusable while preventing user selection.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "BaseRadioProps",
+              "fileName": "src/components/BaseRadio/BaseRadio.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseRadioProps",
+                "fileName": "src/components/BaseRadio/BaseRadio.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS class appended to the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseRadioProps",
+              "fileName": "src/components/BaseRadio/BaseRadio.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseRadioProps",
+                "fileName": "src/components/BaseRadio/BaseRadio.tsx"
+              }
+            ]
+          },
+          "id": {
+            "name": "id",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "HTML `id` attribute.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseRadioProps",
+              "fileName": "src/components/BaseRadio/BaseRadio.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseRadioProps",
+                "fileName": "src/components/BaseRadio/BaseRadio.tsx"
+              }
+            ]
+          },
+          "name": {
+            "name": "name",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "HTML `name` attribute — groups radios with the same name.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseRadioProps",
+              "fileName": "src/components/BaseRadio/BaseRadio.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseRadioProps",
+                "fileName": "src/components/BaseRadio/BaseRadio.tsx"
+              }
+            ]
+          },
+          "value": {
+            "name": "value",
+            "required": false,
+            "type": {
+              "name": "string | number | readonly string[] | undefined"
+            },
+            "description": "HTML `value` attribute — distinguishes which radio is selected. Defaults to 'on' when omitted.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseRadioProps",
+              "fileName": "src/components/BaseRadio/BaseRadio.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseRadioProps",
+                "fileName": "src/components/BaseRadio/BaseRadio.tsx"
+              }
+            ]
+          },
+          "form": {
+            "name": "form",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Associates the input with a `<form>` by ID.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseRadioProps",
+              "fileName": "src/components/BaseRadio/BaseRadio.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseRadioProps",
+                "fileName": "src/components/BaseRadio/BaseRadio.tsx"
+              }
+            ]
+          },
+          "formResetRoot": {
+            "name": "formResetRoot",
+            "required": false,
+            "type": {
+              "name": "Document | ShadowRoot | undefined"
+            },
+            "description": "Native tree for reset and radio preparation before the first hidden ref. Defaults to the current document.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseRadioProps",
+              "fileName": "src/components/BaseRadio/BaseRadio.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseRadioProps",
+                "fileName": "src/components/BaseRadio/BaseRadio.tsx"
+              }
+            ]
+          },
+          "tabIndex": {
+            "name": "tabIndex",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Tab index override.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseRadioProps",
+              "fileName": "src/components/BaseRadio/BaseRadio.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseRadioProps",
+                "fileName": "src/components/BaseRadio/BaseRadio.tsx"
+              }
+            ]
+          },
+          "onChange": {
+            "name": "onChange",
+            "required": false,
+            "type": {
+              "name": "FormEventHandler<HTMLInputElement>"
+            },
+            "description": "Accepted native selection, delivered by the input event after click cancellation is final.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseRadioProps",
+              "fileName": "src/components/BaseRadio/BaseRadio.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseRadioProps",
+                "fileName": "src/components/BaseRadio/BaseRadio.tsx"
+              }
+            ]
+          },
+          "onClick": {
+            "name": "onClick",
+            "required": false,
+            "type": {
+              "name": "MouseEventHandler<HTMLInputElement>"
+            },
+            "description": "Native click handler.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseRadioProps",
+              "fileName": "src/components/BaseRadio/BaseRadio.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseRadioProps",
+                "fileName": "src/components/BaseRadio/BaseRadio.tsx"
+              }
+            ]
+          },
+          "onKeyDown": {
+            "name": "onKeyDown",
+            "required": false,
+            "type": {
+              "name": "KeyboardEventHandler<HTMLInputElement>"
+            },
+            "description": "Native keydown handler.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseRadioProps",
+              "fileName": "src/components/BaseRadio/BaseRadio.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseRadioProps",
+                "fileName": "src/components/BaseRadio/BaseRadio.tsx"
+              }
+            ]
+          },
+          "onFocus": {
+            "name": "onFocus",
+            "required": false,
+            "type": {
+              "name": "FocusEventHandler<HTMLInputElement>"
+            },
+            "description": "Native focus handler.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseRadioProps",
+              "fileName": "src/components/BaseRadio/BaseRadio.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseRadioProps",
+                "fileName": "src/components/BaseRadio/BaseRadio.tsx"
+              }
+            ]
+          },
+          "onBlur": {
+            "name": "onBlur",
+            "required": false,
+            "type": {
+              "name": "FocusEventHandler<HTMLInputElement>"
+            },
+            "description": "Native blur handler.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseRadioProps",
+              "fileName": "src/components/BaseRadio/BaseRadio.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseRadioProps",
+                "fileName": "src/components/BaseRadio/BaseRadio.tsx"
+              }
+            ]
+          },
+          "aria-label": {
+            "name": "aria-label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseRadioProps",
+              "fileName": "src/components/BaseRadio/BaseRadio.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseRadioProps",
+                "fileName": "src/components/BaseRadio/BaseRadio.tsx"
+              }
+            ]
+          },
+          "aria-labelledby": {
+            "name": "aria-labelledby",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseRadioProps",
+              "fileName": "src/components/BaseRadio/BaseRadio.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseRadioProps",
+                "fileName": "src/components/BaseRadio/BaseRadio.tsx"
+              }
+            ]
+          },
+          "aria-describedby": {
+            "name": "aria-describedby",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseRadioProps",
+              "fileName": "src/components/BaseRadio/BaseRadio.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseRadioProps",
+                "fileName": "src/components/BaseRadio/BaseRadio.tsx"
+              }
+            ]
+          },
+          "onHoverStart": {
+            "name": "onHoverStart",
+            "required": false,
+            "type": {
+              "name": "(e: HoverEvent) => void"
+            },
+            "description": "Called when a hover interaction starts (filtered on touch devices).",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseRadioProps",
+              "fileName": "src/components/BaseRadio/BaseRadio.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseRadioProps",
+                "fileName": "src/components/BaseRadio/BaseRadio.tsx"
+              }
+            ]
+          },
+          "onHoverEnd": {
+            "name": "onHoverEnd",
+            "required": false,
+            "type": {
+              "name": "(e: HoverEvent) => void"
+            },
+            "description": "Called when a hover interaction ends.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseRadioProps",
+              "fileName": "src/components/BaseRadio/BaseRadio.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseRadioProps",
+                "fileName": "src/components/BaseRadio/BaseRadio.tsx"
+              }
+            ]
+          },
+          "onHoverChange": {
+            "name": "onHoverChange",
+            "required": false,
+            "type": {
+              "name": "(isHovering: boolean) => void"
+            },
+            "description": "Called when the hover state changes.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseRadioProps",
+              "fileName": "src/components/BaseRadio/BaseRadio.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseRadioProps",
+                "fileName": "src/components/BaseRadio/BaseRadio.tsx"
+              }
+            ]
+          },
+          "onFocusChange": {
+            "name": "onFocusChange",
+            "required": false,
+            "type": {
+              "name": "(isFocused: boolean) => void"
+            },
+            "description": "Called when the focus state changes.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseRadioProps",
+              "fileName": "src/components/BaseRadio/BaseRadio.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseRadioProps",
+                "fileName": "src/components/BaseRadio/BaseRadio.tsx"
+              }
+            ]
+          },
+          "onFocusVisibleChange": {
+            "name": "onFocusVisibleChange",
+            "required": false,
+            "type": {
+              "name": "(isFocusVisible: boolean) => void"
+            },
+            "description": "Called when focus-visible state changes (keyboard vs pointer focus).",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseRadioProps",
+              "fileName": "src/components/BaseRadio/BaseRadio.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseRadioProps",
+                "fileName": "src/components/BaseRadio/BaseRadio.tsx"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLInputElement> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/utilities/forwardRef/index.ts"
+              }
+            ]
+          },
+          "key": {
+            "name": "key",
+            "required": false,
+            "type": {
+              "name": "Key | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Attributes",
+              "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Attributes",
+                "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "checked": {
+          "name": "checked",
+          "description": "Controlled checked state. Omit (or pass `defaultChecked`) for uncontrolled usage.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "defaultChecked": {
+          "name": "defaultChecked",
+          "description": "Initial native default and subsequent committed default changes for uncontrolled usage. Defaults to false.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "description": "Disables the radio.\nSets both the native `disabled` attribute and `aria-disabled`.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "readOnly": {
+          "name": "readOnly",
+          "description": "Keeps the input focusable while preventing user selection.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "CSS class appended to the root element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "id": {
+          "name": "id",
+          "description": "HTML `id` attribute.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "name": {
+          "name": "name",
+          "description": "HTML `name` attribute — groups radios with the same name.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "value": {
+          "name": "value",
+          "description": "HTML `value` attribute — distinguishes which radio is selected. Defaults to 'on' when omitted.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "string | number | readonly string[] | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "string | number | readonly string[] | undefined"
+            }
+          }
+        },
+        "form": {
+          "name": "form",
+          "description": "Associates the input with a `<form>` by ID.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "formResetRoot": {
+          "name": "formResetRoot",
+          "description": "Native tree for reset and radio preparation before the first hidden ref. Defaults to the current document.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Document | ShadowRoot | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Document | ShadowRoot | undefined"
+            }
+          }
+        },
+        "tabIndex": {
+          "name": "tabIndex",
+          "description": "Tab index override.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "onChange": {
+          "name": "onChange",
+          "description": "Accepted native selection, delivered by the input event after click cancellation is final.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "FormEventHandler<HTMLInputElement>"
+          },
+          "table": {
+            "type": {
+              "summary": "FormEventHandler<HTMLInputElement>"
+            }
+          }
+        },
+        "onClick": {
+          "name": "onClick",
+          "description": "Native click handler.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "MouseEventHandler<HTMLInputElement>"
+          },
+          "table": {
+            "type": {
+              "summary": "MouseEventHandler<HTMLInputElement>"
+            }
+          }
+        },
+        "onKeyDown": {
+          "name": "onKeyDown",
+          "description": "Native keydown handler.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "KeyboardEventHandler<HTMLInputElement>"
+          },
+          "table": {
+            "type": {
+              "summary": "KeyboardEventHandler<HTMLInputElement>"
+            }
+          }
+        },
+        "onFocus": {
+          "name": "onFocus",
+          "description": "Native focus handler.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "FocusEventHandler<HTMLInputElement>"
+          },
+          "table": {
+            "type": {
+              "summary": "FocusEventHandler<HTMLInputElement>"
+            }
+          }
+        },
+        "onBlur": {
+          "name": "onBlur",
+          "description": "Native blur handler.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "FocusEventHandler<HTMLInputElement>"
+          },
+          "table": {
+            "type": {
+              "summary": "FocusEventHandler<HTMLInputElement>"
+            }
+          }
+        },
+        "aria-label": {
+          "name": "aria-label",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-labelledby": {
+          "name": "aria-labelledby",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-describedby": {
+          "name": "aria-describedby",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "onHoverStart": {
+          "name": "onHoverStart",
+          "description": "Called when a hover interaction starts (filtered on touch devices).",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(e: HoverEvent) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(e: HoverEvent) => void"
+            }
+          }
+        },
+        "onHoverEnd": {
+          "name": "onHoverEnd",
+          "description": "Called when a hover interaction ends.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(e: HoverEvent) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(e: HoverEvent) => void"
+            }
+          }
+        },
+        "onHoverChange": {
+          "name": "onHoverChange",
+          "description": "Called when the hover state changes.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(isHovering: boolean) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(isHovering: boolean) => void"
+            }
+          }
+        },
+        "onFocusChange": {
+          "name": "onFocusChange",
+          "description": "Called when the focus state changes.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(isFocused: boolean) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(isFocused: boolean) => void"
+            }
+          }
+        },
+        "onFocusVisibleChange": {
+          "name": "onFocusVisibleChange",
+          "description": "Called when focus-visible state changes (keyboard vs pointer focus).",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(isFocusVisible: boolean) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(isFocusVisible: boolean) => void"
+            }
+          }
+        },
+        "ref": {
+          "name": "ref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLInputElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLInputElement> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

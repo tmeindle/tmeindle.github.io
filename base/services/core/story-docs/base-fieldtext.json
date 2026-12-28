@@ -1,0 +1,29 @@
+{
+  "components": {
+    "base-fieldtext": {
+      "id": "base-fieldtext",
+      "name": "FieldText",
+      "path": "./src/components/FieldText/stories/FieldText.stories.tsx",
+      "import": "import { FieldLabel, FieldText } from 'ui-base';",
+      "stories": {
+        "base-fieldtext--description": {
+          "id": "base-fieldtext--description",
+          "name": "Description",
+          "snippet": "function Description(props: FieldTextProps) {\n  const { id, part } = props;\n  const inputId = useId();\n  const helper = part === 'helper';\n  const text = <FieldText {...props} />;\n\n  return (\n    <div style={{ display: 'grid', gap: 8, maxWidth: 320 }}>\n      <FieldLabel htmlFor={inputId}>Email address</FieldLabel>\n      {!helper && text}\n      <input id={inputId} type=\"email\" aria-describedby={id} />\n      {helper && text}\n    </div>\n  );\n}",
+          "template": [
+            "function Description(props: FieldTextProps) {\n  const { id, part } = props;\n  const inputId = useId();\n  const helper = part === 'helper';\n  const text = <FieldText {...props} />;\n\n  return (\n    <div style={{ display: 'grid', gap: 8, maxWidth: 320 }}>\n      <FieldLabel htmlFor={inputId}>Email address</FieldLabel>\n      {!helper && text}\n      <input id={inputId} type=\"email\" aria-describedby={id} />\n      {helper && text}\n    </div>\n  );\n}"
+          ]
+        },
+        "base-fieldtext--helper": {
+          "id": "base-fieldtext--helper",
+          "name": "Helper",
+          "snippet": "function Helper(props: FieldTextProps) {\n  const { id, part } = props;\n  const inputId = useId();\n  const helper = part === 'helper';\n  const text = <FieldText {...props} />;\n\n  return (\n    <div style={{ display: 'grid', gap: 8, maxWidth: 320 }}>\n      <FieldLabel htmlFor={inputId}>Email address</FieldLabel>\n      {!helper && text}\n      <input id={inputId} type=\"email\" aria-describedby={id} />\n      {helper && text}\n    </div>\n  );\n}",
+          "template": [
+            "function Helper(props: FieldTextProps) {\n  const { id, part } = props;\n  const inputId = useId();\n  const helper = part === 'helper';\n  const text = <FieldText {...props} />;\n\n  return (\n    <div style={{ display: 'grid', gap: 8, maxWidth: 320 }}>\n      <FieldLabel htmlFor={inputId}>Email address</FieldLabel>\n      {!helper && text}\n      <input id={inputId} type=\"email\" aria-describedby={id} />\n      {helper && text}\n    </div>\n  );\n}"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

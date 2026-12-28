@@ -1,0 +1,248 @@
+{
+  "components": {
+    "base-basecheckbox": {
+      "id": "base-basecheckbox",
+      "name": "BaseCheckbox",
+      "path": "./src/components/BaseCheckbox/stories/BaseCheckbox.stories.tsx",
+      "import": "import { BaseCheckbox } from 'ui-base';",
+      "stories": {
+        "base-basecheckbox--default": {
+          "id": "base-basecheckbox--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <BaseCheckbox aria-label=\"Unstyled checkbox\" defaultChecked={false} />\n);",
+          "template": [
+            "const Default = () => (\n  <BaseCheckbox",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Unstyled checkbox\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultChecked",
+              "text": " defaultChecked={false}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "defaultChecked"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "description": "Uncontrolled primitive with native appearance and intrinsic dimensions."
+        },
+        "base-basecheckbox--checked": {
+          "id": "base-basecheckbox--checked",
+          "name": "Checked",
+          "snippet": "const Checked = () => (\n  <BaseCheckbox aria-label=\"Checked checkbox\" defaultChecked />\n);",
+          "template": [
+            "const Checked = () => (\n  <BaseCheckbox",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Checked checkbox\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultChecked",
+              "text": " defaultChecked",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "defaultChecked"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "description": "Initially checked, interactive uncontrolled checkbox."
+        },
+        "base-basecheckbox--indeterminate": {
+          "id": "base-basecheckbox--indeterminate",
+          "name": "Indeterminate",
+          "snippet": "const Indeterminate = () => <ControlledExample\n  aria-label=\"Partially selected\"\n  checked=\"indeterminate\"\n/>;",
+          "template": [
+            "const Indeterminate = () => <ControlledExample",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Partially selected\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "checked",
+              "text": "\n  checked=\"indeterminate\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "checked"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ],
+          "description": "Indeterminate (tri-state) checkbox — used for \"select all\" patterns."
+        },
+        "base-basecheckbox--controlled": {
+          "id": "base-basecheckbox--controlled",
+          "name": "Controlled",
+          "snippet": "const Controlled = () => <ControlledExample\n  aria-label=\"Controlled checkbox\"\n  checked={false}\n/>;",
+          "template": [
+            "const Controlled = () => <ControlledExample",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Controlled checkbox\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "checked",
+              "text": "\n  checked={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "checked"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ],
+          "description": "Controlled example that accepts the native boolean change proposal."
+        },
+        "base-basecheckbox--disabled": {
+          "id": "base-basecheckbox--disabled",
+          "name": "Disabled",
+          "snippet": "const Disabled = () => <BaseCheckbox aria-label=\"Disabled checkbox\" disabled />;",
+          "template": [
+            "const Disabled = () => <BaseCheckbox",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Disabled checkbox\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "disabled"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "Disabled checkbox."
+        },
+        "base-basecheckbox--disabled-checked": {
+          "id": "base-basecheckbox--disabled-checked",
+          "name": "Disabled (checked)",
+          "snippet": "const DisabledChecked = () => (\n  <BaseCheckbox aria-label=\"Disabled checked checkbox\" checked disabled />\n);",
+          "template": [
+            "const DisabledChecked = () => (\n  <BaseCheckbox",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Disabled checked checkbox\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "checked",
+              "text": " checked",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "checked",
+                "disabled"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "description": "Disabled and checked."
+        },
+        "base-basecheckbox--uncontrolled": {
+          "id": "base-basecheckbox--uncontrolled",
+          "name": "Uncontrolled",
+          "snippet": "const Uncontrolled = () => (\n  <div style={{ display: 'flex', flexDirection: 'column', gap: '0.75rem' }}>\n    {/* eslint-disable-next-line jsx-a11y/label-has-associated-control */}\n    <label style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>\n      <BaseCheckbox defaultChecked={false} />\n      Initially unchecked (uncontrolled)\n    </label>\n    {/* eslint-disable-next-line jsx-a11y/label-has-associated-control */}\n    <label style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>\n      <BaseCheckbox defaultChecked />\n      Initially checked (uncontrolled)\n    </label>\n  </div>\n);",
+          "template": [
+            "const Uncontrolled = () => (\n  <div style={{ display: 'flex', flexDirection: 'column', gap: '0.75rem' }}>\n    {/* eslint-disable-next-line jsx-a11y/label-has-associated-control */}\n    <label style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>\n      <BaseCheckbox defaultChecked={false} />\n      Initially unchecked (uncontrolled)\n    </label>\n    {/* eslint-disable-next-line jsx-a11y/label-has-associated-control */}\n    <label style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>\n      <BaseCheckbox defaultChecked />\n      Initially checked (uncontrolled)\n    </label>\n  </div>\n);"
+          ],
+          "description": "Uncontrolled — no `checked` or `onChange` props.\nReact and the browser own the state; `defaultChecked` sets the initial value."
+        },
+        "base-basecheckbox--with-label": {
+          "id": "base-basecheckbox--with-label",
+          "name": "With Label",
+          "snippet": "const WithLabel = () => <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>\n  <BaseCheckbox id=\"with-label\" aria-label={undefined} />\n  <label htmlFor=\"with-label\">Accept terms and conditions</label>\n</div>;",
+          "template": [
+            "const WithLabel = () => <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>\n  <BaseCheckbox",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "id",
+                "aria-label"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " id=\"with-label\" aria-label={undefined} />\n  <label htmlFor=\"with-label\">Accept terms and conditions</label>\n</div>;"
+          ],
+          "description": "Checkbox with a visible label via `<label>` association."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

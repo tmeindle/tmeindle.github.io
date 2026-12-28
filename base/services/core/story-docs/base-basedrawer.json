@@ -1,0 +1,113 @@
+{
+  "components": {
+    "base-basedrawer": {
+      "id": "base-basedrawer",
+      "name": "BaseDrawer",
+      "path": "./src/components/BaseDrawer/stories/BaseDrawer.stories.tsx",
+      "import": "import { BaseDrawer } from 'ui-base';",
+      "stories": {
+        "base-basedrawer--right": {
+          "id": "base-basedrawer--right",
+          "name": "Right",
+          "snippet": "const Right = () => <DrawerDemo placement=\"right\" />;",
+          "template": [
+            "const Right = () => <DrawerDemo",
+            {
+              "kind": "attr",
+              "arg": "placement",
+              "text": " placement=\"right\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "placement"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "base-basedrawer--left": {
+          "id": "base-basedrawer--left",
+          "name": "Left",
+          "snippet": "const Left = () => <DrawerDemo placement=\"left\" />;",
+          "template": [
+            "const Left = () => <DrawerDemo",
+            {
+              "kind": "attr",
+              "arg": "placement",
+              "text": " placement=\"left\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "placement"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "base-basedrawer--top": {
+          "id": "base-basedrawer--top",
+          "name": "Top",
+          "snippet": "const Top = () => <DrawerDemo placement=\"top\" />;",
+          "template": [
+            "const Top = () => <DrawerDemo",
+            {
+              "kind": "attr",
+              "arg": "placement",
+              "text": " placement=\"top\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "placement"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "base-basedrawer--bottom": {
+          "id": "base-basedrawer--bottom",
+          "name": "Bottom",
+          "snippet": "const Bottom = () => <DrawerDemo placement=\"bottom\" />;",
+          "template": [
+            "const Bottom = () => <DrawerDemo",
+            {
+              "kind": "attr",
+              "arg": "placement",
+              "text": " placement=\"bottom\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "placement"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

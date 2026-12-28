@@ -1,0 +1,398 @@
+{
+  "components": {
+    "base-baseheading": {
+      "id": "base-baseheading",
+      "path": "./src/components/BaseHeading/stories/BaseHeading.stories.tsx",
+      "name": "BaseHeading",
+      "description": "Unstyled accessible heading primitive.\n\nRenders a native `<h1>`–`<h6>` element, which carries the implicit\n`role=\"heading\"` and `aria-level` automatically — no extra ARIA markup\nis required.\n\n### Accessibility\n- **Visible text** is the preferred accessible name; avoid `aria-label` when\n  children already convey the meaning.\n- **`id` + `aria-labelledby`** lets sibling landmark regions (`<section>`,\n  `<nav>`, etc.) declare this heading as their label.\n- **`tabIndex={-1}`** enables programmatic focus for skip-link targets so\n  keyboard users land at the correct heading after activation.\n- **Do not skip heading levels** in the document outline (h1 → h2 → h3, not\n  h1 → h3). Visual styling is decoupled from semantic level in the styled\n  `Heading` component.",
+      "jsDocTags": {
+        "see": [
+          "https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html",
+          "https://www.w3.org/WAI/tutorials/page-structure/headings/"
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "BaseHeading",
+        "exportName": "BaseHeading",
+        "filePath": "src/components/BaseHeading/BaseHeading.tsx",
+        "props": {
+          "level": {
+            "name": "level",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "1 | 2 | 3 | 4 | 5 | 6",
+              "value": [
+                {
+                  "value": "1"
+                },
+                {
+                  "value": "2"
+                },
+                {
+                  "value": "3"
+                },
+                {
+                  "value": "4"
+                },
+                {
+                  "value": "5"
+                },
+                {
+                  "value": "6"
+                }
+              ]
+            },
+            "description": "Semantic heading level — determines the rendered element (h1–h6).",
+            "defaultValue": {
+              "value": "2"
+            },
+            "parent": {
+              "name": "BaseHeadingProps",
+              "fileName": "src/components/BaseHeading/BaseHeading.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseHeadingProps",
+                "fileName": "src/components/BaseHeading/BaseHeading.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Heading content.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseHeadingProps",
+              "fileName": "src/components/BaseHeading/BaseHeading.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseHeadingProps",
+                "fileName": "src/components/BaseHeading/BaseHeading.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS class applied to the heading element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseHeadingProps",
+              "fileName": "src/components/BaseHeading/BaseHeading.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseHeadingProps",
+                "fileName": "src/components/BaseHeading/BaseHeading.tsx"
+              }
+            ]
+          },
+          "id": {
+            "name": "id",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "HTML `id` attribute — required when other elements reference this heading via `aria-labelledby`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseHeadingProps",
+              "fileName": "src/components/BaseHeading/BaseHeading.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseHeadingProps",
+                "fileName": "src/components/BaseHeading/BaseHeading.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "Inline styles applied to the heading element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseHeadingProps",
+              "fileName": "src/components/BaseHeading/BaseHeading.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseHeadingProps",
+                "fileName": "src/components/BaseHeading/BaseHeading.tsx"
+              }
+            ]
+          },
+          "tabIndex": {
+            "name": "tabIndex",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Programmatic focus support.\nSet to `-1` to allow `element.focus()` without including the heading in the\nnatural tab order. Useful for skip-link targets and route-change announcements.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseHeadingProps",
+              "fileName": "src/components/BaseHeading/BaseHeading.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseHeadingProps",
+                "fileName": "src/components/BaseHeading/BaseHeading.tsx"
+              }
+            ]
+          },
+          "aria-label": {
+            "name": "aria-label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Accessible name when the visible heading text is insufficient or absent.\nPrefer visible content; use this only when necessary.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseHeadingProps",
+              "fileName": "src/components/BaseHeading/BaseHeading.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseHeadingProps",
+                "fileName": "src/components/BaseHeading/BaseHeading.tsx"
+              }
+            ]
+          },
+          "aria-labelledby": {
+            "name": "aria-labelledby",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "ID(s) of element(s) whose text provides the accessible name.\nUse when an external element labels this heading.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseHeadingProps",
+              "fileName": "src/components/BaseHeading/BaseHeading.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseHeadingProps",
+                "fileName": "src/components/BaseHeading/BaseHeading.tsx"
+              }
+            ]
+          },
+          "aria-describedby": {
+            "name": "aria-describedby",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Short description of related content, applied as `aria-describedby`.\nIf needed, pass the id of the descriptor element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseHeadingProps",
+              "fileName": "src/components/BaseHeading/BaseHeading.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseHeadingProps",
+                "fileName": "src/components/BaseHeading/BaseHeading.tsx"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLHeadingElement> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/utilities/forwardRef/index.ts"
+              }
+            ]
+          },
+          "key": {
+            "name": "key",
+            "required": false,
+            "type": {
+              "name": "Key | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Attributes",
+              "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Attributes",
+                "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "level": {
+          "name": "level",
+          "description": "Semantic heading level — determines the rendered element (h1–h6).",
+          "type": {
+            "required": false,
+            "raw": "1 | 2 | 3 | 4 | 5 | 6",
+            "name": "enum",
+            "value": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "1 | 2 | 3 | 4 | 5 | 6"
+            },
+            "defaultValue": {
+              "summary": "2"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "Heading content.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "CSS class applied to the heading element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "id": {
+          "name": "id",
+          "description": "HTML `id` attribute — required when other elements reference this heading via `aria-labelledby`.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "Inline styles applied to the heading element.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "tabIndex": {
+          "name": "tabIndex",
+          "description": "Programmatic focus support.\nSet to `-1` to allow `element.focus()` without including the heading in the\nnatural tab order. Useful for skip-link targets and route-change announcements.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "aria-label": {
+          "name": "aria-label",
+          "description": "Accessible name when the visible heading text is insufficient or absent.\nPrefer visible content; use this only when necessary.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-labelledby": {
+          "name": "aria-labelledby",
+          "description": "ID(s) of element(s) whose text provides the accessible name.\nUse when an external element labels this heading.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-describedby": {
+          "name": "aria-describedby",
+          "description": "Short description of related content, applied as `aria-describedby`.\nIf needed, pass the id of the descriptor element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "ref": {
+          "name": "ref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLHeadingElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLHeadingElement> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

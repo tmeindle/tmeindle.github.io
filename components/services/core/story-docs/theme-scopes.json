@@ -1,0 +1,29 @@
+{
+  "components": {
+    "theme-scopes": {
+      "id": "theme-scopes",
+      "name": "Scopes",
+      "path": "./stories/theme/ThemeScopes.stories.tsx",
+      "import": "import { Button, Card, FlexLayout, Form, GridLayout, Label, TextInput } from 'ui-components';",
+      "stories": {
+        "theme-scopes--density-comparison": {
+          "id": "theme-scopes--density-comparison",
+          "name": "Density Comparison",
+          "snippet": "const DensityComparison = () => (\n  <GridLayout\n    minColumnWidth=\"20rem\"\n    align=\"start\"\n    gap=\"xl\"\n    style={{\n      padding: controls.controlPageGutter,\n      background: controls.controlCanvasSurface,\n      maxWidth: 1180,\n    }}\n  >\n    {['Condensed', 'Standard', 'Spacious'].map((name) => (\n      <div key={name} data-density={name.toLowerCase()}>\n        <Project name={name} />\n      </div>\n    ))}\n  </GridLayout>\n);",
+          "template": [
+            "const DensityComparison = () => (\n  <GridLayout\n    minColumnWidth=\"20rem\"\n    align=\"start\"\n    gap=\"xl\"\n    style={{\n      padding: controls.controlPageGutter,\n      background: controls.controlCanvasSurface,\n      maxWidth: 1180,\n    }}\n  >\n    {['Condensed', 'Standard', 'Spacious'].map((name) => (\n      <div key={name} data-density={name.toLowerCase()}>\n        <Project name={name} />\n      </div>\n    ))}\n  </GridLayout>\n);"
+          ]
+        },
+        "theme-scopes--nested-scopes": {
+          "id": "theme-scopes--nested-scopes",
+          "name": "Nested Scopes",
+          "snippet": "const NestedScopes = () => (\n  <GridLayout gap=\"xl\" style={{ padding: controls.controlPageGutter, maxWidth: 660 }}>\n    <Project name=\"Toolbar settings\" />\n    <div data-theme=\"dark\" data-density=\"standard\">\n      <Project name=\"Standard in dark mode\" />\n    </div>\n  </GridLayout>\n);",
+          "template": [
+            "const NestedScopes = () => (\n  <GridLayout gap=\"xl\" style={{ padding: controls.controlPageGutter, maxWidth: 660 }}>\n    <Project name=\"Toolbar settings\" />\n    <div data-theme=\"dark\" data-density=\"standard\">\n      <Project name=\"Standard in dark mode\" />\n    </div>\n  </GridLayout>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

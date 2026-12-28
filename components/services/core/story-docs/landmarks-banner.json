@@ -1,0 +1,45 @@
+{
+  "components": {
+    "landmarks-banner": {
+      "id": "landmarks-banner",
+      "name": "Banner",
+      "path": "./src/landmarks/Banner/stories/Banner.stories.tsx",
+      "import": "import { Banner, Button, FlexLayout, LandmarkExample, Link, Navigation } from 'ui-components';",
+      "stories": {
+        "landmarks-banner--showcase": {
+          "id": "landmarks-banner--showcase",
+          "name": "Workspace header",
+          "snippet": "const Showcase = () => (\n  <LandmarkExample title=\"Site banner with primary navigation\">\n    <Banner label=\"Shipping desk\">\n      <strong>Shipping desk</strong>\n      <Navigation label=\"Workspace\">\n        <Link href=\"#banner-orders\" current>\n          Orders\n        </Link>\n        <Link href=\"#banner-reports\">Reports</Link>\n      </Navigation>\n    </Banner>\n    <p id=\"banner-orders\">Orders awaiting pickup</p>\n    <p id=\"banner-reports\">Weekly shipping reports</p>\n  </LandmarkExample>\n);",
+          "template": [
+            "const Showcase = () => (\n  <LandmarkExample title=\"Site banner with primary navigation\">\n    <Banner label=\"Shipping desk\">\n      <strong>Shipping desk</strong>\n      <Navigation label=\"Workspace\">\n        <Link href=\"#banner-orders\" current>\n          Orders\n        </Link>\n        <Link href=\"#banner-reports\">Reports</Link>\n      </Navigation>\n    </Banner>\n    <p id=\"banner-orders\">Orders awaiting pickup</p>\n    <p id=\"banner-reports\">Weekly shipping reports</p>\n  </LandmarkExample>\n);"
+          ]
+        },
+        "landmarks-banner--default": {
+          "id": "landmarks-banner--default",
+          "name": "Default",
+          "snippet": "const Default = () => <SiteHeader />;",
+          "template": [
+            "const Default = () => <SiteHeader />;"
+          ]
+        },
+        "landmarks-banner--with-logo": {
+          "id": "landmarks-banner--with-logo",
+          "name": "With Logo and Navigation",
+          "snippet": "const WithLogo = () => <LogoNavigationExample />;",
+          "template": [
+            "const WithLogo = () => <LogoNavigationExample />;"
+          ]
+        },
+        "landmarks-banner--custom-styled": {
+          "id": "landmarks-banner--custom-styled",
+          "name": "Custom Styled",
+          "snippet": "const CustomStyled = () => <SiteHeader dark />;",
+          "template": [
+            "const CustomStyled = () => <SiteHeader dark />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

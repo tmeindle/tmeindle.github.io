@@ -1,0 +1,30 @@
+{
+  "components": {
+    "hooks-usevirtualcollection": {
+      "id": "hooks-usevirtualcollection",
+      "name": "NativeListExample",
+      "path": "./src/hooks/useVirtualCollection/stories/VirtualCollection.stories.tsx",
+      "import": "import { NativeListExample } from 'ui-base';",
+      "stories": {
+        "hooks-usevirtualcollection--native-list": {
+          "id": "hooks-usevirtualcollection--native-list",
+          "name": "Native List",
+          "snippet": "const NativeList = () => <NativeListExample />;",
+          "template": [
+            "const NativeList = () => <NativeListExample",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

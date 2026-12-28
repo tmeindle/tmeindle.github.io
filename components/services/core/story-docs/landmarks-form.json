@@ -1,0 +1,156 @@
+{
+  "components": {
+    "landmarks-form": {
+      "id": "landmarks-form",
+      "name": "Form",
+      "path": "./src/landmarks/Form/stories/Form.stories.tsx",
+      "import": "import {\n  Button,\n  Example,\n  ExampleGrid,\n  FlexLayout,\n  Form,\n  FormField,\n  GridLayout,\n  Label,\n  PasswordInput,\n  Textarea,\n  TextInput,\n} from 'ui-components';",
+      "stories": {
+        "landmarks-form--showcase": {
+          "id": "landmarks-form--showcase",
+          "name": "Plain and card forms",
+          "snippet": "const Showcase = () => (\n  <ExampleGrid>\n    <Example title=\"Plain form\">\n      <WorkspaceNameForm variant=\"default\" initialName=\"Shipping desk\" />\n    </Example>\n    <Example title=\"Card form\">\n      <WorkspaceNameForm variant=\"card\" initialName=\"Inventory team\" />\n    </Example>\n  </ExampleGrid>\n);",
+          "template": [
+            "const Showcase = () => (\n  <ExampleGrid>\n    <Example title=\"Plain form\">\n      <WorkspaceNameForm variant=\"default\" initialName=\"Shipping desk\" />\n    </Example>\n    <Example title=\"Card form\">\n      <WorkspaceNameForm variant=\"card\" initialName=\"Inventory team\" />\n    </Example>\n  </ExampleGrid>\n);"
+          ]
+        },
+        "landmarks-form--default": {
+          "id": "landmarks-form--default",
+          "name": "Default",
+          "snippet": "const Default = () => <SubmissionForm\n  label=\"Contact form\"\n  message=\"Contact form submitted.\"\n  style={{ maxWidth: 300 }}\n>\n  <FormField\n    title={() => 'Name'}\n    control={({ controlProps }) => <TextInput {...controlProps} name=\"name\" fullWidth />}\n  />\n  <EmailField />\n  <FormField\n    title={() => 'Message'}\n    control={({ controlProps }) => <Textarea {...controlProps} name=\"message\" rows={4} fullWidth />}\n  />\n  <Button type=\"submit\">Submit</Button>\n</SubmissionForm>;",
+          "template": [
+            "const Default = () => <SubmissionForm",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n  label=\"Contact form\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "message",
+                "style",
+                "label",
+                "children"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n  message=\"Contact form submitted.\"\n  style={{ maxWidth: 300 }}\n>\n  <FormField\n    title={() => 'Name'}\n    control={({ controlProps }) => <TextInput {...controlProps} name=\"name\" fullWidth />}\n  />\n  <EmailField />\n  <FormField\n    title={() => 'Message'}\n    control={({ controlProps }) => <Textarea {...controlProps} name=\"message\" rows={4} fullWidth />}\n  />\n  <Button type=\"submit\">Submit</Button>\n</SubmissionForm>;"
+          ]
+        },
+        "landmarks-form--card-variant": {
+          "id": "landmarks-form--card-variant",
+          "name": "Card Variant",
+          "snippet": "const CardVariant = () => <div style={{ padding: '24px', background: 'var(--ui-color-background)', color: 'var(--ui-color-text-primary)' }}>\n  <SubmissionForm\n    label=\"Sign in\"\n    variant=\"card\"\n    message=\"Sign-in form submitted.\"\n    style={{ maxWidth: 400 }}\n  >\n    <h2 style={{ margin: 0 }}>Sign In</h2>\n    <EmailField />\n    <PasswordField autoComplete=\"current-password\" />\n    <Button type=\"submit\">Sign In</Button>\n  </SubmissionForm>\n</div>;",
+          "template": [
+            "const CardVariant = () => <div style={{ padding: '24px', background: 'var(--ui-color-background)', color: 'var(--ui-color-text-primary)' }}>\n  <SubmissionForm",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Sign in\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"card\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "message",
+                "style",
+                "label",
+                "variant",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n    message=\"Sign-in form submitted.\"\n    style={{ maxWidth: 400 }}\n  >\n    <h2 style={{ margin: 0 }}>Sign In</h2>\n    <EmailField />\n    <PasswordField autoComplete=\"current-password\" />\n    <Button type=\"submit\">Sign In</Button>\n  </SubmissionForm>\n</div>;"
+          ]
+        },
+        "landmarks-form--with-heading": {
+          "id": "landmarks-form--with-heading",
+          "name": "With Heading (labelledBy)",
+          "snippet": "const WithHeading = () => <SubmissionForm\n  labelledBy=\"registration-heading\"\n  message=\"Registration form submitted.\"\n  style={{ maxWidth: 300 }}\n>\n  <h2 id=\"registration-heading\" style={{ margin: 0 }}>\n    Create Account\n  </h2>\n  <FormField\n    title={() => 'Full Name'}\n    control={({ controlProps }) => <TextInput {...controlProps} name=\"name\" fullWidth />}\n  />\n  <EmailField />\n  <PasswordField autoComplete=\"new-password\" />\n  <Button type=\"submit\">Create Account</Button>\n</SubmissionForm>;",
+          "template": [
+            "const WithHeading = () => <SubmissionForm",
+            {
+              "kind": "attr",
+              "arg": "labelledBy",
+              "text": "\n  labelledBy=\"registration-heading\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "message",
+                "style",
+                "labelledBy",
+                "children"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n  message=\"Registration form submitted.\"\n  style={{ maxWidth: 300 }}\n>\n  <h2",
+            {
+              "kind": "attr",
+              "arg": "labelledBy",
+              "name": "id",
+              "text": " id=\"registration-heading\"",
+              "space": " "
+            },
+            " style={{ margin: 0 }}>\n    Create Account\n  </h2>\n  <FormField\n    title={() => 'Full Name'}\n    control={({ controlProps }) => <TextInput {...controlProps} name=\"name\" fullWidth />}\n  />\n  <EmailField />\n  <PasswordField autoComplete=\"new-password\" />\n  <Button type=\"submit\">Create Account</Button>\n</SubmissionForm>;"
+          ]
+        },
+        "landmarks-form--inline-form": {
+          "id": "landmarks-form--inline-form",
+          "name": "Inline Subscribe Form",
+          "snippet": "const InlineForm = () => <SubmissionForm\n  label=\"Newsletter signup\"\n  message=\"Subscription form submitted.\"\n  style={{ '--landmark-form-gap': '8px' }}\n>\n  <FlexLayout align=\"end\" gap=\"xs\" wrap>\n    <div style={{ flex: '1 1 12rem', minWidth: 0 }}>\n      <EmailField placeholder=\"you@example.com\" />\n    </div>\n    <Button type=\"submit\">Subscribe</Button>\n  </FlexLayout>\n</SubmissionForm>;",
+          "template": [
+            "const InlineForm = () => <SubmissionForm",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n  label=\"Newsletter signup\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "message",
+                "style",
+                "label",
+                "children"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n  message=\"Subscription form submitted.\"\n  style={{ '--landmark-form-gap': '8px' }}\n>\n  <FlexLayout align=\"end\" gap=\"xs\" wrap>\n    <div style={{ flex: '1 1 12rem', minWidth: 0 }}>\n      <EmailField placeholder=\"you@example.com\" />\n    </div>\n    <Button type=\"submit\">Subscribe</Button>\n  </FlexLayout>\n</SubmissionForm>;"
+          ]
+        },
+        "landmarks-form--external-submitters": {
+          "id": "landmarks-form--external-submitters",
+          "name": "External Submitters",
+          "snippet": "const ExternalSubmitters = () => <ArticleEditor />;",
+          "template": [
+            "const ExternalSubmitters = () => <ArticleEditor />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,603 @@
+{
+  "components": {
+    "components-card": {
+      "id": "components-card",
+      "path": "./src/components/Card/stories/Card.stories.tsx",
+      "name": "Card",
+      "description": "Styled card component.\n\nWraps `BaseCard` with variant styling (outlined, elevated, filled),\nsize presets, and theme integration.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Card",
+        "exportName": "Card",
+        "filePath": "src/components/Card/Card.tsx",
+        "props": {
+          "variant": {
+            "name": "variant",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"outlined\" | \"elevated\" | \"filled\"",
+              "value": [
+                {
+                  "value": "\"outlined\""
+                },
+                {
+                  "value": "\"elevated\""
+                },
+                {
+                  "value": "\"filled\""
+                }
+              ]
+            },
+            "description": "Visual variant.",
+            "defaultValue": {
+              "value": "'outlined'"
+            },
+            "parent": {
+              "name": "CardProps",
+              "fileName": "src/components/Card/Card.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CardProps",
+                "fileName": "src/components/Card/Card.tsx"
+              }
+            ]
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"sm\" | \"md\" | \"lg\"",
+              "value": [
+                {
+                  "value": "\"sm\""
+                },
+                {
+                  "value": "\"md\""
+                },
+                {
+                  "value": "\"lg\""
+                }
+              ]
+            },
+            "description": "Size (controls padding, font-size, border-radius).",
+            "defaultValue": {
+              "value": "'md'"
+            },
+            "parent": {
+              "name": "CardProps",
+              "fileName": "src/components/Card/Card.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CardProps",
+                "fileName": "src/components/Card/Card.tsx"
+              }
+            ]
+          },
+          "fullWidth": {
+            "name": "fullWidth",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Stretches the card to fill its container width.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "CardProps",
+              "fileName": "src/components/Card/Card.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CardProps",
+                "fileName": "src/components/Card/Card.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS class applied to the outer element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "CardProps",
+              "fileName": "src/components/Card/Card.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CardProps",
+                "fileName": "src/components/Card/Card.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "Inline styles applied to the outer element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "CardProps",
+              "fileName": "src/components/Card/Card.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CardProps",
+                "fileName": "src/components/Card/Card.tsx"
+              }
+            ]
+          },
+          "header": {
+            "name": "header",
+            "required": false,
+            "type": {
+              "name": "(props: BaseCardHeaderProps) => ReactNode"
+            },
+            "description": "Render function for the card header. Receives `{ headingId }` which must\nbe applied to the heading element so the card is labelled by its title.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseCardProps",
+              "fileName": "../ui-base/src/components/BaseCard/BaseCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseCardProps",
+                "fileName": "../ui-base/src/components/BaseCard/BaseCard.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Card body content.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseCardProps",
+              "fileName": "../ui-base/src/components/BaseCard/BaseCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseCardProps",
+                "fileName": "../ui-base/src/components/BaseCard/BaseCard.tsx"
+              }
+            ]
+          },
+          "footer": {
+            "name": "footer",
+            "required": false,
+            "type": {
+              "name": "() => ReactNode"
+            },
+            "description": "Render function for optional footer content (actions, metadata).",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseCardProps",
+              "fileName": "../ui-base/src/components/BaseCard/BaseCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseCardProps",
+                "fileName": "../ui-base/src/components/BaseCard/BaseCard.tsx"
+              }
+            ]
+          },
+          "headerClassName": {
+            "name": "headerClassName",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS class applied to the header wrapper.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseCardProps",
+              "fileName": "../ui-base/src/components/BaseCard/BaseCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseCardProps",
+                "fileName": "../ui-base/src/components/BaseCard/BaseCard.tsx"
+              }
+            ]
+          },
+          "bodyClassName": {
+            "name": "bodyClassName",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS class applied to the body wrapper.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseCardProps",
+              "fileName": "../ui-base/src/components/BaseCard/BaseCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseCardProps",
+                "fileName": "../ui-base/src/components/BaseCard/BaseCard.tsx"
+              }
+            ]
+          },
+          "footerClassName": {
+            "name": "footerClassName",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS class applied to the footer wrapper.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseCardProps",
+              "fileName": "../ui-base/src/components/BaseCard/BaseCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseCardProps",
+                "fileName": "../ui-base/src/components/BaseCard/BaseCard.tsx"
+              }
+            ]
+          },
+          "id": {
+            "name": "id",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "HTML `id` attribute.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseCardProps",
+              "fileName": "../ui-base/src/components/BaseCard/BaseCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseCardProps",
+                "fileName": "../ui-base/src/components/BaseCard/BaseCard.tsx"
+              }
+            ]
+          },
+          "aria-label": {
+            "name": "aria-label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseCardProps",
+              "fileName": "../ui-base/src/components/BaseCard/BaseCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseCardProps",
+                "fileName": "../ui-base/src/components/BaseCard/BaseCard.tsx"
+              }
+            ]
+          },
+          "aria-labelledby": {
+            "name": "aria-labelledby",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseCardProps",
+              "fileName": "../ui-base/src/components/BaseCard/BaseCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseCardProps",
+                "fileName": "../ui-base/src/components/BaseCard/BaseCard.tsx"
+              }
+            ]
+          },
+          "aria-describedby": {
+            "name": "aria-describedby",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseCardProps",
+              "fileName": "../ui-base/src/components/BaseCard/BaseCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseCardProps",
+                "fileName": "../ui-base/src/components/BaseCard/BaseCard.tsx"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLElement> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../ui-base/src/utilities/forwardRef/index.ts"
+              }
+            ]
+          },
+          "key": {
+            "name": "key",
+            "required": false,
+            "type": {
+              "name": "Key | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Attributes",
+              "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Attributes",
+                "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "variant": {
+          "name": "variant",
+          "description": "Visual variant.",
+          "type": {
+            "required": false,
+            "raw": "\"outlined\" | \"elevated\" | \"filled\"",
+            "name": "enum",
+            "value": [
+              "outlined",
+              "elevated",
+              "filled"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"outlined\" | \"elevated\" | \"filled\""
+            },
+            "defaultValue": {
+              "summary": "'outlined'"
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "Size (controls padding, font-size, border-radius).",
+          "type": {
+            "required": false,
+            "raw": "\"sm\" | \"md\" | \"lg\"",
+            "name": "enum",
+            "value": [
+              "sm",
+              "md",
+              "lg"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"sm\" | \"md\" | \"lg\""
+            },
+            "defaultValue": {
+              "summary": "'md'"
+            }
+          }
+        },
+        "fullWidth": {
+          "name": "fullWidth",
+          "description": "Stretches the card to fill its container width.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "CSS class applied to the outer element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "Inline styles applied to the outer element.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "header": {
+          "name": "header",
+          "description": "Render function for the card header. Receives `{ headingId }` which must\nbe applied to the heading element so the card is labelled by its title.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(props: BaseCardHeaderProps) => ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "(props: BaseCardHeaderProps) => ReactNode"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "Card body content.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "footer": {
+          "name": "footer",
+          "description": "Render function for optional footer content (actions, metadata).",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "() => ReactNode"
+            }
+          }
+        },
+        "headerClassName": {
+          "name": "headerClassName",
+          "description": "CSS class applied to the header wrapper.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "bodyClassName": {
+          "name": "bodyClassName",
+          "description": "CSS class applied to the body wrapper.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "footerClassName": {
+          "name": "footerClassName",
+          "description": "CSS class applied to the footer wrapper.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "id": {
+          "name": "id",
+          "description": "HTML `id` attribute.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-label": {
+          "name": "aria-label",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-labelledby": {
+          "name": "aria-labelledby",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-describedby": {
+          "name": "aria-describedby",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "ref": {
+          "name": "ref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLElement> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

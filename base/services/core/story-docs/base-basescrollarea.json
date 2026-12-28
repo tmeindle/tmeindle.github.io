@@ -1,0 +1,129 @@
+{
+  "components": {
+    "base-basescrollarea": {
+      "id": "base-basescrollarea",
+      "name": "BaseScrollArea",
+      "path": "./src/components/BaseScrollArea/stories/BaseScrollArea.stories.tsx",
+      "import": "import { BaseScrollArea } from 'ui-base';",
+      "stories": {
+        "base-basescrollarea--default": {
+          "id": "base-basescrollarea--default",
+          "name": "Default",
+          "snippet": "const Default = () => <BaseScrollArea\n  style={{\n    width: 'min(100%, 360px)',\n    boxSizing: 'border-box',\n    height: 220,\n    border: '1px solid #d1d5db',\n    borderRadius: 8,\n  }}\n  className={styles.root}\n  viewportClassName={styles.viewport}\n  contentClassName={styles.content}\n  scrollbarXClassName={styles.scrollbarX}\n  scrollbarYClassName={styles.scrollbarY}\n  thumbXClassName={styles.thumbX}\n  thumbYClassName={styles.thumbY}\n  cornerClassName={styles.corner}\n>\n  <VerticalContent />\n</BaseScrollArea>;",
+          "template": [
+            "const Default = () => <BaseScrollArea",
+            {
+              "kind": "attr",
+              "arg": "style",
+              "text": "\n  style={{\n    width: 'min(100%, 360px)',\n    boxSizing: 'border-box',\n    height: 220,\n    border: '1px solid #d1d5db',\n    borderRadius: 8,\n  }}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "className",
+                "viewportClassName",
+                "contentClassName",
+                "scrollbarXClassName",
+                "scrollbarYClassName",
+                "thumbXClassName",
+                "thumbYClassName",
+                "cornerClassName",
+                "style",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n  className={styles.root}\n  viewportClassName={styles.viewport}\n  contentClassName={styles.content}\n  scrollbarXClassName={styles.scrollbarX}\n  scrollbarYClassName={styles.scrollbarY}\n  thumbXClassName={styles.thumbX}\n  thumbYClassName={styles.thumbY}\n  cornerClassName={styles.corner}\n>\n  <VerticalContent />\n</BaseScrollArea>;"
+          ]
+        },
+        "base-basescrollarea--always-visible": {
+          "id": "base-basescrollarea--always-visible",
+          "name": "Always Visible",
+          "snippet": "const AlwaysVisible = () => <BaseScrollArea\n  style={{\n    width: 'min(100%, 360px)',\n    boxSizing: 'border-box',\n    height: 220,\n    border: '1px solid #d1d5db',\n    borderRadius: 8,\n  }} type=\"always\"\n  className={styles.root}\n  viewportClassName={styles.viewport}\n  contentClassName={styles.content}\n  scrollbarXClassName={styles.scrollbarX}\n  scrollbarYClassName={styles.scrollbarY}\n  thumbXClassName={styles.thumbX}\n  thumbYClassName={styles.thumbY}\n  cornerClassName={styles.corner}\n>\n  <VerticalContent />\n</BaseScrollArea>;",
+          "template": [
+            "const AlwaysVisible = () => <BaseScrollArea",
+            {
+              "kind": "attr",
+              "arg": "style",
+              "text": "\n  style={{\n    width: 'min(100%, 360px)',\n    boxSizing: 'border-box',\n    height: 220,\n    border: '1px solid #d1d5db',\n    borderRadius: 8,\n  }}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "type",
+              "text": " type=\"always\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "className",
+                "viewportClassName",
+                "contentClassName",
+                "scrollbarXClassName",
+                "scrollbarYClassName",
+                "thumbXClassName",
+                "thumbYClassName",
+                "cornerClassName",
+                "style",
+                "type",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n  className={styles.root}\n  viewportClassName={styles.viewport}\n  contentClassName={styles.content}\n  scrollbarXClassName={styles.scrollbarX}\n  scrollbarYClassName={styles.scrollbarY}\n  thumbXClassName={styles.thumbX}\n  thumbYClassName={styles.thumbY}\n  cornerClassName={styles.corner}\n>\n  <VerticalContent />\n</BaseScrollArea>;"
+          ]
+        },
+        "base-basescrollarea--both-axes": {
+          "id": "base-basescrollarea--both-axes",
+          "name": "Both axes overflow",
+          "snippet": "const BothAxes = () => <BaseScrollArea\n  style={{\n    width: 'min(100%, 360px)',\n    boxSizing: 'border-box',\n    height: 220,\n    border: '1px solid #d1d5db',\n    borderRadius: 8,\n  }} type=\"auto\"\n  className={styles.root}\n  viewportClassName={styles.viewport}\n  contentClassName={styles.content}\n  scrollbarXClassName={styles.scrollbarX}\n  scrollbarYClassName={styles.scrollbarY}\n  thumbXClassName={styles.thumbX}\n  thumbYClassName={styles.thumbY}\n  cornerClassName={styles.corner}\n>\n  <BothAxesContent />\n</BaseScrollArea>;",
+          "template": [
+            "const BothAxes = () => <BaseScrollArea",
+            {
+              "kind": "attr",
+              "arg": "style",
+              "text": "\n  style={{\n    width: 'min(100%, 360px)',\n    boxSizing: 'border-box',\n    height: 220,\n    border: '1px solid #d1d5db',\n    borderRadius: 8,\n  }}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "type",
+              "text": " type=\"auto\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "className",
+                "viewportClassName",
+                "contentClassName",
+                "scrollbarXClassName",
+                "scrollbarYClassName",
+                "thumbXClassName",
+                "thumbYClassName",
+                "cornerClassName",
+                "style",
+                "type",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n  className={styles.root}\n  viewportClassName={styles.viewport}\n  contentClassName={styles.content}\n  scrollbarXClassName={styles.scrollbarX}\n  scrollbarYClassName={styles.scrollbarY}\n  thumbXClassName={styles.thumbX}\n  thumbYClassName={styles.thumbY}\n  cornerClassName={styles.corner}\n>\n  <BothAxesContent />\n</BaseScrollArea>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

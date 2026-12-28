@@ -1,0 +1,53 @@
+{
+  "components": {
+    "components-formerrorsummary": {
+      "id": "components-formerrorsummary",
+      "name": "FormErrorSummary",
+      "path": "./src/components/FormErrorSummary/stories/FormErrorSummary.stories.tsx",
+      "import": "import {\n  Button,\n  CheckboxGroup,\n  FlexLayout,\n  Form,\n  FormErrorSummary,\n  FormField,\n  Heading,\n  TextInput,\n} from 'ui-components';",
+      "stories": {
+        "components-formerrorsummary--failed-submission": {
+          "id": "components-formerrorsummary--failed-submission",
+          "name": "Correct validation errors",
+          "snippet": "const FailedSubmission = () => <PreferencesForm />;",
+          "template": [
+            "const FailedSubmission = () => <PreferencesForm />;"
+          ]
+        },
+        "components-formerrorsummary--form-wide-error": {
+          "id": "components-formerrorsummary--form-wide-error",
+          "name": "Form Wide Error",
+          "snippet": "const FormWideError = () => (\n  <FormErrorSummary\n    title=\"Changes could not be saved\"\n    errors={[{ key: 'conflict', message: 'Another editor saved a newer version. Reload before trying again.' }]}\n  />\n);",
+          "template": [
+            "const FormWideError = () => (\n  <FormErrorSummary",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Changes could not be saved\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "errors",
+              "text": "\n    errors={[{ key: 'conflict', message: 'Another editor saved a newer version. Reload before trying again.' }]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "errors"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

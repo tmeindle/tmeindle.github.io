@@ -1,0 +1,244 @@
+{
+  "components": {
+    "landmarks-skiplink": {
+      "id": "landmarks-skiplink",
+      "path": "./src/landmarks/SkipLink/stories/SkipLink.stories.tsx",
+      "name": "SkipLink",
+      "description": "Styled skip link for keyboard navigation.\n\nRenders visually hidden until focused, then appears as a prominent button.\nCustomize via CSS custom properties:\n- `--landmark-skiplink-top`\n- `--landmark-skiplink-left`\n- `--landmark-skiplink-z-index`\n- `--landmark-skiplink-padding`\n- `--landmark-skiplink-bg`\n- `--landmark-skiplink-color`\n- `--landmark-skiplink-font-size`\n- `--landmark-skiplink-border-radius`\n- `--landmark-skiplink-shadow`",
+      "jsDocTags": {
+        "example": [
+          "function App() {\n  return (\n    <>\n      <SkipLink />\n      <Banner>...</Banner>\n      <Main>...</Main>\n    </>\n  );\n}"
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "SkipLink",
+        "exportName": "SkipLink",
+        "filePath": "src/landmarks/SkipLink/SkipLink.tsx",
+        "props": {
+          "href": {
+            "name": "href",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Native link target. Use a fragment such as `#main-content` for a page ID,\nor provide a full URL with a fragment for a target on another page.",
+            "defaultValue": {
+              "value": "'#main-content'"
+            },
+            "parent": {
+              "name": "BaseSkipLinkProps",
+              "fileName": "../ui-base/src/landmarks/BaseLandmarks.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSkipLinkProps",
+                "fileName": "../ui-base/src/landmarks/BaseLandmarks.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Link text.",
+            "defaultValue": {
+              "value": "'Skip to main content'"
+            },
+            "parent": {
+              "name": "BaseSkipLinkProps",
+              "fileName": "../ui-base/src/landmarks/BaseLandmarks.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSkipLinkProps",
+                "fileName": "../ui-base/src/landmarks/BaseLandmarks.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS class applied to the link element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseSkipLinkProps",
+              "fileName": "../ui-base/src/landmarks/BaseLandmarks.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSkipLinkProps",
+                "fileName": "../ui-base/src/landmarks/BaseLandmarks.tsx"
+              }
+            ]
+          },
+          "id": {
+            "name": "id",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "HTML `id` attribute.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseSkipLinkProps",
+              "fileName": "../ui-base/src/landmarks/BaseLandmarks.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSkipLinkProps",
+                "fileName": "../ui-base/src/landmarks/BaseLandmarks.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "Inline styles.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseSkipLinkProps",
+              "fileName": "../ui-base/src/landmarks/BaseLandmarks.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSkipLinkProps",
+                "fileName": "../ui-base/src/landmarks/BaseLandmarks.tsx"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLAnchorElement> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../ui-base/src/utilities/forwardRef/index.ts"
+              }
+            ]
+          },
+          "key": {
+            "name": "key",
+            "required": false,
+            "type": {
+              "name": "Key | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Attributes",
+              "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Attributes",
+                "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "href": {
+          "name": "href",
+          "description": "Native link target. Use a fragment such as `#main-content` for a page ID,\nor provide a full URL with a fragment for a target on another page.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'#main-content'"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "Link text.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            },
+            "defaultValue": {
+              "summary": "'Skip to main content'"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "CSS class applied to the link element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "id": {
+          "name": "id",
+          "description": "HTML `id` attribute.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "Inline styles.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "ref": {
+          "name": "ref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLAnchorElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLAnchorElement> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

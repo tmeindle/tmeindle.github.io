@@ -1,0 +1,143 @@
+{
+  "components": {
+    "base-fieldtext": {
+      "id": "base-fieldtext",
+      "path": "./src/components/FieldText/stories/FieldText.stories.tsx",
+      "name": "FieldText",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "FieldText",
+        "exportName": "FieldText",
+        "filePath": "src/components/FieldText/FieldText.tsx",
+        "props": {
+          "id": {
+            "name": "id",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "FieldTextProps",
+              "fileName": "src/components/FieldText/FieldText.tsx"
+            },
+            "declarations": [
+              {
+                "name": "FieldTextProps",
+                "fileName": "src/components/FieldText/FieldText.tsx"
+              }
+            ]
+          },
+          "part": {
+            "name": "part",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"description\" | \"helper\"",
+              "value": [
+                {
+                  "value": "\"description\""
+                },
+                {
+                  "value": "\"helper\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'description'"
+            },
+            "parent": {
+              "name": "FieldTextProps",
+              "fileName": "src/components/FieldText/FieldText.tsx"
+            },
+            "declarations": [
+              {
+                "name": "FieldTextProps",
+                "fileName": "src/components/FieldText/FieldText.tsx"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLDivElement> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/utilities/forwardRef/index.ts"
+              }
+            ]
+          }
+        },
+        "hiddenProps": [
+          {
+            "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts",
+            "types": [
+              "DOMAttributes",
+              "AriaAttributes",
+              "HTMLAttributes",
+              "Attributes"
+            ],
+            "count": 263
+          }
+        ]
+      },
+      "argTypes": {
+        "id": {
+          "name": "id",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "part": {
+          "name": "part",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"description\" | \"helper\"",
+            "name": "enum",
+            "value": [
+              "description",
+              "helper"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"description\" | \"helper\""
+            },
+            "defaultValue": {
+              "summary": "'description'"
+            }
+          }
+        },
+        "ref": {
+          "name": "ref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLDivElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLDivElement> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

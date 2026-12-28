@@ -1,0 +1,855 @@
+{
+  "components": {
+    "components-textinput": {
+      "id": "components-textinput",
+      "name": "TextInput",
+      "path": "./src/components/TextInput/stories/TextInput.stories.tsx",
+      "import": "import { ExampleMatrix, FlexLayout, FormField, TextInput } from 'ui-components';",
+      "stories": {
+        "components-textinput--showcase": {
+          "id": "components-textinput--showcase",
+          "name": "States and sizes",
+          "snippet": "const Showcase = () => (\n  <ExampleMatrix\n    label=\"Email field comparison\"\n    rowHeading=\"State\"\n    rows={['editable', 'invalid', 'read-only', 'disabled'] as const}\n    columns={sizes}\n    cell={(state, size) => (\n      <TextInput\n        size={size}\n        type=\"email\"\n        aria-label=\"Email address\"\n        aria-invalid={state === 'invalid'}\n        disabled={state === 'disabled'}\n        readOnly={state === 'read-only'}\n        defaultValue={state === 'invalid' ? 'avery@' : 'avery@example.com'}\n      />\n    )}\n  />\n);",
+          "template": [
+            "const Showcase = () => (\n  <ExampleMatrix\n    label=\"Email field comparison\"\n    rowHeading=\"State\"\n    rows={['editable', 'invalid', 'read-only', 'disabled'] as const}\n    columns={sizes}\n    cell={(state, size) => (\n      <TextInput\n        size={size}\n        type=\"email\"\n        aria-label=\"Email address\"\n        aria-invalid={state === 'invalid'}\n        disabled={state === 'disabled'}\n        readOnly={state === 'read-only'}\n        defaultValue={state === 'invalid' ? 'avery@' : 'avery@example.com'}\n      />\n    )}\n  />\n);"
+          ]
+        },
+        "components-textinput--default": {
+          "id": "components-textinput--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <TextInput\n    aria-label=\"Full name\"\n    id=\"text-input-demo\"\n    placeholder=\"Jane Doe\"\n  />\n);",
+          "template": [
+            "const Default = () => (\n  <TextInput",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Full name\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": "\n    id=\"text-input-demo\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Jane Doe\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "id",
+                "placeholder"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-textinput--input-local-typography": {
+          "id": "components-textinput--input-local-typography",
+          "name": "Input-local typography tokens",
+          "snippet": "const InputLocalTypography = () => (\n  <TextInput\n    aria-label=\"Monospace value\"\n    id=\"text-input-demo\"\n    placeholder=\"Component typography tokens\"\n    style={{\n      '--ui-font-family-body': 'ui-monospace, SFMono-Regular, Menlo, monospace',\n      '--ui-font-weight-body': '600',\n    }}\n  />\n);",
+          "template": [
+            "const InputLocalTypography = () => (\n  <TextInput",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Monospace value\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": "\n    id=\"text-input-demo\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Component typography tokens\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "style",
+              "text": "\n    style={{\n      '--ui-font-family-body': 'ui-monospace, SFMono-Regular, Menlo, monospace',\n      '--ui-font-weight-body': '600',\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "id",
+                "placeholder",
+                "style"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-textinput--with-helper-text": {
+          "id": "components-textinput--with-helper-text",
+          "name": "With helper text",
+          "snippet": "const WithHelperText = (args) => (\n  <FormField\n    disabled={args.disabled}\n    readOnly={args.readOnly}\n    required={args.required}\n    aria-invalid={args['aria-invalid']}\n    title={() => 'Username'}\n    helper={() => 'Only letters, numbers, and underscores.'}\n    control={({ controlProps }) => <TextInput {...args} {...controlProps} />}\n  />\n);",
+          "template": [
+            "const WithHelperText = (args) => (\n  <FormField",
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled={args.disabled}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "readOnly",
+              "text": "\n    readOnly={args.readOnly}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "required",
+              "text": "\n    required={args.required}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-invalid",
+              "text": "\n    aria-invalid={args['aria-invalid']}",
+              "space": "\n    "
+            },
+            "\n    title={() => 'Username'}\n    helper={() => 'Only letters, numbers, and underscores.'}\n    control={({ controlProps }) => <TextInput {...args} {...controlProps} />}\n  />\n);"
+          ]
+        },
+        "components-textinput--with-error": {
+          "id": "components-textinput--with-error",
+          "name": "With error message",
+          "snippet": "const WithError = (args) => <FormField\n  disabled={args.disabled}\n  readOnly={args.readOnly}\n  required={args.required}\n  aria-invalid\n  title={() => 'Email'}\n  status={() => 'Please enter a valid email address.'}\n  statusTone=\"error\"\n  control={({ controlProps }) => <TextInput {...args} {...controlProps} />}\n/>;",
+          "template": [
+            "const WithError = (args) => <FormField",
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n  disabled={args.disabled}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "readOnly",
+              "text": "\n  readOnly={args.readOnly}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "required",
+              "text": "\n  required={args.required}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-invalid",
+              "text": "\n  aria-invalid",
+              "space": "\n  "
+            },
+            "\n  title={() => 'Email'}\n  status={() => 'Please enter a valid email address.'}\n  statusTone=\"error\"\n  control={({ controlProps }) => <TextInput {...args} {...controlProps} />}\n/>;"
+          ]
+        },
+        "components-textinput--error-styling-only": {
+          "id": "components-textinput--error-styling-only",
+          "name": "Error (styling only)",
+          "snippet": "const ErrorStylingOnly = (args) => <FormField\n  disabled={args.disabled}\n  readOnly={args.readOnly}\n  required={args.required}\n  aria-invalid\n  title={() => 'Password'}\n  control={({ controlProps }) => <TextInput {...args} {...controlProps} />}\n/>;",
+          "template": [
+            "const ErrorStylingOnly = (args) => <FormField",
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n  disabled={args.disabled}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "readOnly",
+              "text": "\n  readOnly={args.readOnly}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "required",
+              "text": "\n  required={args.required}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-invalid",
+              "text": "\n  aria-invalid",
+              "space": "\n  "
+            },
+            "\n  title={() => 'Password'}\n  control={({ controlProps }) => <TextInput {...args} {...controlProps} />}\n/>;"
+          ]
+        },
+        "components-textinput--disabled": {
+          "id": "components-textinput--disabled",
+          "name": "Disabled",
+          "snippet": "const Disabled = () => (\n  <TextInput\n    aria-label=\"Locked field\"\n    id=\"text-input-demo\"\n    placeholder=\"Placeholder\"\n    disabled\n    defaultValue=\"Cannot change this\"\n  />\n);",
+          "template": [
+            "const Disabled = () => (\n  <TextInput",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Locked field\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": "\n    id=\"text-input-demo\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Placeholder\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue=\"Cannot change this\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "id",
+                "placeholder",
+                "disabled",
+                "defaultValue"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-textinput--read-only": {
+          "id": "components-textinput--read-only",
+          "name": "Read Only",
+          "snippet": "const ReadOnly = () => (\n  <TextInput\n    aria-label=\"Account ID\"\n    id=\"text-input-demo\"\n    placeholder=\"Placeholder\"\n    readOnly\n    defaultValue=\"USR-00421\"\n  />\n);",
+          "template": [
+            "const ReadOnly = () => (\n  <TextInput",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Account ID\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": "\n    id=\"text-input-demo\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Placeholder\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "readOnly",
+              "text": "\n    readOnly",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue=\"USR-00421\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "id",
+                "placeholder",
+                "readOnly",
+                "defaultValue"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-textinput--required": {
+          "id": "components-textinput--required",
+          "name": "Required",
+          "snippet": "const Required = () => (\n  <TextInput\n    aria-label=\"Email address\"\n    id=\"text-input-demo\"\n    placeholder=\"you@example.com\"\n    required\n    type=\"email\"\n  />\n);",
+          "template": [
+            "const Required = () => (\n  <TextInput",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Email address\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": "\n    id=\"text-input-demo\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"you@example.com\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "required",
+              "text": "\n    required",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "type",
+              "text": "\n    type=\"email\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "id",
+                "placeholder",
+                "required",
+                "type"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-textinput--uncontrolled": {
+          "id": "components-textinput--uncontrolled",
+          "name": "Uncontrolled",
+          "snippet": "const Uncontrolled = () => (\n  <TextInput\n    aria-label=\"Display name\"\n    id=\"text-input-demo\"\n    placeholder=\"Type your name…\"\n    defaultValue=\"Jane Doe\"\n  />\n);",
+          "template": [
+            "const Uncontrolled = () => (\n  <TextInput",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Display name\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": "\n    id=\"text-input-demo\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Type your name…\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue=\"Jane Doe\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "id",
+                "placeholder",
+                "defaultValue"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Uncontrolled — no `value` or `onChange` props.\n`defaultValue` sets the initial value; the browser owns subsequent updates."
+        },
+        "components-textinput--small": {
+          "id": "components-textinput--small",
+          "name": "Small",
+          "snippet": "const Small = () => (\n  <TextInput\n    aria-label=\"Small\"\n    id=\"text-input-demo\"\n    placeholder=\"Small input\"\n    size=\"sm\"\n  />\n);",
+          "template": [
+            "const Small = () => (\n  <TextInput",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Small\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": "\n    id=\"text-input-demo\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Small input\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"sm\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "id",
+                "placeholder",
+                "size"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-textinput--medium": {
+          "id": "components-textinput--medium",
+          "name": "Medium",
+          "snippet": "const Medium = () => (\n  <TextInput\n    aria-label=\"Medium\"\n    id=\"text-input-demo\"\n    placeholder=\"Medium input\"\n    size=\"md\"\n  />\n);",
+          "template": [
+            "const Medium = () => (\n  <TextInput",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Medium\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": "\n    id=\"text-input-demo\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Medium input\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"md\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "id",
+                "placeholder",
+                "size"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-textinput--large": {
+          "id": "components-textinput--large",
+          "name": "Large",
+          "snippet": "const Large = () => (\n  <TextInput\n    aria-label=\"Large\"\n    id=\"text-input-demo\"\n    placeholder=\"Large input\"\n    size=\"lg\"\n  />\n);",
+          "template": [
+            "const Large = () => (\n  <TextInput",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Large\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": "\n    id=\"text-input-demo\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Large input\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"lg\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "id",
+                "placeholder",
+                "size"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-textinput--all-sizes": {
+          "id": "components-textinput--all-sizes",
+          "name": "All sizes",
+          "snippet": "const AllSizes = () => (\n  <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem', width: '280px' }}>\n    <TextInput size=\"sm\" aria-label=\"Small\" placeholder=\"sm\" id=\"sizes-sm\" />\n    <TextInput size=\"md\" aria-label=\"Medium\" placeholder=\"md\" id=\"sizes-md\" />\n    <TextInput size=\"lg\" aria-label=\"Large\" placeholder=\"lg\" id=\"sizes-lg\" />\n  </div>\n);",
+          "template": [
+            "const AllSizes = () => (\n  <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem', width: '280px' }}>\n    <TextInput size=\"sm\" aria-label=\"Small\" placeholder=\"sm\" id=\"sizes-sm\" />\n    <TextInput size=\"md\" aria-label=\"Medium\" placeholder=\"md\" id=\"sizes-md\" />\n    <TextInput size=\"lg\" aria-label=\"Large\" placeholder=\"lg\" id=\"sizes-lg\" />\n  </div>\n);"
+          ]
+        },
+        "components-textinput--full-width": {
+          "id": "components-textinput--full-width",
+          "name": "Full width",
+          "snippet": "const FullWidth = () => (\n  <TextInput\n    aria-label=\"Full-width input\"\n    id=\"text-input-demo\"\n    placeholder=\"Fills its container\"\n    fullWidth\n  />\n);",
+          "template": [
+            "const FullWidth = () => (\n  <TextInput",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Full-width input\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": "\n    id=\"text-input-demo\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Fills its container\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fullWidth",
+              "text": "\n    fullWidth",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "id",
+                "placeholder",
+                "fullWidth"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-textinput--email-type": {
+          "id": "components-textinput--email-type",
+          "name": "Type: email",
+          "snippet": "const EmailType = () => (\n  <TextInput\n    aria-label=\"Email address\"\n    id=\"text-input-demo\"\n    placeholder=\"you@example.com\"\n    type=\"email\"\n  />\n);",
+          "template": [
+            "const EmailType = () => (\n  <TextInput",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Email address\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": "\n    id=\"text-input-demo\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"you@example.com\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "type",
+              "text": "\n    type=\"email\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "id",
+                "placeholder",
+                "type"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-textinput--password-type": {
+          "id": "components-textinput--password-type",
+          "name": "Type: password",
+          "snippet": "const PasswordType = () => (\n  <TextInput\n    aria-label=\"Password\"\n    id=\"text-input-demo\"\n    placeholder=\"••••••••\"\n    type=\"password\"\n  />\n);",
+          "template": [
+            "const PasswordType = () => (\n  <TextInput",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Password\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": "\n    id=\"text-input-demo\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"••••••••\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "type",
+              "text": "\n    type=\"password\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "id",
+                "placeholder",
+                "type"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-textinput--number-type": {
+          "id": "components-textinput--number-type",
+          "name": "Type: number",
+          "snippet": "const NumberType = () => (\n  <TextInput\n    aria-label=\"Quantity\"\n    id=\"text-input-demo\"\n    placeholder=\"Placeholder\"\n    type=\"number\"\n    min={0}\n    max={99}\n    step={1}\n    defaultValue={1}\n  />\n);",
+          "template": [
+            "const NumberType = () => (\n  <TextInput",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Quantity\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": "\n    id=\"text-input-demo\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Placeholder\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "type",
+              "text": "\n    type=\"number\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "min",
+              "text": "\n    min={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": "\n    max={99}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "step",
+              "text": "\n    step={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "id",
+                "placeholder",
+                "type",
+                "min",
+                "max",
+                "step",
+                "defaultValue"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-textinput--light-and-dark": {
+          "id": "components-textinput--light-and-dark",
+          "name": "Light & Dark",
+          "snippet": "const LightAndDark = () => (\n  <FlexLayout gap=\"2xl\" wrap>\n    <div\n      data-theme=\"light\"\n      style={{\n        padding: '2rem',\n        background: '#ffffff',\n        color: '#111827',\n        borderRadius: '8px',\n        display: 'flex',\n        flexDirection: 'column',\n        gap: '1rem',\n        minWidth: '260px',\n      }}\n    >\n      <span style={{ fontWeight: 600, marginBottom: '0.5rem' }}>Light</span>\n      <TextInput aria-label=\"Default\" placeholder=\"Placeholder\" id=\"ld-light-1\" />\n      <TextInput aria-label=\"With helper\" id=\"ld-light-2\" placeholder=\"Focus me\" />\n      <TextInput aria-label=\"Error\" aria-invalid id=\"ld-light-3\" />\n      <TextInput aria-label=\"Disabled\" disabled defaultValue=\"Cannot edit\" id=\"ld-light-4\" />\n      <TextInput aria-label=\"Read-only\" readOnly defaultValue=\"Read only\" id=\"ld-light-5\" />\n    </div>\n\n    <div\n      data-theme=\"dark\"\n      style={{\n        padding: '2rem',\n        background: '#111827',\n        color: '#f9fafb',\n        borderRadius: '8px',\n        display: 'flex',\n        flexDirection: 'column',\n        gap: '1rem',\n        minWidth: '260px',\n      }}\n    >\n      <span style={{ fontWeight: 600, marginBottom: '0.5rem' }}>Dark</span>\n      <TextInput aria-label=\"Default\" placeholder=\"Placeholder\" id=\"ld-dark-1\" />\n      <TextInput aria-label=\"With helper\" id=\"ld-dark-2\" placeholder=\"Focus me\" />\n      <TextInput aria-label=\"Error\" aria-invalid id=\"ld-dark-3\" />\n      <TextInput aria-label=\"Disabled\" disabled defaultValue=\"Cannot edit\" id=\"ld-dark-4\" />\n      <TextInput aria-label=\"Read-only\" readOnly defaultValue=\"Read only\" id=\"ld-dark-5\" />\n    </div>\n  </FlexLayout>\n);",
+          "template": [
+            "const LightAndDark = () => (\n  <FlexLayout gap=\"2xl\" wrap>\n    <div\n      data-theme=\"light\"\n      style={{\n        padding: '2rem',\n        background: '#ffffff',\n        color: '#111827',\n        borderRadius: '8px',\n        display: 'flex',\n        flexDirection: 'column',\n        gap: '1rem',\n        minWidth: '260px',\n      }}\n    >\n      <span style={{ fontWeight: 600, marginBottom: '0.5rem' }}>Light</span>\n      <TextInput aria-label=\"Default\" placeholder=\"Placeholder\" id=\"ld-light-1\" />\n      <TextInput aria-label=\"With helper\" id=\"ld-light-2\" placeholder=\"Focus me\" />\n      <TextInput aria-label=\"Error\" aria-invalid id=\"ld-light-3\" />\n      <TextInput aria-label=\"Disabled\" disabled defaultValue=\"Cannot edit\" id=\"ld-light-4\" />\n      <TextInput aria-label=\"Read-only\" readOnly defaultValue=\"Read only\" id=\"ld-light-5\" />\n    </div>\n\n    <div\n      data-theme=\"dark\"\n      style={{\n        padding: '2rem',\n        background: '#111827',\n        color: '#f9fafb',\n        borderRadius: '8px',\n        display: 'flex',\n        flexDirection: 'column',\n        gap: '1rem',\n        minWidth: '260px',\n      }}\n    >\n      <span style={{ fontWeight: 600, marginBottom: '0.5rem' }}>Dark</span>\n      <TextInput aria-label=\"Default\" placeholder=\"Placeholder\" id=\"ld-dark-1\" />\n      <TextInput aria-label=\"With helper\" id=\"ld-dark-2\" placeholder=\"Focus me\" />\n      <TextInput aria-label=\"Error\" aria-invalid id=\"ld-dark-3\" />\n      <TextInput aria-label=\"Disabled\" disabled defaultValue=\"Cannot edit\" id=\"ld-dark-4\" />\n      <TextInput aria-label=\"Read-only\" readOnly defaultValue=\"Read only\" id=\"ld-dark-5\" />\n    </div>\n  </FlexLayout>\n);"
+          ]
+        },
+        "components-textinput--light-mode": {
+          "id": "components-textinput--light-mode",
+          "name": "Light Mode",
+          "snippet": "const LightMode = () => (\n  <TextInput\n    aria-label=\"Full name\"\n    id=\"text-input-demo\"\n    placeholder=\"Jane Doe\"\n  />\n);",
+          "template": [
+            "const LightMode = () => (\n  <TextInput",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Full name\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": "\n    id=\"text-input-demo\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Jane Doe\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "id",
+                "placeholder"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-textinput--dark-mode": {
+          "id": "components-textinput--dark-mode",
+          "name": "Dark Mode",
+          "snippet": "const DarkMode = () => (\n  <TextInput\n    aria-label=\"Full name\"\n    id=\"text-input-demo\"\n    placeholder=\"Jane Doe\"\n  />\n);",
+          "template": [
+            "const DarkMode = () => (\n  <TextInput",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Full name\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": "\n    id=\"text-input-demo\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Jane Doe\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "id",
+                "placeholder"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

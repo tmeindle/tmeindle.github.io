@@ -1,0 +1,110 @@
+{
+  "components": {
+    "base-basecontextmenu": {
+      "id": "base-basecontextmenu",
+      "name": "BaseContextMenu",
+      "path": "./src/components/BaseContextMenu/stories/BaseContextMenu.stories.tsx",
+      "import": "import { BaseContextMenu } from 'ui-base';\nimport { menuItem } from '../../BaseMenu';",
+      "stories": {
+        "base-basecontextmenu--default": {
+          "id": "base-basecontextmenu--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <BaseContextMenu\n    trigger={(props) => (\n      <div {...props} role=\"group\" aria-label=\"Document\" style={{ border: '1px solid currentColor', padding: '2rem' }}>\n        Right-click or focus this document and press Shift+F10.\n      </div>\n    )}\n    items={[\n      menuItem({ name: 'rename', content: 'Rename' }),\n      menuItem({ name: 'export', content: 'Export', items: [menuItem({ name: 'text', content: 'Plain text' })] }),\n    ]}\n  />\n);",
+          "template": [
+            "const Default = () => (\n  <BaseContextMenu",
+            {
+              "kind": "attr",
+              "arg": "trigger",
+              "text": "\n    trigger={(props) => (\n      <div {...props} role=\"group\" aria-label=\"Document\" style={{ border: '1px solid currentColor', padding: '2rem' }}>\n        Right-click or focus this document and press Shift+F10.\n      </div>\n    )}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[\n      menuItem({ name: 'rename', content: 'Rename' }),\n      menuItem({ name: 'export', content: 'Export', items: [menuItem({ name: 'text', content: 'Plain text' })] }),\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "trigger",
+                "items"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "base-basecontextmenu--button-trigger": {
+          "id": "base-basecontextmenu--button-trigger",
+          "name": "Button Trigger",
+          "snippet": "const ButtonTrigger = (args) => <BaseContextMenu\n  items={[\n    menuItem({ name: 'rename', content: 'Rename' }),\n    menuItem({ name: 'export', content: 'Export', items: [menuItem({ name: 'text', content: 'Plain text' })] }),\n  ]}\n  trigger={(props) => (\n    <button {...props} type=\"button\" aria-haspopup={args.isDisabled ? undefined : 'menu'}>\n      Project brief\n    </button>\n  )}\n/>;",
+          "template": [
+            "const ButtonTrigger = (args) => <BaseContextMenu",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n  items={[\n    menuItem({ name: 'rename', content: 'Rename' }),\n    menuItem({ name: 'export', content: 'Export', items: [menuItem({ name: 'text', content: 'Plain text' })] }),\n  ]}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "trigger",
+                "items"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n  trigger={(props) => (\n    <button {...props} type=\"button\" aria-haspopup={args.isDisabled ? undefined : 'menu'}>\n      Project brief\n    </button>\n  )}\n/>;"
+          ]
+        },
+        "base-basecontextmenu--disabled": {
+          "id": "base-basecontextmenu--disabled",
+          "name": "Disabled",
+          "snippet": "const Disabled = () => (\n  <BaseContextMenu\n    trigger={(props) => (\n      <div {...props} role=\"group\" aria-label=\"Document\" style={{ border: '1px solid currentColor', padding: '2rem' }}>\n        Right-click or focus this document and press Shift+F10.\n      </div>\n    )}\n    items={[\n      menuItem({ name: 'rename', content: 'Rename' }),\n      menuItem({ name: 'export', content: 'Export', items: [menuItem({ name: 'text', content: 'Plain text' })] }),\n    ]}\n    isDisabled\n  />\n);",
+          "template": [
+            "const Disabled = () => (\n  <BaseContextMenu",
+            {
+              "kind": "attr",
+              "arg": "trigger",
+              "text": "\n    trigger={(props) => (\n      <div {...props} role=\"group\" aria-label=\"Document\" style={{ border: '1px solid currentColor', padding: '2rem' }}>\n        Right-click or focus this document and press Shift+F10.\n      </div>\n    )}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[\n      menuItem({ name: 'rename', content: 'Rename' }),\n      menuItem({ name: 'export', content: 'Export', items: [menuItem({ name: 'text', content: 'Plain text' })] }),\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isDisabled",
+              "text": "\n    isDisabled",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "trigger",
+                "items",
+                "isDisabled"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

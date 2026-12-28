@@ -1,0 +1,275 @@
+{
+  "components": {
+    "base-baselistbox": {
+      "id": "base-baselistbox",
+      "name": "BaseListbox",
+      "path": "./src/components/BaseListbox/stories/BaseListbox.stories.tsx",
+      "import": "import { BaseListbox, BaseListboxOption } from 'ui-base';",
+      "stories": {
+        "base-baselistbox--default": {
+          "id": "base-baselistbox--default",
+          "name": "Default",
+          "snippet": "const Default = () => <BaseListbox\n  aria-label=\"Choose a fruit\"\n  items={createFruitItems()}\n/>;",
+          "template": [
+            "const Default = () => <BaseListbox",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Choose a fruit\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items",
+                "aria-label"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n  items={createFruitItems()}\n/>;"
+          ]
+        },
+        "base-baselistbox--with-default-selection": {
+          "id": "base-baselistbox--with-default-selection",
+          "name": "Default selection",
+          "snippet": "const WithDefaultSelection = () => <BaseListbox\n  aria-label=\"Choose a fruit\"\n  items={createFruitItems()}\n  defaultSelectedKeys={new Set(['banana'])}\n/>;",
+          "template": [
+            "const WithDefaultSelection = () => <BaseListbox",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Choose a fruit\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items",
+                "defaultSelectedKeys",
+                "aria-label"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n  items={createFruitItems()}\n  defaultSelectedKeys={new Set(['banana'])}\n/>;"
+          ]
+        },
+        "base-baselistbox--multi-select": {
+          "id": "base-baselistbox--multi-select",
+          "name": "Multi-select",
+          "snippet": "const MultiSelect = () => <BaseListbox\n  aria-label=\"Choose a fruit\"\n  items={createFruitItems()}\n  multiselectable\n  defaultSelectedKeys={new Set(['apple', 'cherry'])}\n/>;",
+          "template": [
+            "const MultiSelect = () => <BaseListbox",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Choose a fruit\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items",
+                "multiselectable",
+                "defaultSelectedKeys",
+                "aria-label"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n  items={createFruitItems()}\n  multiselectable\n  defaultSelectedKeys={new Set(['apple', 'cherry'])}\n/>;"
+          ]
+        },
+        "base-baselistbox--grouped": {
+          "id": "base-baselistbox--grouped",
+          "name": "Grouped",
+          "snippet": "const Grouped = () => <BaseListbox\n  items={createGroupedItems()}\n  aria-label=\"Choose an item\"\n  listboxComponents={{ selectable: [SeasonalOption] }}\n/>;",
+          "template": [
+            "const Grouped = () => <BaseListbox",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items",
+                "aria-label",
+                "listboxComponents"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n  items={createGroupedItems()}\n  aria-label=\"Choose an item\"\n  listboxComponents={{ selectable: [SeasonalOption] }}\n/>;"
+          ]
+        },
+        "base-baselistbox--with-disabled-option": {
+          "id": "base-baselistbox--with-disabled-option",
+          "name": "Disabled option",
+          "snippet": "const WithDisabledOption = () => {\n  const items: ListboxItemConfig[] = [\n    listboxOption({ name: 'apple', content: 'Apple' }),\n    listboxOption({ name: 'banana', content: 'Banana', disabled: true }),\n    listboxOption({ name: 'cherry', content: 'Cherry' }),\n  ];\n  return <BaseListbox aria-label=\"Choose a fruit\" items={items} />;\n};",
+          "template": [
+            "const WithDisabledOption = () => {\n  const items: ListboxItemConfig[] = [\n    listboxOption({ name: 'apple', content: 'Apple' }),\n    listboxOption({ name: 'banana', content: 'Banana', disabled: true }),\n    listboxOption({ name: 'cherry', content: 'Cherry' }),\n  ];\n  return <BaseListbox",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Choose a fruit\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items",
+                "aria-label"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " items={items} />;\n};"
+          ]
+        },
+        "base-baselistbox--horizontal": {
+          "id": "base-baselistbox--horizontal",
+          "name": "Horizontal",
+          "snippet": "const Horizontal = () => <BaseListbox\n  aria-label=\"Choose a fruit\"\n  orientation=\"horizontal\"\n  items={createFruitItems()}\n/>;",
+          "template": [
+            "const Horizontal = () => <BaseListbox",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Choose a fruit\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "orientation",
+              "text": "\n  orientation=\"horizontal\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items",
+                "aria-label",
+                "orientation"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n  items={createFruitItems()}\n/>;"
+          ]
+        },
+        "base-baselistbox--controlled": {
+          "id": "base-baselistbox--controlled",
+          "name": "Controlled",
+          "snippet": "const Controlled = () => <ControlledTemplate aria-label=\"Choose a fruit\" />;",
+          "template": [
+            "const Controlled = () => <ControlledTemplate",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Choose a fruit\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "base-baselistbox--controlled-multi": {
+          "id": "base-baselistbox--controlled-multi",
+          "name": "Controlled multi-select",
+          "snippet": "const ControlledMulti = () => <ControlledMultiTemplate aria-label=\"Choose a fruit\" />;",
+          "template": [
+            "const ControlledMulti = () => <ControlledMultiTemplate",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Choose a fruit\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "base-baselistbox--selection-follows-focus": {
+          "id": "base-baselistbox--selection-follows-focus",
+          "name": "Selection follows focus",
+          "snippet": "const SelectionFollowsFocus = () => <BaseListbox\n  aria-label=\"Choose a fruit\"\n  items={createFruitItems()}\n  selectionFollowsFocus\n  defaultSelectedKeys={new Set(['apple'])}\n/>;",
+          "template": [
+            "const SelectionFollowsFocus = () => <BaseListbox",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Choose a fruit\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items",
+                "selectionFollowsFocus",
+                "defaultSelectedKeys",
+                "aria-label"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n  items={createFruitItems()}\n  selectionFollowsFocus\n  defaultSelectedKeys={new Set(['apple'])}\n/>;"
+          ]
+        },
+        "base-baselistbox--multiword-typeahead": {
+          "id": "base-baselistbox--multiword-typeahead",
+          "name": "Multiword typeahead",
+          "snippet": "const MultiwordTypeahead = () => <BaseListbox\n  aria-label=\"Cities\"\n  items={[\n    listboxOption({ name: 'amsterdam', content: 'Amsterdam' }),\n    listboxOption({ name: 'orleans', content: 'New Orleans' }),\n    listboxOption({ name: 'york', content: 'New York' }),\n  ]}\n  multiselectable\n  selectionFollowsFocus={false}\n  defaultSelectedKeys={new Set(['amsterdam'])}\n/>;",
+          "template": [
+            "const MultiwordTypeahead = () => <BaseListbox",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "items",
+                "multiselectable",
+                "selectionFollowsFocus",
+                "defaultSelectedKeys"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n  aria-label=\"Cities\"\n  items={[\n    listboxOption({ name: 'amsterdam', content: 'Amsterdam' }),\n    listboxOption({ name: 'orleans', content: 'New Orleans' }),\n    listboxOption({ name: 'york', content: 'New York' }),\n  ]}\n  multiselectable\n  selectionFollowsFocus={false}\n  defaultSelectedKeys={new Set(['amsterdam'])}\n/>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

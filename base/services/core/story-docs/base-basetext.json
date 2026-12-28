@@ -1,0 +1,64 @@
+{
+  "components": {
+    "base-basetext": {
+      "id": "base-basetext",
+      "name": "BaseText",
+      "path": "./src/components/BaseText/stories/BaseText.stories.tsx",
+      "import": "import { BaseText } from 'ui-base';",
+      "stories": {
+        "base-basetext--default": {
+          "id": "base-basetext--default",
+          "name": "Default",
+          "snippet": "const Default = () => <BaseText as=\"span\">The quick brown fox</BaseText>;",
+          "template": [
+            "const Default = () => <BaseText",
+            {
+              "kind": "attr",
+              "arg": "as",
+              "text": " as=\"span\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "as",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "The quick brown fox"
+            },
+            "</BaseText>;"
+          ],
+          "description": "Bare inline text with no styling — renders a `<span>` element with only the\nCSS reset applied."
+        },
+        "base-basetext--element-variants": {
+          "id": "base-basetext--element-variants",
+          "name": "Element variants (span / p / div)",
+          "snippet": "const ElementVariants = () => (\n  <div style={{ display: 'flex', flexDirection: 'column', gap: '0.5rem' }}>\n    <div>\n      Before the <BaseText as=\"span\">inline span</BaseText> and after it.\n    </div>\n    <BaseText as=\"p\">Block paragraph</BaseText>\n    <BaseText as=\"div\">Block div</BaseText>\n  </div>\n);",
+          "template": [
+            "const ElementVariants = () => (\n  <div style={{ display: 'flex', flexDirection: 'column', gap: '0.5rem' }}>\n    <div>\n      Before the <BaseText as=\"span\">inline span</BaseText> and after it.\n    </div>\n    <BaseText as=\"p\">Block paragraph</BaseText>\n    <BaseText as=\"div\">Block div</BaseText>\n  </div>\n);"
+          ],
+          "description": "All three element variants. Note that no visual styles are applied here —\nthe block/inline layout difference is the only visible change. Use the\n`Text` styled component for visual styling."
+        },
+        "base-basetext--with-inline-children": {
+          "id": "base-basetext--with-inline-children",
+          "name": "Inline children (strong, em, code)",
+          "snippet": "const WithInlineChildren = () => (\n  <BaseText as=\"p\">\n    This is <strong>bold</strong>, <em>italic</em>, and <code>code</code> text.\n  </BaseText>\n);",
+          "template": [
+            "const WithInlineChildren = () => (\n  <BaseText as=\"p\">\n    This is <strong>bold</strong>, <em>italic</em>, and <code>code</code> text.\n  </BaseText>\n);"
+          ],
+          "description": "BaseText accepts any inline children — `<strong>`, `<em>`, `<code>`, etc.\nNo styles are applied to them at this layer; the `Text` styled component\nadds scoped rules for inline markup elements."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

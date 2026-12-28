@@ -1,0 +1,114 @@
+{
+  "components": {
+    "base-basebadge": {
+      "id": "base-basebadge",
+      "name": "BaseBadge",
+      "path": "./src/components/BaseBadge/stories/BaseBadge.stories.tsx",
+      "import": "import { BaseBadge } from 'ui-base';",
+      "stories": {
+        "base-basebadge--default": {
+          "id": "base-basebadge--default",
+          "name": "Default",
+          "snippet": "const Default = () => <BaseBadge>3</BaseBadge>;",
+          "template": [
+            "const Default = () => <BaseBadge",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "3"
+            },
+            "</BaseBadge>;"
+          ],
+          "description": "Bare badge with a structural inline-flex `<div>` root."
+        },
+        "base-basebadge--dynamic-status": {
+          "id": "base-basebadge--dynamic-status",
+          "name": "Dynamic (role=status)",
+          "snippet": "const DynamicStatus = () => <DynamicStatusDemo />;",
+          "template": [
+            "const DynamicStatus = () => <DynamicStatusDemo />;"
+          ],
+          "description": "Badge with `role=\"status\"` for dynamic content that updates\n(e.g., unread message count). The persistent container exposes polite live\nupdates; the manual announcement workflow checks delivered speech."
+        },
+        "base-basebadge--decorative": {
+          "id": "base-basebadge--decorative",
+          "name": "Decorative",
+          "snippet": "const Decorative = () => <BaseBadge aria-hidden>●</BaseBadge>;",
+          "template": [
+            "const Decorative = () => <BaseBadge",
+            {
+              "kind": "attr",
+              "arg": "aria-hidden",
+              "text": " aria-hidden",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-hidden",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "●"
+            },
+            "</BaseBadge>;"
+          ],
+          "description": "Decorative badge hidden from the accessibility tree.\nUse when the information is already conveyed by surrounding text."
+        },
+        "base-basebadge--with-aria-label": {
+          "id": "base-basebadge--with-aria-label",
+          "name": "Icon with aria-label",
+          "snippet": "const WithAriaLabel = () => <BaseBadge aria-label=\"Trending up\">↑</BaseBadge>;",
+          "template": [
+            "const WithAriaLabel = () => <BaseBadge",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Trending up\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "↑"
+            },
+            "</BaseBadge>;"
+          ],
+          "description": "Badge with an accessible label for non-text content."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

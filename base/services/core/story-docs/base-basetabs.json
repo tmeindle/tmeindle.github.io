@@ -1,0 +1,232 @@
+{
+  "components": {
+    "base-basetabs": {
+      "id": "base-basetabs",
+      "name": "BaseTabs",
+      "path": "./src/components/BaseTabs/stories/BaseTabs.stories.tsx",
+      "import": "import { BaseTabs } from 'ui-base';",
+      "stories": {
+        "base-basetabs--default": {
+          "id": "base-basetabs--default",
+          "name": "Default",
+          "snippet": "const Default = () => <ControlledTemplate\n  items={[\n    { value: 'account', label: () => 'Account' },\n    { value: 'profile', label: () => 'Profile' },\n    { value: 'notifications', label: () => 'Notifications' },\n    { value: 'billing', label: () => 'Billing', disabled: true },\n  ]}\n  aria-label=\"Settings\"\n  orientation=\"horizontal\"\n  activation=\"auto\"\n  disabled={false}\n/>;",
+          "template": [
+            "const Default = () => <ControlledTemplate",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n  items={[\n    { value: 'account', label: () => 'Account' },\n    { value: 'profile', label: () => 'Profile' },\n    { value: 'notifications', label: () => 'Notifications' },\n    { value: 'billing', label: () => 'Billing', disabled: true },\n  ]}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Settings\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "orientation",
+              "text": "\n  orientation=\"horizontal\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "activation",
+              "text": "\n  activation=\"auto\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n  disabled={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items",
+                "aria-label",
+                "orientation",
+                "activation",
+                "disabled"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "base-basetabs--manual-activation": {
+          "id": "base-basetabs--manual-activation",
+          "name": "Manual Activation",
+          "snippet": "const ManualActivation = () => <>\n  <button type=\"button\">Before tabs</button>\n  <ControlledTemplate\n    items={[\n      { value: 'account', label: () => 'Account' },\n      { value: 'profile', label: () => 'Profile' },\n      { value: 'notifications', label: () => 'Notifications' },\n      { value: 'billing', label: () => 'Billing', disabled: true },\n    ]}\n    aria-label=\"Settings\"\n    orientation=\"horizontal\"\n    activation=\"manual\"\n    disabled={false}\n    defaultValue=\"profile\"\n  />\n  <button type=\"button\">After tabs</button>\n</>;",
+          "template": [
+            "const ManualActivation = () => <>\n  <button type=\"button\">Before tabs</button>\n  <ControlledTemplate",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[\n      { value: 'account', label: () => 'Account' },\n      { value: 'profile', label: () => 'Profile' },\n      { value: 'notifications', label: () => 'Notifications' },\n      { value: 'billing', label: () => 'Billing', disabled: true },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Settings\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "orientation",
+              "text": "\n    orientation=\"horizontal\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "activation",
+              "text": "\n    activation=\"manual\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue=\"profile\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items",
+                "aria-label",
+                "orientation",
+                "activation",
+                "disabled",
+                "defaultValue"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n  <button type=\"button\">After tabs</button>\n</>;"
+          ]
+        },
+        "base-basetabs--vertical": {
+          "id": "base-basetabs--vertical",
+          "name": "Vertical",
+          "snippet": "const Vertical = () => <ControlledTemplate\n  items={[\n    { value: 'account', label: () => 'Account' },\n    { value: 'profile', label: () => 'Profile' },\n    { value: 'notifications', label: () => 'Notifications' },\n    { value: 'billing', label: () => 'Billing', disabled: true },\n  ]}\n  aria-label=\"Settings (vertical)\"\n  orientation=\"vertical\"\n  activation=\"auto\"\n  disabled={false}\n/>;",
+          "template": [
+            "const Vertical = () => <ControlledTemplate",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n  items={[\n    { value: 'account', label: () => 'Account' },\n    { value: 'profile', label: () => 'Profile' },\n    { value: 'notifications', label: () => 'Notifications' },\n    { value: 'billing', label: () => 'Billing', disabled: true },\n  ]}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Settings (vertical)\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "orientation",
+              "text": "\n  orientation=\"vertical\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "activation",
+              "text": "\n  activation=\"auto\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n  disabled={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items",
+                "aria-label",
+                "orientation",
+                "activation",
+                "disabled"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "base-basetabs--all-disabled": {
+          "id": "base-basetabs--all-disabled",
+          "name": "All Disabled",
+          "snippet": "const AllDisabled = () => <ControlledTemplate\n  items={[\n    { value: 'account', label: () => 'Account' },\n    { value: 'profile', label: () => 'Profile' },\n    { value: 'notifications', label: () => 'Notifications' },\n    { value: 'billing', label: () => 'Billing', disabled: true },\n  ]}\n  aria-label=\"Settings\"\n  orientation=\"horizontal\"\n  activation=\"auto\"\n  disabled\n/>;",
+          "template": [
+            "const AllDisabled = () => <ControlledTemplate",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n  items={[\n    { value: 'account', label: () => 'Account' },\n    { value: 'profile', label: () => 'Profile' },\n    { value: 'notifications', label: () => 'Notifications' },\n    { value: 'billing', label: () => 'Billing', disabled: true },\n  ]}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Settings\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "orientation",
+              "text": "\n  orientation=\"horizontal\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "activation",
+              "text": "\n  activation=\"auto\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n  disabled",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items",
+                "aria-label",
+                "orientation",
+                "activation",
+                "disabled"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

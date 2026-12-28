@@ -1,0 +1,101 @@
+{
+  "components": {
+    "base-basetreegrid-strategies": {
+      "id": "base-basetreegrid-strategies",
+      "name": "BaseTreeGrid",
+      "path": "./src/components/BaseTreeGrid/stories/BaseTreeGrid.strategies.stories.tsx",
+      "import": "import { BaseTreeGrid, TreeGridStrategyDemo } from 'ui-base';",
+      "stories": {
+        "base-basetreegrid-strategies--default": {
+          "id": "base-basetreegrid-strategies--default",
+          "name": "Keyboard and mouse",
+          "snippet": "const Default = () => <TreeGridStrategyDemo component={BaseTreeGrid} mode=\"default\" base />;",
+          "template": [
+            "const Default = () => <TreeGridStrategyDemo component={BaseTreeGrid} mode=\"default\" base />;"
+          ]
+        },
+        "base-basetreegrid-strategies--row-selection": {
+          "id": "base-basetreegrid-strategies--row-selection",
+          "name": "Row Selection",
+          "snippet": "const RowSelection = () => <TreeGridStrategyDemo component={BaseTreeGrid} mode=\"row\" base />;",
+          "template": [
+            "const RowSelection = () => <TreeGridStrategyDemo component={BaseTreeGrid} mode=\"row\" base />;"
+          ]
+        },
+        "base-basetreegrid-strategies--cell-selection": {
+          "id": "base-basetreegrid-strategies--cell-selection",
+          "name": "Cell Selection",
+          "snippet": "const CellSelection = () => <TreeGridStrategyDemo component={BaseTreeGrid} mode=\"cell\" base />;",
+          "template": [
+            "const CellSelection = () => <TreeGridStrategyDemo component={BaseTreeGrid} mode=\"cell\" base />;"
+          ]
+        },
+        "base-basetreegrid-strategies--cell-range-selection": {
+          "id": "base-basetreegrid-strategies--cell-range-selection",
+          "name": "Rectangular cell selection",
+          "snippet": "const CellRangeSelection = () => <TreeGridStrategyDemo component={BaseTreeGrid} mode=\"range\" base />;",
+          "template": [
+            "const CellRangeSelection = () => <TreeGridStrategyDemo component={BaseTreeGrid} mode=\"range\" base />;"
+          ]
+        },
+        "base-basetreegrid-strategies--keyboard-only": {
+          "id": "base-basetreegrid-strategies--keyboard-only",
+          "name": "Keyboard Only",
+          "snippet": "const KeyboardOnly = () => <TreeGridStrategyDemo component={BaseTreeGrid} mode=\"keyboard\" base />;",
+          "template": [
+            "const KeyboardOnly = () => <TreeGridStrategyDemo component={BaseTreeGrid} mode=\"keyboard\" base />;"
+          ]
+        },
+        "base-basetreegrid-strategies--mouse-only": {
+          "id": "base-basetreegrid-strategies--mouse-only",
+          "name": "Mouse Only",
+          "snippet": "const MouseOnly = () => <TreeGridStrategyDemo component={BaseTreeGrid} mode=\"mouse\" base />;",
+          "template": [
+            "const MouseOnly = () => <TreeGridStrategyDemo component={BaseTreeGrid} mode=\"mouse\" base />;"
+          ]
+        },
+        "base-basetreegrid-strategies--single-row-keyboard": {
+          "id": "base-basetreegrid-strategies--single-row-keyboard",
+          "name": "Single-row keyboard selection",
+          "snippet": "const SingleRowKeyboard = () => <TreeGridStrategyDemo component={BaseTreeGrid} mode=\"single\" base />;",
+          "template": [
+            "const SingleRowKeyboard = () => <TreeGridStrategyDemo component={BaseTreeGrid} mode=\"single\" base />;"
+          ]
+        },
+        "base-basetreegrid-strategies--wrap-navigation": {
+          "id": "base-basetreegrid-strategies--wrap-navigation",
+          "name": "Wrapping navigation",
+          "snippet": "const WrapNavigation = () => <TreeGridStrategyDemo component={BaseTreeGrid} mode=\"wrap\" base />;",
+          "template": [
+            "const WrapNavigation = () => <TreeGridStrategyDemo component={BaseTreeGrid} mode=\"wrap\" base />;"
+          ]
+        },
+        "base-basetreegrid-strategies--hover-highlight": {
+          "id": "base-basetreegrid-strategies--hover-highlight",
+          "name": "Hover highlighting",
+          "snippet": "const HoverHighlight = () => <TreeGridStrategyDemo component={BaseTreeGrid} mode=\"hover\" base />;",
+          "template": [
+            "const HoverHighlight = () => <TreeGridStrategyDemo component={BaseTreeGrid} mode=\"hover\" base />;"
+          ]
+        },
+        "base-basetreegrid-strategies--click-to-expand": {
+          "id": "base-basetreegrid-strategies--click-to-expand",
+          "name": "Click to expand",
+          "snippet": "const ClickToExpand = () => <TreeGridStrategyDemo component={BaseTreeGrid} mode=\"expansion\" base />;",
+          "template": [
+            "const ClickToExpand = () => <TreeGridStrategyDemo component={BaseTreeGrid} mode=\"expansion\" base />;"
+          ]
+        },
+        "base-basetreegrid-strategies--custom-composition": {
+          "id": "base-basetreegrid-strategies--custom-composition",
+          "name": "Custom composition with Escape",
+          "snippet": "const CustomComposition = () => <TreeGridStrategyDemo component={BaseTreeGrid} mode=\"custom\" base />;",
+          "template": [
+            "const CustomComposition = () => <TreeGridStrategyDemo component={BaseTreeGrid} mode=\"custom\" base />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,261 @@
+{
+  "components": {
+    "base-baseformfield": {
+      "id": "base-baseformfield",
+      "name": "BaseFormField",
+      "path": "./src/components/BaseFormField/stories/BaseFormField.stories.tsx",
+      "import": "import { BaseFormField } from 'ui-base';",
+      "stories": {
+        "base-baseformfield--default": {
+          "id": "base-baseformfield--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <BaseFormField\n    aria-label=\"Value\"\n    control={({ controlProps }) => <input {...controlProps} placeholder=\"Enter value\" />}\n  />\n);",
+          "template": [
+            "const Default = () => (\n  <BaseFormField",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Value\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "control",
+              "text": "\n    control={({ controlProps }) => <input {...controlProps} placeholder=\"Enter value\" />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "control"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "base-baseformfield--with-title": {
+          "id": "base-baseformfield--with-title",
+          "name": "With Title",
+          "snippet": "const WithTitle = () => (\n  <BaseFormField\n    title={() => 'Email address'}\n    control={({ controlProps }) => <input {...controlProps} type=\"email\" />}\n  />\n);",
+          "template": [
+            "const WithTitle = () => (\n  <BaseFormField",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title={() => 'Email address'}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "control",
+              "text": "\n    control={({ controlProps }) => <input {...controlProps} type=\"email\" />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "control"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "base-baseformfield--with-helper-text": {
+          "id": "base-baseformfield--with-helper-text",
+          "name": "With Helper Text",
+          "snippet": "const WithHelperText = () => (\n  <BaseFormField\n    title={() => 'Email address'}\n    control={({ controlProps }) => <input {...controlProps} type=\"email\" />}\n    helper={() => 'Format: name@example.com'}\n  />\n);",
+          "template": [
+            "const WithHelperText = () => (\n  <BaseFormField",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title={() => 'Email address'}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "control",
+              "text": "\n    control={({ controlProps }) => <input {...controlProps} type=\"email\" />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "helper",
+              "text": "\n    helper={() => 'Format: name@example.com'}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "control",
+                "helper"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "base-baseformfield--with-error": {
+          "id": "base-baseformfield--with-error",
+          "name": "With Error",
+          "snippet": "const WithError = () => (\n  <BaseFormField\n    title={() => 'Email address'}\n    control={({ controlProps }) => <input {...controlProps} type=\"email\" />}\n    helper={() => 'Format: name@example.com'}\n    aria-invalid\n    statusTone=\"error\"\n    status={() => (\n      <span role=\"alert\" style={{ fontSize: '0.8em', color: 'var(--ui-color-error-text)' }}>\n        Please enter a valid email address.\n      </span>\n    )}\n  />\n);",
+          "template": [
+            "const WithError = () => (\n  <BaseFormField",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title={() => 'Email address'}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "control",
+              "text": "\n    control={({ controlProps }) => <input {...controlProps} type=\"email\" />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "helper",
+              "text": "\n    helper={() => 'Format: name@example.com'}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-invalid",
+              "text": "\n    aria-invalid",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "statusTone",
+              "text": "\n    statusTone=\"error\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": "\n    status={() => (\n      <span role=\"alert\" style={{ fontSize: '0.8em', color: 'var(--ui-color-error-text)' }}>\n        Please enter a valid email address.\n      </span>\n    )}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "control",
+                "helper",
+                "aria-invalid",
+                "statusTone",
+                "status"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "base-baseformfield--required": {
+          "id": "base-baseformfield--required",
+          "name": "Required",
+          "snippet": "const Required = () => (\n  <BaseFormField\n    required\n    title={() => 'Full name'}\n    control={({ controlProps }) => <input {...controlProps} required />}\n  />\n);",
+          "template": [
+            "const Required = () => (\n  <BaseFormField",
+            {
+              "kind": "attr",
+              "arg": "required",
+              "text": "\n    required",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title={() => 'Full name'}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "control",
+              "text": "\n    control={({ controlProps }) => <input {...controlProps} required />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "required",
+                "title",
+                "control"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "base-baseformfield--with-group-title": {
+          "id": "base-baseformfield--with-group-title",
+          "name": "With Group Title",
+          "snippet": "const WithGroupTitle = () => (\n  <BaseFormField\n    labelMode=\"aria\"\n    title={() => 'Delivery window'}\n    description={() => 'Choose a range in your local time.'}\n    control={({ controlProps }) => {\n      const { disabled, readOnly, 'aria-invalid': invalid, ...groupProps } = controlProps;\n      return (\n        <fieldset {...groupProps} disabled={disabled}>\n          <div>\n            <label>\n              Earliest time{' '}\n              <input type=\"time\" name=\"earliest\" defaultValue=\"09:00\" readOnly={readOnly} aria-invalid={invalid} />\n            </label>\n          </div>\n          <div>\n            <label>\n              Latest time{' '}\n              <input type=\"time\" name=\"latest\" defaultValue=\"17:00\" readOnly={readOnly} aria-invalid={invalid} />\n            </label>\n          </div>\n        </fieldset>\n      );\n    }}\n  />\n);",
+          "template": [
+            "const WithGroupTitle = () => (\n  <BaseFormField",
+            {
+              "kind": "attr",
+              "arg": "labelMode",
+              "text": "\n    labelMode=\"aria\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title={() => 'Delivery window'}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n    description={() => 'Choose a range in your local time.'}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "control",
+              "text": "\n    control={({ controlProps }) => {\n      const { disabled, readOnly, 'aria-invalid': invalid, ...groupProps } = controlProps;\n      return (\n        <fieldset {...groupProps} disabled={disabled}>\n          <div>\n            <label>\n              Earliest time{' '}\n              <input type=\"time\" name=\"earliest\" defaultValue=\"09:00\" readOnly={readOnly} aria-invalid={invalid} />\n            </label>\n          </div>\n          <div>\n            <label>\n              Latest time{' '}\n              <input type=\"time\" name=\"latest\" defaultValue=\"17:00\" readOnly={readOnly} aria-invalid={invalid} />\n            </label>\n          </div>\n        </fieldset>\n      );\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "labelMode",
+                "title",
+                "description",
+                "control"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

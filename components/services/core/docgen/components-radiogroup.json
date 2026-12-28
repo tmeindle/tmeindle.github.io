@@ -1,0 +1,702 @@
+{
+  "components": {
+    "components-radiogroup": {
+      "id": "components-radiogroup",
+      "path": "./src/components/RadioGroup/stories/RadioGroup.stories.tsx",
+      "name": "RadioGroup",
+      "description": "Styled radio group with a native fieldset, layout variants,\nand visual radio styling.\n\nBaseRadioGroup supplies the group semantics. BaseRadio supplies native options.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "RadioGroup",
+        "exportName": "RadioGroup",
+        "filePath": "src/components/RadioGroup/RadioGroup.tsx",
+        "props": {
+          "formResetRoot": {
+            "name": "formResetRoot",
+            "required": false,
+            "type": {
+              "name": "ShadowRoot | Document | undefined"
+            },
+            "description": "Native tree for reset capture before the first ref in hidden Activity. Defaults to the current document.",
+            "defaultValue": null,
+            "parent": {
+              "name": "RadioGroupProps",
+              "fileName": "src/components/RadioGroup/RadioGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "RadioGroupProps",
+                "fileName": "src/components/RadioGroup/RadioGroup.tsx"
+              }
+            ]
+          },
+          "name": {
+            "name": "name",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "Shared `name` for all radios in the group.",
+            "defaultValue": null,
+            "parent": {
+              "name": "RadioGroupProps",
+              "fileName": "src/components/RadioGroup/RadioGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "RadioGroupProps",
+                "fileName": "src/components/RadioGroup/RadioGroup.tsx"
+              }
+            ]
+          },
+          "value": {
+            "name": "value",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Controlled selected value. Omit (or pass `defaultValue`) for uncontrolled usage.",
+            "defaultValue": null,
+            "parent": {
+              "name": "RadioGroupProps",
+              "fileName": "src/components/RadioGroup/RadioGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "RadioGroupProps",
+                "fileName": "src/components/RadioGroup/RadioGroup.tsx"
+              }
+            ]
+          },
+          "defaultValue": {
+            "name": "defaultValue",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Initial selected value for uncontrolled usage.",
+            "defaultValue": null,
+            "parent": {
+              "name": "RadioGroupProps",
+              "fileName": "src/components/RadioGroup/RadioGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "RadioGroupProps",
+                "fileName": "src/components/RadioGroup/RadioGroup.tsx"
+              }
+            ]
+          },
+          "options": {
+            "name": "options",
+            "required": true,
+            "type": {
+              "name": "RadioGroupOption[]",
+              "element": {
+                "name": "RadioGroupOption"
+              }
+            },
+            "description": "Unique choices. An empty list hides the fieldset and retains the selected value and reset owner.",
+            "defaultValue": null,
+            "parent": {
+              "name": "RadioGroupProps",
+              "fileName": "src/components/RadioGroup/RadioGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "RadioGroupProps",
+                "fileName": "src/components/RadioGroup/RadioGroup.tsx"
+              }
+            ]
+          },
+          "onChange": {
+            "name": "onChange",
+            "required": false,
+            "type": {
+              "name": "FormEventHandler<HTMLInputElement>"
+            },
+            "description": "Fires when selection changes.",
+            "defaultValue": null,
+            "parent": {
+              "name": "RadioGroupProps",
+              "fileName": "src/components/RadioGroup/RadioGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "RadioGroupProps",
+                "fileName": "src/components/RadioGroup/RadioGroup.tsx"
+              }
+            ]
+          },
+          "layout": {
+            "name": "layout",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"vertical\" | \"horizontal\"",
+              "value": [
+                {
+                  "value": "\"vertical\""
+                },
+                {
+                  "value": "\"horizontal\""
+                }
+              ]
+            },
+            "description": "Layout direction of the options.",
+            "defaultValue": {
+              "value": "'vertical'"
+            },
+            "parent": {
+              "name": "RadioGroupProps",
+              "fileName": "src/components/RadioGroup/RadioGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "RadioGroupProps",
+                "fileName": "src/components/RadioGroup/RadioGroup.tsx"
+              }
+            ]
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"sm\" | \"md\" | \"lg\"",
+              "value": [
+                {
+                  "value": "\"sm\""
+                },
+                {
+                  "value": "\"md\""
+                },
+                {
+                  "value": "\"lg\""
+                }
+              ]
+            },
+            "description": "Size of each radio.",
+            "defaultValue": {
+              "value": "'md'"
+            },
+            "parent": {
+              "name": "RadioGroupProps",
+              "fileName": "src/components/RadioGroup/RadioGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "RadioGroupProps",
+                "fileName": "src/components/RadioGroup/RadioGroup.tsx"
+              }
+            ]
+          },
+          "hidden": {
+            "name": "hidden",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Hides the fieldset while keeping its native form association. Hide groups without any radio children.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseRadioGroupProps",
+              "fileName": "../ui-base/src/components/BaseRadioGroup/BaseRadioGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseRadioGroupProps",
+                "fileName": "../ui-base/src/components/BaseRadioGroup/BaseRadioGroup.tsx"
+              }
+            ]
+          },
+          "disabled": {
+            "name": "disabled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Native fieldset disablement; controls in its first legend remain available.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "BaseRadioGroupProps",
+              "fileName": "../ui-base/src/components/BaseRadioGroup/BaseRadioGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseRadioGroupProps",
+                "fileName": "../ui-base/src/components/BaseRadioGroup/BaseRadioGroup.tsx"
+              }
+            ]
+          },
+          "readOnly": {
+            "name": "readOnly",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Locks descendant BaseRadio selection; false does not clear an ancestor's lock.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseRadioGroupProps",
+              "fileName": "../ui-base/src/components/BaseRadioGroup/BaseRadioGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseRadioGroupProps",
+                "fileName": "../ui-base/src/components/BaseRadioGroup/BaseRadioGroup.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS class appended to the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseRadioGroupProps",
+              "fileName": "../ui-base/src/components/BaseRadioGroup/BaseRadioGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseRadioGroupProps",
+                "fileName": "../ui-base/src/components/BaseRadioGroup/BaseRadioGroup.tsx"
+              }
+            ]
+          },
+          "id": {
+            "name": "id",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "HTML `id` attribute.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseRadioGroupProps",
+              "fileName": "../ui-base/src/components/BaseRadioGroup/BaseRadioGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseRadioGroupProps",
+                "fileName": "../ui-base/src/components/BaseRadioGroup/BaseRadioGroup.tsx"
+              }
+            ]
+          },
+          "data-ui-radio-group-owner": {
+            "name": "data-ui-radio-group-owner",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseRadioGroupProps",
+              "fileName": "../ui-base/src/components/BaseRadioGroup/BaseRadioGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseRadioGroupProps",
+                "fileName": "../ui-base/src/components/BaseRadioGroup/BaseRadioGroup.tsx"
+              }
+            ]
+          },
+          "aria-label": {
+            "name": "aria-label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseRadioGroupProps",
+              "fileName": "../ui-base/src/components/BaseRadioGroup/BaseRadioGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseRadioGroupProps",
+                "fileName": "../ui-base/src/components/BaseRadioGroup/BaseRadioGroup.tsx"
+              }
+            ]
+          },
+          "aria-labelledby": {
+            "name": "aria-labelledby",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseRadioGroupProps",
+              "fileName": "../ui-base/src/components/BaseRadioGroup/BaseRadioGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseRadioGroupProps",
+                "fileName": "../ui-base/src/components/BaseRadioGroup/BaseRadioGroup.tsx"
+              }
+            ]
+          },
+          "aria-describedby": {
+            "name": "aria-describedby",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseRadioGroupProps",
+              "fileName": "../ui-base/src/components/BaseRadioGroup/BaseRadioGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseRadioGroupProps",
+                "fileName": "../ui-base/src/components/BaseRadioGroup/BaseRadioGroup.tsx"
+              }
+            ]
+          },
+          "aria-invalid": {
+            "name": "aria-invalid",
+            "required": false,
+            "type": {
+              "name": "boolean | \"true\" | \"false\" | \"grammar\" | \"spelling\" | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseRadioGroupProps",
+              "fileName": "../ui-base/src/components/BaseRadioGroup/BaseRadioGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseRadioGroupProps",
+                "fileName": "../ui-base/src/components/BaseRadioGroup/BaseRadioGroup.tsx"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLFieldSetElement> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../ui-base/src/utilities/forwardRef/index.ts"
+              }
+            ]
+          },
+          "key": {
+            "name": "key",
+            "required": false,
+            "type": {
+              "name": "Key | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Attributes",
+              "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Attributes",
+                "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "formResetRoot": {
+          "name": "formResetRoot",
+          "description": "Native tree for reset capture before the first ref in hidden Activity. Defaults to the current document.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ShadowRoot | Document | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "ShadowRoot | Document | undefined"
+            }
+          }
+        },
+        "name": {
+          "name": "name",
+          "description": "Shared `name` for all radios in the group.",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "value": {
+          "name": "value",
+          "description": "Controlled selected value. Omit (or pass `defaultValue`) for uncontrolled usage.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "defaultValue": {
+          "name": "defaultValue",
+          "description": "Initial selected value for uncontrolled usage.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "options": {
+          "name": "options",
+          "description": "Unique choices. An empty list hides the fieldset and retains the selected value and reset owner.",
+          "type": {
+            "required": true,
+            "raw": "RadioGroupOption[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "RadioGroupOption"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "RadioGroupOption[]"
+            }
+          }
+        },
+        "onChange": {
+          "name": "onChange",
+          "description": "Fires when selection changes.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "FormEventHandler<HTMLInputElement>"
+          },
+          "table": {
+            "type": {
+              "summary": "FormEventHandler<HTMLInputElement>"
+            }
+          }
+        },
+        "layout": {
+          "name": "layout",
+          "description": "Layout direction of the options.",
+          "type": {
+            "required": false,
+            "raw": "\"vertical\" | \"horizontal\"",
+            "name": "enum",
+            "value": [
+              "vertical",
+              "horizontal"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"vertical\" | \"horizontal\""
+            },
+            "defaultValue": {
+              "summary": "'vertical'"
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "Size of each radio.",
+          "type": {
+            "required": false,
+            "raw": "\"sm\" | \"md\" | \"lg\"",
+            "name": "enum",
+            "value": [
+              "sm",
+              "md",
+              "lg"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"sm\" | \"md\" | \"lg\""
+            },
+            "defaultValue": {
+              "summary": "'md'"
+            }
+          }
+        },
+        "hidden": {
+          "name": "hidden",
+          "description": "Hides the fieldset while keeping its native form association. Hide groups without any radio children.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "description": "Native fieldset disablement; controls in its first legend remain available.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "readOnly": {
+          "name": "readOnly",
+          "description": "Locks descendant BaseRadio selection; false does not clear an ancestor's lock.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "CSS class appended to the root element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "id": {
+          "name": "id",
+          "description": "HTML `id` attribute.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "data-ui-radio-group-owner": {
+          "name": "data-ui-radio-group-owner",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-label": {
+          "name": "aria-label",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-labelledby": {
+          "name": "aria-labelledby",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-describedby": {
+          "name": "aria-describedby",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-invalid": {
+          "name": "aria-invalid",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "boolean | \"true\" | \"false\" | \"grammar\" | \"spelling\" | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean | \"true\" | \"false\" | \"grammar\" | \"spelling\" | undefined"
+            }
+          }
+        },
+        "ref": {
+          "name": "ref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLFieldSetElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLFieldSetElement> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "components": {
+    "components-statistic": {
+      "id": "components-statistic",
+      "name": "Statistic",
+      "path": "./src/components/Statistic/stories/Statistic.stories.tsx",
+      "import": "import { ExampleMatrix, Statistic } from 'ui-components';",
+      "stories": {
+        "components-statistic--showcase": {
+          "id": "components-statistic--showcase",
+          "name": "Trends and sizes",
+          "snippet": "const Showcase = () => (\n  <ExampleMatrix\n    label=\"Statistic comparison\"\n    rowHeading=\"Trend\"\n    rows={['up', 'down', 'neutral'] as const}\n    columns={sizes}\n    cell={(trend, size) => (\n      <Statistic\n        size={size}\n        trend={trend}\n        label={() => 'Weekly orders'}\n        value={() => '128'}\n        trendValue={{ up: '+8%', down: '−8%', neutral: '0%' }[trend]}\n        trendDescription={() => ({ up: 'Increased by 8%', down: 'Decreased by 8%', neutral: 'No change' })[trend]}\n      />\n    )}\n  />\n);",
+          "template": [
+            "const Showcase = () => (\n  <ExampleMatrix\n    label=\"Statistic comparison\"\n    rowHeading=\"Trend\"\n    rows={['up', 'down', 'neutral'] as const}\n    columns={sizes}\n    cell={(trend, size) => (\n      <Statistic\n        size={size}\n        trend={trend}\n        label={() => 'Weekly orders'}\n        value={() => '128'}\n        trendValue={{ up: '+8%', down: '−8%', neutral: '0%' }[trend]}\n        trendDescription={() => ({ up: 'Increased by 8%', down: 'Decreased by 8%', neutral: 'No change' })[trend]}\n      />\n    )}\n  />\n);"
+          ]
+        },
+        "components-statistic--default": {
+          "id": "components-statistic--default",
+          "name": "Default",
+          "snippet": "const Default = (args) => <Statistic {...storyTrendProps(args)} />;",
+          "template": [
+            "const Default = (args) => <Statistic {...storyTrendProps(args)} />;"
+          ]
+        },
+        "components-statistic--with-trend-up": {
+          "id": "components-statistic--with-trend-up",
+          "name": "With Trend Up",
+          "snippet": "const WithTrendUp = (args) => <Statistic {...storyTrendProps(args)} />;",
+          "template": [
+            "const WithTrendUp = (args) => <Statistic {...storyTrendProps(args)} />;"
+          ]
+        },
+        "components-statistic--with-trend-down": {
+          "id": "components-statistic--with-trend-down",
+          "name": "With Trend Down",
+          "snippet": "const WithTrendDown = (args) => <Statistic {...storyTrendProps(args)} />;",
+          "template": [
+            "const WithTrendDown = (args) => <Statistic {...storyTrendProps(args)} />;"
+          ]
+        },
+        "components-statistic--small": {
+          "id": "components-statistic--small",
+          "name": "Small",
+          "snippet": "const Small = (args) => <Statistic {...storyTrendProps(args)} />;",
+          "template": [
+            "const Small = (args) => <Statistic {...storyTrendProps(args)} />;"
+          ]
+        },
+        "components-statistic--large": {
+          "id": "components-statistic--large",
+          "name": "Large",
+          "snippet": "const Large = (args) => <Statistic {...storyTrendProps(args)} />;",
+          "template": [
+            "const Large = (args) => <Statistic {...storyTrendProps(args)} />;"
+          ]
+        },
+        "components-statistic--rich-content": {
+          "id": "components-statistic--rich-content",
+          "name": "Rich Content",
+          "snippet": "const RichContent = (args) => <Statistic {...storyTrendProps(args)} />;",
+          "template": [
+            "const RichContent = (args) => <Statistic {...storyTrendProps(args)} />;"
+          ]
+        },
+        "components-statistic--token-overrides": {
+          "id": "components-statistic--token-overrides",
+          "name": "Token Overrides",
+          "snippet": "const TokenOverrides = (args) => (\n  <Statistic\n    {...storyTrendProps(args)}\n    style={{\n      '--ui-statistic-gap': 'var(--ui-control-field-gap)',\n      '--ui-statistic-trend-gap': 'var(--ui-spacing-xs)',\n      '--ui-statistic-value-font-weight': 'var(--ui-font-weight-action)',\n    }}\n  />\n);",
+          "template": [
+            "const TokenOverrides = (args) => (\n  <Statistic\n    {...storyTrendProps(args)}\n    style={{\n      '--ui-statistic-gap': 'var(--ui-control-field-gap)',\n      '--ui-statistic-trend-gap': 'var(--ui-spacing-xs)',\n      '--ui-statistic-value-font-weight': 'var(--ui-font-weight-action)',\n    }}\n  />\n);"
+          ]
+        },
+        "components-statistic--french-trend": {
+          "id": "components-statistic--french-trend",
+          "name": "French Trend",
+          "snippet": "const FrenchTrend = (args) => <Statistic {...storyTrendProps(args, 'fr')} />;",
+          "template": [
+            "const FrenchTrend = (args) => <Statistic {...storyTrendProps(args, 'fr')} />;"
+          ]
+        },
+        "components-statistic--light-mode": {
+          "id": "components-statistic--light-mode",
+          "name": "Light Mode",
+          "snippet": "const LightMode = (args) => <Statistic {...storyTrendProps(args)} />;",
+          "template": [
+            "const LightMode = (args) => <Statistic {...storyTrendProps(args)} />;"
+          ]
+        },
+        "components-statistic--dark-mode": {
+          "id": "components-statistic--dark-mode",
+          "name": "Dark Mode",
+          "snippet": "const DarkMode = (args) => <Statistic {...storyTrendProps(args)} />;",
+          "template": [
+            "const DarkMode = (args) => <Statistic {...storyTrendProps(args)} />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

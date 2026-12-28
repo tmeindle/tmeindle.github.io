@@ -1,0 +1,280 @@
+{
+  "components": {
+    "landmarks-region": {
+      "id": "landmarks-region",
+      "path": "./src/landmarks/Region/stories/Region.stories.tsx",
+      "name": "Region",
+      "description": "Styled region landmark for important page sections.\n\nRenders a `<section>` element with accessible name (required for landmark status).\nCustomize via CSS custom properties:\n- `--landmark-region-padding`\n- `--landmark-region-margin`\n- `--landmark-region-bg`\n- `--landmark-region-border`\n- `--landmark-region-border-radius`",
+      "jsDocTags": {
+        "example": [
+          "<Region label=\"Quick stats\">\n  <StatCard label=\"Users\" value={1234} />\n  <StatCard label=\"Revenue\" value=\"$56k\" />\n</Region>",
+          "<Region labelledBy=\"section-title\" variant=\"flush\">\n  <h2 id=\"section-title\">Featured Products</h2>\n  <ProductGrid />\n</Region>"
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "Region",
+        "exportName": "Region",
+        "filePath": "src/landmarks/Region/Region.tsx",
+        "props": {
+          "variant": {
+            "name": "variant",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"card\" | \"flush\"",
+              "value": [
+                {
+                  "value": "\"card\""
+                },
+                {
+                  "value": "\"flush\""
+                }
+              ]
+            },
+            "description": "Variant style.\n- `'card'` — bordered card with padding\n- `'flush'` — no visual styling, just semantic landmark",
+            "defaultValue": {
+              "value": "'card'"
+            },
+            "parent": {
+              "name": "RegionProps",
+              "fileName": "src/landmarks/Region/Region.tsx"
+            },
+            "declarations": [
+              {
+                "name": "RegionProps",
+                "fileName": "src/landmarks/Region/Region.tsx"
+              }
+            ]
+          },
+          "label": {
+            "name": "label",
+            "required": false,
+            "type": {
+              "name": "string | undefined"
+            },
+            "description": "Accessible label for this region. **REQUIRED.**\nThe region landmark requires an accessible name to be recognized as a landmark.\nA `<section>` without an accessible name does NOT create a landmark.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseRegionProps",
+              "fileName": "../ui-base/src/landmarks/BaseLandmarks.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseRegionProps",
+                "fileName": "../ui-base/src/landmarks/BaseLandmarks.tsx"
+              }
+            ]
+          },
+          "labelledBy": {
+            "name": "labelledBy",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "ID of element providing the accessible name (aria-labelledby).\nPreferred over `label` when a visible heading exists.\nCan reference multiple IDs separated by spaces for compound labels.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseLandmarkProps",
+              "fileName": "../ui-base/src/landmarks/BaseLandmarks.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseLandmarkProps",
+                "fileName": "../ui-base/src/landmarks/BaseLandmarks.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS class applied to the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseLandmarkProps",
+              "fileName": "../ui-base/src/landmarks/BaseLandmarks.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseLandmarkProps",
+                "fileName": "../ui-base/src/landmarks/BaseLandmarks.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "Inline styles.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseLandmarkProps",
+              "fileName": "../ui-base/src/landmarks/BaseLandmarks.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseLandmarkProps",
+                "fileName": "../ui-base/src/landmarks/BaseLandmarks.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Child content.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseLandmarkProps",
+              "fileName": "../ui-base/src/landmarks/BaseLandmarks.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseLandmarkProps",
+                "fileName": "../ui-base/src/landmarks/BaseLandmarks.tsx"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLElement> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../ui-base/src/utilities/forwardRef/index.ts"
+              }
+            ]
+          }
+        },
+        "hiddenProps": [
+          {
+            "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts",
+            "types": [
+              "DOMAttributes",
+              "AriaAttributes",
+              "HTMLAttributes",
+              "Attributes"
+            ],
+            "count": 261
+          }
+        ]
+      },
+      "argTypes": {
+        "variant": {
+          "name": "variant",
+          "description": "Variant style.\n- `'card'` — bordered card with padding\n- `'flush'` — no visual styling, just semantic landmark",
+          "type": {
+            "required": false,
+            "raw": "\"card\" | \"flush\"",
+            "name": "enum",
+            "value": [
+              "card",
+              "flush"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"card\" | \"flush\""
+            },
+            "defaultValue": {
+              "summary": "'card'"
+            }
+          }
+        },
+        "label": {
+          "name": "label",
+          "description": "Accessible label for this region. **REQUIRED.**\nThe region landmark requires an accessible name to be recognized as a landmark.\nA `<section>` without an accessible name does NOT create a landmark.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "string | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "string | undefined"
+            }
+          }
+        },
+        "labelledBy": {
+          "name": "labelledBy",
+          "description": "ID of element providing the accessible name (aria-labelledby).\nPreferred over `label` when a visible heading exists.\nCan reference multiple IDs separated by spaces for compound labels.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "CSS class applied to the root element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "Inline styles.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "Child content.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "ref": {
+          "name": "ref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLElement> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

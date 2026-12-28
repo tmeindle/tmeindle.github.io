@@ -1,0 +1,463 @@
+{
+  "components": {
+    "components-link": {
+      "id": "components-link",
+      "name": "Link",
+      "path": "./src/components/Link/stories/Link.stories.tsx",
+      "import": "import { ExampleMatrix, Link } from 'ui-components';",
+      "stories": {
+        "components-link--showcase": {
+          "id": "components-link--showcase",
+          "name": "Variants and sizes",
+          "snippet": "const Showcase = () => (\n  <>\n    <ExampleMatrix\n      label=\"Link comparison\"\n      rowHeading=\"Variant\"\n      rows={['primary', 'secondary', 'underlined', 'standalone'] as const}\n      columns={sizes}\n      cell={(variant, size) => (\n        <Link variant={variant} size={size} href=\"#link-samples-handbook\">\n          Team handbook\n        </Link>\n      )}\n    />\n    <p id=\"link-samples-handbook\">Handbook updates are published on Fridays.</p>\n  </>\n);",
+          "template": [
+            "const Showcase = () => (\n  <>\n    <ExampleMatrix\n      label=\"Link comparison\"\n      rowHeading=\"Variant\"\n      rows={['primary', 'secondary', 'underlined', 'standalone'] as const}\n      columns={sizes}\n      cell={(variant, size) => (\n        <Link variant={variant} size={size} href=\"#link-samples-handbook\">\n          Team handbook\n        </Link>\n      )}\n    />\n    <p id=\"link-samples-handbook\">Handbook updates are published on Fridays.</p>\n  </>\n);"
+          ]
+        },
+        "components-link--primary": {
+          "id": "components-link--primary",
+          "name": "Primary",
+          "snippet": "const Primary = () => <Link href=\"#\" variant=\"primary\">Primary link</Link>;",
+          "template": [
+            "const Primary = () => <Link",
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": " href=\"#\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"primary\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "href",
+                "variant",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Primary link"
+            },
+            "</Link>;"
+          ]
+        },
+        "components-link--secondary": {
+          "id": "components-link--secondary",
+          "name": "Secondary",
+          "snippet": "const Secondary = () => (\n  <Link href=\"#\" variant=\"secondary\">\n    Secondary link\n  </Link>\n);",
+          "template": [
+            "const Secondary = () => (\n  <Link",
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": " href=\"#\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"secondary\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "href",
+                "variant",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Secondary link",
+              "space": "\n    "
+            },
+            "\n  </Link>\n);"
+          ]
+        },
+        "components-link--underlined": {
+          "id": "components-link--underlined",
+          "name": "Underlined",
+          "snippet": "const Underlined = () => (\n  <Link href=\"#\" variant=\"underlined\">\n    Underlined link\n  </Link>\n);",
+          "template": [
+            "const Underlined = () => (\n  <Link",
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": " href=\"#\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"underlined\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "href",
+                "variant",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Underlined link",
+              "space": "\n    "
+            },
+            "\n  </Link>\n);"
+          ]
+        },
+        "components-link--standalone": {
+          "id": "components-link--standalone",
+          "name": "Standalone",
+          "snippet": "const Standalone = () => (\n  <Link href=\"#\" variant=\"standalone\">\n    Standalone link\n  </Link>\n);",
+          "template": [
+            "const Standalone = () => (\n  <Link",
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": " href=\"#\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"standalone\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "href",
+                "variant",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Standalone link",
+              "space": "\n    "
+            },
+            "\n  </Link>\n);"
+          ]
+        },
+        "components-link--small": {
+          "id": "components-link--small",
+          "name": "Small",
+          "snippet": "const Small = () => <Link href=\"#\" size=\"sm\">Small link</Link>;",
+          "template": [
+            "const Small = () => <Link",
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": " href=\"#\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"sm\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "href",
+                "size",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Small link"
+            },
+            "</Link>;"
+          ]
+        },
+        "components-link--large": {
+          "id": "components-link--large",
+          "name": "Large",
+          "snippet": "const Large = () => <Link href=\"#\" size=\"lg\">Large link</Link>;",
+          "template": [
+            "const Large = () => <Link",
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": " href=\"#\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"lg\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "href",
+                "size",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Large link"
+            },
+            "</Link>;"
+          ]
+        },
+        "components-link--external": {
+          "id": "components-link--external",
+          "name": "External",
+          "snippet": "const External = () => (\n  <Link href=\"https://example.com\" external showExternalIcon>\n    External link\n  </Link>\n);",
+          "template": [
+            "const External = () => (\n  <Link",
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": " href=\"https://example.com\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "external",
+              "text": " external",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "showExternalIcon",
+              "text": " showExternalIcon",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "href",
+                "external",
+                "showExternalIcon",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    External link",
+              "space": "\n    "
+            },
+            "\n  </Link>\n);"
+          ]
+        },
+        "components-link--disabled": {
+          "id": "components-link--disabled",
+          "name": "Disabled",
+          "snippet": "const Disabled = () => <Link href=\"#\" disabled>Disabled link</Link>;",
+          "template": [
+            "const Disabled = () => <Link",
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": " href=\"#\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "href",
+                "disabled",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Disabled link"
+            },
+            "</Link>;"
+          ]
+        },
+        "components-link--current-page": {
+          "id": "components-link--current-page",
+          "name": "Current page",
+          "snippet": "const CurrentPage = () => <Link href=\"#\" current>Home</Link>;",
+          "template": [
+            "const CurrentPage = () => <Link",
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": " href=\"#\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "current",
+              "text": " current",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "href",
+                "current",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Home"
+            },
+            "</Link>;"
+          ]
+        },
+        "components-link--inline-text": {
+          "id": "components-link--inline-text",
+          "name": "Inline in text",
+          "snippet": "const InlineText = () => <ServicePolicies />;",
+          "template": [
+            "const InlineText = () => <ServicePolicies />;"
+          ]
+        },
+        "components-link--light-and-dark-side-by-side": {
+          "id": "components-link--light-and-dark-side-by-side",
+          "name": "Light & Dark (side by side)",
+          "snippet": "const LightAndDarkSideBySide = () => (\n  <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', minHeight: '100vh' }}>\n    <div\n      data-theme=\"light\"\n      style={{\n        display: 'flex',\n        flexDirection: 'column',\n        gap: '0.75rem',\n        padding: '2rem',\n        background: 'var(--ui-color-background)',\n      }}\n    >\n      <p\n        style={{\n          color: 'var(--ui-color-text-secondary)',\n          fontSize: '0.75rem',\n          fontWeight: 600,\n          textTransform: 'uppercase',\n          letterSpacing: '0.05em',\n          margin: 0,\n        }}\n      >\n        Light Mode\n      </p>\n      <Link href=\"#\" variant=\"primary\">\n        Primary\n      </Link>\n      <Link href=\"#\" variant=\"secondary\">\n        Secondary\n      </Link>\n      <Link href=\"#\" variant=\"underlined\">\n        Underlined\n      </Link>\n      <Link href=\"#\" variant=\"standalone\">\n        Standalone\n      </Link>\n      <Link href=\"https://example.com\" external showExternalIcon>\n        External\n      </Link>\n      <Link href=\"#\" disabled>\n        Disabled\n      </Link>\n      <Link href=\"#\" current>\n        Current page\n      </Link>\n      <Link href=\"#\" size=\"sm\">\n        Small\n      </Link>\n      <Link href=\"#\" size=\"lg\">\n        Large\n      </Link>\n    </div>\n    <div\n      data-theme=\"dark\"\n      style={{\n        display: 'flex',\n        flexDirection: 'column',\n        gap: '0.75rem',\n        padding: '2rem',\n        background: 'var(--ui-color-background)',\n      }}\n    >\n      <p\n        style={{\n          color: 'var(--ui-color-text-secondary)',\n          fontSize: '0.75rem',\n          fontWeight: 600,\n          textTransform: 'uppercase',\n          letterSpacing: '0.05em',\n          margin: 0,\n        }}\n      >\n        Dark Mode\n      </p>\n      <Link href=\"#\" variant=\"primary\">\n        Primary\n      </Link>\n      <Link href=\"#\" variant=\"secondary\">\n        Secondary\n      </Link>\n      <Link href=\"#\" variant=\"underlined\">\n        Underlined\n      </Link>\n      <Link href=\"#\" variant=\"standalone\">\n        Standalone\n      </Link>\n      <Link href=\"https://example.com\" external showExternalIcon>\n        External\n      </Link>\n      <Link href=\"#\" disabled>\n        Disabled\n      </Link>\n      <Link href=\"#\" current>\n        Current page\n      </Link>\n      <Link href=\"#\" size=\"sm\">\n        Small\n      </Link>\n      <Link href=\"#\" size=\"lg\">\n        Large\n      </Link>\n    </div>\n  </div>\n);",
+          "template": [
+            "const LightAndDarkSideBySide = () => (\n  <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', minHeight: '100vh' }}>\n    <div\n      data-theme=\"light\"\n      style={{\n        display: 'flex',\n        flexDirection: 'column',\n        gap: '0.75rem',\n        padding: '2rem',\n        background: 'var(--ui-color-background)',\n      }}\n    >\n      <p\n        style={{\n          color: 'var(--ui-color-text-secondary)',\n          fontSize: '0.75rem',\n          fontWeight: 600,\n          textTransform: 'uppercase',\n          letterSpacing: '0.05em',\n          margin: 0,\n        }}\n      >\n        Light Mode\n      </p>\n      <Link href=\"#\" variant=\"primary\">\n        Primary\n      </Link>\n      <Link href=\"#\" variant=\"secondary\">\n        Secondary\n      </Link>\n      <Link href=\"#\" variant=\"underlined\">\n        Underlined\n      </Link>\n      <Link href=\"#\" variant=\"standalone\">\n        Standalone\n      </Link>\n      <Link href=\"https://example.com\" external showExternalIcon>\n        External\n      </Link>\n      <Link href=\"#\" disabled>\n        Disabled\n      </Link>\n      <Link href=\"#\" current>\n        Current page\n      </Link>\n      <Link href=\"#\" size=\"sm\">\n        Small\n      </Link>\n      <Link href=\"#\" size=\"lg\">\n        Large\n      </Link>\n    </div>\n    <div\n      data-theme=\"dark\"\n      style={{\n        display: 'flex',\n        flexDirection: 'column',\n        gap: '0.75rem',\n        padding: '2rem',\n        background: 'var(--ui-color-background)',\n      }}\n    >\n      <p\n        style={{\n          color: 'var(--ui-color-text-secondary)',\n          fontSize: '0.75rem',\n          fontWeight: 600,\n          textTransform: 'uppercase',\n          letterSpacing: '0.05em',\n          margin: 0,\n        }}\n      >\n        Dark Mode\n      </p>\n      <Link href=\"#\" variant=\"primary\">\n        Primary\n      </Link>\n      <Link href=\"#\" variant=\"secondary\">\n        Secondary\n      </Link>\n      <Link href=\"#\" variant=\"underlined\">\n        Underlined\n      </Link>\n      <Link href=\"#\" variant=\"standalone\">\n        Standalone\n      </Link>\n      <Link href=\"https://example.com\" external showExternalIcon>\n        External\n      </Link>\n      <Link href=\"#\" disabled>\n        Disabled\n      </Link>\n      <Link href=\"#\" current>\n        Current page\n      </Link>\n      <Link href=\"#\" size=\"sm\">\n        Small\n      </Link>\n      <Link href=\"#\" size=\"lg\">\n        Large\n      </Link>\n    </div>\n  </div>\n);"
+          ]
+        },
+        "components-link--light-mode": {
+          "id": "components-link--light-mode",
+          "name": "Light Mode",
+          "snippet": "const LightMode = () => <Link href=\"#\">Link text</Link>;",
+          "template": [
+            "const LightMode = () => <Link",
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": " href=\"#\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "href",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Link text"
+            },
+            "</Link>;"
+          ]
+        },
+        "components-link--dark-mode": {
+          "id": "components-link--dark-mode",
+          "name": "Dark Mode",
+          "snippet": "const DarkMode = () => <Link href=\"#\">Link text</Link>;",
+          "template": [
+            "const DarkMode = () => <Link",
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": " href=\"#\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "href",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Link text"
+            },
+            "</Link>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,231 @@
+{
+  "components": {
+    "components-fileupload": {
+      "id": "components-fileupload",
+      "name": "FileUpload",
+      "path": "./src/components/FileUpload/stories/FileUpload.stories.tsx",
+      "import": "import { Example, ExampleGrid, FileUpload, FormField } from 'ui-components';",
+      "stories": {
+        "components-fileupload--showcase": {
+          "id": "components-fileupload--showcase",
+          "name": "File upload sizes",
+          "snippet": "const Showcase = () => (\n  <ExampleGrid>\n    {sizes.map((size) => (\n      <Example key={size} title={exampleLabel(size)}>\n        <UploadPreview size={size} label={() => 'Attach a receipt'} />\n      </Example>\n    ))}\n  </ExampleGrid>\n);",
+          "template": [
+            "const Showcase = () => (\n  <ExampleGrid>\n    {sizes.map((size) => (\n      <Example key={size} title={exampleLabel(size)}>\n        <UploadPreview size={size} label={() => 'Attach a receipt'} />\n      </Example>\n    ))}\n  </ExampleGrid>\n);"
+          ]
+        },
+        "components-fileupload--default": {
+          "id": "components-fileupload--default",
+          "name": "Default",
+          "snippet": "const Default = () => <UploadPreview\n  multiple\n  label={() => <span>Drag files here or click to browse</span>}\n/>;",
+          "template": [
+            "const Default = () => <UploadPreview",
+            {
+              "kind": "attr",
+              "arg": "multiple",
+              "text": "\n  multiple",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n  label={() => <span>Drag files here or click to browse</span>}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "multiple",
+                "label"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "components-fileupload--with-helper-text": {
+          "id": "components-fileupload--with-helper-text",
+          "name": "With helper text",
+          "snippet": "const WithHelperText = (args) => (\n  <FormField\n    disabled={args.disabled}\n    readOnly={args.readOnly}\n    required={args.required}\n    title={() => 'Resume'}\n    helper={() => (args.multiple ? 'Choose PDF, DOC, or DOCX documents.' : 'Choose a PDF, DOC, or DOCX document.')}\n    aria-invalid={args['aria-invalid']}\n    control={({ controlProps }) => <UploadPreview {...args} {...controlProps} />}\n  />\n);",
+          "template": [
+            "const WithHelperText = (args) => (\n  <FormField",
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled={args.disabled}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "readOnly",
+              "text": "\n    readOnly={args.readOnly}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "required",
+              "text": "\n    required={args.required}",
+              "space": "\n    "
+            },
+            "\n    title={() => 'Resume'}\n    helper={() => (args.multiple ? 'Choose PDF, DOC, or DOCX documents.' : 'Choose a PDF, DOC, or DOCX document.')}",
+            {
+              "kind": "attr",
+              "arg": "aria-invalid",
+              "text": "\n    aria-invalid={args['aria-invalid']}",
+              "space": "\n    "
+            },
+            "\n    control={({ controlProps }) => <UploadPreview {...args} {...controlProps} />}\n  />\n);"
+          ]
+        },
+        "components-fileupload--error-state": {
+          "id": "components-fileupload--error-state",
+          "name": "Error state",
+          "snippet": "const ErrorState = (args) => <FormField\n  disabled={args.disabled}\n  readOnly={args.readOnly}\n  required={args.required}\n  title={() => 'Image'}\n  status={() => 'Example upload validation error.'}\n  statusTone=\"error\"\n  aria-invalid\n  control={({ controlProps }) => <UploadPreview {...args} {...controlProps} />}\n/>;",
+          "template": [
+            "const ErrorState = (args) => <FormField",
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n  disabled={args.disabled}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "readOnly",
+              "text": "\n  readOnly={args.readOnly}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "required",
+              "text": "\n  required={args.required}",
+              "space": "\n  "
+            },
+            "\n  title={() => 'Image'}\n  status={() => 'Example upload validation error.'}\n  statusTone=\"error\"",
+            {
+              "kind": "attr",
+              "arg": "aria-invalid",
+              "text": "\n  aria-invalid",
+              "space": "\n  "
+            },
+            "\n  control={({ controlProps }) => <UploadPreview {...args} {...controlProps} />}\n/>;"
+          ]
+        },
+        "components-fileupload--small": {
+          "id": "components-fileupload--small",
+          "name": "Small",
+          "snippet": "const Small = () => <UploadPreview\n  size=\"sm\"\n  label={() => <span>Browse</span>}\n/>;",
+          "template": [
+            "const Small = () => <UploadPreview",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n  size=\"sm\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n  label={() => <span>Browse</span>}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "size",
+                "label"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "components-fileupload--large": {
+          "id": "components-fileupload--large",
+          "name": "Large",
+          "snippet": "const Large = () => <UploadPreview\n  size=\"lg\"\n  multiple\n  label={() => (\n    <>\n      <span aria-hidden=\"true\" style={{ fontSize: '1.5rem' }}>\n        📁\n      </span>\n      <span>Drag and drop files here</span>\n    </>\n  )}\n/>;",
+          "template": [
+            "const Large = () => <UploadPreview",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n  size=\"lg\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "multiple",
+              "text": "\n  multiple",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n  label={() => (\n    <>\n      <span aria-hidden=\"true\" style={{ fontSize: '1.5rem' }}>\n        📁\n      </span>\n      <span>Drag and drop files here</span>\n    </>\n  )}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "size",
+                "multiple",
+                "label"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "components-fileupload--full-width": {
+          "id": "components-fileupload--full-width",
+          "name": "Full width",
+          "snippet": "const FullWidth = () => <UploadPreview\n  fullWidth\n  multiple\n  label={() => <span>Drop files anywhere in this area</span>}\n/>;",
+          "template": [
+            "const FullWidth = () => <UploadPreview",
+            {
+              "kind": "attr",
+              "arg": "fullWidth",
+              "text": "\n  fullWidth",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "multiple",
+              "text": "\n  multiple",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n  label={() => <span>Drop files anywhere in this area</span>}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "fullWidth",
+                "multiple",
+                "label"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

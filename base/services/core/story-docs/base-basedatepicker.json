@@ -1,0 +1,293 @@
+{
+  "components": {
+    "base-basedatepicker": {
+      "id": "base-basedatepicker",
+      "name": "BaseDatePicker",
+      "path": "./src/components/BaseDatePicker/stories/BaseDatePicker.stories.tsx",
+      "import": "import { BaseDatePicker } from 'ui-base';",
+      "stories": {
+        "base-basedatepicker--default": {
+          "id": "base-basedatepicker--default",
+          "name": "Default",
+          "snippet": "const Default = () => <div>\n  <BaseDatePicker aria-label=\"Select date\" />\n  <p>\n    Press ↓ in the field to open. Use the arrows to browse dates. From the first week, press ↑ for the month buttons\n    and ← or → to switch buttons. From the last week, press ↓ for Cancel. Enter selects a date. Tab exits.\n  </p>\n</div>;",
+          "template": [
+            "const Default = () => <div>\n  <BaseDatePicker",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Select date\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n  <p>\n    Press ↓ in the field to open. Use the arrows to browse dates. From the first week, press ↑ for the month buttons\n    and ← or → to switch buttons. From the last week, press ↓ for Cancel. Enter selects a date. Tab exits.\n  </p>\n</div>;"
+          ]
+        },
+        "base-basedatepicker--french": {
+          "id": "base-basedatepicker--french",
+          "name": "French",
+          "snippet": "const French = () => <section lang=\"fr-FR\">\n  <BaseDatePicker\n    aria-label=\"Date de naissance\"\n    defaultValue=\"2026-03-15\"\n    locale=\"fr-FR\"\n    popupLabel=\"Choisir une date\"\n    calendarButtonLabel=\"Ouvrir le calendrier\"\n    cancelButtonContent={() => 'Annuler'}\n    calendarProps={{ previousMonthLabel: 'Mois précédent', nextMonthLabel: 'Mois suivant' }}\n  />\n</section>;",
+          "template": [
+            "const French = () => <section lang=\"fr-FR\">\n  <BaseDatePicker",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Date de naissance\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue=\"2026-03-15\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "locale",
+              "text": "\n    locale=\"fr-FR\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "popupLabel",
+              "text": "\n    popupLabel=\"Choisir une date\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "calendarButtonLabel",
+              "text": "\n    calendarButtonLabel=\"Ouvrir le calendrier\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "cancelButtonContent",
+              "text": "\n    cancelButtonContent={() => 'Annuler'}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "calendarProps",
+              "text": "\n    calendarProps={{ previousMonthLabel: 'Mois précédent', nextMonthLabel: 'Mois suivant' }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "defaultValue",
+                "locale",
+                "popupLabel",
+                "calendarButtonLabel",
+                "cancelButtonContent",
+                "calendarProps"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</section>;"
+          ]
+        },
+        "base-basedatepicker--with-default-value": {
+          "id": "base-basedatepicker--with-default-value",
+          "name": "With Default Value",
+          "snippet": "const WithDefaultValue = () => (\n  <BaseDatePicker aria-label=\"Select date\" defaultValue=\"2026-03-15\" />\n);",
+          "template": [
+            "const WithDefaultValue = () => (\n  <BaseDatePicker",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Select date\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": " defaultValue=\"2026-03-15\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "defaultValue"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "base-basedatepicker--with-min-max": {
+          "id": "base-basedatepicker--with-min-max",
+          "name": "With Min Max",
+          "snippet": "const WithMinMax = () => (\n  <BaseDatePicker\n    aria-label=\"Select date\"\n    defaultValue=\"2026-03-15\"\n    minDate=\"2026-03-01\"\n    maxDate=\"2026-03-31\"\n  />\n);",
+          "template": [
+            "const WithMinMax = () => (\n  <BaseDatePicker",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Select date\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue=\"2026-03-15\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "minDate",
+              "text": "\n    minDate=\"2026-03-01\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "maxDate",
+              "text": "\n    maxDate=\"2026-03-31\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "defaultValue",
+                "minDate",
+                "maxDate"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "base-basedatepicker--disabled": {
+          "id": "base-basedatepicker--disabled",
+          "name": "Disabled",
+          "snippet": "const Disabled = () => (\n  <BaseDatePicker aria-label=\"Select date\" defaultValue=\"2026-03-15\" disabled />\n);",
+          "template": [
+            "const Disabled = () => (\n  <BaseDatePicker",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Select date\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": " defaultValue=\"2026-03-15\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "defaultValue",
+                "disabled"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "base-basedatepicker--read-only": {
+          "id": "base-basedatepicker--read-only",
+          "name": "Read Only",
+          "snippet": "const ReadOnly = () => (\n  <BaseDatePicker aria-label=\"Select date\" defaultValue=\"2026-03-15\" readOnly />\n);",
+          "template": [
+            "const ReadOnly = () => (\n  <BaseDatePicker",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Select date\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": " defaultValue=\"2026-03-15\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "readOnly",
+              "text": " readOnly",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "defaultValue",
+                "readOnly"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "base-basedatepicker--required": {
+          "id": "base-basedatepicker--required",
+          "name": "Required",
+          "snippet": "const Required = () => <BaseDatePicker aria-label=\"Date of birth\" required />;",
+          "template": [
+            "const Required = () => <BaseDatePicker",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Date of birth\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "required",
+              "text": " required",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "required"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

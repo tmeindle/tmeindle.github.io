@@ -1,0 +1,407 @@
+{
+  "components": {
+    "components-inlinenotification": {
+      "id": "components-inlinenotification",
+      "path": "./src/components/InlineNotification/stories/InlineNotification.stories.tsx",
+      "name": "InlineNotification",
+      "description": "Persistent feedback beside the affected content. The caller owns updates and removal.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "InlineNotification",
+        "exportName": "InlineNotification",
+        "filePath": "src/components/InlineNotification/InlineNotification.tsx",
+        "props": {
+          "children": {
+            "name": "children",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Visible message. Keep interactive content in the action slot.",
+            "defaultValue": null,
+            "parent": {
+              "name": "InlineNotificationProps",
+              "fileName": "src/components/InlineNotification/InlineNotification.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InlineNotificationProps",
+                "fileName": "src/components/InlineNotification/InlineNotification.tsx"
+              }
+            ]
+          },
+          "variant": {
+            "name": "variant",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"info\" | \"success\" | \"warning\" | \"error\"",
+              "value": [
+                {
+                  "value": "\"info\""
+                },
+                {
+                  "value": "\"success\""
+                },
+                {
+                  "value": "\"warning\""
+                },
+                {
+                  "value": "\"error\""
+                }
+              ]
+            },
+            "description": "Visual treatment and decorative icon.",
+            "defaultValue": {
+              "value": "'info'"
+            },
+            "parent": {
+              "name": "InlineNotificationProps",
+              "fileName": "src/components/InlineNotification/InlineNotification.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InlineNotificationProps",
+                "fileName": "src/components/InlineNotification/InlineNotification.tsx"
+              }
+            ]
+          },
+          "politeness": {
+            "name": "politeness",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"polite\" | \"assertive\"",
+              "value": [
+                {
+                  "value": "\"polite\""
+                },
+                {
+                  "value": "\"assertive\""
+                }
+              ]
+            },
+            "description": "Priority for message changes. Reserve assertive for urgent updates.",
+            "defaultValue": {
+              "value": "'polite'"
+            },
+            "parent": {
+              "name": "InlineNotificationProps",
+              "fileName": "src/components/InlineNotification/InlineNotification.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InlineNotificationProps",
+                "fileName": "src/components/InlineNotification/InlineNotification.tsx"
+              }
+            ]
+          },
+          "title": {
+            "name": "title",
+            "required": false,
+            "type": {
+              "name": "() => ReactNode"
+            },
+            "description": "Optional short heading announced with the message.",
+            "defaultValue": null,
+            "parent": {
+              "name": "InlineNotificationProps",
+              "fileName": "src/components/InlineNotification/InlineNotification.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InlineNotificationProps",
+                "fileName": "src/components/InlineNotification/InlineNotification.tsx"
+              }
+            ]
+          },
+          "action": {
+            "name": "action",
+            "required": false,
+            "type": {
+              "name": "() => ReactNode"
+            },
+            "description": "A related control, such as a Button to retry a request.",
+            "defaultValue": null,
+            "parent": {
+              "name": "InlineNotificationProps",
+              "fileName": "src/components/InlineNotification/InlineNotification.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InlineNotificationProps",
+                "fileName": "src/components/InlineNotification/InlineNotification.tsx"
+              }
+            ]
+          },
+          "onDismiss": {
+            "name": "onDismiss",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "Shows a dismiss button when provided. The caller owns visibility and focus after removal.",
+            "defaultValue": null,
+            "parent": {
+              "name": "InlineNotificationProps",
+              "fileName": "src/components/InlineNotification/InlineNotification.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InlineNotificationProps",
+                "fileName": "src/components/InlineNotification/InlineNotification.tsx"
+              }
+            ]
+          },
+          "id": {
+            "name": "id",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "InlineNotificationProps",
+              "fileName": "src/components/InlineNotification/InlineNotification.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InlineNotificationProps",
+                "fileName": "src/components/InlineNotification/InlineNotification.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "InlineNotificationProps",
+              "fileName": "src/components/InlineNotification/InlineNotification.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InlineNotificationProps",
+                "fileName": "src/components/InlineNotification/InlineNotification.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "InlineNotificationProps",
+              "fileName": "src/components/InlineNotification/InlineNotification.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InlineNotificationProps",
+                "fileName": "src/components/InlineNotification/InlineNotification.tsx"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLDivElement> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../ui-base/src/utilities/forwardRef/index.ts"
+              }
+            ]
+          },
+          "key": {
+            "name": "key",
+            "required": false,
+            "type": {
+              "name": "Key | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Attributes",
+              "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Attributes",
+                "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "children": {
+          "name": "children",
+          "description": "Visible message. Keep interactive content in the action slot.",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "variant": {
+          "name": "variant",
+          "description": "Visual treatment and decorative icon.",
+          "type": {
+            "required": false,
+            "raw": "\"info\" | \"success\" | \"warning\" | \"error\"",
+            "name": "enum",
+            "value": [
+              "info",
+              "success",
+              "warning",
+              "error"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"info\" | \"success\" | \"warning\" | \"error\""
+            },
+            "defaultValue": {
+              "summary": "'info'"
+            }
+          }
+        },
+        "politeness": {
+          "name": "politeness",
+          "description": "Priority for message changes. Reserve assertive for urgent updates.",
+          "type": {
+            "required": false,
+            "raw": "\"polite\" | \"assertive\"",
+            "name": "enum",
+            "value": [
+              "polite",
+              "assertive"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"polite\" | \"assertive\""
+            },
+            "defaultValue": {
+              "summary": "'polite'"
+            }
+          }
+        },
+        "title": {
+          "name": "title",
+          "description": "Optional short heading announced with the message.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "() => ReactNode"
+            }
+          }
+        },
+        "action": {
+          "name": "action",
+          "description": "A related control, such as a Button to retry a request.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "() => ReactNode"
+            }
+          }
+        },
+        "onDismiss": {
+          "name": "onDismiss",
+          "description": "Shows a dismiss button when provided. The caller owns visibility and focus after removal.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "id": {
+          "name": "id",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "ref": {
+          "name": "ref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLDivElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLDivElement> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

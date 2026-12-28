@@ -1,0 +1,14 @@
+{
+  "components": {
+    "hooks-usevirtualcollection": {
+      "id": "hooks-usevirtualcollection",
+      "path": "./src/hooks/useVirtualCollection/stories/VirtualCollection.stories.tsx",
+      "name": "NativeListExample",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component import found",
+        "message": "No component file found for the \"NativeListExample\" component.\nsrc/hooks/useVirtualCollection/stories/VirtualCollection.stories.tsx: (58:0)\n> 58 | const meta = { title: 'Hooks/useVirtualCollection', component: NativeListExample } satisfies Meta<\n     | ^\n\n./src/hooks/useVirtualCollection/stories/VirtualCollection.stories.tsx:\nimport { useCallback, useRef } from 'react';\nimport type { Meta, StoryObj } from '@stack/storybook-config/react';\n\nimport { getVirtualCollectionSegments, useVirtualCollection } from '..';\n\nconst items = Array.from({ length: 10000 }, (_, index) => ({ name: String(index), content: `Record ${index + 1}` }));\nconst estimateRecordRow = () => 36;\n\nfunction NativeListExample() {\n  const viewport = useRef<HTMLDivElement>(null);\n  const getItemKey = useCallback((index: number) => items[index].name, []);\n  const virtual = useVirtualCollection({\n    count: items.length,\n    getItemKey,\n    getScrollElement: () => viewport.current,\n    estimateSize: estimateRecordRow,\n  });\n  return (\n    <div ref={viewport} style={{ height: 300, overflow: 'auto' }}>\n      <div\n        style={{\n          height: Math.max(virtual.totalSize + virtual.renderOffset, 0),\n          overflowY: virtual.renderOffset < 0 ? 'clip' : 'visible',\n          overflowX: 'visible',\n        }}\n      >\n        <ul\n          aria-label=\"Native list\"\n          style={{\n            transform: virtual.renderOffset === 0 ? undefined : `translateY(${virtual.renderOffset}px)`,\n            padding: 0,\n            margin: 0,\n            listStyle: 'none',\n          }}\n        >\n          {getVirtualCollectionSegments(virtual.virtualItems, virtual.totalSize).map((segment) =>\n            segment.kind === 'gap' ? (\n              <li key={`gap:${segment.start}`} role=\"presentation\" aria-hidden style={{ height: segment.size }} />\n            ) : (\n              <li\n                key={segment.item.key}\n                ref={virtual.getMeasurementRef(segment.item.key)}\n                data-index={segment.item.index}\n                aria-posinset={segment.item.index + 1}\n                aria-setsize={items.length}\n                style={{ minHeight: 36 }}\n              >\n                {items[segment.item.index].content}\n              </li>\n            ),\n          )}\n        </ul>\n      </div>\n    </div>\n  );\n}\n\nconst meta = { title: 'Hooks/useVirtualCollection', component: NativeListExample } satisfies Meta<\n  typeof NativeListExample\n>;\nexport default meta;\n\nexport const NativeList: StoryObj<typeof meta> = {};\n"
+      }
+    }
+  }
+}

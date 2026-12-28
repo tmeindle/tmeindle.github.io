@@ -1,0 +1,93 @@
+{
+  "components": {
+    "base-basemenubutton": {
+      "id": "base-basemenubutton",
+      "name": "BaseMenuButton",
+      "path": "./src/components/BaseMenuButton/stories/BaseMenuButton.stories.tsx",
+      "import": "import { BaseMenu, BaseMenuButton } from 'ui-base';\nimport { menuItem } from '../../BaseMenu';",
+      "stories": {
+        "base-basemenubutton--default": {
+          "id": "base-basemenubutton--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <BaseMenuButton\n    items={[\n      menuItem({ name: 'new', content: 'New file' }),\n      menuItem({ name: 'open', content: 'Open file' }),\n      menuItem({ name: 'share', content: 'Share' }),\n    ]}\n    trigger={({ ref, ...props }) => (\n      <button ref={ref} type=\"button\" {...props}>\n        Actions\n      </button>\n    )}\n  />\n);",
+          "template": [
+            "const Default = () => (\n  <BaseMenuButton",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[\n      menuItem({ name: 'new', content: 'New file' }),\n      menuItem({ name: 'open', content: 'Open file' }),\n      menuItem({ name: 'share', content: 'Share' }),\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "trigger",
+              "text": "\n    trigger={({ ref, ...props }) => (\n      <button ref={ref} type=\"button\" {...props}>\n        Actions\n      </button>\n    )}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items",
+                "trigger"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "base-basemenubutton--unavailable": {
+          "id": "base-basemenubutton--unavailable",
+          "name": "Unavailable",
+          "snippet": "const Unavailable = () => (\n  <BaseMenuButton\n    items={[\n      menuItem({ name: 'new', content: 'New file' }),\n      menuItem({ name: 'open', content: 'Open file' }),\n      menuItem({ name: 'share', content: 'Share' }),\n    ]}\n    trigger={(props) => (\n      <button {...props} type=\"button\" aria-disabled=\"true\">\n        Unavailable actions\n      </button>\n    )}\n  />\n);",
+          "template": [
+            "const Unavailable = () => (\n  <BaseMenuButton",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[\n      menuItem({ name: 'new', content: 'New file' }),\n      menuItem({ name: 'open', content: 'Open file' }),\n      menuItem({ name: 'share', content: 'Share' }),\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "trigger",
+              "text": "\n    trigger={(props) => (\n      <button {...props} type=\"button\" aria-disabled=\"true\">\n        Unavailable actions\n      </button>\n    )}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items",
+                "trigger"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "base-basemenubutton--dynamic-commands": {
+          "id": "base-basemenubutton--dynamic-commands",
+          "name": "Dynamic Commands",
+          "snippet": "const DynamicCommands = () => <DynamicCommandsExample />;",
+          "template": [
+            "const DynamicCommands = () => <DynamicCommandsExample />;"
+          ]
+        },
+        "base-basemenubutton--placement-focus": {
+          "id": "base-basemenubutton--placement-focus",
+          "name": "Placement Focus",
+          "snippet": "const PlacementFocus = () => <PlacementFocusExample />;",
+          "template": [
+            "const PlacementFocus = () => <PlacementFocusExample />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

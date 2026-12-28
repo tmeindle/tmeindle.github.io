@@ -1,0 +1,29 @@
+{
+  "components": {
+    "base-fieldlabel": {
+      "id": "base-fieldlabel",
+      "name": "FieldLabel",
+      "path": "./src/components/FieldLabel/stories/FieldLabel.stories.tsx",
+      "import": "import { FieldLabel } from 'ui-base';",
+      "stories": {
+        "base-fieldlabel--native-label": {
+          "id": "base-fieldlabel--native-label",
+          "name": "Native Label",
+          "snippet": "function NativeLabel(props: FieldLabelProps) {\n  const { mode, id, htmlFor, required } = props;\n  if (mode === 'aria') {\n    return (\n      <div style={{ display: 'grid', gap: 8 }}>\n        <FieldLabel {...props} />\n        <div role=\"group\" aria-labelledby={id} style={{ display: 'grid', gap: 4 }}>\n          <label>\n            <input type=\"checkbox\" defaultChecked /> Email\n          </label>\n          <label>\n            <input type=\"checkbox\" /> Text message\n          </label>\n        </div>\n      </div>\n    );\n  }\n\n  return (\n    <div style={{ display: 'grid', gap: 8, maxWidth: 320 }}>\n      <FieldLabel {...props} />\n      <input id={htmlFor} type=\"email\" required={required} />\n    </div>\n  );\n}",
+          "template": [
+            "function NativeLabel(props: FieldLabelProps) {\n  const { mode, id, htmlFor, required } = props;\n  if (mode === 'aria') {\n    return (\n      <div style={{ display: 'grid', gap: 8 }}>\n        <FieldLabel {...props} />\n        <div role=\"group\" aria-labelledby={id} style={{ display: 'grid', gap: 4 }}>\n          <label>\n            <input type=\"checkbox\" defaultChecked /> Email\n          </label>\n          <label>\n            <input type=\"checkbox\" /> Text message\n          </label>\n        </div>\n      </div>\n    );\n  }\n\n  return (\n    <div style={{ display: 'grid', gap: 8, maxWidth: 320 }}>\n      <FieldLabel {...props} />\n      <input id={htmlFor} type=\"email\" required={required} />\n    </div>\n  );\n}"
+          ]
+        },
+        "base-fieldlabel--group-title": {
+          "id": "base-fieldlabel--group-title",
+          "name": "Group Title",
+          "snippet": "function GroupTitle(props: FieldLabelProps) {\n  const { mode, id, htmlFor, required } = props;\n  if (mode === 'aria') {\n    return (\n      <div style={{ display: 'grid', gap: 8 }}>\n        <FieldLabel {...props} />\n        <div role=\"group\" aria-labelledby={id} style={{ display: 'grid', gap: 4 }}>\n          <label>\n            <input type=\"checkbox\" defaultChecked /> Email\n          </label>\n          <label>\n            <input type=\"checkbox\" /> Text message\n          </label>\n        </div>\n      </div>\n    );\n  }\n\n  return (\n    <div style={{ display: 'grid', gap: 8, maxWidth: 320 }}>\n      <FieldLabel {...props} />\n      <input id={htmlFor} type=\"email\" required={required} />\n    </div>\n  );\n}",
+          "template": [
+            "function GroupTitle(props: FieldLabelProps) {\n  const { mode, id, htmlFor, required } = props;\n  if (mode === 'aria') {\n    return (\n      <div style={{ display: 'grid', gap: 8 }}>\n        <FieldLabel {...props} />\n        <div role=\"group\" aria-labelledby={id} style={{ display: 'grid', gap: 4 }}>\n          <label>\n            <input type=\"checkbox\" defaultChecked /> Email\n          </label>\n          <label>\n            <input type=\"checkbox\" /> Text message\n          </label>\n        </div>\n      </div>\n    );\n  }\n\n  return (\n    <div style={{ display: 'grid', gap: 8, maxWidth: 320 }}>\n      <FieldLabel {...props} />\n      <input id={htmlFor} type=\"email\" required={required} />\n    </div>\n  );\n}"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

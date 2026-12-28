@@ -1,0 +1,195 @@
+{
+  "components": {
+    "components-menu": {
+      "id": "components-menu",
+      "name": "Menu",
+      "path": "./src/components/Menu/stories/Menu.stories.tsx",
+      "import": "import { Example, ExampleGrid, Menu } from 'ui-components';",
+      "stories": {
+        "components-menu--showcase": {
+          "id": "components-menu--showcase",
+          "name": "Editor commands",
+          "snippet": "const Showcase = () => (\n  <ExampleGrid>\n    <Example title=\"Menubar and submenus\">\n      <ActivationCallbackExample />\n    </Example>\n    <Example title=\"Checked menu items\">\n      <ControlledCheckedExample />\n    </Example>\n  </ExampleGrid>\n);",
+          "template": [
+            "const Showcase = () => (\n  <ExampleGrid>\n    <Example title=\"Menubar and submenus\">\n      <ActivationCallbackExample />\n    </Example>\n    <Example title=\"Checked menu items\">\n      <ControlledCheckedExample />\n    </Example>\n  </ExampleGrid>\n);"
+          ]
+        },
+        "components-menu--empty": {
+          "id": "components-menu--empty",
+          "name": "Empty",
+          "snippet": "const Empty = () => (\n  <Menu\n    aria-label=\"Editor commands\"\n    orientation=\"vertical\"\n    items={[]}\n    emptyContent={() => <span lang=\"fr\">Aucune commande disponible</span>}\n  />\n);",
+          "template": [
+            "const Empty = () => (\n  <Menu",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Editor commands\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "orientation",
+              "text": "\n    orientation=\"vertical\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "emptyContent",
+              "text": "\n    emptyContent={() => <span lang=\"fr\">Aucune commande disponible</span>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "orientation",
+                "items",
+                "emptyContent"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-menu--default": {
+          "id": "components-menu--default",
+          "name": "Default",
+          "snippet": "const Default = () => <Menu items={createEditorMenuItems()} aria-label=\"Editor menubar\" />;",
+          "template": [
+            "const Default = () => <Menu items={createEditorMenuItems()} aria-label=\"Editor menubar\" />;"
+          ]
+        },
+        "components-menu--with-activation-callback": {
+          "id": "components-menu--with-activation-callback",
+          "name": "With activation callback",
+          "snippet": "const WithActivationCallback = () => <ActivationCallbackExample />;",
+          "template": [
+            "const WithActivationCallback = () => <ActivationCallbackExample />;"
+          ]
+        },
+        "components-menu--controlled-checked-state": {
+          "id": "components-menu--controlled-checked-state",
+          "name": "Controlled checked state",
+          "snippet": "const ControlledCheckedState = () => <ControlledCheckedExample />;",
+          "template": [
+            "const ControlledCheckedState = () => <ControlledCheckedExample />;"
+          ]
+        },
+        "components-menu--simple-menu": {
+          "id": "components-menu--simple-menu",
+          "name": "Simple (no submenus)",
+          "snippet": "const SimpleMenu = () => {\n  const items: MenuItemConfig[] = [\n    menuItem({ name: 'home', content: 'Home' }),\n    menuItem({ name: 'about', content: 'About' }),\n    menuItem({ name: 'contact', content: 'Contact' }),\n  ];\n\n  return <Menu items={items} aria-label=\"Simple navigation\" />;\n};",
+          "template": [
+            "const SimpleMenu = () => {\n  const items: MenuItemConfig[] = [\n    menuItem({ name: 'home', content: 'Home' }),\n    menuItem({ name: 'about', content: 'About' }),\n    menuItem({ name: 'contact', content: 'Contact' }),\n  ];\n\n  return <Menu items={items} aria-label=\"Simple navigation\" />;\n};"
+          ]
+        },
+        "components-menu--nested-submenus": {
+          "id": "components-menu--nested-submenus",
+          "name": "Deeply nested submenus",
+          "snippet": "const NestedSubmenus = () => {\n  const items: MenuItemConfig[] = [\n    subMenu({\n      name: 'level-1',\n      content: 'Level 1',\n      items: [\n        subMenu({\n          name: 'level-2',\n          content: 'Level 2',\n          items: [\n            subMenu({\n              name: 'level-3',\n              content: 'Level 3',\n              items: [menuItem({ name: 'deep-item', content: 'Deep Item' })],\n            }),\n            menuItem({ name: 'item-at-2', content: 'Item at Level 2' }),\n          ],\n        }),\n        menuItem({ name: 'item-at-1', content: 'Item at Level 1' }),\n      ],\n    }),\n  ];\n\n  return <Menu items={items} aria-label=\"Deep menu\" />;\n};",
+          "template": [
+            "const NestedSubmenus = () => {\n  const items: MenuItemConfig[] = [\n    subMenu({\n      name: 'level-1',\n      content: 'Level 1',\n      items: [\n        subMenu({\n          name: 'level-2',\n          content: 'Level 2',\n          items: [\n            subMenu({\n              name: 'level-3',\n              content: 'Level 3',\n              items: [menuItem({ name: 'deep-item', content: 'Deep Item' })],\n            }),\n            menuItem({ name: 'item-at-2', content: 'Item at Level 2' }),\n          ],\n        }),\n        menuItem({ name: 'item-at-1', content: 'Item at Level 1' }),\n      ],\n    }),\n  ];\n\n  return <Menu items={items} aria-label=\"Deep menu\" />;\n};"
+          ]
+        },
+        "components-menu--with-disabled-items": {
+          "id": "components-menu--with-disabled-items",
+          "name": "With disabled items",
+          "snippet": "const WithDisabledItems = () => {\n  const items: MenuItemConfig[] = [\n    subMenu({\n      name: 'file',\n      content: 'File',\n      items: [\n        menuItem({ name: 'new', content: 'New File' }),\n        menuItem({ name: 'open', content: 'Open File' }),\n        menuSeparator(),\n        menuItem({ name: 'save', content: 'Save', disabled: true }),\n        menuItem({ name: 'save-as', content: 'Save As…', disabled: true }),\n      ],\n    }),\n  ];\n\n  return <Menu items={items} aria-label=\"Menu with disabled items\" />;\n};",
+          "template": [
+            "const WithDisabledItems = () => {\n  const items: MenuItemConfig[] = [\n    subMenu({\n      name: 'file',\n      content: 'File',\n      items: [\n        menuItem({ name: 'new', content: 'New File' }),\n        menuItem({ name: 'open', content: 'Open File' }),\n        menuSeparator(),\n        menuItem({ name: 'save', content: 'Save', disabled: true }),\n        menuItem({ name: 'save-as', content: 'Save As…', disabled: true }),\n      ],\n    }),\n  ];\n\n  return <Menu items={items} aria-label=\"Menu with disabled items\" />;\n};"
+          ]
+        },
+        "components-menu--vertical-menu": {
+          "id": "components-menu--vertical-menu",
+          "name": "Vertical orientation",
+          "snippet": "const VerticalMenu = () => <Menu items={createEditorMenuItems()} orientation=\"vertical\" aria-label=\"Vertical menu\" />;",
+          "template": [
+            "const VerticalMenu = () => <Menu items={createEditorMenuItems()} orientation=\"vertical\" aria-label=\"Vertical menu\" />;"
+          ]
+        },
+        "components-menu--horizontal-cross-navigation": {
+          "id": "components-menu--horizontal-cross-navigation",
+          "name": "Horizontal — cross-menu navigation (default)",
+          "snippet": "const HorizontalCrossNavigation = () => <ScrollableMenubar items={createCrossNavItems()} aria-label=\"Menubar with cross-menu navigation\" />;",
+          "template": [
+            "const HorizontalCrossNavigation = () => <ScrollableMenubar items={createCrossNavItems()} aria-label=\"Menubar with cross-menu navigation\" />;"
+          ]
+        },
+        "components-menu--horizontal-no-cross-navigation": {
+          "id": "components-menu--horizontal-no-cross-navigation",
+          "name": "Horizontal — no cross-menu navigation",
+          "snippet": "const HorizontalNoCrossNavigation = () => (\n  <ScrollableMenubar\n    items={createCrossNavItems()}\n    aria-label=\"Menubar without cross-menu navigation\"\n    strategy={composeMenuStrategies(menuKeyboardStrategy({ crossMenuNavigation: false }), menuMouseStrategy())}\n  />\n);",
+          "template": [
+            "const HorizontalNoCrossNavigation = () => (\n  <ScrollableMenubar\n    items={createCrossNavItems()}\n    aria-label=\"Menubar without cross-menu navigation\"\n    strategy={composeMenuStrategies(menuKeyboardStrategy({ crossMenuNavigation: false }), menuMouseStrategy())}\n  />\n);"
+          ]
+        },
+        "components-menu--with-tooltips": {
+          "id": "components-menu--with-tooltips",
+          "name": "With tooltips",
+          "snippet": "const WithTooltips = () => (\n  <ScrollableMenubar\n    items={createCrossNavItemsWithTooltips()}\n    aria-label=\"Menubar with tooltips\"\n    strategy={composeMenuStrategies(\n      createDefaultMenuStrategy(),\n      menuTooltipStrategy({ hoverDelay: 400, focusDelay: 0 }),\n    )}\n  />\n);",
+          "template": [
+            "const WithTooltips = () => (\n  <ScrollableMenubar\n    items={createCrossNavItemsWithTooltips()}\n    aria-label=\"Menubar with tooltips\"\n    strategy={composeMenuStrategies(\n      createDefaultMenuStrategy(),\n      menuTooltipStrategy({ hoverDelay: 400, focusDelay: 0 }),\n    )}\n  />\n);"
+          ]
+        },
+        "components-menu--hover-mode": {
+          "id": "components-menu--hover-mode",
+          "name": "Hover mode (no click required)",
+          "snippet": "const HoverMode = () => (\n  <ScrollableMenubar\n    items={createCrossNavItems()}\n    aria-label=\"Menubar with hover mode\"\n    strategy={composeMenuStrategies(\n      menuKeyboardStrategy(),\n      menuMouseStrategy(),\n      menuHoverModeStrategy({ initialHoverDelay: 150 }),\n    )}\n  />\n);",
+          "template": [
+            "const HoverMode = () => (\n  <ScrollableMenubar\n    items={createCrossNavItems()}\n    aria-label=\"Menubar with hover mode\"\n    strategy={composeMenuStrategies(\n      menuKeyboardStrategy(),\n      menuMouseStrategy(),\n      menuHoverModeStrategy({ initialHoverDelay: 150 }),\n    )}\n  />\n);"
+          ]
+        },
+        "components-menu--hover-mode-with-focus-open": {
+          "id": "components-menu--hover-mode-with-focus-open",
+          "name": "Hover mode — focus opens submenus",
+          "snippet": "const HoverModeWithFocusOpen = () => (\n  <ScrollableMenubar\n    items={createCrossNavItems()}\n    aria-label=\"Menubar — focus opens submenus\"\n    strategy={composeMenuStrategies(\n      menuKeyboardStrategy(),\n      menuMouseStrategy(),\n      menuHoverModeStrategy({ initialHoverDelay: 0, focusOpensSubmenus: true }),\n    )}\n  />\n);",
+          "template": [
+            "const HoverModeWithFocusOpen = () => (\n  <ScrollableMenubar\n    items={createCrossNavItems()}\n    aria-label=\"Menubar — focus opens submenus\"\n    strategy={composeMenuStrategies(\n      menuKeyboardStrategy(),\n      menuMouseStrategy(),\n      menuHoverModeStrategy({ initialHoverDelay: 0, focusOpensSubmenus: true }),\n    )}\n  />\n);"
+          ]
+        },
+        "components-menu--vertical-simple": {
+          "id": "components-menu--vertical-simple",
+          "name": "Vertical simple",
+          "snippet": "const VerticalSimple = () => {\n  const items: MenuItemConfig[] = [\n    menuItem({ name: 'cut', content: 'Cut', shortcut: 'Ctrl+X' }),\n    menuItem({ name: 'copy', content: 'Copy', shortcut: 'Ctrl+C' }),\n    menuItem({ name: 'paste', content: 'Paste', shortcut: 'Ctrl+V' }),\n    menuSeparator(),\n    subMenu({\n      name: 'more',\n      content: 'More Actions',\n      items: [\n        menuItem({ name: 'select-all', content: 'Select All', shortcut: 'Ctrl+A' }),\n        menuItem({ name: 'find', content: 'Find', shortcut: 'Ctrl+F' }),\n      ],\n    }),\n  ];\n\n  return <Menu items={items} orientation=\"vertical\" aria-label=\"Context menu\" />;\n};",
+          "template": [
+            "const VerticalSimple = () => {\n  const items: MenuItemConfig[] = [\n    menuItem({ name: 'cut', content: 'Cut', shortcut: 'Ctrl+X' }),\n    menuItem({ name: 'copy', content: 'Copy', shortcut: 'Ctrl+C' }),\n    menuItem({ name: 'paste', content: 'Paste', shortcut: 'Ctrl+V' }),\n    menuSeparator(),\n    subMenu({\n      name: 'more',\n      content: 'More Actions',\n      items: [\n        menuItem({ name: 'select-all', content: 'Select All', shortcut: 'Ctrl+A' }),\n        menuItem({ name: 'find', content: 'Find', shortcut: 'Ctrl+F' }),\n      ],\n    }),\n  ];\n\n  return <Menu items={items} orientation=\"vertical\" aria-label=\"Context menu\" />;\n};"
+          ]
+        },
+        "components-menu--long-labels": {
+          "id": "components-menu--long-labels",
+          "name": "Long item labels (text truncation)",
+          "snippet": "const LongLabels = () => {\n  const items: MenuItemConfig[] = [\n    menuItem({ name: 'short', content: 'Short label' }),\n    menuItem({\n      name: 'medium',\n      content: 'A somewhat longer label that might wrap on smaller menus',\n    }),\n    menuItem({\n      name: 'long',\n      content: 'An extremely long menu item label that definitively demonstrates ellipsis truncation behaviour',\n    }),\n    menuSeparator(),\n    menuItem({ name: 'normal', content: 'Normal item' }),\n  ];\n\n  return (\n    <div style={{ width: 220 }}>\n      <Menu items={items} orientation=\"vertical\" aria-label=\"Truncation demo\" />\n    </div>\n  );\n};",
+          "template": [
+            "const LongLabels = () => {\n  const items: MenuItemConfig[] = [\n    menuItem({ name: 'short', content: 'Short label' }),\n    menuItem({\n      name: 'medium',\n      content: 'A somewhat longer label that might wrap on smaller menus',\n    }),\n    menuItem({\n      name: 'long',\n      content: 'An extremely long menu item label that definitively demonstrates ellipsis truncation behaviour',\n    }),\n    menuSeparator(),\n    menuItem({ name: 'normal', content: 'Normal item' }),\n  ];\n\n  return (\n    <div style={{ width: 220 }}>\n      <Menu items={items} orientation=\"vertical\" aria-label=\"Truncation demo\" />\n    </div>\n  );\n};"
+          ]
+        },
+        "components-menu--light-mode": {
+          "id": "components-menu--light-mode",
+          "name": "Light Mode",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected render to be an arrow function or function expression\nsrc/components/Menu/stories/Menu.stories.tsx: (509:10)\n> 509 |   render: Default.render,\n      |           ^"
+          }
+        },
+        "components-menu--dark-mode": {
+          "id": "components-menu--dark-mode",
+          "name": "Dark Mode",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected render to be an arrow function or function expression\nsrc/components/Menu/stories/Menu.stories.tsx: (524:10)\n> 524 |   render: Default.render,\n      |           ^"
+          }
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,899 @@
+{
+  "components": {
+    "base-basetimepicker": {
+      "id": "base-basetimepicker",
+      "path": "./src/components/BaseTimePicker/stories/BaseTimePicker.stories.tsx",
+      "name": "BaseTimePicker",
+      "description": "Unstyled time-picker primitive.\n\nRenders a text-based time input with controlled/uncontrolled support,\ninteraction hooks, and ARIA attributes.\n\nValues are ISO 8601 time strings: `HH:mm` or `HH:mm:ss`.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "BaseTimePicker",
+        "exportName": "BaseTimePicker",
+        "filePath": "src/components/BaseTimePicker/BaseTimePicker.tsx",
+        "props": {
+          "value": {
+            "name": "value",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Selected time as HH:mm or HH:mm:ss string. Controlled mode.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTimePickerProps",
+              "fileName": "src/components/BaseTimePicker/BaseTimePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTimePickerProps",
+                "fileName": "src/components/BaseTimePicker/BaseTimePicker.tsx"
+              }
+            ]
+          },
+          "defaultValue": {
+            "name": "defaultValue",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Initial uncontrolled value and current native reset default.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTimePickerProps",
+              "fileName": "src/components/BaseTimePicker/BaseTimePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTimePickerProps",
+                "fileName": "src/components/BaseTimePicker/BaseTimePicker.tsx"
+              }
+            ]
+          },
+          "onChange": {
+            "name": "onChange",
+            "required": false,
+            "type": {
+              "name": "(time: string) => void"
+            },
+            "description": "Called when the selected time changes.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTimePickerProps",
+              "fileName": "src/components/BaseTimePicker/BaseTimePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTimePickerProps",
+                "fileName": "src/components/BaseTimePicker/BaseTimePicker.tsx"
+              }
+            ]
+          },
+          "min": {
+            "name": "min",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Minimum selectable time (HH:mm or HH:mm:ss).",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTimePickerProps",
+              "fileName": "src/components/BaseTimePicker/BaseTimePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTimePickerProps",
+                "fileName": "src/components/BaseTimePicker/BaseTimePicker.tsx"
+              }
+            ]
+          },
+          "max": {
+            "name": "max",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Maximum selectable time (HH:mm or HH:mm:ss).",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTimePickerProps",
+              "fileName": "src/components/BaseTimePicker/BaseTimePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTimePickerProps",
+                "fileName": "src/components/BaseTimePicker/BaseTimePicker.tsx"
+              }
+            ]
+          },
+          "step": {
+            "name": "step",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Step in seconds for the time input.",
+            "defaultValue": {
+              "value": "60"
+            },
+            "parent": {
+              "name": "BaseTimePickerProps",
+              "fileName": "src/components/BaseTimePicker/BaseTimePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTimePickerProps",
+                "fileName": "src/components/BaseTimePicker/BaseTimePicker.tsx"
+              }
+            ]
+          },
+          "disabled": {
+            "name": "disabled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Whether the picker is disabled.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "BaseTimePickerProps",
+              "fileName": "src/components/BaseTimePicker/BaseTimePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTimePickerProps",
+                "fileName": "src/components/BaseTimePicker/BaseTimePicker.tsx"
+              }
+            ]
+          },
+          "readOnly": {
+            "name": "readOnly",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Whether the picker is read-only.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "BaseTimePickerProps",
+              "fileName": "src/components/BaseTimePicker/BaseTimePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTimePickerProps",
+                "fileName": "src/components/BaseTimePicker/BaseTimePicker.tsx"
+              }
+            ]
+          },
+          "required": {
+            "name": "required",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Whether the picker is required.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "BaseTimePickerProps",
+              "fileName": "src/components/BaseTimePicker/BaseTimePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTimePickerProps",
+                "fileName": "src/components/BaseTimePicker/BaseTimePicker.tsx"
+              }
+            ]
+          },
+          "name": {
+            "name": "name",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Input name attribute.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTimePickerProps",
+              "fileName": "src/components/BaseTimePicker/BaseTimePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTimePickerProps",
+                "fileName": "src/components/BaseTimePicker/BaseTimePicker.tsx"
+              }
+            ]
+          },
+          "id": {
+            "name": "id",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "HTML `id` attribute.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTimePickerProps",
+              "fileName": "src/components/BaseTimePicker/BaseTimePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTimePickerProps",
+                "fileName": "src/components/BaseTimePicker/BaseTimePicker.tsx"
+              }
+            ]
+          },
+          "formResetRoot": {
+            "name": "formResetRoot",
+            "required": false,
+            "type": {
+              "name": "Document | ShadowRoot | undefined"
+            },
+            "description": "Native tree containing the input before its first ref in a hidden subtree. Defaults to document.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTimePickerProps",
+              "fileName": "src/components/BaseTimePicker/BaseTimePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTimePickerProps",
+                "fileName": "src/components/BaseTimePicker/BaseTimePicker.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS class applied to the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTimePickerProps",
+              "fileName": "src/components/BaseTimePicker/BaseTimePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTimePickerProps",
+                "fileName": "src/components/BaseTimePicker/BaseTimePicker.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "Inline styles applied to the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTimePickerProps",
+              "fileName": "src/components/BaseTimePicker/BaseTimePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTimePickerProps",
+                "fileName": "src/components/BaseTimePicker/BaseTimePicker.tsx"
+              }
+            ]
+          },
+          "popupPortalTarget": {
+            "name": "popupPortalTarget",
+            "required": false,
+            "type": {
+              "name": "HTMLElement"
+            },
+            "description": "Portal target for the chooser within the input's tree and enclosing modal scope.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTimePickerProps",
+              "fileName": "src/components/BaseTimePicker/BaseTimePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTimePickerProps",
+                "fileName": "src/components/BaseTimePicker/BaseTimePicker.tsx"
+              }
+            ]
+          },
+          "popupDescription": {
+            "name": "popupDescription",
+            "required": false,
+            "type": {
+              "name": "() => ReactNode"
+            },
+            "description": "Help or validation feedback rendered inside the chooser and describing its dialog.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTimePickerProps",
+              "fileName": "src/components/BaseTimePicker/BaseTimePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTimePickerProps",
+                "fileName": "src/components/BaseTimePicker/BaseTimePicker.tsx"
+              }
+            ]
+          },
+          "aria-label": {
+            "name": "aria-label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Accessible label for the time input.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTimePickerProps",
+              "fileName": "src/components/BaseTimePicker/BaseTimePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTimePickerProps",
+                "fileName": "src/components/BaseTimePicker/BaseTimePicker.tsx"
+              }
+            ]
+          },
+          "aria-labelledby": {
+            "name": "aria-labelledby",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "ID of element labelling the time input.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTimePickerProps",
+              "fileName": "src/components/BaseTimePicker/BaseTimePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTimePickerProps",
+                "fileName": "src/components/BaseTimePicker/BaseTimePicker.tsx"
+              }
+            ]
+          },
+          "aria-describedby": {
+            "name": "aria-describedby",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "ID of element describing the time input.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTimePickerProps",
+              "fileName": "src/components/BaseTimePicker/BaseTimePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTimePickerProps",
+                "fileName": "src/components/BaseTimePicker/BaseTimePicker.tsx"
+              }
+            ]
+          },
+          "aria-invalid": {
+            "name": "aria-invalid",
+            "required": false,
+            "type": {
+              "name": "boolean | \"true\" | \"false\" | \"grammar\" | \"spelling\" | undefined"
+            },
+            "description": "Error state.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTimePickerProps",
+              "fileName": "src/components/BaseTimePicker/BaseTimePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTimePickerProps",
+                "fileName": "src/components/BaseTimePicker/BaseTimePicker.tsx"
+              }
+            ]
+          },
+          "onHoverStart": {
+            "name": "onHoverStart",
+            "required": false,
+            "type": {
+              "name": "(e: HoverEvent) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTimePickerProps",
+              "fileName": "src/components/BaseTimePicker/BaseTimePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTimePickerProps",
+                "fileName": "src/components/BaseTimePicker/BaseTimePicker.tsx"
+              }
+            ]
+          },
+          "onHoverEnd": {
+            "name": "onHoverEnd",
+            "required": false,
+            "type": {
+              "name": "(e: HoverEvent) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTimePickerProps",
+              "fileName": "src/components/BaseTimePicker/BaseTimePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTimePickerProps",
+                "fileName": "src/components/BaseTimePicker/BaseTimePicker.tsx"
+              }
+            ]
+          },
+          "onHoverChange": {
+            "name": "onHoverChange",
+            "required": false,
+            "type": {
+              "name": "(isHovering: boolean) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTimePickerProps",
+              "fileName": "src/components/BaseTimePicker/BaseTimePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTimePickerProps",
+                "fileName": "src/components/BaseTimePicker/BaseTimePicker.tsx"
+              }
+            ]
+          },
+          "onFocusChange": {
+            "name": "onFocusChange",
+            "required": false,
+            "type": {
+              "name": "(isFocused: boolean) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTimePickerProps",
+              "fileName": "src/components/BaseTimePicker/BaseTimePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTimePickerProps",
+                "fileName": "src/components/BaseTimePicker/BaseTimePicker.tsx"
+              }
+            ]
+          },
+          "onFocusVisibleChange": {
+            "name": "onFocusVisibleChange",
+            "required": false,
+            "type": {
+              "name": "(isFocusVisible: boolean) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTimePickerProps",
+              "fileName": "src/components/BaseTimePicker/BaseTimePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTimePickerProps",
+                "fileName": "src/components/BaseTimePicker/BaseTimePicker.tsx"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLInputElement> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/utilities/forwardRef/index.ts"
+              }
+            ]
+          },
+          "key": {
+            "name": "key",
+            "required": false,
+            "type": {
+              "name": "Key | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Attributes",
+              "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Attributes",
+                "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "value": {
+          "name": "value",
+          "description": "Selected time as HH:mm or HH:mm:ss string. Controlled mode.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "defaultValue": {
+          "name": "defaultValue",
+          "description": "Initial uncontrolled value and current native reset default.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "onChange": {
+          "name": "onChange",
+          "description": "Called when the selected time changes.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(time: string) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(time: string) => void"
+            }
+          }
+        },
+        "min": {
+          "name": "min",
+          "description": "Minimum selectable time (HH:mm or HH:mm:ss).",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "max": {
+          "name": "max",
+          "description": "Maximum selectable time (HH:mm or HH:mm:ss).",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "step": {
+          "name": "step",
+          "description": "Step in seconds for the time input.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "60"
+            }
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "description": "Whether the picker is disabled.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "readOnly": {
+          "name": "readOnly",
+          "description": "Whether the picker is read-only.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "required": {
+          "name": "required",
+          "description": "Whether the picker is required.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "name": {
+          "name": "name",
+          "description": "Input name attribute.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "id": {
+          "name": "id",
+          "description": "HTML `id` attribute.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "formResetRoot": {
+          "name": "formResetRoot",
+          "description": "Native tree containing the input before its first ref in a hidden subtree. Defaults to document.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Document | ShadowRoot | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Document | ShadowRoot | undefined"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "CSS class applied to the root element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "Inline styles applied to the root element.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "popupPortalTarget": {
+          "name": "popupPortalTarget",
+          "description": "Portal target for the chooser within the input's tree and enclosing modal scope.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "HTMLElement"
+          },
+          "table": {
+            "type": {
+              "summary": "HTMLElement"
+            }
+          }
+        },
+        "popupDescription": {
+          "name": "popupDescription",
+          "description": "Help or validation feedback rendered inside the chooser and describing its dialog.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "() => ReactNode"
+            }
+          }
+        },
+        "aria-label": {
+          "name": "aria-label",
+          "description": "Accessible label for the time input.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-labelledby": {
+          "name": "aria-labelledby",
+          "description": "ID of element labelling the time input.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-describedby": {
+          "name": "aria-describedby",
+          "description": "ID of element describing the time input.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-invalid": {
+          "name": "aria-invalid",
+          "description": "Error state.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "boolean | \"true\" | \"false\" | \"grammar\" | \"spelling\" | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean | \"true\" | \"false\" | \"grammar\" | \"spelling\" | undefined"
+            }
+          }
+        },
+        "onHoverStart": {
+          "name": "onHoverStart",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(e: HoverEvent) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(e: HoverEvent) => void"
+            }
+          }
+        },
+        "onHoverEnd": {
+          "name": "onHoverEnd",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(e: HoverEvent) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(e: HoverEvent) => void"
+            }
+          }
+        },
+        "onHoverChange": {
+          "name": "onHoverChange",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(isHovering: boolean) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(isHovering: boolean) => void"
+            }
+          }
+        },
+        "onFocusChange": {
+          "name": "onFocusChange",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(isFocused: boolean) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(isFocused: boolean) => void"
+            }
+          }
+        },
+        "onFocusVisibleChange": {
+          "name": "onFocusVisibleChange",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(isFocusVisible: boolean) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(isFocusVisible: boolean) => void"
+            }
+          }
+        },
+        "ref": {
+          "name": "ref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLInputElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLInputElement> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

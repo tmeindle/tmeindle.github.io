@@ -1,0 +1,70 @@
+{
+  "components": {
+    "components-gridlayout": {
+      "id": "components-gridlayout",
+      "name": "GridLayout",
+      "path": "./src/components/GridLayout/stories/GridLayout.stories.tsx",
+      "import": "import {\n  Button,\n  Card,\n  FlexLayout,\n  GridLayout,\n  GridLayoutItem,\n  Heading,\n  Statistic,\n  Text,\n} from 'ui-components';",
+      "stories": {
+        "components-gridlayout--default": {
+          "id": "components-gridlayout--default",
+          "name": "Default",
+          "snippet": "const Default = () => <GridLayout columns={2} gap=\"md\">\n  <Metrics />\n</GridLayout>;",
+          "template": [
+            "const Default = () => <GridLayout",
+            {
+              "kind": "attr",
+              "arg": "columns",
+              "text": " columns={2}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "gap",
+              "text": " gap=\"md\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "columns",
+                "gap",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">\n  <Metrics />\n</GridLayout>;"
+          ]
+        },
+        "components-gridlayout--responsive": {
+          "id": "components-gridlayout--responsive",
+          "name": "Responsive",
+          "snippet": "const Responsive = () => <ResponsiveMetrics />;",
+          "template": [
+            "const Responsive = () => <ResponsiveMetrics />;"
+          ]
+        },
+        "components-gridlayout--explicit-tracks": {
+          "id": "components-gridlayout--explicit-tracks",
+          "name": "Explicit Tracks",
+          "snippet": "const ExplicitTracks = () => (\n  <GridLayout columns=\"minmax(0, 1fr) minmax(0, 2fr)\" rows=\"auto auto\" rowGap=\"md\" columnGap=\"sm\" align=\"baseline\">\n    <Text variant=\"muted\">Owner</Text>\n    <Text weight=\"medium\">Design team</Text>\n    <Text variant=\"muted\">Project</Text>\n    <Text weight=\"medium\">Component catalogue</Text>\n  </GridLayout>\n);",
+          "template": [
+            "const ExplicitTracks = () => (\n  <GridLayout columns=\"minmax(0, 1fr) minmax(0, 2fr)\" rows=\"auto auto\" rowGap=\"md\" columnGap=\"sm\" align=\"baseline\">\n    <Text variant=\"muted\">Owner</Text>\n    <Text weight=\"medium\">Design team</Text>\n    <Text variant=\"muted\">Project</Text>\n    <Text weight=\"medium\">Component catalogue</Text>\n  </GridLayout>\n);"
+          ]
+        },
+        "components-gridlayout--spanning-items": {
+          "id": "components-gridlayout--spanning-items",
+          "name": "Spanning Items",
+          "snippet": "const SpanningItems = () => (\n  <GridLayout columns={2} gap=\"sm\">\n    <GridLayoutItem columnSpan={2}>\n      <Heading level={2} size=\"h4\">\n        Release overview\n      </Heading>\n    </GridLayoutItem>\n    <GridLayoutItem rowStart={2} rowSpan={2} columnStart={1}>\n      <Card aria-label=\"Release\" variant=\"filled\" style={{ height: '100%' }}>\n        <FlexLayout direction=\"column\" gap=\"sm\">\n          <Text weight=\"semibold\">October release</Text>\n          <Text>Review the remaining work before publishing.</Text>\n        </FlexLayout>\n      </Card>\n    </GridLayoutItem>\n    <Card aria-label=\"Completed\">\n      <Statistic label={() => 'Completed'} value={() => '18'} />\n    </Card>\n    <Card aria-label=\"Open\">\n      <Statistic label={() => 'Open'} value={() => '4'} />\n    </Card>\n  </GridLayout>\n);",
+          "template": [
+            "const SpanningItems = () => (\n  <GridLayout columns={2} gap=\"sm\">\n    <GridLayoutItem columnSpan={2}>\n      <Heading level={2} size=\"h4\">\n        Release overview\n      </Heading>\n    </GridLayoutItem>\n    <GridLayoutItem rowStart={2} rowSpan={2} columnStart={1}>\n      <Card aria-label=\"Release\" variant=\"filled\" style={{ height: '100%' }}>\n        <FlexLayout direction=\"column\" gap=\"sm\">\n          <Text weight=\"semibold\">October release</Text>\n          <Text>Review the remaining work before publishing.</Text>\n        </FlexLayout>\n      </Card>\n    </GridLayoutItem>\n    <Card aria-label=\"Completed\">\n      <Statistic label={() => 'Completed'} value={() => '18'} />\n    </Card>\n    <Card aria-label=\"Open\">\n      <Statistic label={() => 'Open'} value={() => '4'} />\n    </Card>\n  </GridLayout>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

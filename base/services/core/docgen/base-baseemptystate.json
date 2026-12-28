@@ -1,0 +1,495 @@
+{
+  "components": {
+    "base-baseemptystate": {
+      "id": "base-baseemptystate",
+      "path": "./src/components/BaseEmptyState/stories/BaseEmptyState.stories.tsx",
+      "name": "BaseEmptyState",
+      "description": "Unstyled empty-state primitive.\n\nRenders a `<section>` element intended for zero-data / no-result displays.\nSlots: illustration, heading, description, action — all render functions\nfollowing the library's slot convention.\n\nThe component exposes polite, atomic status semantics without moving focus.\nKeep the status container mounted before updating its message for live updates;\ninitial-mount speech delivery depends on the browser and assistive technology.",
+      "jsDocTags": {
+        "see": [
+          "./docs/adr/018-emptystate.md",
+          "../../../../ui-components/stories/accessibility/Announcements.stories.tsx",
+          "../../../docs/accessibility-testing.md"
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "BaseEmptyState",
+        "exportName": "BaseEmptyState",
+        "filePath": "src/components/BaseEmptyState/BaseEmptyState.tsx",
+        "props": {
+          "illustration": {
+            "name": "illustration",
+            "required": false,
+            "type": {
+              "name": "() => ReactNode"
+            },
+            "description": "Illustration above the heading. Direct null/undefined/boolean/empty-string results omit the slot wrapper.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseEmptyStateProps",
+              "fileName": "src/components/BaseEmptyState/BaseEmptyState.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseEmptyStateProps",
+                "fileName": "src/components/BaseEmptyState/BaseEmptyState.tsx"
+              }
+            ]
+          },
+          "heading": {
+            "name": "heading",
+            "required": false,
+            "type": {
+              "name": "() => ReactNode"
+            },
+            "description": "Heading content; direct empty results omit its wrapper. Callers choose semantic heading markup.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseEmptyStateProps",
+              "fileName": "src/components/BaseEmptyState/BaseEmptyState.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseEmptyStateProps",
+                "fileName": "src/components/BaseEmptyState/BaseEmptyState.tsx"
+              }
+            ]
+          },
+          "description": {
+            "name": "description",
+            "required": false,
+            "type": {
+              "name": "() => ReactNode"
+            },
+            "description": "Description below the heading; direct empty results omit its wrapper.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseEmptyStateProps",
+              "fileName": "src/components/BaseEmptyState/BaseEmptyState.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseEmptyStateProps",
+                "fileName": "src/components/BaseEmptyState/BaseEmptyState.tsx"
+              }
+            ]
+          },
+          "action": {
+            "name": "action",
+            "required": false,
+            "type": {
+              "name": "() => ReactNode"
+            },
+            "description": "Recovery buttons/links below the description; direct empty results omit its wrapper.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseEmptyStateProps",
+              "fileName": "src/components/BaseEmptyState/BaseEmptyState.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseEmptyStateProps",
+                "fileName": "src/components/BaseEmptyState/BaseEmptyState.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS class applied to the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseEmptyStateProps",
+              "fileName": "src/components/BaseEmptyState/BaseEmptyState.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseEmptyStateProps",
+                "fileName": "src/components/BaseEmptyState/BaseEmptyState.tsx"
+              }
+            ]
+          },
+          "illustrationClassName": {
+            "name": "illustrationClassName",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS class applied to the illustration wrapper.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseEmptyStateProps",
+              "fileName": "src/components/BaseEmptyState/BaseEmptyState.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseEmptyStateProps",
+                "fileName": "src/components/BaseEmptyState/BaseEmptyState.tsx"
+              }
+            ]
+          },
+          "headingClassName": {
+            "name": "headingClassName",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS class applied to the heading wrapper.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseEmptyStateProps",
+              "fileName": "src/components/BaseEmptyState/BaseEmptyState.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseEmptyStateProps",
+                "fileName": "src/components/BaseEmptyState/BaseEmptyState.tsx"
+              }
+            ]
+          },
+          "descriptionClassName": {
+            "name": "descriptionClassName",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS class applied to the description wrapper.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseEmptyStateProps",
+              "fileName": "src/components/BaseEmptyState/BaseEmptyState.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseEmptyStateProps",
+                "fileName": "src/components/BaseEmptyState/BaseEmptyState.tsx"
+              }
+            ]
+          },
+          "actionClassName": {
+            "name": "actionClassName",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS class applied to the action wrapper.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseEmptyStateProps",
+              "fileName": "src/components/BaseEmptyState/BaseEmptyState.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseEmptyStateProps",
+                "fileName": "src/components/BaseEmptyState/BaseEmptyState.tsx"
+              }
+            ]
+          },
+          "id": {
+            "name": "id",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "HTML `id` attribute.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseEmptyStateProps",
+              "fileName": "src/components/BaseEmptyState/BaseEmptyState.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseEmptyStateProps",
+                "fileName": "src/components/BaseEmptyState/BaseEmptyState.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "Inline styles applied to the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseEmptyStateProps",
+              "fileName": "src/components/BaseEmptyState/BaseEmptyState.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseEmptyStateProps",
+                "fileName": "src/components/BaseEmptyState/BaseEmptyState.tsx"
+              }
+            ]
+          },
+          "aria-label": {
+            "name": "aria-label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Accessible label for the empty state region.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseEmptyStateProps",
+              "fileName": "src/components/BaseEmptyState/BaseEmptyState.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseEmptyStateProps",
+                "fileName": "src/components/BaseEmptyState/BaseEmptyState.tsx"
+              }
+            ]
+          },
+          "aria-labelledby": {
+            "name": "aria-labelledby",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "ID of element labelling the empty state region.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseEmptyStateProps",
+              "fileName": "src/components/BaseEmptyState/BaseEmptyState.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseEmptyStateProps",
+                "fileName": "src/components/BaseEmptyState/BaseEmptyState.tsx"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLElement> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/utilities/forwardRef/index.ts"
+              }
+            ]
+          },
+          "key": {
+            "name": "key",
+            "required": false,
+            "type": {
+              "name": "Key | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Attributes",
+              "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Attributes",
+                "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "illustration": {
+          "name": "illustration",
+          "description": "Illustration above the heading. Direct null/undefined/boolean/empty-string results omit the slot wrapper.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "() => ReactNode"
+            }
+          }
+        },
+        "heading": {
+          "name": "heading",
+          "description": "Heading content; direct empty results omit its wrapper. Callers choose semantic heading markup.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "() => ReactNode"
+            }
+          }
+        },
+        "description": {
+          "name": "description",
+          "description": "Description below the heading; direct empty results omit its wrapper.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "() => ReactNode"
+            }
+          }
+        },
+        "action": {
+          "name": "action",
+          "description": "Recovery buttons/links below the description; direct empty results omit its wrapper.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "() => ReactNode"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "CSS class applied to the root element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "illustrationClassName": {
+          "name": "illustrationClassName",
+          "description": "CSS class applied to the illustration wrapper.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "headingClassName": {
+          "name": "headingClassName",
+          "description": "CSS class applied to the heading wrapper.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "descriptionClassName": {
+          "name": "descriptionClassName",
+          "description": "CSS class applied to the description wrapper.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "actionClassName": {
+          "name": "actionClassName",
+          "description": "CSS class applied to the action wrapper.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "id": {
+          "name": "id",
+          "description": "HTML `id` attribute.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "Inline styles applied to the root element.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "aria-label": {
+          "name": "aria-label",
+          "description": "Accessible label for the empty state region.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-labelledby": {
+          "name": "aria-labelledby",
+          "description": "ID of element labelling the empty state region.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "ref": {
+          "name": "ref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLElement> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

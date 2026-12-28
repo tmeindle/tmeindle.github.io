@@ -1,0 +1,488 @@
+{
+  "components": {
+    "components-loadingindicator": {
+      "id": "components-loadingindicator",
+      "name": "LoadingIndicator",
+      "path": "./src/components/LoadingIndicator/stories/LoadingIndicator.stories.tsx",
+      "import": "import { Example, ExampleGrid, Link, LoadingIndicator } from 'ui-components';",
+      "stories": {
+        "components-loadingindicator--showcase": {
+          "id": "components-loadingindicator--showcase",
+          "name": "Indicator sizes",
+          "snippet": "const Showcase = () => (\n  <ExampleGrid>\n    {([...sizes, 'xl'] as const).map((size) => (\n      <Example key={size} title={exampleLabel(size)}>\n        <LoadingIndicator size={size} decorative />\n      </Example>\n    ))}\n  </ExampleGrid>\n);",
+          "template": [
+            "const Showcase = () => (\n  <ExampleGrid>\n    {([...sizes, 'xl'] as const).map((size) => (\n      <Example key={size} title={exampleLabel(size)}>\n        <LoadingIndicator size={size} decorative />\n      </Example>\n    ))}\n  </ExampleGrid>\n);"
+          ]
+        },
+        "components-loadingindicator--default": {
+          "id": "components-loadingindicator--default",
+          "name": "Default",
+          "snippet": "const Default = () => <LoadingIndicator label=\"Loading…\" size=\"md\" />;",
+          "template": [
+            "const Default = () => <LoadingIndicator",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Loading…\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"md\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "size"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-loadingindicator--with-description": {
+          "id": "components-loadingindicator--with-description",
+          "name": "With Description",
+          "snippet": "const WithDescription = () => (\n  <LoadingIndicator\n    label=\"Fetching data…\"\n    size=\"md\"\n    description={() => 'Please wait while we load your content'}\n  />\n);",
+          "template": [
+            "const WithDescription = () => (\n  <LoadingIndicator",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Fetching data…\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"md\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n    description={() => 'Please wait while we load your content'}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "size",
+                "description"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-loadingindicator--small": {
+          "id": "components-loadingindicator--small",
+          "name": "Small",
+          "snippet": "const Small = () => <LoadingIndicator label=\"Loading…\" size=\"sm\" />;",
+          "template": [
+            "const Small = () => <LoadingIndicator",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Loading…\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"sm\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "size"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-loadingindicator--medium": {
+          "id": "components-loadingindicator--medium",
+          "name": "Medium",
+          "snippet": "const Medium = () => <LoadingIndicator label=\"Loading…\" size=\"md\" />;",
+          "template": [
+            "const Medium = () => <LoadingIndicator",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Loading…\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"md\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "size"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-loadingindicator--large": {
+          "id": "components-loadingindicator--large",
+          "name": "Large",
+          "snippet": "const Large = () => <LoadingIndicator label=\"Loading…\" size=\"lg\" />;",
+          "template": [
+            "const Large = () => <LoadingIndicator",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Loading…\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"lg\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "size"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-loadingindicator--extra-large": {
+          "id": "components-loadingindicator--extra-large",
+          "name": "Extra Large",
+          "snippet": "const ExtraLarge = () => <LoadingIndicator label=\"Loading…\" size=\"xl\" />;",
+          "template": [
+            "const ExtraLarge = () => <LoadingIndicator",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Loading…\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"xl\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "size"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-loadingindicator--full-page-loading": {
+          "id": "components-loadingindicator--full-page-loading",
+          "name": "Full Page Loading",
+          "snippet": "const FullPageLoading = () => <div\n  style={{\n    display: 'flex',\n    alignItems: 'center',\n    justifyContent: 'center',\n    minHeight: '400px',\n    backgroundColor: 'var(--ui-color-background)',\n    borderRadius: 'var(--ui-radius-md)',\n  }}\n>\n  <LoadingIndicator\n    label=\"Loading your dashboard…\"\n    size=\"xl\"\n    description={() => 'Initializing all components and fetching your data'}\n  />\n</div>;",
+          "template": [
+            "const FullPageLoading = () => <div\n  style={{\n    display: 'flex',\n    alignItems: 'center',\n    justifyContent: 'center',\n    minHeight: '400px',\n    backgroundColor: 'var(--ui-color-background)',\n    borderRadius: 'var(--ui-radius-md)',\n  }}\n>\n  <LoadingIndicator",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Loading your dashboard…\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"xl\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n    description={() => 'Initializing all components and fetching your data'}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "size",
+                "description"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</div>;"
+          ]
+        },
+        "components-loadingindicator--card-loading": {
+          "id": "components-loadingindicator--card-loading",
+          "name": "In a Card",
+          "snippet": "const CardLoading = () => <div\n  style={{\n    backgroundColor: 'var(--ui-color-surface)',\n    border: `1px solid var(--ui-color-border)`,\n    borderRadius: 'var(--ui-radius-md)',\n    padding: '24px',\n    maxWidth: '300px',\n  }}\n>\n  <h3 style={{ marginTop: 0, marginBottom: '16px', fontSize: '16px' }}>User Profile</h3>\n  <div\n    style={{\n      display: 'flex',\n      justifyContent: 'center',\n      minHeight: '200px',\n      alignItems: 'center',\n    }}\n  >\n    <LoadingIndicator\n      label=\"Fetching user data…\"\n      size=\"md\"\n      description={() => 'Loading profile information'}\n    />\n  </div>\n</div>;",
+          "template": [
+            "const CardLoading = () => <div\n  style={{\n    backgroundColor: 'var(--ui-color-surface)',\n    border: `1px solid var(--ui-color-border)`,\n    borderRadius: 'var(--ui-radius-md)',\n    padding: '24px',\n    maxWidth: '300px',\n  }}\n>\n  <h3 style={{ marginTop: 0, marginBottom: '16px', fontSize: '16px' }}>User Profile</h3>\n  <div\n    style={{\n      display: 'flex',\n      justifyContent: 'center',\n      minHeight: '200px',\n      alignItems: 'center',\n    }}\n  >\n    <LoadingIndicator",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n      label=\"Fetching user data…\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n      size=\"md\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n      description={() => 'Loading profile information'}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "size",
+                "description"
+              ],
+              "separator": "\n      ",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n    />\n  </div>\n</div>;"
+          ]
+        },
+        "components-loadingindicator--inline-small": {
+          "id": "components-loadingindicator--inline-small",
+          "name": "Inline (Small)",
+          "snippet": "const InlineSmall = (args) => <div role=\"status\" style={{ display: 'inline-flex', alignItems: 'center', gap: '0.5rem', fontSize: '14px' }}>\n  {args.label ?? 'Saving…'} <LoadingIndicator\n    label=\"Saving…\"\n    size=\"sm\"\n    decorative\n  />\n</div>;",
+          "template": [
+            "const InlineSmall = (args) => <div role=\"status\" style={{ display: 'inline-flex', alignItems: 'center', gap: '0.5rem', fontSize: '14px' }}>\n  {args.label ?? 'Saving…'} <LoadingIndicator",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Saving…\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"sm\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "decorative",
+              "text": "\n    decorative",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "size",
+                "decorative"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</div>;"
+          ]
+        },
+        "components-loadingindicator--multiple-loaders": {
+          "id": "components-loadingindicator--multiple-loaders",
+          "name": "Multiple Loaders",
+          "snippet": "const MultipleLoaders = () => (\n  <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '16px' }}>\n    <div style={{ padding: '16px', border: '1px solid var(--ui-color-border)', textAlign: 'center' }}>\n      <LoadingIndicator label=\"Loading feature A…\" size=\"sm\" />\n      <p style={{ margin: '8px 0 0 0', fontSize: '12px' }}>Feature A</p>\n    </div>\n    <div style={{ padding: '16px', border: '1px solid var(--ui-color-border)', textAlign: 'center' }}>\n      <LoadingIndicator label=\"Loading feature B…\" size=\"sm\" />\n      <p style={{ margin: '8px 0 0 0', fontSize: '12px' }}>Feature B</p>\n    </div>\n    <div style={{ padding: '16px', border: '1px solid var(--ui-color-border)', textAlign: 'center' }}>\n      <LoadingIndicator label=\"Loading feature C…\" size=\"sm\" />\n      <p style={{ margin: '8px 0 0 0', fontSize: '12px' }}>Feature C</p>\n    </div>\n  </div>\n);",
+          "template": [
+            "const MultipleLoaders = () => (\n  <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '16px' }}>\n    <div style={{ padding: '16px', border: '1px solid var(--ui-color-border)', textAlign: 'center' }}>\n      <LoadingIndicator label=\"Loading feature A…\" size=\"sm\" />\n      <p style={{ margin: '8px 0 0 0', fontSize: '12px' }}>Feature A</p>\n    </div>\n    <div style={{ padding: '16px', border: '1px solid var(--ui-color-border)', textAlign: 'center' }}>\n      <LoadingIndicator label=\"Loading feature B…\" size=\"sm\" />\n      <p style={{ margin: '8px 0 0 0', fontSize: '12px' }}>Feature B</p>\n    </div>\n    <div style={{ padding: '16px', border: '1px solid var(--ui-color-border)', textAlign: 'center' }}>\n      <LoadingIndicator label=\"Loading feature C…\" size=\"sm\" />\n      <p style={{ margin: '8px 0 0 0', fontSize: '12px' }}>Feature C</p>\n    </div>\n  </div>\n);"
+          ]
+        },
+        "components-loadingindicator--decorative": {
+          "id": "components-loadingindicator--decorative",
+          "name": "Decorative (Separate Status)",
+          "snippet": "const Decorative = (args) => <div>\n  <p role=\"status\" style={{ marginBlock: 0, marginBottom: '12px' }}>\n    {args.label ?? 'Loading content'}\n  </p>\n  <section\n    aria-busy=\"true\"\n    aria-labelledby=\"loading-content-heading\"\n    style={{\n      display: 'flex',\n      alignItems: 'center',\n      justifyContent: 'center',\n      flexDirection: 'column',\n      minHeight: '200px',\n      backgroundColor: 'var(--ui-color-surface-sunken)',\n      borderRadius: 'var(--ui-radius-md)',\n    }}\n  >\n    <h3 id=\"loading-content-heading\" style={{ margin: 0 }}>\n      Report content\n    </h3>\n    <LoadingIndicator\n      label=\"Loading…\"\n      size=\"md\"\n      description={() => (\n        <>\n          Waiting for the report. <Link href=\"#loading-content-heading\">Report loading help</Link>\n        </>\n      )}\n      decorative\n    />\n  </section>\n</div>;",
+          "template": [
+            "const Decorative = (args) => <div>\n  <p role=\"status\" style={{ marginBlock: 0, marginBottom: '12px' }}>\n    {args.label ?? 'Loading content'}\n  </p>\n  <section\n    aria-busy=\"true\"\n    aria-labelledby=\"loading-content-heading\"\n    style={{\n      display: 'flex',\n      alignItems: 'center',\n      justifyContent: 'center',\n      flexDirection: 'column',\n      minHeight: '200px',\n      backgroundColor: 'var(--ui-color-surface-sunken)',\n      borderRadius: 'var(--ui-radius-md)',\n    }}\n  >\n    <h3 id=\"loading-content-heading\" style={{ margin: 0 }}>\n      Report content\n    </h3>\n    <LoadingIndicator",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n      label=\"Loading…\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n      size=\"md\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n      description={() => (\n        <>\n          Waiting for the report. <Link href=\"#loading-content-heading\">Report loading help</Link>\n        </>\n      )}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "decorative",
+                "label",
+                "size",
+                "description"
+              ],
+              "separator": "\n      ",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      decorative\n    />\n  </section>\n</div>;"
+          ]
+        },
+        "components-loadingindicator--screen-reader-test": {
+          "id": "components-loadingindicator--screen-reader-test",
+          "name": "Screen Reader Announcement",
+          "snippet": "const ScreenReaderTest = () => <div style={{ padding: '24px' }}>\n  <p style={{ marginTop: 0, marginBottom: '16px' }}>\n    Try using a screen reader to experience the accessibility features:\n  </p>\n  <ul style={{ marginTop: 0, marginBottom: '24px' }}>\n    <li>The status region has an accessible loading label</li>\n    <li>Description text is visible and available when reading the region</li>\n    <li>Use Accessibility / Announcements to check dynamic updates and record actual speech</li>\n  </ul>\n  <div\n    style={{\n      display: 'flex',\n      justifyContent: 'center',\n      minHeight: '250px',\n      alignItems: 'center',\n      backgroundColor: 'var(--ui-color-surface)',\n      borderRadius: 'var(--ui-radius-md)',\n    }}\n  >\n    <LoadingIndicator\n      label=\"Uploading files to the server. This may take several minutes depending on file size.\"\n      size=\"md\"\n      description={() => 'Do not close this page or navigate away.'}\n    />\n  </div>\n</div>;",
+          "template": [
+            "const ScreenReaderTest = () => <div style={{ padding: '24px' }}>\n  <p style={{ marginTop: 0, marginBottom: '16px' }}>\n    Try using a screen reader to experience the accessibility features:\n  </p>\n  <ul style={{ marginTop: 0, marginBottom: '24px' }}>\n    <li>The status region has an accessible loading label</li>\n    <li>Description text is visible and available when reading the region</li>\n    <li>Use Accessibility / Announcements to check dynamic updates and record actual speech</li>\n  </ul>\n  <div\n    style={{\n      display: 'flex',\n      justifyContent: 'center',\n      minHeight: '250px',\n      alignItems: 'center',\n      backgroundColor: 'var(--ui-color-surface)',\n      borderRadius: 'var(--ui-radius-md)',\n    }}\n  >\n    <LoadingIndicator",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n      label=\"Uploading files to the server. This may take several minutes depending on file size.\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n      size=\"md\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n      description={() => 'Do not close this page or navigate away.'}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "size",
+                "description"
+              ],
+              "separator": "\n      ",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n    />\n  </div>\n</div>;"
+          ]
+        },
+        "components-loadingindicator--light-mode": {
+          "id": "components-loadingindicator--light-mode",
+          "name": "Light Mode",
+          "snippet": "const LightMode = () => <LoadingIndicator label=\"Loading…\" size=\"md\" />;",
+          "template": [
+            "const LightMode = () => <LoadingIndicator",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Loading…\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"md\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "size"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-loadingindicator--dark-mode": {
+          "id": "components-loadingindicator--dark-mode",
+          "name": "Dark Mode",
+          "snippet": "const DarkMode = () => <LoadingIndicator label=\"Loading…\" size=\"md\" />;",
+          "template": [
+            "const DarkMode = () => <LoadingIndicator",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Loading…\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"md\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "size"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

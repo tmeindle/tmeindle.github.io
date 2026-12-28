@@ -1,0 +1,471 @@
+{
+  "components": {
+    "components-badge": {
+      "id": "components-badge",
+      "name": "Badge",
+      "path": "./src/components/Badge/stories/Badge.stories.tsx",
+      "import": "import { Badge, Button, ExampleMatrix } from 'ui-components';",
+      "stories": {
+        "components-badge--showcase": {
+          "id": "components-badge--showcase",
+          "name": "Variants and sizes",
+          "snippet": "const Showcase = () => (\n  <ExampleMatrix\n    label=\"Badge comparison\"\n    rowHeading=\"Variant\"\n    rows={['default', 'info', 'success', 'warning', 'danger'] as const}\n    columns={sizes}\n    cell={(variant, size) => (\n      <Badge variant={variant} size={size}>\n        {{ default: 'Draft', info: 'Scheduled', success: 'Ready', warning: 'In review', danger: 'Blocked' }[variant]}\n      </Badge>\n    )}\n  />\n);",
+          "template": [
+            "const Showcase = () => (\n  <ExampleMatrix\n    label=\"Badge comparison\"\n    rowHeading=\"Variant\"\n    rows={['default', 'info', 'success', 'warning', 'danger'] as const}\n    columns={sizes}\n    cell={(variant, size) => (\n      <Badge variant={variant} size={size}>\n        {{ default: 'Draft', info: 'Scheduled', success: 'Ready', warning: 'In review', danger: 'Blocked' }[variant]}\n      </Badge>\n    )}\n  />\n);"
+          ]
+        },
+        "components-badge--default": {
+          "id": "components-badge--default",
+          "name": "Default",
+          "snippet": "const Default = () => <Badge variant=\"default\">3</Badge>;",
+          "template": [
+            "const Default = () => <Badge",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"default\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "3"
+            },
+            "</Badge>;"
+          ]
+        },
+        "components-badge--info": {
+          "id": "components-badge--info",
+          "name": "Info",
+          "snippet": "const Info = () => <Badge variant=\"info\">New</Badge>;",
+          "template": [
+            "const Info = () => <Badge",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"info\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "New"
+            },
+            "</Badge>;"
+          ]
+        },
+        "components-badge--success": {
+          "id": "components-badge--success",
+          "name": "Success",
+          "snippet": "const Success = () => <Badge variant=\"success\" aria-label=\"Complete\">✓</Badge>;",
+          "template": [
+            "const Success = () => <Badge",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"success\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Complete\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "aria-label",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "✓"
+            },
+            "</Badge>;"
+          ]
+        },
+        "components-badge--warning": {
+          "id": "components-badge--warning",
+          "name": "Warning",
+          "snippet": "const Warning = () => <Badge variant=\"warning\" aria-label=\"Warning\">!</Badge>;",
+          "template": [
+            "const Warning = () => <Badge",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"warning\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Warning\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "aria-label",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "!"
+            },
+            "</Badge>;"
+          ]
+        },
+        "components-badge--danger": {
+          "id": "components-badge--danger",
+          "name": "Danger",
+          "snippet": "const Danger = () => <Badge variant=\"danger\">99+</Badge>;",
+          "template": [
+            "const Danger = () => <Badge",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"danger\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "99+"
+            },
+            "</Badge>;"
+          ]
+        },
+        "components-badge--small": {
+          "id": "components-badge--small",
+          "name": "Small",
+          "snippet": "const Small = () => <Badge size=\"sm\">2</Badge>;",
+          "template": [
+            "const Small = () => <Badge",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"sm\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "size",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "2"
+            },
+            "</Badge>;"
+          ]
+        },
+        "components-badge--medium": {
+          "id": "components-badge--medium",
+          "name": "Medium",
+          "snippet": "const Medium = () => <Badge size=\"md\">5</Badge>;",
+          "template": [
+            "const Medium = () => <Badge",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"md\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "size",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "5"
+            },
+            "</Badge>;"
+          ]
+        },
+        "components-badge--large": {
+          "id": "components-badge--large",
+          "name": "Large",
+          "snippet": "const Large = () => <Badge size=\"lg\">12</Badge>;",
+          "template": [
+            "const Large = () => <Badge",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"lg\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "size",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "12"
+            },
+            "</Badge>;"
+          ]
+        },
+        "components-badge--dot-default": {
+          "id": "components-badge--dot-default",
+          "name": "Dot (default)",
+          "snippet": "function DotDefault() {\n  return (\n    <div>\n      <Badge dot variant=\"default\" aria-label={ariaLabel}>5</Badge> <span aria-hidden=\"true\">{ariaLabel}</span>\n    </div>\n  );\n}",
+          "template": [
+            "function DotDefault() {\n  return (\n    <div>\n      <Badge",
+            {
+              "kind": "attr",
+              "arg": "dot",
+              "text": " dot",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"default\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "dot",
+                "variant",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " aria-label={ariaLabel}>",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "5"
+            },
+            "</Badge> <span aria-hidden=\"true\">{ariaLabel}</span>\n    </div>\n  );\n}"
+          ],
+          "description": "Dot badge renders as a small colored circle with no content.\nColor-coded meaning also needs visible text or another non-color cue.\nEach example shows its accessible label as visible text, hidden from the\naccessibility tree so the dot supplies the name once. Every dot variant uses\nCanvasText in forced colors, while the text preserves the status distinction."
+        },
+        "components-badge--dot-success": {
+          "id": "components-badge--dot-success",
+          "name": "Dot (success)",
+          "snippet": "function DotSuccess() {\n  return (\n    <div>\n      <Badge dot variant=\"success\" aria-label={ariaLabel}>5</Badge> <span aria-hidden=\"true\">{ariaLabel}</span>\n    </div>\n  );\n}",
+          "template": [
+            "function DotSuccess() {\n  return (\n    <div>\n      <Badge",
+            {
+              "kind": "attr",
+              "arg": "dot",
+              "text": " dot",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"success\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "dot",
+                "variant",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " aria-label={ariaLabel}>",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "5"
+            },
+            "</Badge> <span aria-hidden=\"true\">{ariaLabel}</span>\n    </div>\n  );\n}"
+          ]
+        },
+        "components-badge--dot-danger": {
+          "id": "components-badge--dot-danger",
+          "name": "Dot (danger)",
+          "snippet": "function DotDanger() {\n  return (\n    <div>\n      <Badge dot variant=\"danger\" aria-label={ariaLabel}>5</Badge> <span aria-hidden=\"true\">{ariaLabel}</span>\n    </div>\n  );\n}",
+          "template": [
+            "function DotDanger() {\n  return (\n    <div>\n      <Badge",
+            {
+              "kind": "attr",
+              "arg": "dot",
+              "text": " dot",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"danger\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "dot",
+                "variant",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " aria-label={ariaLabel}>",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "5"
+            },
+            "</Badge> <span aria-hidden=\"true\">{ariaLabel}</span>\n    </div>\n  );\n}"
+          ]
+        },
+        "components-badge--live-badge": {
+          "id": "components-badge--live-badge",
+          "name": "Live region (role=status)",
+          "snippet": "const LiveBadge = () => <LiveBadgeDemo />;",
+          "template": [
+            "const LiveBadge = () => <LiveBadgeDemo />;"
+          ],
+          "description": "Badge with `role=\"status\"` for announcing dynamic count updates."
+        },
+        "components-badge--light-mode": {
+          "id": "components-badge--light-mode",
+          "name": "Light Mode",
+          "snippet": "const LightMode = () => <Badge>5</Badge>;",
+          "template": [
+            "const LightMode = () => <Badge",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "5"
+            },
+            "</Badge>;"
+          ]
+        },
+        "components-badge--dark-mode": {
+          "id": "components-badge--dark-mode",
+          "name": "Dark Mode",
+          "snippet": "const DarkMode = () => <Badge>5</Badge>;",
+          "template": [
+            "const DarkMode = () => <Badge",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "5"
+            },
+            "</Badge>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,1 @@
+"use strict";(globalThis.rspackChunkui_components||=[]).push([["2p"],{"../ui-theme/dist/variables-js/colors.js"(r,o,a){a.d(o,{},{G:"var(--ui-color-background)",IS:"var(--ui-color-surface-sunken)",UQ:"var(--ui-color-text-secondary)",_3:"var(--ui-color-text-primary)",o:"var(--ui-color-border)",oL:"var(--ui-color-surface-elevated)",z:"var(--ui-color-surface)"})}}]);

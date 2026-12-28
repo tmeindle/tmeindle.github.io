@@ -1,0 +1,139 @@
+{
+  "components": {
+    "landmarks-complementary": {
+      "id": "landmarks-complementary",
+      "name": "Complementary",
+      "path": "./src/landmarks/Complementary/stories/Complementary.stories.tsx",
+      "import": "import {\n  Checkbox,\n  Complementary,\n  Disclosure,\n  ExampleGrid,\n  FlexLayout,\n  Label,\n  LandmarkExample,\n  Link,\n} from 'ui-components';",
+      "stories": {
+        "landmarks-complementary--showcase": {
+          "id": "landmarks-complementary--showcase",
+          "name": "Sidebar and inline variants",
+          "snippet": "const Showcase = () => (\n  <ExampleGrid>\n    <LandmarkExample title=\"Sidebar\">\n      <Complementary label=\"Shipment filters\" variant=\"sidebar\">\n        <h4>Shipment filters</h4>\n        <ShipmentFilter />\n      </Complementary>\n    </LandmarkExample>\n    <LandmarkExample title=\"Inline\">\n      <Complementary label=\"Shipping help\" variant=\"inline\">\n        <h4>Shipping help</h4>\n        <Disclosure trigger={() => 'When do orders ship?'}>\n          <p>Pickup is at 15:00 on business days.</p>\n        </Disclosure>\n      </Complementary>\n    </LandmarkExample>\n  </ExampleGrid>\n);",
+          "template": [
+            "const Showcase = () => (\n  <ExampleGrid>\n    <LandmarkExample title=\"Sidebar\">\n      <Complementary label=\"Shipment filters\" variant=\"sidebar\">\n        <h4>Shipment filters</h4>\n        <ShipmentFilter />\n      </Complementary>\n    </LandmarkExample>\n    <LandmarkExample title=\"Inline\">\n      <Complementary label=\"Shipping help\" variant=\"inline\">\n        <h4>Shipping help</h4>\n        <Disclosure trigger={() => 'When do orders ship?'}>\n          <p>Pickup is at 15:00 on business days.</p>\n        </Disclosure>\n      </Complementary>\n    </LandmarkExample>\n  </ExampleGrid>\n);"
+          ]
+        },
+        "landmarks-complementary--default": {
+          "id": "landmarks-complementary--default",
+          "name": "Default",
+          "snippet": "const Default = () => <Complementary label=\"Related content\">\n  <h3 style={{ margin: '0 0 12px' }}>Related Articles</h3>\n  <ul style={{ margin: 0, paddingLeft: '20px' }}>\n    <li>\n      <Link href=\"/getting-started\">Getting Started Guide</Link>\n    </li>\n    <li>\n      <Link href=\"/best-practices\">Best Practices</Link>\n    </li>\n    <li>\n      <Link href=\"/advanced\">Advanced Topics</Link>\n    </li>\n  </ul>\n</Complementary>;",
+          "template": [
+            "const Default = () => <Complementary",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Related content\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">\n  <h3 style={{ margin: '0 0 12px' }}>Related Articles</h3>\n  <ul style={{ margin: 0, paddingLeft: '20px' }}>\n    <li>\n      <Link href=\"/getting-started\">Getting Started Guide</Link>\n    </li>\n    <li>\n      <Link href=\"/best-practices\">Best Practices</Link>\n    </li>\n    <li>\n      <Link href=\"/advanced\">Advanced Topics</Link>\n    </li>\n  </ul>\n</Complementary>;"
+          ]
+        },
+        "landmarks-complementary--sidebar": {
+          "id": "landmarks-complementary--sidebar",
+          "name": "Sidebar",
+          "snippet": "const Sidebar = () => <SidebarTemplate\n  label=\"Page navigation\"\n  variant=\"sidebar\"\n/>;",
+          "template": [
+            "const Sidebar = () => <SidebarTemplate",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n  label=\"Page navigation\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n  variant=\"sidebar\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "variant"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "landmarks-complementary--inline": {
+          "id": "landmarks-complementary--inline",
+          "name": "Inline",
+          "snippet": "const Inline = () => <div style={{ maxWidth: '600px' }}>\n  <p>Regular paragraph text here explaining a concept...</p>\n  <Complementary label=\"Note\" variant=\"inline\">\n    <strong style={{ display: 'block', marginBottom: '8px' }}>💡 Pro Tip</strong>\n    <p style={{ margin: 0 }}>\n      This is an inline callout with supplementary information that&apos;s related to but not part of the main\n      content.\n    </p>\n  </Complementary>\n  <p>More content continues after the callout...</p>\n</div>;",
+          "template": [
+            "const Inline = () => <div style={{ maxWidth: '600px' }}>\n  <p>Regular paragraph text here explaining a concept...</p>\n  <Complementary",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Note\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"inline\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "variant",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">\n    <strong style={{ display: 'block', marginBottom: '8px' }}>💡 Pro Tip</strong>\n    <p style={{ margin: 0 }}>\n      This is an inline callout with supplementary information that&apos;s related to but not part of the main\n      content.\n    </p>\n  </Complementary>\n  <p>More content continues after the callout...</p>\n</div>;"
+          ]
+        },
+        "landmarks-complementary--custom-styled": {
+          "id": "landmarks-complementary--custom-styled",
+          "name": "Custom Styled",
+          "snippet": "const CustomStyled = () => <Complementary\n  label=\"Advertisement\"\n  style={{\n    '--landmark-complementary-width': '300px',\n    '--landmark-complementary-bg': '#fff8e1',\n    '--landmark-complementary-color': '#111827',\n    '--landmark-complementary-border': '2px solid #ffc107',\n  }}\n>\n  <h3 style={{ margin: '0 0 8px', color: '#a14d00' }}>Sponsored</h3>\n  <p style={{ margin: 0 }}>Custom styled complementary content.</p>\n</Complementary>;",
+          "template": [
+            "const CustomStyled = () => <Complementary",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n  label=\"Advertisement\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "style",
+                "label",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n  style={{\n    '--landmark-complementary-width': '300px',\n    '--landmark-complementary-bg': '#fff8e1',\n    '--landmark-complementary-color': '#111827',\n    '--landmark-complementary-border': '2px solid #ffc107',\n  }}\n>\n  <h3 style={{ margin: '0 0 8px', color: '#a14d00' }}>Sponsored</h3>\n  <p style={{ margin: 0 }}>Custom styled complementary content.</p>\n</Complementary>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

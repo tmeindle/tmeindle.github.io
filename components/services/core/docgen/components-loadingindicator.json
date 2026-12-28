@@ -1,0 +1,272 @@
+{
+  "components": {
+    "components-loadingindicator": {
+      "id": "components-loadingindicator",
+      "path": "./src/components/LoadingIndicator/stories/LoadingIndicator.stories.tsx",
+      "name": "LoadingIndicator",
+      "description": "An accessible loading indicator (spinner) that can be used in various contexts\nsuch as buttons, screens, cards, etc.\n\nARIA Compliance:\n- Supplies a named polite status region for the loading state\n- Includes aria-label for context (e.g., \"Loading content…\")\n- Spinner visual is marked aria-hidden (the role=\"status\" communicates the state)\n- Decorative mode suppresses duplicate status semantics while preserving meaningful description content\n- aria-busy alone does not provide a readable loading message",
+      "jsDocTags": {
+        "example": [
+          "// In a full-page loading state\n<LoadingIndicator label=\"Loading content…\" size=\"lg\" />",
+          "// In a card\n<div className=\"card\">\n  <LoadingIndicator label=\"Fetching data…\" description={() => 'Please wait while we load your information'} />\n</div>",
+          "// With a separate status outside the busy content\n<div>\n  <p role=\"status\">Loading report</p>\n  <section aria-labelledby=\"report-heading\" aria-busy=\"true\">\n    <h2 id=\"report-heading\">Report</h2>\n    <LoadingIndicator decorative />\n  </section>\n</div>"
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "LoadingIndicator",
+        "exportName": "LoadingIndicator",
+        "filePath": "src/components/LoadingIndicator/LoadingIndicator.tsx",
+        "props": {
+          "label": {
+            "name": "label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Accessible name for the loading status; unused when decorative.",
+            "defaultValue": {
+              "value": "'Loading…'"
+            },
+            "parent": {
+              "name": "LoadingIndicatorProps",
+              "fileName": "src/components/LoadingIndicator/LoadingIndicator.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LoadingIndicatorProps",
+                "fileName": "src/components/LoadingIndicator/LoadingIndicator.tsx"
+              }
+            ]
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"sm\" | \"md\" | \"lg\" | \"xl\"",
+              "value": [
+                {
+                  "value": "\"sm\""
+                },
+                {
+                  "value": "\"md\""
+                },
+                {
+                  "value": "\"lg\""
+                },
+                {
+                  "value": "\"xl\""
+                }
+              ]
+            },
+            "description": "Size of the spinner.",
+            "defaultValue": {
+              "value": "'md'"
+            },
+            "parent": {
+              "name": "LoadingIndicatorProps",
+              "fileName": "src/components/LoadingIndicator/LoadingIndicator.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LoadingIndicatorProps",
+                "fileName": "src/components/LoadingIndicator/LoadingIndicator.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Custom CSS class name.",
+            "defaultValue": null,
+            "parent": {
+              "name": "LoadingIndicatorProps",
+              "fileName": "src/components/LoadingIndicator/LoadingIndicator.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LoadingIndicatorProps",
+                "fileName": "src/components/LoadingIndicator/LoadingIndicator.tsx"
+              }
+            ]
+          },
+          "description": {
+            "name": "description",
+            "required": false,
+            "type": {
+              "name": "() => ReactNode"
+            },
+            "description": "Optional description below the spinner, exposed and interactive in either mode.",
+            "defaultValue": null,
+            "parent": {
+              "name": "LoadingIndicatorProps",
+              "fileName": "src/components/LoadingIndicator/LoadingIndicator.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LoadingIndicatorProps",
+                "fileName": "src/components/LoadingIndicator/LoadingIndicator.tsx"
+              }
+            ]
+          },
+          "decorative": {
+            "name": "decorative",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Suppresses the indicator's status role and label when a separate readable loading status is provided.\nThe spinner remains hidden from accessibility APIs; supplied description content remains exposed.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "LoadingIndicatorProps",
+              "fileName": "src/components/LoadingIndicator/LoadingIndicator.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LoadingIndicatorProps",
+                "fileName": "src/components/LoadingIndicator/LoadingIndicator.tsx"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLDivElement> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../ui-base/src/utilities/forwardRef/index.ts"
+              }
+            ]
+          },
+          "key": {
+            "name": "key",
+            "required": false,
+            "type": {
+              "name": "Key | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Attributes",
+              "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Attributes",
+                "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "label": {
+          "name": "label",
+          "description": "Accessible name for the loading status; unused when decorative.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'Loading…'"
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "Size of the spinner.",
+          "type": {
+            "required": false,
+            "raw": "\"sm\" | \"md\" | \"lg\" | \"xl\"",
+            "name": "enum",
+            "value": [
+              "sm",
+              "md",
+              "lg",
+              "xl"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"sm\" | \"md\" | \"lg\" | \"xl\""
+            },
+            "defaultValue": {
+              "summary": "'md'"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "Custom CSS class name.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "description": {
+          "name": "description",
+          "description": "Optional description below the spinner, exposed and interactive in either mode.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "() => ReactNode"
+            }
+          }
+        },
+        "decorative": {
+          "name": "decorative",
+          "description": "Suppresses the indicator's status role and label when a separate readable loading status is provided.\nThe spinner remains hidden from accessibility APIs; supplied description content remains exposed.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "ref": {
+          "name": "ref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLDivElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLDivElement> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

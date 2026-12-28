@@ -1,0 +1,116 @@
+{
+  "components": {
+    "components-flexlayout": {
+      "id": "components-flexlayout",
+      "name": "FlexLayout",
+      "path": "./src/components/FlexLayout/stories/FlexLayout.stories.tsx",
+      "import": "import { Badge, Button, Card, FlexLayout, Heading, Text } from 'ui-components';",
+      "stories": {
+        "components-flexlayout--default": {
+          "id": "components-flexlayout--default",
+          "name": "Default",
+          "snippet": "const Default = () => <FlexLayout direction=\"row\" align=\"center\" gap=\"sm\" wrap>\n  <Badge variant=\"success\">Published</Badge>\n  <Badge variant=\"info\">In review</Badge>\n  <Badge>Draft</Badge>\n</FlexLayout>;",
+          "template": [
+            "const Default = () => <FlexLayout",
+            {
+              "kind": "attr",
+              "arg": "direction",
+              "text": " direction=\"row\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "align",
+              "text": " align=\"center\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "gap",
+              "text": " gap=\"sm\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "wrap",
+              "text": " wrap",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "direction",
+                "align",
+                "gap",
+                "wrap",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">\n  <Badge variant=\"success\">Published</Badge>\n  <Badge variant=\"info\">In review</Badge>\n  <Badge>Draft</Badge>\n</FlexLayout>;"
+          ]
+        },
+        "components-flexlayout--nested-actions": {
+          "id": "components-flexlayout--nested-actions",
+          "name": "Nested Actions",
+          "snippet": "const NestedActions = () => <ProjectActions />;",
+          "template": [
+            "const NestedActions = () => <ProjectActions />;"
+          ]
+        },
+        "components-flexlayout--inline": {
+          "id": "components-flexlayout--inline",
+          "name": "Inline",
+          "snippet": "const Inline = () => <FlexLayout inline align=\"center\" gap=\"xs\">\n  <Text weight=\"medium\">Build status</Text>\n  <Badge variant=\"success\">Passed</Badge>\n</FlexLayout>;",
+          "template": [
+            "const Inline = () => <FlexLayout",
+            {
+              "kind": "attr",
+              "arg": "inline",
+              "text": " inline",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "align",
+              "text": " align=\"center\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "gap",
+              "text": " gap=\"xs\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "inline",
+                "align",
+                "gap",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">\n  <Text weight=\"medium\">Build status</Text>\n  <Badge variant=\"success\">Passed</Badge>\n</FlexLayout>;"
+          ]
+        },
+        "components-flexlayout--density-and-wrapping": {
+          "id": "components-flexlayout--density-and-wrapping",
+          "name": "Density And Wrapping",
+          "snippet": "const DensityAndWrapping = () => (\n  <FlexLayout direction=\"column\" gap=\"xl\" style={{ maxInlineSize: '26rem' }}>\n    {(['condensed', 'standard', 'spacious'] as const).map((density) => (\n      <FlexLayout key={density} direction=\"column\" data-density={density} gap=\"xs\">\n        <Text weight=\"semibold\">{density}</Text>\n        <FlexLayout columnGap=\"md\" rowGap=\"xs\" wrap>\n          {['Planning', 'Design', 'Development', 'Review', 'Testing', 'Launch'].map((stage) => (\n            <Badge key={stage} variant=\"info\">\n              {stage}\n            </Badge>\n          ))}\n        </FlexLayout>\n      </FlexLayout>\n    ))}\n  </FlexLayout>\n);",
+          "template": [
+            "const DensityAndWrapping = () => (\n  <FlexLayout direction=\"column\" gap=\"xl\" style={{ maxInlineSize: '26rem' }}>\n    {(['condensed', 'standard', 'spacious'] as const).map((density) => (\n      <FlexLayout key={density} direction=\"column\" data-density={density} gap=\"xs\">\n        <Text weight=\"semibold\">{density}</Text>\n        <FlexLayout columnGap=\"md\" rowGap=\"xs\" wrap>\n          {['Planning', 'Design', 'Development', 'Review', 'Testing', 'Launch'].map((stage) => (\n            <Badge key={stage} variant=\"info\">\n              {stage}\n            </Badge>\n          ))}\n        </FlexLayout>\n      </FlexLayout>\n    ))}\n  </FlexLayout>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

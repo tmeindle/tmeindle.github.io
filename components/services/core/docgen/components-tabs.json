@@ -1,0 +1,609 @@
+{
+  "components": {
+    "components-tabs": {
+      "id": "components-tabs",
+      "path": "./src/components/Tabs/stories/Tabs.stories.tsx",
+      "name": "Tabs",
+      "description": "Styled tabs component built on top of `BaseTabs`.\n\nProvides visual theming (underline and pill variants, three sizes) via CSS\nshared semantic theme values. All ARIA and keyboard behaviour\nis delegated to `BaseTabs`.",
+      "jsDocTags": {
+        "example": [
+          "```tsx\nconst [tab, setTab] = useState('profile');\n\n<Tabs\n  items={[\n    { value: 'profile', label: () => 'Profile' },\n    { value: 'settings', label: () => 'Settings' },\n  ]}\n  value={tab}\n  onChange={setTab}\n/>\n```"
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "Tabs",
+        "exportName": "Tabs",
+        "filePath": "src/components/Tabs/Tabs.tsx",
+        "props": {
+          "variant": {
+            "name": "variant",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"underline\" | \"pill\"",
+              "value": [
+                {
+                  "value": "\"underline\""
+                },
+                {
+                  "value": "\"pill\""
+                }
+              ]
+            },
+            "description": "Visual style of the tab list.\n- `'underline'` (default): classic tabbed interface with a bottom-border indicator.\n- `'pill'`: tabs are pill-shaped on a surface track.",
+            "defaultValue": {
+              "value": "'underline'"
+            },
+            "parent": {
+              "name": "TabsProps",
+              "fileName": "src/components/Tabs/Tabs.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TabsProps",
+                "fileName": "src/components/Tabs/Tabs.tsx"
+              }
+            ]
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"sm\" | \"md\" | \"lg\"",
+              "value": [
+                {
+                  "value": "\"sm\""
+                },
+                {
+                  "value": "\"md\""
+                },
+                {
+                  "value": "\"lg\""
+                }
+              ]
+            },
+            "description": "Controls font size and padding of the tabs.",
+            "defaultValue": {
+              "value": "'md'"
+            },
+            "parent": {
+              "name": "TabsProps",
+              "fileName": "src/components/Tabs/Tabs.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TabsProps",
+                "fileName": "src/components/Tabs/Tabs.tsx"
+              }
+            ]
+          },
+          "items": {
+            "name": "items",
+            "required": true,
+            "type": {
+              "name": "BaseTabItem[]",
+              "element": {
+                "name": "BaseTabItem"
+              }
+            },
+            "description": "Tab definitions in display order.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTabsProps",
+              "fileName": "../ui-base/src/components/BaseTabs/BaseTabs.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTabsProps",
+                "fileName": "../ui-base/src/components/BaseTabs/BaseTabs.tsx"
+              }
+            ]
+          },
+          "value": {
+            "name": "value",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Controlled selected value.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTabsProps",
+              "fileName": "../ui-base/src/components/BaseTabs/BaseTabs.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTabsProps",
+                "fileName": "../ui-base/src/components/BaseTabs/BaseTabs.tsx"
+              }
+            ]
+          },
+          "defaultValue": {
+            "name": "defaultValue",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Initial selected value (uncontrolled).\nDefaults to the first non-disabled tab when omitted.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTabsProps",
+              "fileName": "../ui-base/src/components/BaseTabs/BaseTabs.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTabsProps",
+                "fileName": "../ui-base/src/components/BaseTabs/BaseTabs.tsx"
+              }
+            ]
+          },
+          "onChange": {
+            "name": "onChange",
+            "required": false,
+            "type": {
+              "name": "(value: string) => void"
+            },
+            "description": "Called when the selected tab changes.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTabsProps",
+              "fileName": "../ui-base/src/components/BaseTabs/BaseTabs.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTabsProps",
+                "fileName": "../ui-base/src/components/BaseTabs/BaseTabs.tsx"
+              }
+            ]
+          },
+          "disabled": {
+            "name": "disabled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Disables all tabs.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTabsProps",
+              "fileName": "../ui-base/src/components/BaseTabs/BaseTabs.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTabsProps",
+                "fileName": "../ui-base/src/components/BaseTabs/BaseTabs.tsx"
+              }
+            ]
+          },
+          "orientation": {
+            "name": "orientation",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"horizontal\" | \"vertical\"",
+              "value": [
+                {
+                  "value": "\"horizontal\""
+                },
+                {
+                  "value": "\"vertical\""
+                }
+              ]
+            },
+            "description": "Tablist orientation.\n- `'horizontal'` (default): Left/Right Arrow keys follow the rendered direction.\n- `'vertical'`: Up/Down Arrow keys navigate.",
+            "defaultValue": {
+              "value": "'horizontal'"
+            },
+            "parent": {
+              "name": "BaseTabsProps",
+              "fileName": "../ui-base/src/components/BaseTabs/BaseTabs.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTabsProps",
+                "fileName": "../ui-base/src/components/BaseTabs/BaseTabs.tsx"
+              }
+            ]
+          },
+          "activation": {
+            "name": "activation",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"auto\" | \"manual\"",
+              "value": [
+                {
+                  "value": "\"auto\""
+                },
+                {
+                  "value": "\"manual\""
+                }
+              ]
+            },
+            "description": "Whether tabs activate automatically when they receive arrow-key focus (`'auto'`)\nor require an explicit Space or Enter press (`'manual'`).\n\nAuto-activation is recommended when tab panel content loads instantly.\nManual activation avoids unwanted transitions when panels have latency.\nSpace selects on native key release; Enter selects through the button's\nnative click. Blur, disabling and removal can cancel a held Space press.\nThe available selected tab stays in the page tab sequence; an unavailable\nselected host lends entry to the first available tab without selecting it.\nIn manual mode, native Tab/Shift+Tab can revisit the entry before exiting.",
+            "defaultValue": {
+              "value": "'auto'"
+            },
+            "parent": {
+              "name": "BaseTabsProps",
+              "fileName": "../ui-base/src/components/BaseTabs/BaseTabs.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTabsProps",
+                "fileName": "../ui-base/src/components/BaseTabs/BaseTabs.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS class appended to the tablist container.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTabsProps",
+              "fileName": "../ui-base/src/components/BaseTabs/BaseTabs.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTabsProps",
+                "fileName": "../ui-base/src/components/BaseTabs/BaseTabs.tsx"
+              }
+            ]
+          },
+          "tabClassName": {
+            "name": "tabClassName",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS class appended to every tab button.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTabsProps",
+              "fileName": "../ui-base/src/components/BaseTabs/BaseTabs.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTabsProps",
+                "fileName": "../ui-base/src/components/BaseTabs/BaseTabs.tsx"
+              }
+            ]
+          },
+          "id": {
+            "name": "id",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "HTML `id` for the tablist element.\n\nPass the same id to `getBaseTabId` to derive tab button ids for panel\n`aria-labelledby` associations.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTabsProps",
+              "fileName": "../ui-base/src/components/BaseTabs/BaseTabs.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTabsProps",
+                "fileName": "../ui-base/src/components/BaseTabs/BaseTabs.tsx"
+              }
+            ]
+          },
+          "aria-label": {
+            "name": "aria-label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Accessible label for the tablist when no visible label is present.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTabsProps",
+              "fileName": "../ui-base/src/components/BaseTabs/BaseTabs.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTabsProps",
+                "fileName": "../ui-base/src/components/BaseTabs/BaseTabs.tsx"
+              }
+            ]
+          },
+          "aria-labelledby": {
+            "name": "aria-labelledby",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "References a visible element that labels the tablist.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTabsProps",
+              "fileName": "../ui-base/src/components/BaseTabs/BaseTabs.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTabsProps",
+                "fileName": "../ui-base/src/components/BaseTabs/BaseTabs.tsx"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLDivElement> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../ui-base/src/utilities/forwardRef/index.ts"
+              }
+            ]
+          },
+          "key": {
+            "name": "key",
+            "required": false,
+            "type": {
+              "name": "Key | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Attributes",
+              "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Attributes",
+                "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "variant": {
+          "name": "variant",
+          "description": "Visual style of the tab list.\n- `'underline'` (default): classic tabbed interface with a bottom-border indicator.\n- `'pill'`: tabs are pill-shaped on a surface track.",
+          "type": {
+            "required": false,
+            "raw": "\"underline\" | \"pill\"",
+            "name": "enum",
+            "value": [
+              "underline",
+              "pill"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"underline\" | \"pill\""
+            },
+            "defaultValue": {
+              "summary": "'underline'"
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "Controls font size and padding of the tabs.",
+          "type": {
+            "required": false,
+            "raw": "\"sm\" | \"md\" | \"lg\"",
+            "name": "enum",
+            "value": [
+              "sm",
+              "md",
+              "lg"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"sm\" | \"md\" | \"lg\""
+            },
+            "defaultValue": {
+              "summary": "'md'"
+            }
+          }
+        },
+        "items": {
+          "name": "items",
+          "description": "Tab definitions in display order.",
+          "type": {
+            "required": true,
+            "raw": "BaseTabItem[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "BaseTabItem"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "BaseTabItem[]"
+            }
+          }
+        },
+        "value": {
+          "name": "value",
+          "description": "Controlled selected value.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "defaultValue": {
+          "name": "defaultValue",
+          "description": "Initial selected value (uncontrolled).\nDefaults to the first non-disabled tab when omitted.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "onChange": {
+          "name": "onChange",
+          "description": "Called when the selected tab changes.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(value: string) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(value: string) => void"
+            }
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "description": "Disables all tabs.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "orientation": {
+          "name": "orientation",
+          "description": "Tablist orientation.\n- `'horizontal'` (default): Left/Right Arrow keys follow the rendered direction.\n- `'vertical'`: Up/Down Arrow keys navigate.",
+          "type": {
+            "required": false,
+            "raw": "\"horizontal\" | \"vertical\"",
+            "name": "enum",
+            "value": [
+              "horizontal",
+              "vertical"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"horizontal\" | \"vertical\""
+            },
+            "defaultValue": {
+              "summary": "'horizontal'"
+            }
+          }
+        },
+        "activation": {
+          "name": "activation",
+          "description": "Whether tabs activate automatically when they receive arrow-key focus (`'auto'`)\nor require an explicit Space or Enter press (`'manual'`).\n\nAuto-activation is recommended when tab panel content loads instantly.\nManual activation avoids unwanted transitions when panels have latency.\nSpace selects on native key release; Enter selects through the button's\nnative click. Blur, disabling and removal can cancel a held Space press.\nThe available selected tab stays in the page tab sequence; an unavailable\nselected host lends entry to the first available tab without selecting it.\nIn manual mode, native Tab/Shift+Tab can revisit the entry before exiting.",
+          "type": {
+            "required": false,
+            "raw": "\"auto\" | \"manual\"",
+            "name": "enum",
+            "value": [
+              "auto",
+              "manual"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"auto\" | \"manual\""
+            },
+            "defaultValue": {
+              "summary": "'auto'"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "CSS class appended to the tablist container.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "tabClassName": {
+          "name": "tabClassName",
+          "description": "CSS class appended to every tab button.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "id": {
+          "name": "id",
+          "description": "HTML `id` for the tablist element.\n\nPass the same id to `getBaseTabId` to derive tab button ids for panel\n`aria-labelledby` associations.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-label": {
+          "name": "aria-label",
+          "description": "Accessible label for the tablist when no visible label is present.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-labelledby": {
+          "name": "aria-labelledby",
+          "description": "References a visible element that labels the tablist.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "ref": {
+          "name": "ref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLDivElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLDivElement> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

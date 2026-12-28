@@ -1,0 +1,570 @@
+{
+  "components": {
+    "base-basesteptracker": {
+      "id": "base-basesteptracker",
+      "name": "BaseStepTracker",
+      "path": "./src/components/BaseStepTracker/stories/BaseStepTracker.stories.tsx",
+      "import": "import { BaseStepTracker } from 'ui-base';",
+      "stories": {
+        "base-basesteptracker--default": {
+          "id": "base-basesteptracker--default",
+          "name": "Default",
+          "snippet": "const Default = () => <StepTrackerPreview\n  steps={[\n    { value: 'account', label: () => 'Account' },\n    { value: 'personal', label: () => 'Personal Info' },\n    { value: 'payment', label: () => 'Payment' },\n    { value: 'confirm', label: () => 'Confirm Order' },\n  ]}\n  currentStep=\"personal\"\n  completedSteps={['account']}\n  clickable={false}\n  orientation=\"horizontal\"\n  aria-label=\"Checkout\"\n/>;",
+          "template": [
+            "const Default = () => <StepTrackerPreview",
+            {
+              "kind": "attr",
+              "arg": "steps",
+              "text": "\n  steps={[\n    { value: 'account', label: () => 'Account' },\n    { value: 'personal', label: () => 'Personal Info' },\n    { value: 'payment', label: () => 'Payment' },\n    { value: 'confirm', label: () => 'Confirm Order' },\n  ]}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "currentStep",
+              "text": "\n  currentStep=\"personal\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "completedSteps",
+              "text": "\n  completedSteps={['account']}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "clickable",
+              "text": "\n  clickable={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "orientation",
+              "text": "\n  orientation=\"horizontal\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Checkout\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "steps",
+                "currentStep",
+                "completedSteps",
+                "clickable",
+                "orientation",
+                "aria-label"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ],
+          "description": "Default state: step 1 completed, step 2 current, steps 3–4 upcoming."
+        },
+        "base-basesteptracker--with-descriptions": {
+          "id": "base-basesteptracker--with-descriptions",
+          "name": "With Descriptions",
+          "snippet": "const WithDescriptions = () => <StepTrackerPreview\n  steps={[\n    { value: 'account', label: () => 'Account', description: () => 'Create your account' },\n    { value: 'personal', label: () => 'Personal Info', description: () => 'Tell us about you' },\n    { value: 'payment', label: () => 'Payment', description: () => 'Add payment details' },\n    { value: 'confirm', label: () => 'Confirm Order', description: () => 'Review and submit' },\n  ]}\n  currentStep=\"personal\"\n  completedSteps={['account']}\n  clickable={false}\n  orientation=\"horizontal\"\n  aria-label=\"Checkout\"\n/>;",
+          "template": [
+            "const WithDescriptions = () => <StepTrackerPreview",
+            {
+              "kind": "attr",
+              "arg": "steps",
+              "text": "\n  steps={[\n    { value: 'account', label: () => 'Account', description: () => 'Create your account' },\n    { value: 'personal', label: () => 'Personal Info', description: () => 'Tell us about you' },\n    { value: 'payment', label: () => 'Payment', description: () => 'Add payment details' },\n    { value: 'confirm', label: () => 'Confirm Order', description: () => 'Review and submit' },\n  ]}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "currentStep",
+              "text": "\n  currentStep=\"personal\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "completedSteps",
+              "text": "\n  completedSteps={['account']}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "clickable",
+              "text": "\n  clickable={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "orientation",
+              "text": "\n  orientation=\"horizontal\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Checkout\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "steps",
+                "currentStep",
+                "completedSteps",
+                "clickable",
+                "orientation",
+                "aria-label"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ],
+          "description": "With descriptions below each step label."
+        },
+        "base-basesteptracker--icon-only-labels": {
+          "id": "base-basesteptracker--icon-only-labels",
+          "name": "Icon Only Labels",
+          "snippet": "const IconOnlyLabels = () => <StepTrackerPreview\n  steps={[\n    { value: 'account', label: () => <span aria-hidden=\"true\">◆</span>, 'aria-label': 'Account setup' },\n    { value: 'personal', label: () => <span aria-hidden=\"true\">◆</span>, 'aria-label': 'Personal details' },\n    { value: 'payment', label: () => <span aria-hidden=\"true\">◆</span>, 'aria-label': 'Payment' },\n  ]}\n  currentStep=\"personal\"\n  completedSteps={['account']}\n  clickable={false}\n  orientation=\"horizontal\"\n  aria-label=\"Checkout\"\n/>;",
+          "template": [
+            "const IconOnlyLabels = () => <StepTrackerPreview",
+            {
+              "kind": "attr",
+              "arg": "steps",
+              "text": "\n  steps={[\n    { value: 'account', label: () => <span aria-hidden=\"true\">◆</span>, 'aria-label': 'Account setup' },\n    { value: 'personal', label: () => <span aria-hidden=\"true\">◆</span>, 'aria-label': 'Personal details' },\n    { value: 'payment', label: () => <span aria-hidden=\"true\">◆</span>, 'aria-label': 'Payment' },\n  ]}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "currentStep",
+              "text": "\n  currentStep=\"personal\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "completedSteps",
+              "text": "\n  completedSteps={['account']}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "clickable",
+              "text": "\n  clickable={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "orientation",
+              "text": "\n  orientation=\"horizontal\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Checkout\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "steps",
+                "currentStep",
+                "completedSteps",
+                "clickable",
+                "orientation",
+                "aria-label"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ],
+          "description": "Non-text labels keep their accessible identity in every static step state."
+        },
+        "base-basesteptracker--all-completed": {
+          "id": "base-basesteptracker--all-completed",
+          "name": "All Completed",
+          "snippet": "const AllCompleted = () => <StepTrackerPreview\n  steps={[\n    { value: 'account', label: () => 'Account' },\n    { value: 'personal', label: () => 'Personal Info' },\n    { value: 'payment', label: () => 'Payment' },\n    { value: 'confirm', label: () => 'Confirm Order' },\n  ]}\n  currentStep=\"confirm\"\n  completedSteps={['account', 'personal', 'payment']}\n  clickable={false}\n  orientation=\"horizontal\"\n  aria-label=\"Checkout\"\n/>;",
+          "template": [
+            "const AllCompleted = () => <StepTrackerPreview",
+            {
+              "kind": "attr",
+              "arg": "steps",
+              "text": "\n  steps={[\n    { value: 'account', label: () => 'Account' },\n    { value: 'personal', label: () => 'Personal Info' },\n    { value: 'payment', label: () => 'Payment' },\n    { value: 'confirm', label: () => 'Confirm Order' },\n  ]}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "currentStep",
+              "text": "\n  currentStep=\"confirm\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "completedSteps",
+              "text": "\n  completedSteps={['account', 'personal', 'payment']}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "clickable",
+              "text": "\n  clickable={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "orientation",
+              "text": "\n  orientation=\"horizontal\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Checkout\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "steps",
+                "currentStep",
+                "completedSteps",
+                "clickable",
+                "orientation",
+                "aria-label"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ],
+          "description": "All steps completed — useful for a success / review screen."
+        },
+        "base-basesteptracker--clickable": {
+          "id": "base-basesteptracker--clickable",
+          "name": "Clickable",
+          "snippet": "const Clickable = (args) => {\n  // Start a new example only when the controlled step or completion set changes.\n  const progress = JSON.stringify([args.currentStep, [...new Set(args.completedSteps)].sort()]);\n  return <ClickableTemplate\n    key={progress}\n    steps={[\n      { value: 'account', label: () => 'Account' },\n      { value: 'personal', label: () => 'Personal Info' },\n      { value: 'payment', label: () => 'Payment' },\n      { value: 'confirm', label: () => 'Confirm Order' },\n    ]}\n    currentStep=\"payment\"\n    completedSteps={['account', 'personal']}\n    clickable\n    orientation=\"horizontal\"\n    aria-label=\"Checkout\"\n  />;\n};",
+          "template": [
+            "const Clickable = (args) => {\n  // Start a new example only when the controlled step or completion set changes.\n  const progress = JSON.stringify([args.currentStep, [...new Set(args.completedSteps)].sort()]);\n  return <ClickableTemplate",
+            {
+              "kind": "attr",
+              "arg": "key",
+              "text": "\n    key={progress}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "steps",
+              "text": "\n    steps={[\n      { value: 'account', label: () => 'Account' },\n      { value: 'personal', label: () => 'Personal Info' },\n      { value: 'payment', label: () => 'Payment' },\n      { value: 'confirm', label: () => 'Confirm Order' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "currentStep",
+              "text": "\n    currentStep=\"payment\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "completedSteps",
+              "text": "\n    completedSteps={['account', 'personal']}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "clickable",
+              "text": "\n    clickable",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "orientation",
+              "text": "\n    orientation=\"horizontal\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Checkout\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "key",
+                "steps",
+                "currentStep",
+                "completedSteps",
+                "clickable",
+                "orientation",
+                "aria-label"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />;\n};"
+          ],
+          "description": "Completed steps render as buttons and fire `onStepChange` when activated.\nUse the \"Go back\" interaction to navigate to a previous step."
+        },
+        "base-basesteptracker--vertical": {
+          "id": "base-basesteptracker--vertical",
+          "name": "Vertical",
+          "snippet": "const Vertical = () => <StepTrackerPreview\n  steps={[\n    { value: 'account', label: () => 'Account' },\n    { value: 'personal', label: () => 'Personal Info' },\n    { value: 'payment', label: () => 'Payment' },\n    { value: 'confirm', label: () => 'Confirm Order' },\n  ]}\n  currentStep=\"personal\"\n  completedSteps={['account']}\n  clickable={false}\n  orientation=\"vertical\"\n  aria-label=\"Checkout (vertical)\"\n/>;",
+          "template": [
+            "const Vertical = () => <StepTrackerPreview",
+            {
+              "kind": "attr",
+              "arg": "steps",
+              "text": "\n  steps={[\n    { value: 'account', label: () => 'Account' },\n    { value: 'personal', label: () => 'Personal Info' },\n    { value: 'payment', label: () => 'Payment' },\n    { value: 'confirm', label: () => 'Confirm Order' },\n  ]}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "currentStep",
+              "text": "\n  currentStep=\"personal\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "completedSteps",
+              "text": "\n  completedSteps={['account']}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "clickable",
+              "text": "\n  clickable={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "orientation",
+              "text": "\n  orientation=\"vertical\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Checkout (vertical)\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "steps",
+                "currentStep",
+                "completedSteps",
+                "clickable",
+                "orientation",
+                "aria-label"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ],
+          "description": "Vertical layout — suited for sidebars or narrow panels."
+        },
+        "base-basesteptracker--disabled-completed-step": {
+          "id": "base-basesteptracker--disabled-completed-step",
+          "name": "Disabled Completed Step",
+          "snippet": "const DisabledCompletedStep = () => <StepTrackerPreview\n  steps={[\n    { value: 'account', label: () => 'Account', disabled: true },\n    { value: 'personal', label: () => 'Personal Info' },\n    { value: 'payment', label: () => 'Payment' },\n    { value: 'confirm', label: () => 'Confirm Order' },\n  ]}\n  currentStep=\"payment\"\n  completedSteps={['account', 'personal']}\n  clickable\n  orientation=\"horizontal\"\n  aria-label=\"Checkout\"\n/>;",
+          "template": [
+            "const DisabledCompletedStep = () => <StepTrackerPreview",
+            {
+              "kind": "attr",
+              "arg": "steps",
+              "text": "\n  steps={[\n    { value: 'account', label: () => 'Account', disabled: true },\n    { value: 'personal', label: () => 'Personal Info' },\n    { value: 'payment', label: () => 'Payment' },\n    { value: 'confirm', label: () => 'Confirm Order' },\n  ]}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "currentStep",
+              "text": "\n  currentStep=\"payment\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "completedSteps",
+              "text": "\n  completedSteps={['account', 'personal']}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "clickable",
+              "text": "\n  clickable",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "orientation",
+              "text": "\n  orientation=\"horizontal\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Checkout\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "steps",
+                "currentStep",
+                "completedSteps",
+                "clickable",
+                "orientation",
+                "aria-label"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ],
+          "description": "A step in the completed set can be individually disabled so it is not\nnavigable even when `clickable` is on."
+        },
+        "base-basesteptracker--custom-aria-label": {
+          "id": "base-basesteptracker--custom-aria-label",
+          "name": "Custom Aria Label",
+          "snippet": "const CustomAriaLabel = () => <StepTrackerPreview\n  steps={[\n    { value: 'account', label: () => 'Account' },\n    { value: 'personal', label: () => 'Personal Info' },\n    { value: 'payment', label: () => 'Payment' },\n    { value: 'confirm', label: () => 'Confirm Order' },\n  ]}\n  currentStep=\"personal\"\n  completedSteps={['account']}\n  clickable={false}\n  orientation=\"horizontal\"\n  aria-label=\"Registration progress\"\n/>;",
+          "template": [
+            "const CustomAriaLabel = () => <StepTrackerPreview",
+            {
+              "kind": "attr",
+              "arg": "steps",
+              "text": "\n  steps={[\n    { value: 'account', label: () => 'Account' },\n    { value: 'personal', label: () => 'Personal Info' },\n    { value: 'payment', label: () => 'Payment' },\n    { value: 'confirm', label: () => 'Confirm Order' },\n  ]}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "currentStep",
+              "text": "\n  currentStep=\"personal\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "completedSteps",
+              "text": "\n  completedSteps={['account']}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "clickable",
+              "text": "\n  clickable={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "orientation",
+              "text": "\n  orientation=\"horizontal\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Registration progress\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "steps",
+                "currentStep",
+                "completedSteps",
+                "clickable",
+                "orientation",
+                "aria-label"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ],
+          "description": "Custom `aria-label` for the navigation landmark."
+        },
+        "base-basesteptracker--with-aria-labelled-by": {
+          "id": "base-basesteptracker--with-aria-labelled-by",
+          "name": "With Aria Labelled By",
+          "snippet": "const WithAriaLabelledBy = () => <div style={{ padding: '2rem', background: 'var(--ui-color-background)', color: 'var(--ui-color-text-primary)' }}>\n  <h2 id=\"checkout-heading\" style={{ marginTop: 0, fontFamily: 'sans-serif', fontSize: 18 }}>\n    Checkout Progress\n  </h2>\n  <StepTrackerPreview\n    steps={[\n      { value: 'account', label: () => 'Account' },\n      { value: 'personal', label: () => 'Personal Info' },\n      { value: 'payment', label: () => 'Payment' },\n      { value: 'confirm', label: () => 'Confirm Order' },\n    ]}\n    currentStep=\"personal\"\n    completedSteps={['account']}\n    clickable={false}\n    orientation=\"horizontal\"\n    aria-label=\"Checkout\"\n    aria-labelledby=\"checkout-heading\"\n  />\n</div>;",
+          "template": [
+            "const WithAriaLabelledBy = () => <div style={{ padding: '2rem', background: 'var(--ui-color-background)', color: 'var(--ui-color-text-primary)' }}>\n  <h2 id=\"checkout-heading\" style={{ marginTop: 0, fontFamily: 'sans-serif', fontSize: 18 }}>\n    Checkout Progress\n  </h2>\n  <StepTrackerPreview",
+            {
+              "kind": "attr",
+              "arg": "steps",
+              "text": "\n    steps={[\n      { value: 'account', label: () => 'Account' },\n      { value: 'personal', label: () => 'Personal Info' },\n      { value: 'payment', label: () => 'Payment' },\n      { value: 'confirm', label: () => 'Confirm Order' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "currentStep",
+              "text": "\n    currentStep=\"personal\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "completedSteps",
+              "text": "\n    completedSteps={['account']}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "clickable",
+              "text": "\n    clickable={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "orientation",
+              "text": "\n    orientation=\"horizontal\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Checkout\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-labelledby",
+                "steps",
+                "currentStep",
+                "completedSteps",
+                "clickable",
+                "orientation",
+                "aria-label"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n    aria-labelledby=\"checkout-heading\"\n  />\n</div>;"
+          ],
+          "description": "Using `aria-labelledby` to reference a visible heading instead of `aria-label`."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

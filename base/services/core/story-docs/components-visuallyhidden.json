@@ -1,0 +1,66 @@
+{
+  "components": {
+    "components-visuallyhidden": {
+      "id": "components-visuallyhidden",
+      "name": "VisuallyHidden",
+      "path": "./src/components/VisuallyHidden/stories/VisuallyHidden.stories.tsx",
+      "import": "import { VisuallyHidden } from 'ui-base';",
+      "stories": {
+        "components-visuallyhidden--icon-button": {
+          "id": "components-visuallyhidden--icon-button",
+          "name": "Icon-only button",
+          "snippet": "const IconButton = () => <button\n  type=\"button\"\n  style={{ display: 'inline-flex', alignItems: 'center', gap: 4, padding: '8px 12px', cursor: 'pointer' }}\n>\n  {/* Using a unicode gear as a stand-in for a real icon component */}\n  <span aria-hidden>⚙️</span>\n  <VisuallyHidden>Settings</VisuallyHidden>\n</button>;",
+          "template": [
+            "const IconButton = () => <button\n  type=\"button\"\n  style={{ display: 'inline-flex', alignItems: 'center', gap: 4, padding: '8px 12px', cursor: 'pointer' }}\n>\n  {/* Using a unicode gear as a stand-in for a real icon component */}\n  <span aria-hidden>⚙️</span>\n  <VisuallyHidden",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Settings"
+            },
+            "</VisuallyHidden>\n</button>;"
+          ],
+          "description": "The default story renders `VisuallyHidden` inside a button. Sighted users see\nonly the gear icon; screen readers announce \"Settings\".\n\nInspect the rendered DOM in the \"Accessibility\" panel to confirm the text node\nis present in the accessibility tree."
+        },
+        "components-visuallyhidden--default": {
+          "id": "components-visuallyhidden--default",
+          "name": "Default (span)",
+          "snippet": "const Default = () => (\n  <VisuallyHidden>\n    This text is visually hidden but read by screen readers\n  </VisuallyHidden>\n);",
+          "template": [
+            "const Default = () => (\n  <VisuallyHidden",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    This text is visually hidden but read by screen readers",
+              "space": "\n    "
+            },
+            "\n  </VisuallyHidden>\n);"
+          ],
+          "description": "The `as` prop selects the rendered HTML element. Swap the control to `'div'`\nto see the container change from `<span>` to `<div>`."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,301 @@
+{
+  "components": {
+    "base-baselandmarks": {
+      "id": "base-baselandmarks",
+      "path": "./src/landmarks/stories/BaseLandmarks.stories.tsx",
+      "name": "BaseMain",
+      "description": "Unstyled main landmark (`<main>` with implicit `role=\"main\"`).\n\nIdentifies the primary content of the page.\n\n**Usage notes:**\n- Each page should have exactly one main landmark\n- Should be a top-level landmark\n- Is the conventional target for \"skip to main content\" links\n- Defaults to `id=\"main-content\"` and `tabIndex={-1}` for skip link support",
+      "jsDocTags": {
+        "see": [
+          "https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/main.html"
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "BaseMain",
+        "exportName": "BaseMain",
+        "filePath": "src/landmarks/BaseLandmarks.tsx",
+        "props": {
+          "id": {
+            "name": "id",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "HTML `id` attribute. Used as the target for skip links.",
+            "defaultValue": {
+              "value": "'main-content'"
+            },
+            "parent": {
+              "name": "BaseMainProps",
+              "fileName": "src/landmarks/BaseLandmarks.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseMainProps",
+                "fileName": "src/landmarks/BaseLandmarks.tsx"
+              }
+            ]
+          },
+          "tabIndex": {
+            "name": "tabIndex",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Tab index for programmatic focus (skip link support).\nSet to -1 to allow focus via skip links without adding to tab order.",
+            "defaultValue": {
+              "value": "-1"
+            },
+            "parent": {
+              "name": "BaseMainProps",
+              "fileName": "src/landmarks/BaseLandmarks.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseMainProps",
+                "fileName": "src/landmarks/BaseLandmarks.tsx"
+              }
+            ]
+          },
+          "label": {
+            "name": "label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Accessible label for the landmark (aria-label).\nUse when no visible heading exists for the landmark.\nDo NOT include the landmark role in the label (screen readers announce it).",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseLandmarkProps",
+              "fileName": "src/landmarks/BaseLandmarks.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseLandmarkProps",
+                "fileName": "src/landmarks/BaseLandmarks.tsx"
+              }
+            ]
+          },
+          "labelledBy": {
+            "name": "labelledBy",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "ID of element providing the accessible name (aria-labelledby).\nPreferred over `label` when a visible heading exists.\nCan reference multiple IDs separated by spaces for compound labels.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseLandmarkProps",
+              "fileName": "src/landmarks/BaseLandmarks.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseLandmarkProps",
+                "fileName": "src/landmarks/BaseLandmarks.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS class applied to the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseLandmarkProps",
+              "fileName": "src/landmarks/BaseLandmarks.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseLandmarkProps",
+                "fileName": "src/landmarks/BaseLandmarks.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "Inline styles.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseLandmarkProps",
+              "fileName": "src/landmarks/BaseLandmarks.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseLandmarkProps",
+                "fileName": "src/landmarks/BaseLandmarks.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Child content.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseLandmarkProps",
+              "fileName": "src/landmarks/BaseLandmarks.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseLandmarkProps",
+                "fileName": "src/landmarks/BaseLandmarks.tsx"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLElement> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/utilities/forwardRef/index.ts"
+              }
+            ]
+          }
+        },
+        "hiddenProps": [
+          {
+            "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts",
+            "types": [
+              "DOMAttributes",
+              "AriaAttributes",
+              "HTMLAttributes",
+              "Attributes"
+            ],
+            "count": 259
+          }
+        ]
+      },
+      "argTypes": {
+        "id": {
+          "name": "id",
+          "description": "HTML `id` attribute. Used as the target for skip links.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'main-content'"
+            }
+          }
+        },
+        "tabIndex": {
+          "name": "tabIndex",
+          "description": "Tab index for programmatic focus (skip link support).\nSet to -1 to allow focus via skip links without adding to tab order.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "-1"
+            }
+          }
+        },
+        "label": {
+          "name": "label",
+          "description": "Accessible label for the landmark (aria-label).\nUse when no visible heading exists for the landmark.\nDo NOT include the landmark role in the label (screen readers announce it).",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "labelledBy": {
+          "name": "labelledBy",
+          "description": "ID of element providing the accessible name (aria-labelledby).\nPreferred over `label` when a visible heading exists.\nCan reference multiple IDs separated by spaces for compound labels.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "CSS class applied to the root element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "Inline styles.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "Child content.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "ref": {
+          "name": "ref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLElement> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

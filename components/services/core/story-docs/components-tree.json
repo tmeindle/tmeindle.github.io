@@ -1,0 +1,142 @@
+{
+  "components": {
+    "components-tree": {
+      "id": "components-tree",
+      "name": "Tree",
+      "path": "./src/components/Tree/stories/Tree.stories.tsx",
+      "import": "import { Button, Example, ExampleGrid, FlexLayout, Rating, Tree } from 'ui-components';",
+      "stories": {
+        "components-tree--showcase": {
+          "id": "components-tree--showcase",
+          "name": "Browsing a file tree",
+          "snippet": "const Showcase = () => (\n  <ExampleGrid>\n    <Example title=\"Open a file\">\n      <TreeActivationExample />\n    </Example>\n    <Example title=\"Actions inside rows\">\n      <EmbeddedControlExample />\n    </Example>\n  </ExampleGrid>\n);",
+          "template": [
+            "const Showcase = () => (\n  <ExampleGrid>\n    <Example title=\"Open a file\">\n      <TreeActivationExample />\n    </Example>\n    <Example title=\"Actions inside rows\">\n      <EmbeddedControlExample />\n    </Example>\n  </ExampleGrid>\n);"
+          ]
+        },
+        "components-tree--embedded-controls": {
+          "id": "components-tree--embedded-controls",
+          "name": "Embedded Controls",
+          "snippet": "const EmbeddedControls = () => <EmbeddedControlExample />;",
+          "template": [
+            "const EmbeddedControls = () => <EmbeddedControlExample />;"
+          ]
+        },
+        "components-tree--default": {
+          "id": "components-tree--default",
+          "name": "Default",
+          "snippet": "const Default = () => <Tree items={fileTreeItems} aria-label=\"File browser\" />;",
+          "template": [
+            "const Default = () => <Tree",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items",
+                "aria-label"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " items={fileTreeItems} aria-label=\"File browser\" />;"
+          ]
+        },
+        "components-tree--default-expanded": {
+          "id": "components-tree--default-expanded",
+          "name": "Default expanded",
+          "snippet": "const DefaultExpanded = () => <Tree\n  items={fileTreeItems}\n  aria-label=\"File browser\"\n  defaultExpandedSections={{ documents: true, images: true }}\n/>;",
+          "template": [
+            "const DefaultExpanded = () => <Tree",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items",
+                "aria-label",
+                "defaultExpandedSections"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n  items={fileTreeItems}\n  aria-label=\"File browser\"\n  defaultExpandedSections={{ documents: true, images: true }}\n/>;"
+          ]
+        },
+        "components-tree--deep-nesting": {
+          "id": "components-tree--deep-nesting",
+          "name": "Deep nesting",
+          "snippet": "const DeepNesting = () => {\n  const deepItems: TreeItemConfig[] = [\n    treeItem({\n      name: 'level-1',\n      content: 'Level 1',\n      items: [\n        treeItem({\n          name: 'level-2',\n          content: 'Level 2',\n          items: [\n            treeItem({\n              name: 'level-3',\n              content: 'Level 3',\n              items: [\n                treeItem({\n                  name: 'level-4',\n                  content: 'Level 4',\n                  items: [treeItem({ name: 'leaf', content: 'Deeply nested leaf' })],\n                }),\n              ],\n            }),\n          ],\n        }),\n      ],\n    }),\n  ];\n\n  return (\n    <Tree\n      items={deepItems}\n      aria-label=\"Deep tree\"\n      defaultExpandedSections={{\n        'level-1': true,\n        'level-2': true,\n        'level-3': true,\n        'level-4': true,\n      }}\n    />\n  );\n};",
+          "template": [
+            "const DeepNesting = () => {\n  const deepItems: TreeItemConfig[] = [\n    treeItem({\n      name: 'level-1',\n      content: 'Level 1',\n      items: [\n        treeItem({\n          name: 'level-2',\n          content: 'Level 2',\n          items: [\n            treeItem({\n              name: 'level-3',\n              content: 'Level 3',\n              items: [\n                treeItem({\n                  name: 'level-4',\n                  content: 'Level 4',\n                  items: [treeItem({ name: 'leaf', content: 'Deeply nested leaf' })],\n                }),\n              ],\n            }),\n          ],\n        }),\n      ],\n    }),\n  ];\n\n  return (\n    <Tree\n      items={deepItems}\n      aria-label=\"Deep tree\"\n      defaultExpandedSections={{\n        'level-1': true,\n        'level-2': true,\n        'level-3': true,\n        'level-4': true,\n      }}\n    />\n  );\n};"
+          ]
+        },
+        "components-tree--with-links": {
+          "id": "components-tree--with-links",
+          "name": "With navigation links",
+          "snippet": "const WithLinks = () => {\n  const navItems: TreeItemConfig[] = [\n    treeItem({\n      name: 'getting-started',\n      content: (\n        <>\n          <span aria-hidden>📖</span> Getting Started\n        </>\n      ),\n      items: [\n        treeItem({\n          name: 'installation',\n          content: 'Installation',\n          itemComponent: TreeLink,\n          data: { href: '#installation' },\n        }),\n        treeItem({\n          name: 'quick-start',\n          content: 'Quick Start',\n          itemComponent: TreeLink,\n          data: { href: '#quick-start' },\n        }),\n      ],\n    }),\n    treeItem({\n      name: 'api',\n      content: (\n        <>\n          <span aria-hidden>📖</span> API Reference\n        </>\n      ),\n      items: [\n        treeItem({\n          name: 'components',\n          content: 'Components',\n          itemComponent: TreeLink,\n          data: { href: '#components' },\n        }),\n        treeItem({\n          name: 'hooks',\n          content: 'Hooks',\n          itemComponent: TreeLink,\n          data: { href: '#hooks' },\n        }),\n      ],\n    }),\n  ];\n\n  return (\n    <Tree\n      items={navItems}\n      aria-label=\"Documentation navigation\"\n      defaultExpandedSections={{ 'getting-started': true }}\n    />\n  );\n};",
+          "template": [
+            "const WithLinks = () => {\n  const navItems: TreeItemConfig[] = [\n    treeItem({\n      name: 'getting-started',\n      content: (\n        <>\n          <span aria-hidden>📖</span> Getting Started\n        </>\n      ),\n      items: [\n        treeItem({\n          name: 'installation',\n          content: 'Installation',\n          itemComponent: TreeLink,\n          data: { href: '#installation' },\n        }),\n        treeItem({\n          name: 'quick-start',\n          content: 'Quick Start',\n          itemComponent: TreeLink,\n          data: { href: '#quick-start' },\n        }),\n      ],\n    }),\n    treeItem({\n      name: 'api',\n      content: (\n        <>\n          <span aria-hidden>📖</span> API Reference\n        </>\n      ),\n      items: [\n        treeItem({\n          name: 'components',\n          content: 'Components',\n          itemComponent: TreeLink,\n          data: { href: '#components' },\n        }),\n        treeItem({\n          name: 'hooks',\n          content: 'Hooks',\n          itemComponent: TreeLink,\n          data: { href: '#hooks' },\n        }),\n      ],\n    }),\n  ];\n\n  return (\n    <Tree\n      items={navItems}\n      aria-label=\"Documentation navigation\"\n      defaultExpandedSections={{ 'getting-started': true }}\n    />\n  );\n};"
+          ]
+        },
+        "components-tree--controlled": {
+          "id": "components-tree--controlled",
+          "name": "Controlled expansion",
+          "snippet": "const Controlled = () => <ControlledTreeExample />;",
+          "template": [
+            "const Controlled = () => <ControlledTreeExample />;"
+          ]
+        },
+        "components-tree--expand-on-label-click": {
+          "id": "components-tree--expand-on-label-click",
+          "name": "Expand on label click",
+          "snippet": "const ExpandOnLabelClick = () => {\n  const strategy = composeStrategies(\n    keyboardStrategy(),\n    mouseStrategy({ expandOnLabelClick: true }),\n    tooltipStrategy(),\n    toggleExpansionStrategy(),\n  );\n\n  return <Tree items={fileTreeItems} aria-label=\"File browser\" strategy={strategy} />;\n};",
+          "template": [
+            "const ExpandOnLabelClick = () => {\n  const strategy = composeStrategies(\n    keyboardStrategy(),\n    mouseStrategy({ expandOnLabelClick: true }),\n    tooltipStrategy(),\n    toggleExpansionStrategy(),\n  );\n\n  return <Tree items={fileTreeItems} aria-label=\"File browser\" strategy={strategy} />;\n};"
+          ]
+        },
+        "components-tree--with-activation": {
+          "id": "components-tree--with-activation",
+          "name": "With activation callback",
+          "snippet": "const WithActivation = () => <TreeActivationExample />;",
+          "template": [
+            "const WithActivation = () => <TreeActivationExample />;"
+          ]
+        },
+        "components-tree--flat-list": {
+          "id": "components-tree--flat-list",
+          "name": "Flat list (no branches)",
+          "snippet": "const FlatList = () => {\n  const flatItems: TreeItemConfig[] = [\n    treeItem({ name: 'item-1', content: 'Item 1' }),\n    treeItem({ name: 'item-2', content: 'Item 2' }),\n    treeItem({ name: 'item-3', content: 'Item 3' }),\n    treeItem({ name: 'item-4', content: 'Item 4' }),\n  ];\n\n  return <Tree items={flatItems} aria-label=\"Simple list\" />;\n};",
+          "template": [
+            "const FlatList = () => {\n  const flatItems: TreeItemConfig[] = [\n    treeItem({ name: 'item-1', content: 'Item 1' }),\n    treeItem({ name: 'item-2', content: 'Item 2' }),\n    treeItem({ name: 'item-3', content: 'Item 3' }),\n    treeItem({ name: 'item-4', content: 'Item 4' }),\n  ];\n\n  return <Tree items={flatItems} aria-label=\"Simple list\" />;\n};"
+          ]
+        },
+        "components-tree--light-and-dark": {
+          "id": "components-tree--light-and-dark",
+          "name": "Light & Dark",
+          "snippet": "const LightAndDark = () => (\n  <FlexLayout gap=\"2xl\" wrap>\n    <div\n      data-theme=\"light\"\n      style={{\n        padding: '2rem',\n        background: '#ffffff',\n        color: '#111827',\n        borderRadius: '8px',\n        minWidth: '280px',\n      }}\n    >\n      <span style={{ fontWeight: 600, marginBottom: '0.5rem', display: 'block' }}>Light</span>\n      <Tree items={fileTreeItems} aria-label=\"Light tree\" defaultExpandedSections={{ documents: true }} />\n    </div>\n    <div\n      data-theme=\"dark\"\n      style={{\n        padding: '2rem',\n        background: '#111827',\n        color: '#f9fafb',\n        borderRadius: '8px',\n        minWidth: '280px',\n      }}\n    >\n      <span style={{ fontWeight: 600, marginBottom: '0.5rem', display: 'block' }}>Dark</span>\n      <Tree items={fileTreeItems} aria-label=\"Dark tree\" defaultExpandedSections={{ documents: true }} />\n    </div>\n  </FlexLayout>\n);",
+          "template": [
+            "const LightAndDark = () => (\n  <FlexLayout gap=\"2xl\" wrap>\n    <div\n      data-theme=\"light\"\n      style={{\n        padding: '2rem',\n        background: '#ffffff',\n        color: '#111827',\n        borderRadius: '8px',\n        minWidth: '280px',\n      }}\n    >\n      <span style={{ fontWeight: 600, marginBottom: '0.5rem', display: 'block' }}>Light</span>\n      <Tree items={fileTreeItems} aria-label=\"Light tree\" defaultExpandedSections={{ documents: true }} />\n    </div>\n    <div\n      data-theme=\"dark\"\n      style={{\n        padding: '2rem',\n        background: '#111827',\n        color: '#f9fafb',\n        borderRadius: '8px',\n        minWidth: '280px',\n      }}\n    >\n      <span style={{ fontWeight: 600, marginBottom: '0.5rem', display: 'block' }}>Dark</span>\n      <Tree items={fileTreeItems} aria-label=\"Dark tree\" defaultExpandedSections={{ documents: true }} />\n    </div>\n  </FlexLayout>\n);"
+          ]
+        },
+        "components-tree--light-mode": {
+          "id": "components-tree--light-mode",
+          "name": "Light Mode",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected render to be an arrow function or function expression\nsrc/components/Tree/stories/Tree.stories.tsx: (431:10)\n> 431 |   render: Default.render,\n      |           ^"
+          }
+        },
+        "components-tree--dark-mode": {
+          "id": "components-tree--dark-mode",
+          "name": "Dark Mode",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected render to be an arrow function or function expression\nsrc/components/Tree/stories/Tree.stories.tsx: (446:10)\n> 446 |   render: Default.render,\n      |           ^"
+          }
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

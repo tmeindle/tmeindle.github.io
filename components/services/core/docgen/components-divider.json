@@ -1,0 +1,299 @@
+{
+  "components": {
+    "components-divider": {
+      "id": "components-divider",
+      "path": "./src/components/Divider/stories/Divider.stories.tsx",
+      "name": "Divider",
+      "description": "Styled divider / horizontal or vertical rule.\nAll ARIA responsibilities are owned by BaseDivider.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Divider",
+        "exportName": "Divider",
+        "filePath": "src/components/Divider/Divider.tsx",
+        "props": {
+          "variant": {
+            "name": "variant",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"default\" | \"strong\" | \"subtle\"",
+              "value": [
+                {
+                  "value": "\"default\""
+                },
+                {
+                  "value": "\"strong\""
+                },
+                {
+                  "value": "\"subtle\""
+                }
+              ]
+            },
+            "description": "Decorative line color. Relative lightness depends on the theme.\n- `'default'` uses `--ui-color-divider`.\n- `'strong'` uses `--ui-color-border-strong`.\n- `'subtle'` uses `--ui-color-border-subtle`.\n\nWith `decorative={false}`, every variant uses `--ui-color-text-secondary`,\nwhich defaults to `--ui-color-text-secondary`. Forced colors use `CanvasText`\nfor meaningful lines.",
+            "defaultValue": {
+              "value": "'default'"
+            },
+            "parent": {
+              "name": "DividerOptions",
+              "fileName": "src/components/Divider/Divider.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DividerOptions",
+                "fileName": "src/components/Divider/Divider.tsx"
+              }
+            ]
+          },
+          "orientation": {
+            "name": "orientation",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"horizontal\" | \"vertical\"",
+              "value": [
+                {
+                  "value": "\"horizontal\""
+                },
+                {
+                  "value": "\"vertical\""
+                }
+              ],
+              "declared": "(DividerOrientation & Orientation) | undefined"
+            },
+            "description": "Visual orientation of the divider.\n- `'horizontal'` renders a native `<hr>` element. Meaningful horizontal\n  dividers keep its implicit separator semantics.\n- `'vertical'` renders a `<div>`; meaningful vertical dividers receive\n  `role=\"separator\"` and `aria-orientation=\"vertical\"`.",
+            "defaultValue": {
+              "value": "'horizontal'"
+            },
+            "parent": {
+              "name": "BaseDividerOptions",
+              "fileName": "../ui-base/src/components/BaseDivider/BaseDivider.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDividerOptions",
+                "fileName": "../ui-base/src/components/BaseDivider/BaseDivider.tsx"
+              },
+              {
+                "name": "TypeLiteral",
+                "fileName": "../ui-base/src/components/BaseDivider/BaseDivider.tsx"
+              }
+            ]
+          },
+          "decorative": {
+            "name": "decorative",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "When `true` the divider is purely decorative and hidden from the\naccessibility tree (`aria-hidden=\"true\"`).\nWhen `false` the divider is a meaningful content separator. Set `label`\nwhen an accessible name helps explain that boundary.",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "BaseDividerOptions",
+              "fileName": "../ui-base/src/components/BaseDivider/BaseDivider.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDividerOptions",
+                "fileName": "../ui-base/src/components/BaseDivider/BaseDivider.tsx"
+              }
+            ]
+          },
+          "label": {
+            "name": "label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Accessible label for a meaningful (non-decorative) separator.\nOnly used when `decorative` is `false`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDividerOptions",
+              "fileName": "../ui-base/src/components/BaseDivider/BaseDivider.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDividerOptions",
+                "fileName": "../ui-base/src/components/BaseDivider/BaseDivider.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS class applied to the element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDividerOptions",
+              "fileName": "../ui-base/src/components/BaseDivider/BaseDivider.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDividerOptions",
+                "fileName": "../ui-base/src/components/BaseDivider/BaseDivider.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "Inline styles applied to the element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDividerOptions",
+              "fileName": "../ui-base/src/components/BaseDivider/BaseDivider.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDividerOptions",
+                "fileName": "../ui-base/src/components/BaseDivider/BaseDivider.tsx"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "((element: DividerHost<Orientation> | null) => void) | null | undefined"
+            },
+            "description": "Callback ref for the native host selected by the orientation.",
+            "defaultValue": null,
+            "parent": {
+              "name": "DividerRefProps",
+              "fileName": "../ui-base/src/components/BaseDivider/BaseDivider.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../ui-base/src/components/BaseDivider/BaseDivider.tsx"
+              }
+            ]
+          }
+        },
+        "typeParams": "Orientation extends DividerOrientation | undefined = undefined"
+      },
+      "argTypes": {
+        "variant": {
+          "name": "variant",
+          "description": "Decorative line color. Relative lightness depends on the theme.\n- `'default'` uses `--ui-color-divider`.\n- `'strong'` uses `--ui-color-border-strong`.\n- `'subtle'` uses `--ui-color-border-subtle`.\n\nWith `decorative={false}`, every variant uses `--ui-color-text-secondary`,\nwhich defaults to `--ui-color-text-secondary`. Forced colors use `CanvasText`\nfor meaningful lines.",
+          "type": {
+            "required": false,
+            "raw": "\"default\" | \"strong\" | \"subtle\"",
+            "name": "enum",
+            "value": [
+              "default",
+              "strong",
+              "subtle"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"default\" | \"strong\" | \"subtle\""
+            },
+            "defaultValue": {
+              "summary": "'default'"
+            }
+          }
+        },
+        "orientation": {
+          "name": "orientation",
+          "description": "Visual orientation of the divider.\n- `'horizontal'` renders a native `<hr>` element. Meaningful horizontal\n  dividers keep its implicit separator semantics.\n- `'vertical'` renders a `<div>`; meaningful vertical dividers receive\n  `role=\"separator\"` and `aria-orientation=\"vertical\"`.",
+          "type": {
+            "required": false,
+            "raw": "\"horizontal\" | \"vertical\"",
+            "name": "enum",
+            "value": [
+              "horizontal",
+              "vertical"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"horizontal\" | \"vertical\""
+            },
+            "defaultValue": {
+              "summary": "'horizontal'"
+            }
+          }
+        },
+        "decorative": {
+          "name": "decorative",
+          "description": "When `true` the divider is purely decorative and hidden from the\naccessibility tree (`aria-hidden=\"true\"`).\nWhen `false` the divider is a meaningful content separator. Set `label`\nwhen an accessible name helps explain that boundary.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "label": {
+          "name": "label",
+          "description": "Accessible label for a meaningful (non-decorative) separator.\nOnly used when `decorative` is `false`.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "CSS class applied to the element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "Inline styles applied to the element.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "ref": {
+          "name": "ref",
+          "description": "Callback ref for the native host selected by the orientation.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "((element: DividerHost<Orientation> | null) => void) | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "((element: DividerHost<Orientation> | null) => void) | null | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

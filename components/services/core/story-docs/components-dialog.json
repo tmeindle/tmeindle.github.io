@@ -1,0 +1,260 @@
+{
+  "components": {
+    "components-dialog": {
+      "id": "components-dialog",
+      "name": "Dialog",
+      "path": "./src/components/Dialog/stories/Dialog.stories.tsx",
+      "import": "import { Button, Dialog, ExampleMatrix, Form, Label, TextInput } from 'ui-components';",
+      "stories": {
+        "components-dialog--showcase": {
+          "id": "components-dialog--showcase",
+          "name": "Variants and sizes",
+          "snippet": "const Showcase = () => (\n  <ExampleMatrix\n    label=\"Dialog appearance and width\"\n    rowHeading=\"Variant\"\n    rows={['default', 'dark', 'light'] as const}\n    columns={['small', 'medium', 'large'] as const}\n    cell={(variant, size) => (\n      <DialogDemo variant={variant} size={size} label={`${exampleLabel(variant)} ${size}`}>\n        <p style={{ margin: 0 }}>Your report includes all orders placed in the selected date range.</p>\n      </DialogDemo>\n    )}\n  />\n);",
+          "template": [
+            "const Showcase = () => (\n  <ExampleMatrix\n    label=\"Dialog appearance and width\"\n    rowHeading=\"Variant\"\n    rows={['default', 'dark', 'light'] as const}\n    columns={['small', 'medium', 'large'] as const}\n    cell={(variant, size) => (\n      <DialogDemo variant={variant} size={size} label={`${exampleLabel(variant)} ${size}`}>\n        <p style={{ margin: 0 }}>Your report includes all orders placed in the selected date range.</p>\n      </DialogDemo>\n    )}\n  />\n);"
+          ]
+        },
+        "components-dialog--default": {
+          "id": "components-dialog--default",
+          "name": "Default",
+          "snippet": "const Default = () => <DialogDemo />;",
+          "template": [
+            "const Default = () => <DialogDemo",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-dialog--default-variant": {
+          "id": "components-dialog--default-variant",
+          "name": "Default variant (theme-aware)",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected render to be an arrow function or function expression\nsrc/components/Dialog/stories/Dialog.stories.tsx: (127:10)\n> 127 |   render: Default.render,\n      |           ^"
+          }
+        },
+        "components-dialog--dark-variant": {
+          "id": "components-dialog--dark-variant",
+          "name": "Dark variant",
+          "snippet": "const DarkVariant = () => <DialogDemo variant=\"dark\" label=\"Open dark dialog\" />;",
+          "template": [
+            "const DarkVariant = () => <DialogDemo",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"dark\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "variant"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " label=\"Open dark dialog\" />;"
+          ]
+        },
+        "components-dialog--light-variant": {
+          "id": "components-dialog--light-variant",
+          "name": "Light variant",
+          "snippet": "const LightVariant = () => <div style={{ background: '#1f2937', padding: '40px', minHeight: '300px' }}>\n  <DialogLightVariantDemo variant=\"light\" />\n</div>;",
+          "template": [
+            "const LightVariant = () => <div style={{ background: '#1f2937', padding: '40px', minHeight: '300px' }}>\n  <DialogLightVariantDemo",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"light\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n</div>;"
+          ]
+        },
+        "components-dialog--small-size": {
+          "id": "components-dialog--small-size",
+          "name": "Size: Small",
+          "snippet": "const SmallSize = () => <DialogDemo size=\"small\" label=\"Open small dialog\" />;",
+          "template": [
+            "const SmallSize = () => <DialogDemo",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"small\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "size"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " label=\"Open small dialog\" />;"
+          ]
+        },
+        "components-dialog--large-size": {
+          "id": "components-dialog--large-size",
+          "name": "Size: Large",
+          "snippet": "const LargeSize = () => <DialogDemo size=\"large\" label=\"Open large dialog\" />;",
+          "template": [
+            "const LargeSize = () => <DialogDemo",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"large\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "size"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " label=\"Open large dialog\" />;"
+          ]
+        },
+        "components-dialog--no-animation": {
+          "id": "components-dialog--no-animation",
+          "name": "No animation",
+          "snippet": "const NoAnimation = () => <DialogDemo\n  animated={false}\n  label=\"Open (no animation)\"\n/>;",
+          "template": [
+            "const NoAnimation = () => <DialogDemo",
+            {
+              "kind": "attr",
+              "arg": "animated",
+              "text": "\n  animated={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "animated"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n  label=\"Open (no animation)\"\n/>;"
+          ]
+        },
+        "components-dialog--custom-initial-focus": {
+          "id": "components-dialog--custom-initial-focus",
+          "name": "Custom initial focus",
+          "snippet": "const CustomInitialFocus = () => <DialogCustomInitialFocusDemo />;",
+          "template": [
+            "const CustomInitialFocus = () => <DialogCustomInitialFocusDemo",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-dialog--stacked-dialogs": {
+          "id": "components-dialog--stacked-dialogs",
+          "name": "Stacked dialogs",
+          "snippet": "const StackedDialogs = () => <DialogStackedDialogsDemo />;",
+          "template": [
+            "const StackedDialogs = () => <DialogStackedDialogsDemo",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-dialog--form-dialog": {
+          "id": "components-dialog--form-dialog",
+          "name": "Form dialog",
+          "snippet": "const FormDialog = () => <DialogFormDialogDemo />;",
+          "template": [
+            "const FormDialog = () => <DialogFormDialogDemo",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-dialog--light-mode": {
+          "id": "components-dialog--light-mode",
+          "name": "Light Mode",
+          "snippet": "const LightMode = () => <DialogDemo />;",
+          "template": [
+            "const LightMode = () => <DialogDemo",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-dialog--dark-mode": {
+          "id": "components-dialog--dark-mode",
+          "name": "Dark Mode",
+          "snippet": "const DarkMode = () => <DialogDemo />;",
+          "template": [
+            "const DarkMode = () => <DialogDemo",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

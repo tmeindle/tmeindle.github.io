@@ -1,0 +1,159 @@
+{
+  "components": {
+    "base-basedivider": {
+      "id": "base-basedivider",
+      "name": "BaseDivider",
+      "path": "./src/components/BaseDivider/stories/BaseDivider.stories.tsx",
+      "import": "import { BaseDivider } from 'ui-base';",
+      "stories": {
+        "base-basedivider--horizontal": {
+          "id": "base-basedivider--horizontal",
+          "name": "Horizontal",
+          "snippet": "const Horizontal = (args) => {\n  const vertical = args.orientation === 'vertical';\n  return (\n    <div\n      style={{\n        display: 'flex',\n        flexDirection: vertical ? 'row' : 'column',\n        alignItems: vertical ? 'center' : 'stretch',\n        gap: '1rem',\n      }}\n    >\n      <span>{vertical ? 'Left' : 'Content above'}</span>\n      <BaseDivider\n        orientation=\"horizontal\" decorative\n        style={{\n          backgroundColor: 'currentColor',\n          ...(vertical ? { width: 1, height: 'auto' } : { height: 1 }),\n          ...args.style,\n        }}\n      />\n      <span>{vertical ? 'Right' : 'Content below'}</span>\n    </div>\n  );\n};",
+          "template": [
+            "const Horizontal = (args) => {\n  const vertical = args.orientation === 'vertical';\n  return (\n    <div\n      style={{\n        display: 'flex',\n        flexDirection: vertical ? 'row' : 'column',\n        alignItems: vertical ? 'center' : 'stretch',\n        gap: '1rem',\n      }}\n    >\n      <span>{vertical ? 'Left' : 'Content above'}</span>\n      <BaseDivider",
+            {
+              "kind": "attr",
+              "arg": "orientation",
+              "text": "\n        orientation=\"horizontal\"",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "decorative",
+              "text": " decorative",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "style",
+                "orientation",
+                "decorative"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n        style={{\n          backgroundColor: 'currentColor',\n          ...(vertical ? { width: 1, height: 'auto' } : { height: 1 }),\n          ...args.style,\n        }}\n      />\n      <span>{vertical ? 'Right' : 'Content below'}</span>\n    </div>\n  );\n};"
+          ]
+        },
+        "base-basedivider--horizontal-meaningful": {
+          "id": "base-basedivider--horizontal-meaningful",
+          "name": "Horizontal (Meaningful)",
+          "snippet": "const HorizontalMeaningful = (args) => {\n  const vertical = args.orientation === 'vertical';\n  return (\n    <div\n      style={{\n        display: 'flex',\n        flexDirection: vertical ? 'row' : 'column',\n        alignItems: vertical ? 'center' : 'stretch',\n        gap: '1rem',\n      }}\n    >\n      <span>{vertical ? 'Left' : 'Content above'}</span>\n      <BaseDivider\n        orientation=\"horizontal\" decorative={false} label=\"End of primary section\"\n        style={{\n          backgroundColor: 'currentColor',\n          ...(vertical ? { width: 1, height: 'auto' } : { height: 1 }),\n          ...args.style,\n        }}\n      />\n      <span>{vertical ? 'Right' : 'Content below'}</span>\n    </div>\n  );\n};",
+          "template": [
+            "const HorizontalMeaningful = (args) => {\n  const vertical = args.orientation === 'vertical';\n  return (\n    <div\n      style={{\n        display: 'flex',\n        flexDirection: vertical ? 'row' : 'column',\n        alignItems: vertical ? 'center' : 'stretch',\n        gap: '1rem',\n      }}\n    >\n      <span>{vertical ? 'Left' : 'Content above'}</span>\n      <BaseDivider",
+            {
+              "kind": "attr",
+              "arg": "orientation",
+              "text": "\n        orientation=\"horizontal\"",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "decorative",
+              "text": " decorative={false}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"End of primary section\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "style",
+                "orientation",
+                "decorative",
+                "label"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n        style={{\n          backgroundColor: 'currentColor',\n          ...(vertical ? { width: 1, height: 'auto' } : { height: 1 }),\n          ...args.style,\n        }}\n      />\n      <span>{vertical ? 'Right' : 'Content below'}</span>\n    </div>\n  );\n};"
+          ]
+        },
+        "base-basedivider--vertical": {
+          "id": "base-basedivider--vertical",
+          "name": "Vertical",
+          "snippet": "const Vertical = (args) => {\n  const vertical = args.orientation === 'vertical';\n  return (\n    <div\n      style={{\n        display: 'flex',\n        flexDirection: vertical ? 'row' : 'column',\n        alignItems: vertical ? 'center' : 'stretch',\n        gap: '1rem',\n      }}\n    >\n      <span>{vertical ? 'Left' : 'Content above'}</span>\n      <BaseDivider\n        orientation=\"vertical\" decorative\n        style={{\n          backgroundColor: 'currentColor',\n          ...(vertical ? { width: 1, height: 'auto' } : { height: 1 }),\n          ...args.style,\n        }}\n      />\n      <span>{vertical ? 'Right' : 'Content below'}</span>\n    </div>\n  );\n};",
+          "template": [
+            "const Vertical = (args) => {\n  const vertical = args.orientation === 'vertical';\n  return (\n    <div\n      style={{\n        display: 'flex',\n        flexDirection: vertical ? 'row' : 'column',\n        alignItems: vertical ? 'center' : 'stretch',\n        gap: '1rem',\n      }}\n    >\n      <span>{vertical ? 'Left' : 'Content above'}</span>\n      <BaseDivider",
+            {
+              "kind": "attr",
+              "arg": "orientation",
+              "text": "\n        orientation=\"vertical\"",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "decorative",
+              "text": " decorative",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "style",
+                "orientation",
+                "decorative"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n        style={{\n          backgroundColor: 'currentColor',\n          ...(vertical ? { width: 1, height: 'auto' } : { height: 1 }),\n          ...args.style,\n        }}\n      />\n      <span>{vertical ? 'Right' : 'Content below'}</span>\n    </div>\n  );\n};"
+          ]
+        },
+        "base-basedivider--vertical-meaningful": {
+          "id": "base-basedivider--vertical-meaningful",
+          "name": "Vertical (Meaningful)",
+          "snippet": "const VerticalMeaningful = (args) => {\n  const vertical = args.orientation === 'vertical';\n  return (\n    <div\n      style={{\n        display: 'flex',\n        flexDirection: vertical ? 'row' : 'column',\n        alignItems: vertical ? 'center' : 'stretch',\n        gap: '1rem',\n      }}\n    >\n      <span>{vertical ? 'Left' : 'Content above'}</span>\n      <BaseDivider\n        orientation=\"vertical\" decorative={false} label=\"Column boundary\"\n        style={{\n          backgroundColor: 'currentColor',\n          ...(vertical ? { width: 1, height: 'auto' } : { height: 1 }),\n          ...args.style,\n        }}\n      />\n      <span>{vertical ? 'Right' : 'Content below'}</span>\n    </div>\n  );\n};",
+          "template": [
+            "const VerticalMeaningful = (args) => {\n  const vertical = args.orientation === 'vertical';\n  return (\n    <div\n      style={{\n        display: 'flex',\n        flexDirection: vertical ? 'row' : 'column',\n        alignItems: vertical ? 'center' : 'stretch',\n        gap: '1rem',\n      }}\n    >\n      <span>{vertical ? 'Left' : 'Content above'}</span>\n      <BaseDivider",
+            {
+              "kind": "attr",
+              "arg": "orientation",
+              "text": "\n        orientation=\"vertical\"",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "decorative",
+              "text": " decorative={false}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Column boundary\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "style",
+                "orientation",
+                "decorative",
+                "label"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n        style={{\n          backgroundColor: 'currentColor',\n          ...(vertical ? { width: 1, height: 'auto' } : { height: 1 }),\n          ...args.style,\n        }}\n      />\n      <span>{vertical ? 'Right' : 'Content below'}</span>\n    </div>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

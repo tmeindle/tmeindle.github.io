@@ -1,0 +1,437 @@
+{
+  "components": {
+    "base-basedisclosure": {
+      "id": "base-basedisclosure",
+      "path": "./src/components/BaseDisclosure/stories/BaseDisclosure.stories.tsx",
+      "name": "BaseDisclosure",
+      "description": "Unstyled, accessible disclosure (show/hide) primitive.\n\nImplements the [WAI-ARIA Disclosure (Show/Hide) pattern](https://www.w3.org/WAI/ARIA/apg/patterns/disclosure/).\n\nRenders a native `<button>` (with `aria-expanded` / `aria-controls`) followed\nby a `<div>` panel controlled by the HTML `hidden` attribute. A structural\nbase rule keeps the panel collapsed when its custom class sets an ordinary\nlayout display mode.\nNo layout wrapper is added — the two siblings are rendered directly.",
+      "jsDocTags": {
+        "example": [
+          "```tsx\n<BaseDisclosure trigger={() => 'Show details'}>\n  Hidden content revealed on toggle.\n</BaseDisclosure>\n```"
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "BaseDisclosure",
+        "exportName": "BaseDisclosure",
+        "filePath": "src/components/BaseDisclosure/BaseDisclosure.tsx",
+        "props": {
+          "trigger": {
+            "name": "trigger",
+            "required": true,
+            "type": {
+              "name": "() => ReactNode"
+            },
+            "description": "Toggle button content. Clicks from portals outside the button stay with their source.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDisclosureProps",
+              "fileName": "src/components/BaseDisclosure/BaseDisclosure.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDisclosureProps",
+                "fileName": "src/components/BaseDisclosure/BaseDisclosure.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "The expandable content region.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDisclosureProps",
+              "fileName": "src/components/BaseDisclosure/BaseDisclosure.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDisclosureProps",
+                "fileName": "src/components/BaseDisclosure/BaseDisclosure.tsx"
+              }
+            ]
+          },
+          "open": {
+            "name": "open",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Controlled open state. Pair with `onChange` to propagate updates.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDisclosureProps",
+              "fileName": "src/components/BaseDisclosure/BaseDisclosure.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDisclosureProps",
+                "fileName": "src/components/BaseDisclosure/BaseDisclosure.tsx"
+              }
+            ]
+          },
+          "defaultOpen": {
+            "name": "defaultOpen",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Initial open state for uncontrolled usage.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "BaseDisclosureProps",
+              "fileName": "src/components/BaseDisclosure/BaseDisclosure.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDisclosureProps",
+                "fileName": "src/components/BaseDisclosure/BaseDisclosure.tsx"
+              }
+            ]
+          },
+          "onChange": {
+            "name": "onChange",
+            "required": false,
+            "type": {
+              "name": "(open: boolean) => void"
+            },
+            "description": "Called when the open state changes.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDisclosureProps",
+              "fileName": "src/components/BaseDisclosure/BaseDisclosure.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDisclosureProps",
+                "fileName": "src/components/BaseDisclosure/BaseDisclosure.tsx"
+              }
+            ]
+          },
+          "id": {
+            "name": "id",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Base `id` used to derive stable IDs:\n- Button: `${id}-btn`\n- Panel:  `${id}-panel`\n\nAuto-generated via `useId` when omitted.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDisclosureProps",
+              "fileName": "src/components/BaseDisclosure/BaseDisclosure.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDisclosureProps",
+                "fileName": "src/components/BaseDisclosure/BaseDisclosure.tsx"
+              }
+            ]
+          },
+          "disabled": {
+            "name": "disabled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Disables the toggle button.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "BaseDisclosureProps",
+              "fileName": "src/components/BaseDisclosure/BaseDisclosure.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDisclosureProps",
+                "fileName": "src/components/BaseDisclosure/BaseDisclosure.tsx"
+              }
+            ]
+          },
+          "buttonClassName": {
+            "name": "buttonClassName",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS class appended to the toggle `<button>`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDisclosureProps",
+              "fileName": "src/components/BaseDisclosure/BaseDisclosure.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDisclosureProps",
+                "fileName": "src/components/BaseDisclosure/BaseDisclosure.tsx"
+              }
+            ]
+          },
+          "panelClassName": {
+            "name": "panelClassName",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS class appended to the panel `<div>`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDisclosureProps",
+              "fileName": "src/components/BaseDisclosure/BaseDisclosure.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDisclosureProps",
+                "fileName": "src/components/BaseDisclosure/BaseDisclosure.tsx"
+              }
+            ]
+          },
+          "aria-label": {
+            "name": "aria-label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Accessible label when the button has no visible text.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDisclosureProps",
+              "fileName": "src/components/BaseDisclosure/BaseDisclosure.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDisclosureProps",
+                "fileName": "src/components/BaseDisclosure/BaseDisclosure.tsx"
+              }
+            ]
+          },
+          "aria-describedby": {
+            "name": "aria-describedby",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "References an element that provides additional description of the button.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDisclosureProps",
+              "fileName": "src/components/BaseDisclosure/BaseDisclosure.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDisclosureProps",
+                "fileName": "src/components/BaseDisclosure/BaseDisclosure.tsx"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLButtonElement> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/utilities/forwardRef/index.ts"
+              }
+            ]
+          },
+          "key": {
+            "name": "key",
+            "required": false,
+            "type": {
+              "name": "Key | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Attributes",
+              "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Attributes",
+                "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "trigger": {
+          "name": "trigger",
+          "description": "Toggle button content. Clicks from portals outside the button stay with their source.",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "() => ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "() => ReactNode"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "The expandable content region.",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "open": {
+          "name": "open",
+          "description": "Controlled open state. Pair with `onChange` to propagate updates.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "defaultOpen": {
+          "name": "defaultOpen",
+          "description": "Initial open state for uncontrolled usage.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "onChange": {
+          "name": "onChange",
+          "description": "Called when the open state changes.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(open: boolean) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(open: boolean) => void"
+            }
+          }
+        },
+        "id": {
+          "name": "id",
+          "description": "Base `id` used to derive stable IDs:\n- Button: `${id}-btn`\n- Panel:  `${id}-panel`\n\nAuto-generated via `useId` when omitted.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "description": "Disables the toggle button.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "buttonClassName": {
+          "name": "buttonClassName",
+          "description": "CSS class appended to the toggle `<button>`.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "panelClassName": {
+          "name": "panelClassName",
+          "description": "CSS class appended to the panel `<div>`.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-label": {
+          "name": "aria-label",
+          "description": "Accessible label when the button has no visible text.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-describedby": {
+          "name": "aria-describedby",
+          "description": "References an element that provides additional description of the button.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "ref": {
+          "name": "ref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLButtonElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLButtonElement> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

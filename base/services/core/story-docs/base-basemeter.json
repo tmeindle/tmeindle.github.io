@@ -1,0 +1,356 @@
+{
+  "components": {
+    "base-basemeter": {
+      "id": "base-basemeter",
+      "name": "BaseMeter",
+      "path": "./src/components/BaseMeter/stories/BaseMeter.stories.tsx",
+      "import": "import { BaseMeter } from 'ui-base';",
+      "stories": {
+        "base-basemeter--default": {
+          "id": "base-basemeter--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <BaseMeter aria-label=\"Usage\" value={60} min={0} max={100} />\n);",
+          "template": [
+            "const Default = () => (\n  <BaseMeter",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Usage\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": " value={60}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "min",
+              "text": " min={0}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": " max={100}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "value",
+                "min",
+                "max"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "base-basemeter--low-value": {
+          "id": "base-basemeter--low-value",
+          "name": "Low value",
+          "snippet": "const LowValue = () => (\n  <BaseMeter\n    aria-label=\"Usage\"\n    value={15}\n    min={0}\n    max={100}\n    low={25}\n    high={75}\n    optimum={50}\n  />\n);",
+          "template": [
+            "const LowValue = () => (\n  <BaseMeter",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Usage\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n    value={15}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "min",
+              "text": "\n    min={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": "\n    max={100}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "low",
+              "text": "\n    low={25}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "high",
+              "text": "\n    high={75}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "optimum",
+              "text": "\n    optimum={50}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "value",
+                "min",
+                "max",
+                "low",
+                "high",
+                "optimum"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "base-basemeter--high-value": {
+          "id": "base-basemeter--high-value",
+          "name": "High value",
+          "snippet": "const HighValue = () => (\n  <BaseMeter\n    aria-label=\"Usage\"\n    value={90}\n    min={0}\n    max={100}\n    low={25}\n    high={75}\n    optimum={50}\n  />\n);",
+          "template": [
+            "const HighValue = () => (\n  <BaseMeter",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Usage\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n    value={90}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "min",
+              "text": "\n    min={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": "\n    max={100}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "low",
+              "text": "\n    low={25}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "high",
+              "text": "\n    high={75}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "optimum",
+              "text": "\n    optimum={50}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "value",
+                "min",
+                "max",
+                "low",
+                "high",
+                "optimum"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "base-basemeter--optimum-value": {
+          "id": "base-basemeter--optimum-value",
+          "name": "Optimum value",
+          "snippet": "const OptimumValue = () => (\n  <BaseMeter\n    aria-label=\"Usage\"\n    value={50}\n    min={0}\n    max={100}\n    low={25}\n    high={75}\n    optimum={50}\n  />\n);",
+          "template": [
+            "const OptimumValue = () => (\n  <BaseMeter",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Usage\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n    value={50}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "min",
+              "text": "\n    min={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": "\n    max={100}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "low",
+              "text": "\n    low={25}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "high",
+              "text": "\n    high={75}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "optimum",
+              "text": "\n    optimum={50}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "value",
+                "min",
+                "max",
+                "low",
+                "high",
+                "optimum"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "base-basemeter--with-valuetext": {
+          "id": "base-basemeter--with-valuetext",
+          "name": "With aria-valuetext",
+          "snippet": "const WithValuetext = () => {\n  const max = Math.max(min, requestedMax);\n  const rating = Math.max(min, Math.min(value, max));\n  const scale = min === 0 ? `out of ${max}` : `on a scale of ${min} to ${max}`;\n  const valueText = min === max ? String(rating) : `${rating} ${scale}`;\n  return <BaseMeter\n    aria-label=\"Product rating\"\n    min={min}\n    max={max}\n    value={rating}\n    aria-valuetext={valueText}\n  />;\n};",
+          "template": [
+            "const WithValuetext = () => {\n  const max = Math.max(min, requestedMax);\n  const rating = Math.max(min, Math.min(value, max));\n  const scale = min === 0 ? `out of ${max}` : `on a scale of ${min} to ${max}`;\n  const valueText = min === max ? String(rating) : `${rating} ${scale}`;\n  return <BaseMeter",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Product rating\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "min",
+                "max",
+                "value",
+                "aria-valuetext",
+                "aria-label"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n    min={min}\n    max={max}\n    value={rating}\n    aria-valuetext={valueText}\n  />;\n};"
+          ]
+        },
+        "base-basemeter--custom-range": {
+          "id": "base-basemeter--custom-range",
+          "name": "Custom range (0–10)",
+          "snippet": "const CustomRange = () => (\n  <BaseMeter\n    aria-label=\"Usage\"\n    value={7}\n    min={0}\n    max={10}\n    low={3}\n    high={7}\n    optimum={5}\n  />\n);",
+          "template": [
+            "const CustomRange = () => (\n  <BaseMeter",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Usage\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n    value={7}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "min",
+              "text": "\n    min={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": "\n    max={10}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "low",
+              "text": "\n    low={3}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "high",
+              "text": "\n    high={7}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "optimum",
+              "text": "\n    optimum={5}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "value",
+                "min",
+                "max",
+                "low",
+                "high",
+                "optimum"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

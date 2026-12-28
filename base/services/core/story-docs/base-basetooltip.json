@@ -1,0 +1,78 @@
+{
+  "components": {
+    "base-basetooltip": {
+      "id": "base-basetooltip",
+      "name": "BaseTooltip",
+      "path": "./src/components/BaseTooltip/stories/BaseTooltip.stories.tsx",
+      "import": "import { BaseTooltip } from 'ui-base';",
+      "stories": {
+        "base-basetooltip--default": {
+          "id": "base-basetooltip--default",
+          "name": "Default",
+          "snippet": "const Default = () => <TooltipDemo />;",
+          "template": [
+            "const Default = () => <TooltipDemo",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "base-basetooltip--focus-trigger": {
+          "id": "base-basetooltip--focus-trigger",
+          "name": "Focus trigger (Tab to activate)",
+          "snippet": "const FocusTrigger = () => <TooltipDemo openDelay={0}>Focus me with Tab</TooltipDemo>;",
+          "template": [
+            "const FocusTrigger = () => <TooltipDemo openDelay={0}>Focus me with Tab</TooltipDemo>;"
+          ]
+        },
+        "base-basetooltip--no-delay": {
+          "id": "base-basetooltip--no-delay",
+          "name": "No open delay",
+          "snippet": "const NoDelay = () => <TooltipDemo openDelay={0}>Instant tooltip</TooltipDemo>;",
+          "template": [
+            "const NoDelay = () => <TooltipDemo openDelay={0}>Instant tooltip</TooltipDemo>;"
+          ]
+        },
+        "base-basetooltip--sticky": {
+          "id": "base-basetooltip--sticky",
+          "name": "Sticky (default, WCAG 1.4.13)",
+          "snippet": "const Sticky = () => (\n  <TooltipDemo sticky placement=\"bottom\" offset={32} openDelay={0} closeDelay={0} showArrow>\n    Pause in the gap, move onto this hint, or return to the button.\n  </TooltipDemo>\n);",
+          "template": [
+            "const Sticky = () => (\n  <TooltipDemo sticky placement=\"bottom\" offset={32} openDelay={0} closeDelay={0} showArrow>\n    Pause in the gap, move onto this hint, or return to the button.\n  </TooltipDemo>\n);"
+          ]
+        },
+        "base-basetooltip--non-sticky": {
+          "id": "base-basetooltip--non-sticky",
+          "name": "Non-sticky opt-out",
+          "snippet": "const NonSticky = () => (\n  <TooltipDemo sticky={false} openDelay={0} closeDelay={150}>\n    This tooltip closes when the pointer leaves the anchor.\n  </TooltipDemo>\n);",
+          "template": [
+            "const NonSticky = () => (\n  <TooltipDemo sticky={false} openDelay={0} closeDelay={150}>\n    This tooltip closes when the pointer leaves the anchor.\n  </TooltipDemo>\n);"
+          ]
+        },
+        "base-basetooltip--placements": {
+          "id": "base-basetooltip--placements",
+          "name": "All placements",
+          "snippet": "const Placements = () => <TooltipPlacementsDemo />;",
+          "template": [
+            "const Placements = () => <TooltipPlacementsDemo />;"
+          ]
+        },
+        "base-basetooltip--disabled": {
+          "id": "base-basetooltip--disabled",
+          "name": "Disabled",
+          "snippet": "const Disabled = () => <TooltipDemo isDisabled>This should not appear</TooltipDemo>;",
+          "template": [
+            "const Disabled = () => <TooltipDemo isDisabled>This should not appear</TooltipDemo>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

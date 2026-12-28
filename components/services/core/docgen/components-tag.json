@@ -1,0 +1,653 @@
+{
+  "components": {
+    "components-tag": {
+      "id": "components-tag",
+      "path": "./src/components/Tag/stories/Tag.stories.tsx",
+      "name": "Tag",
+      "description": "Styled tag for categorization labels.\nARIA logic lives in BaseTag.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Tag",
+        "exportName": "Tag",
+        "filePath": "src/components/Tag/Tag.tsx",
+        "props": {
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Tag label content (text, icon, or both).",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTagCommonProps",
+              "fileName": "../ui-base/src/components/BaseTag/BaseTag.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTagCommonProps",
+                "fileName": "../ui-base/src/components/BaseTag/BaseTag.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS class applied to the outer `<span>` element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTagCommonProps",
+              "fileName": "../ui-base/src/components/BaseTag/BaseTag.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTagCommonProps",
+                "fileName": "../ui-base/src/components/BaseTag/BaseTag.tsx"
+              }
+            ]
+          },
+          "id": {
+            "name": "id",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "HTML `id` attribute.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTagCommonProps",
+              "fileName": "../ui-base/src/components/BaseTag/BaseTag.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTagCommonProps",
+                "fileName": "../ui-base/src/components/BaseTag/BaseTag.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "Inline styles applied to the outer `<span>` element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTagCommonProps",
+              "fileName": "../ui-base/src/components/BaseTag/BaseTag.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTagCommonProps",
+                "fileName": "../ui-base/src/components/BaseTag/BaseTag.tsx"
+              }
+            ]
+          },
+          "value": {
+            "name": "value",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Unique selection key for a choice in a selectable group.\nStatic and removal-only tags omit this value.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTagCommonProps",
+              "fileName": "../ui-base/src/components/BaseTag/BaseTag.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTagCommonProps",
+                "fileName": "../ui-base/src/components/BaseTag/BaseTag.tsx"
+              }
+            ]
+          },
+          "isSelected": {
+            "name": "isSelected",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Whether the tag is currently selected. Controlled by `BaseTagGroup`\nwhen inside a selectable group.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTagCommonProps",
+              "fileName": "../ui-base/src/components/BaseTag/BaseTag.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTagCommonProps",
+                "fileName": "../ui-base/src/components/BaseTag/BaseTag.tsx"
+              }
+            ]
+          },
+          "isDisabled": {
+            "name": "isDisabled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Whether managed selection and removal are disabled. Authored native\ndescendants retain their own availability.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTagCommonProps",
+              "fileName": "../ui-base/src/components/BaseTag/BaseTag.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTagCommonProps",
+                "fileName": "../ui-base/src/components/BaseTag/BaseTag.tsx"
+              }
+            ]
+          },
+          "tabIndex": {
+            "name": "tabIndex",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Tab index for the tag span. Injected by `BaseTagGroup` for roving\ntabindex when `selectionMode` is set.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTagCommonProps",
+              "fileName": "../ui-base/src/components/BaseTag/BaseTag.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTagCommonProps",
+                "fileName": "../ui-base/src/components/BaseTag/BaseTag.tsx"
+              }
+            ]
+          },
+          "aria-label": {
+            "name": "aria-label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Accessible label for icon-only tags. Static labels use image semantics;\nremovable labels use group semantics so the remove button remains exposed.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTagCommonProps",
+              "fileName": "../ui-base/src/components/BaseTag/BaseTag.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTagCommonProps",
+                "fileName": "../ui-base/src/components/BaseTag/BaseTag.tsx"
+              }
+            ]
+          },
+          "aria-hidden": {
+            "name": "aria-hidden",
+            "required": false,
+            "type": {
+              "name": "boolean | \"true\" | \"false\" | undefined"
+            },
+            "description": "`true` or `'true'` hides the tag from the accessibility tree and makes its\nnative subtree inert. `false`, `'false'`, or omission restores availability.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTagCommonProps",
+              "fileName": "../ui-base/src/components/BaseTag/BaseTag.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTagCommonProps",
+                "fileName": "../ui-base/src/components/BaseTag/BaseTag.tsx"
+              }
+            ]
+          },
+          "onSelect": {
+            "name": "onSelect",
+            "required": false,
+            "type": {
+              "name": "((event: TagSelectEvent) => void) | ((event: TagSelectEvent) => void) | undefined"
+            },
+            "description": "Selection callback receives the original pointer/keyboard event.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTagProps",
+              "fileName": "../ui-base/src/components/BaseTag/BaseTag.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../ui-base/src/components/BaseTag/BaseTag.tsx"
+              }
+            ]
+          },
+          "selectionRole": {
+            "name": "selectionRole",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"option\" | \"gridcell\"",
+              "value": [
+                {
+                  "value": "\"option\""
+                },
+                {
+                  "value": "\"gridcell\""
+                }
+              ]
+            },
+            "description": "Selection semantics supplied by the owning listbox or grid.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTagProps",
+              "fileName": "../ui-base/src/components/BaseTag/BaseTag.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../ui-base/src/components/BaseTag/BaseTag.tsx"
+              }
+            ]
+          },
+          "removeLabel": {
+            "name": "removeLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTagProps",
+              "fileName": "../ui-base/src/components/BaseTag/BaseTag.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../ui-base/src/components/BaseTag/BaseTag.tsx"
+              }
+            ]
+          },
+          "onRemove": {
+            "name": "onRemove",
+            "required": false,
+            "type": {
+              "name": "(() => void) | (() => void) | undefined"
+            },
+            "description": "Callback fired when the native remove button is activated.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTagProps",
+              "fileName": "../ui-base/src/components/BaseTag/BaseTag.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../ui-base/src/components/BaseTag/BaseTag.tsx"
+              }
+            ]
+          },
+          "variant": {
+            "name": "variant",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"default\" | \"info\" | \"success\" | \"warning\" | \"danger\"",
+              "value": [
+                {
+                  "value": "\"default\""
+                },
+                {
+                  "value": "\"info\""
+                },
+                {
+                  "value": "\"success\""
+                },
+                {
+                  "value": "\"warning\""
+                },
+                {
+                  "value": "\"danger\""
+                }
+              ]
+            },
+            "description": "Color variant of the tag.",
+            "defaultValue": {
+              "value": "'default'"
+            },
+            "parent": {
+              "name": "TagProps",
+              "fileName": "src/components/Tag/Tag.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/Tag/Tag.tsx"
+              }
+            ]
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"sm\" | \"md\" | \"lg\"",
+              "value": [
+                {
+                  "value": "\"sm\""
+                },
+                {
+                  "value": "\"md\""
+                },
+                {
+                  "value": "\"lg\""
+                }
+              ]
+            },
+            "description": "Size of the tag.",
+            "defaultValue": {
+              "value": "'md'"
+            },
+            "parent": {
+              "name": "TagProps",
+              "fileName": "src/components/Tag/Tag.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/Tag/Tag.tsx"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLSpanElement> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../ui-base/src/utilities/forwardRef/index.ts"
+              }
+            ]
+          },
+          "key": {
+            "name": "key",
+            "required": false,
+            "type": {
+              "name": "Key | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Attributes",
+              "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Attributes",
+                "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "children": {
+          "name": "children",
+          "description": "Tag label content (text, icon, or both).",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "CSS class applied to the outer `<span>` element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "id": {
+          "name": "id",
+          "description": "HTML `id` attribute.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "Inline styles applied to the outer `<span>` element.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "value": {
+          "name": "value",
+          "description": "Unique selection key for a choice in a selectable group.\nStatic and removal-only tags omit this value.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "isSelected": {
+          "name": "isSelected",
+          "description": "Whether the tag is currently selected. Controlled by `BaseTagGroup`\nwhen inside a selectable group.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "isDisabled": {
+          "name": "isDisabled",
+          "description": "Whether managed selection and removal are disabled. Authored native\ndescendants retain their own availability.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "tabIndex": {
+          "name": "tabIndex",
+          "description": "Tab index for the tag span. Injected by `BaseTagGroup` for roving\ntabindex when `selectionMode` is set.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "aria-label": {
+          "name": "aria-label",
+          "description": "Accessible label for icon-only tags. Static labels use image semantics;\nremovable labels use group semantics so the remove button remains exposed.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-hidden": {
+          "name": "aria-hidden",
+          "description": "`true` or `'true'` hides the tag from the accessibility tree and makes its\nnative subtree inert. `false`, `'false'`, or omission restores availability.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "boolean | \"true\" | \"false\" | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean | \"true\" | \"false\" | undefined"
+            }
+          }
+        },
+        "onSelect": {
+          "name": "onSelect",
+          "description": "Selection callback receives the original pointer/keyboard event.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "((event: TagSelectEvent) => void) | ((event: TagSelectEvent) => void) | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "((event: TagSelectEvent) => void) | ((event: TagSelectEvent) => void) | undefined"
+            }
+          }
+        },
+        "selectionRole": {
+          "name": "selectionRole",
+          "description": "Selection semantics supplied by the owning listbox or grid.",
+          "type": {
+            "required": false,
+            "raw": "\"option\" | \"gridcell\"",
+            "name": "enum",
+            "value": [
+              "option",
+              "gridcell"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"option\" | \"gridcell\""
+            }
+          }
+        },
+        "removeLabel": {
+          "name": "removeLabel",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "onRemove": {
+          "name": "onRemove",
+          "description": "Callback fired when the native remove button is activated.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(() => void) | (() => void) | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "(() => void) | (() => void) | undefined"
+            }
+          }
+        },
+        "variant": {
+          "name": "variant",
+          "description": "Color variant of the tag.",
+          "type": {
+            "required": false,
+            "raw": "\"default\" | \"info\" | \"success\" | \"warning\" | \"danger\"",
+            "name": "enum",
+            "value": [
+              "default",
+              "info",
+              "success",
+              "warning",
+              "danger"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"default\" | \"info\" | \"success\" | \"warning\" | \"danger\""
+            },
+            "defaultValue": {
+              "summary": "'default'"
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "Size of the tag.",
+          "type": {
+            "required": false,
+            "raw": "\"sm\" | \"md\" | \"lg\"",
+            "name": "enum",
+            "value": [
+              "sm",
+              "md",
+              "lg"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"sm\" | \"md\" | \"lg\""
+            },
+            "defaultValue": {
+              "summary": "'md'"
+            }
+          }
+        },
+        "ref": {
+          "name": "ref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLSpanElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLSpanElement> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

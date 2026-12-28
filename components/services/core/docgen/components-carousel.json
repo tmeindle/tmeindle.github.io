@@ -1,0 +1,802 @@
+{
+  "components": {
+    "components-carousel": {
+      "id": "components-carousel",
+      "path": "./src/components/Carousel/stories/Carousel.stories.tsx",
+      "name": "Carousel",
+      "description": "Styled carousel component built on BaseCarousel.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Carousel",
+        "exportName": "Carousel",
+        "filePath": "src/components/Carousel/Carousel.tsx",
+        "props": {
+          "slides": {
+            "name": "slides",
+            "required": true,
+            "type": {
+              "name": "CarouselSlide[]",
+              "element": {
+                "name": "CarouselSlide"
+              }
+            },
+            "description": "Slide list. Each slide can render arbitrary React content.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseCarouselOptions",
+              "fileName": "../ui-base/src/components/BaseCarousel/BaseCarousel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseCarouselOptions",
+                "fileName": "../ui-base/src/components/BaseCarousel/BaseCarousel.tsx"
+              }
+            ]
+          },
+          "activeIndex": {
+            "name": "activeIndex",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Controlled positional active slide index.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseCarouselOptions",
+              "fileName": "../ui-base/src/components/BaseCarousel/BaseCarousel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseCarouselOptions",
+                "fileName": "../ui-base/src/components/BaseCarousel/BaseCarousel.tsx"
+              }
+            ]
+          },
+          "defaultActiveIndex": {
+            "name": "defaultActiveIndex",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Initial active slide index for uncontrolled usage.",
+            "defaultValue": {
+              "value": "0"
+            },
+            "parent": {
+              "name": "BaseCarouselOptions",
+              "fileName": "../ui-base/src/components/BaseCarousel/BaseCarousel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseCarouselOptions",
+                "fileName": "../ui-base/src/components/BaseCarousel/BaseCarousel.tsx"
+              }
+            ]
+          },
+          "onActiveIndexChange": {
+            "name": "onActiveIndexChange",
+            "required": false,
+            "type": {
+              "name": "(index: number) => void"
+            },
+            "description": "Called when navigation requests an active slide index.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseCarouselOptions",
+              "fileName": "../ui-base/src/components/BaseCarousel/BaseCarousel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseCarouselOptions",
+                "fileName": "../ui-base/src/components/BaseCarousel/BaseCarousel.tsx"
+              }
+            ]
+          },
+          "autoRotate": {
+            "name": "autoRotate",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Permits rotation while Stop is available. Hover suspends it and focus pauses it until Start.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "BaseCarouselOptions",
+              "fileName": "../ui-base/src/components/BaseCarousel/BaseCarousel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseCarouselOptions",
+                "fileName": "../ui-base/src/components/BaseCarousel/BaseCarousel.tsx"
+              }
+            ]
+          },
+          "rotationInterval": {
+            "name": "rotationInterval",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Auto-rotation interval in milliseconds.",
+            "defaultValue": {
+              "value": "5000"
+            },
+            "parent": {
+              "name": "BaseCarouselOptions",
+              "fileName": "../ui-base/src/components/BaseCarousel/BaseCarousel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseCarouselOptions",
+                "fileName": "../ui-base/src/components/BaseCarousel/BaseCarousel.tsx"
+              }
+            ]
+          },
+          "id": {
+            "name": "id",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Base id used to generate stable element IDs.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseCarouselOptions",
+              "fileName": "../ui-base/src/components/BaseCarousel/BaseCarousel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseCarouselOptions",
+                "fileName": "../ui-base/src/components/BaseCarousel/BaseCarousel.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS class applied to the root region.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseCarouselOptions",
+              "fileName": "../ui-base/src/components/BaseCarousel/BaseCarousel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseCarouselOptions",
+                "fileName": "../ui-base/src/components/BaseCarousel/BaseCarousel.tsx"
+              }
+            ]
+          },
+          "viewportClassName": {
+            "name": "viewportClassName",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS class applied to the viewport wrapper.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseCarouselOptions",
+              "fileName": "../ui-base/src/components/BaseCarousel/BaseCarousel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseCarouselOptions",
+                "fileName": "../ui-base/src/components/BaseCarousel/BaseCarousel.tsx"
+              }
+            ]
+          },
+          "controlsClassName": {
+            "name": "controlsClassName",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS class applied to the controls wrapper.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseCarouselOptions",
+              "fileName": "../ui-base/src/components/BaseCarousel/BaseCarousel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseCarouselOptions",
+                "fileName": "../ui-base/src/components/BaseCarousel/BaseCarousel.tsx"
+              }
+            ]
+          },
+          "previousLabel": {
+            "name": "previousLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Visible and accessible text for the previous button.",
+            "defaultValue": {
+              "value": "'Previous slide'"
+            },
+            "parent": {
+              "name": "BaseCarouselOptions",
+              "fileName": "../ui-base/src/components/BaseCarousel/BaseCarousel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseCarouselOptions",
+                "fileName": "../ui-base/src/components/BaseCarousel/BaseCarousel.tsx"
+              }
+            ]
+          },
+          "nextLabel": {
+            "name": "nextLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Visible and accessible text for the next button.",
+            "defaultValue": {
+              "value": "'Next slide'"
+            },
+            "parent": {
+              "name": "BaseCarouselOptions",
+              "fileName": "../ui-base/src/components/BaseCarousel/BaseCarousel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseCarouselOptions",
+                "fileName": "../ui-base/src/components/BaseCarousel/BaseCarousel.tsx"
+              }
+            ]
+          },
+          "startRotationLabel": {
+            "name": "startRotationLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Visible and accessible text for starting rotation.",
+            "defaultValue": {
+              "value": "'Start slide rotation'"
+            },
+            "parent": {
+              "name": "BaseCarouselOptions",
+              "fileName": "../ui-base/src/components/BaseCarousel/BaseCarousel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseCarouselOptions",
+                "fileName": "../ui-base/src/components/BaseCarousel/BaseCarousel.tsx"
+              }
+            ]
+          },
+          "stopRotationLabel": {
+            "name": "stopRotationLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Visible and accessible text for stopping rotation.",
+            "defaultValue": {
+              "value": "'Stop slide rotation'"
+            },
+            "parent": {
+              "name": "BaseCarouselOptions",
+              "fileName": "../ui-base/src/components/BaseCarousel/BaseCarousel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseCarouselOptions",
+                "fileName": "../ui-base/src/components/BaseCarousel/BaseCarousel.tsx"
+              }
+            ]
+          },
+          "orientation": {
+            "name": "orientation",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"horizontal\" | \"vertical\"",
+              "value": [
+                {
+                  "value": "\"horizontal\""
+                },
+                {
+                  "value": "\"vertical\""
+                }
+              ]
+            },
+            "description": "Slide transition orientation.",
+            "defaultValue": {
+              "value": "'horizontal'"
+            },
+            "parent": {
+              "name": "BaseCarouselOptions",
+              "fileName": "../ui-base/src/components/BaseCarousel/BaseCarousel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseCarouselOptions",
+                "fileName": "../ui-base/src/components/BaseCarousel/BaseCarousel.tsx"
+              }
+            ]
+          },
+          "invertAnimation": {
+            "name": "invertAnimation",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Invert the slide animation direction.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "BaseCarouselOptions",
+              "fileName": "../ui-base/src/components/BaseCarousel/BaseCarousel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseCarouselOptions",
+                "fileName": "../ui-base/src/components/BaseCarousel/BaseCarousel.tsx"
+              }
+            ]
+          },
+          "transitionDuration": {
+            "name": "transitionDuration",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Transition duration in milliseconds.",
+            "defaultValue": {
+              "value": "400"
+            },
+            "parent": {
+              "name": "BaseCarouselOptions",
+              "fileName": "../ui-base/src/components/BaseCarousel/BaseCarousel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseCarouselOptions",
+                "fileName": "../ui-base/src/components/BaseCarousel/BaseCarousel.tsx"
+              }
+            ]
+          },
+          "aria-label": {
+            "name": "aria-label",
+            "required": false,
+            "type": {
+              "name": "string | undefined"
+            },
+            "description": "Nonempty accessible name for the carousel region.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseCarouselProps",
+              "fileName": "../ui-base/src/components/BaseCarousel/BaseCarousel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../ui-base/src/components/BaseCarousel/BaseCarousel.tsx"
+              }
+            ]
+          },
+          "aria-labelledby": {
+            "name": "aria-labelledby",
+            "required": false,
+            "type": {
+              "name": "string | undefined"
+            },
+            "description": "Nonempty ID reference list identifying the visible carousel label.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseCarouselProps",
+              "fileName": "../ui-base/src/components/BaseCarousel/BaseCarousel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../ui-base/src/components/BaseCarousel/BaseCarousel.tsx"
+              }
+            ]
+          },
+          "variant": {
+            "name": "variant",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"default\" | \"bordered\"",
+              "value": [
+                {
+                  "value": "\"default\""
+                },
+                {
+                  "value": "\"bordered\""
+                }
+              ]
+            },
+            "description": "Visual style variant.",
+            "defaultValue": {
+              "value": "'default'"
+            },
+            "parent": {
+              "name": "CarouselProps",
+              "fileName": "src/components/Carousel/Carousel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/Carousel/Carousel.tsx"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLElement> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../ui-base/src/utilities/forwardRef/index.ts"
+              }
+            ]
+          },
+          "key": {
+            "name": "key",
+            "required": false,
+            "type": {
+              "name": "Key | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Attributes",
+              "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Attributes",
+                "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "slides": {
+          "name": "slides",
+          "description": "Slide list. Each slide can render arbitrary React content.",
+          "type": {
+            "required": true,
+            "raw": "CarouselSlide[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "CarouselSlide"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "CarouselSlide[]"
+            }
+          }
+        },
+        "activeIndex": {
+          "name": "activeIndex",
+          "description": "Controlled positional active slide index.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "defaultActiveIndex": {
+          "name": "defaultActiveIndex",
+          "description": "Initial active slide index for uncontrolled usage.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "0"
+            }
+          }
+        },
+        "onActiveIndexChange": {
+          "name": "onActiveIndexChange",
+          "description": "Called when navigation requests an active slide index.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(index: number) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(index: number) => void"
+            }
+          }
+        },
+        "autoRotate": {
+          "name": "autoRotate",
+          "description": "Permits rotation while Stop is available. Hover suspends it and focus pauses it until Start.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "rotationInterval": {
+          "name": "rotationInterval",
+          "description": "Auto-rotation interval in milliseconds.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "5000"
+            }
+          }
+        },
+        "id": {
+          "name": "id",
+          "description": "Base id used to generate stable element IDs.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "CSS class applied to the root region.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "viewportClassName": {
+          "name": "viewportClassName",
+          "description": "CSS class applied to the viewport wrapper.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "controlsClassName": {
+          "name": "controlsClassName",
+          "description": "CSS class applied to the controls wrapper.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "previousLabel": {
+          "name": "previousLabel",
+          "description": "Visible and accessible text for the previous button.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'Previous slide'"
+            }
+          }
+        },
+        "nextLabel": {
+          "name": "nextLabel",
+          "description": "Visible and accessible text for the next button.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'Next slide'"
+            }
+          }
+        },
+        "startRotationLabel": {
+          "name": "startRotationLabel",
+          "description": "Visible and accessible text for starting rotation.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'Start slide rotation'"
+            }
+          }
+        },
+        "stopRotationLabel": {
+          "name": "stopRotationLabel",
+          "description": "Visible and accessible text for stopping rotation.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'Stop slide rotation'"
+            }
+          }
+        },
+        "orientation": {
+          "name": "orientation",
+          "description": "Slide transition orientation.",
+          "type": {
+            "required": false,
+            "raw": "\"horizontal\" | \"vertical\"",
+            "name": "enum",
+            "value": [
+              "horizontal",
+              "vertical"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"horizontal\" | \"vertical\""
+            },
+            "defaultValue": {
+              "summary": "'horizontal'"
+            }
+          }
+        },
+        "invertAnimation": {
+          "name": "invertAnimation",
+          "description": "Invert the slide animation direction.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "transitionDuration": {
+          "name": "transitionDuration",
+          "description": "Transition duration in milliseconds.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "400"
+            }
+          }
+        },
+        "aria-label": {
+          "name": "aria-label",
+          "description": "Nonempty accessible name for the carousel region.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "string | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "string | undefined"
+            }
+          }
+        },
+        "aria-labelledby": {
+          "name": "aria-labelledby",
+          "description": "Nonempty ID reference list identifying the visible carousel label.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "string | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "string | undefined"
+            }
+          }
+        },
+        "variant": {
+          "name": "variant",
+          "description": "Visual style variant.",
+          "type": {
+            "required": false,
+            "raw": "\"default\" | \"bordered\"",
+            "name": "enum",
+            "value": [
+              "default",
+              "bordered"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"default\" | \"bordered\""
+            },
+            "defaultValue": {
+              "summary": "'default'"
+            }
+          }
+        },
+        "ref": {
+          "name": "ref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLElement> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

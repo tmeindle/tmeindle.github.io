@@ -1,0 +1,1004 @@
+{
+  "v": 1,
+  "components": {
+    "components-accordion": {
+      "id": "components-accordion",
+      "name": "Accordion",
+      "description": "Styled accordion component.\n\nWraps `BaseAccordion` with variant and size styles. Each header automatically\nincludes a chevron indicator that rotates on expand.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-accordion.json#/components/components-accordion"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-accordion.json#/components/components-accordion"
+      }
+    },
+    "components-alertdialog": {
+      "id": "components-alertdialog",
+      "name": "AlertDialog",
+      "description": "Pre-styled alert dialog built on `BaseDialog` with `role=\"alertdialog\"`.\n\nUse this to ask for an urgent response, such as confirmation of a destructive action.\n\n- Sets `role=\"alertdialog\"` to expose urgent-dialog semantics that\n  assistive technology may announce with special treatment\n- Defaults `closeOnBackdropClick` to `false` and `closeOnEscape` to `true`.\n  Each enabled shortcut requests `onOpenChange(false)`. The owner decides\n  whether to close by updating `open`. Neither shortcut invokes a button handler.\n- Provide visible actions in `children` or `footer`. Handle acknowledgement\n  or cancellation explicitly in the corresponding action.\n- Requires `aria-labelledby` referencing a visible heading **or** `aria-label`\n- Strongly recommended: pass `aria-describedby` referencing a concise body\n  message so assistive technology can associate that message with the alert\n  dialog. The role and association do not guarantee spoken content or timing.\n\nFor non-urgent modal interactions (forms, settings, etc.) use `Dialog`.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-alertdialog.json#/components/components-alertdialog"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-alertdialog.json#/components/components-alertdialog"
+      }
+    },
+    "components-avatar": {
+      "id": "components-avatar",
+      "name": "Avatar",
+      "description": "Styled avatar component. ARIA logic lives in BaseAvatar.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-avatar.json#/components/components-avatar"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-avatar.json#/components/components-avatar"
+      }
+    },
+    "components-badge": {
+      "id": "components-badge",
+      "name": "Badge",
+      "description": "Styled badge for non-interactive status indicators.\nRenders a div; place it in a container that accepts flow content.\nARIA logic lives in BaseBadge.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-badge.json#/components/components-badge"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-badge.json#/components/components-badge"
+      }
+    },
+    "components-breadcrumb": {
+      "id": "components-breadcrumb",
+      "name": "Breadcrumb",
+      "description": "Styled breadcrumb component.\n\nWraps `BaseBreadcrumb` with size styles and a chevron separator.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-breadcrumb.json#/components/components-breadcrumb"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-breadcrumb.json#/components/components-breadcrumb"
+      }
+    },
+    "components-button": {
+      "id": "components-button",
+      "name": "Button",
+      "description": "Styled button with a color role, visual treatment, size, and icon slots.\nARIA logic lives in BaseButton — compose LoadingButton on top if you need a spinner.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-button.json#/components/components-button"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-button.json#/components/components-button"
+      }
+    },
+    "components-calendar": {
+      "id": "components-calendar",
+      "name": "Calendar",
+      "description": "Styled calendar grid — wraps BaseCalendar and adds size variants and themed styles.\nARIA logic lives in BaseCalendar.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-calendar.json#/components/components-calendar"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-calendar.json#/components/components-calendar"
+      }
+    },
+    "components-card": {
+      "id": "components-card",
+      "name": "Card",
+      "description": "Styled card component.\n\nWraps `BaseCard` with variant styling (outlined, elevated, filled),\nsize presets, and theme integration.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-card.json#/components/components-card"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-card.json#/components/components-card"
+      }
+    },
+    "components-cardgroup": {
+      "id": "components-cardgroup",
+      "name": "CardGroup",
+      "description": "Styled card group component.\n\nWraps `BaseCardGroup` with layout (flex/grid) and spacing presets.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-cardgroup.json#/components/components-cardgroup"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-cardgroup.json#/components/components-cardgroup"
+      }
+    },
+    "components-carousel": {
+      "id": "components-carousel",
+      "name": "Carousel",
+      "description": "Styled carousel component built on BaseCarousel.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-carousel.json#/components/components-carousel"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-carousel.json#/components/components-carousel"
+      }
+    },
+    "components-checkbox": {
+      "id": "components-checkbox",
+      "name": "Checkbox",
+      "description": "Styled checkbox with size variants.\nARIA logic lives in BaseCheckbox — this component owns only visual styling.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-checkbox.json#/components/components-checkbox"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-checkbox.json#/components/components-checkbox"
+      }
+    },
+    "components-checkboxgroup": {
+      "id": "components-checkboxgroup",
+      "name": "CheckboxGroup",
+      "description": "A themed CheckboxGroup that preserves the Base group's input and form behavior.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-checkboxgroup.json#/components/components-checkboxgroup"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-checkboxgroup.json#/components/components-checkboxgroup"
+      }
+    },
+    "components-colorpicker": {
+      "id": "components-colorpicker",
+      "name": "ColorPicker",
+      "description": "Styled color picker with size variants and invalid appearance.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-colorpicker.json#/components/components-colorpicker"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-colorpicker.json#/components/components-colorpicker"
+      }
+    },
+    "components-combobox": {
+      "id": "components-combobox",
+      "name": "Combobox",
+      "description": "Styled combobox component.\n\nWraps `BaseCombobox` with variant and size styles and styled option items\nwith check marks and hover highlights.\nThe trigger is an editable text input by default. Set `editable={false}` for select-only interaction.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-combobox.json#/components/components-combobox"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-combobox.json#/components/components-combobox"
+      }
+    },
+    "components-contextmenu": {
+      "id": "components-contextmenu",
+      "name": "ContextMenu",
+      "description": "Themed context menu with the interaction and focus management of BaseContextMenu.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-contextmenu.json#/components/components-contextmenu"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-contextmenu.json#/components/components-contextmenu"
+      }
+    },
+    "components-datepicker": {
+      "id": "components-datepicker",
+      "name": "DatePicker",
+      "description": "Styled wrapper for the base picker.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-datepicker.json#/components/components-datepicker"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-datepicker.json#/components/components-datepicker"
+      }
+    },
+    "components-daterangepicker": {
+      "id": "components-daterangepicker",
+      "name": "DateRangePicker",
+      "description": "Styled wrapper for the base picker.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-daterangepicker.json#/components/components-daterangepicker"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-daterangepicker.json#/components/components-daterangepicker"
+      }
+    },
+    "components-datetimepicker": {
+      "id": "components-datetimepicker",
+      "name": "DateTimePicker",
+      "description": "Styled local date and time field with a combined calendar and clock.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-datetimepicker.json#/components/components-datetimepicker"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-datetimepicker.json#/components/components-datetimepicker"
+      }
+    },
+    "components-dialog": {
+      "id": "components-dialog",
+      "name": "Dialog",
+      "description": "Pre-styled modal dialog component built on `BaseDialog`.\n\nProvides a centred dialog card with backdrop, theme-aware styling, size\npresets, entrance animation, and header/footer slots.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-dialog.json#/components/components-dialog"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-dialog.json#/components/components-dialog"
+      }
+    },
+    "components-disclosure": {
+      "id": "components-disclosure",
+      "name": "Disclosure",
+      "description": "Styled disclosure (show/hide) component.\n\nWraps `BaseDisclosure` with variant and size styles. Pass the toggle label\nvia the `trigger` prop — the chevron indicator is added automatically.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-disclosure.json#/components/components-disclosure"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-disclosure.json#/components/components-disclosure"
+      }
+    },
+    "components-divider": {
+      "id": "components-divider",
+      "name": "Divider",
+      "description": "Styled divider / horizontal or vertical rule.\nAll ARIA responsibilities are owned by BaseDivider.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-divider.json#/components/components-divider"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-divider.json#/components/components-divider"
+      }
+    },
+    "components-drawer": {
+      "id": "components-drawer",
+      "name": "Drawer",
+      "description": "Styled drawer component. ARIA logic lives in BaseDrawer / BaseDialog.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-drawer.json#/components/components-drawer"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-drawer.json#/components/components-drawer"
+      }
+    },
+    "components-emptystate": {
+      "id": "components-emptystate",
+      "name": "EmptyState",
+      "description": "Styled empty-state component for zero-data / no-result displays.\n\nProvides an illustration + heading + description + CTA layout with\nsize variants. ARIA logic lives in BaseEmptyState.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-emptystate.json#/components/components-emptystate"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-emptystate.json#/components/components-emptystate"
+      }
+    },
+    "components-fileupload": {
+      "id": "components-fileupload",
+      "name": "FileUpload",
+      "description": "Styled file-upload component with drag-and-drop support.\n\nComposes BaseFileUpload with size variants and invalid appearance.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-fileupload.json#/components/components-fileupload"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-fileupload.json#/components/components-fileupload"
+      }
+    },
+    "components-flexlayout": {
+      "id": "components-flexlayout",
+      "name": "FlexLayout",
+      "description": "A flex container that keeps children in source order.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-flexlayout.json#/components/components-flexlayout"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-flexlayout.json#/components/components-flexlayout"
+      }
+    },
+    "components-formerrorsummary": {
+      "id": "components-formerrorsummary",
+      "name": "FormErrorSummary",
+      "description": "A themed list of validation errors with actions that focus their fields.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-formerrorsummary.json#/components/components-formerrorsummary"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-formerrorsummary.json#/components/components-formerrorsummary"
+      }
+    },
+    "components-formfield": {
+      "id": "components-formfield",
+      "name": "FormField",
+      "description": "Theme-aware field layout with native naming and explicit submission entries.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-formfield.json#/components/components-formfield"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-formfield.json#/components/components-formfield"
+      }
+    },
+    "components-grid": {
+      "id": "components-grid",
+      "name": "Grid",
+      "description": "Pre-styled accessible data grid built on `BaseGrid`.\n\nAdds design-system tokens for header, row, cell, focus ring, and overlay\nscrollbar styling via CSS module classes. Renders the same ARIA structure\nas `BaseGrid`.\n\nAll `BaseGrid` props (columns, rows, scrollable, strategy, etc.) are\nforwarded unchanged.\n\nWhen you need full styling control use `BaseGrid` directly.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-grid.json#/components/components-grid"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-grid.json#/components/components-grid"
+      }
+    },
+    "components-grid-strategies": {
+      "id": "components-grid-strategies",
+      "name": "Grid",
+      "description": "Pre-styled accessible data grid built on `BaseGrid`.\n\nAdds design-system tokens for header, row, cell, focus ring, and overlay\nscrollbar styling via CSS module classes. Renders the same ARIA structure\nas `BaseGrid`.\n\nAll `BaseGrid` props (columns, rows, scrollable, strategy, etc.) are\nforwarded unchanged.\n\nWhen you need full styling control use `BaseGrid` directly.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-grid-strategies.json#/components/components-grid-strategies"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-grid-strategies.json#/components/components-grid-strategies"
+      }
+    },
+    "components-gridlayout": {
+      "id": "components-gridlayout",
+      "name": "GridLayout",
+      "description": "A CSS grid for presentation. Children stay in their native focus order.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-gridlayout.json#/components/components-gridlayout"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-gridlayout.json#/components/components-gridlayout"
+      }
+    },
+    "components-heading": {
+      "id": "components-heading",
+      "name": "Heading",
+      "description": "Styled heading component.\n\nSemantic heading level is controlled by `level` (h1–h6).\nVisual typographic size is controlled by `size` and defaults to match `level`.\n\nARIA behaviour lives entirely in `BaseHeading`.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-heading.json#/components/components-heading"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-heading.json#/components/components-heading"
+      }
+    },
+    "components-inlinenotification": {
+      "id": "components-inlinenotification",
+      "name": "InlineNotification",
+      "description": "Persistent feedback beside the affected content. The caller owns updates and removal.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-inlinenotification.json#/components/components-inlinenotification"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-inlinenotification.json#/components/components-inlinenotification"
+      }
+    },
+    "components-label": {
+      "id": "components-label",
+      "name": "Label",
+      "description": "Styled label component with a shared native label host and size, disabled,\nand error visual states via CSS custom properties.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-label.json#/components/components-label"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-label.json#/components/components-label"
+      }
+    },
+    "components-link": {
+      "id": "components-link",
+      "name": "Link",
+      "description": "Styled native link with library interaction callbacks.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-link.json#/components/components-link"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-link.json#/components/components-link"
+      }
+    },
+    "components-listbox": {
+      "id": "components-listbox",
+      "name": "Listbox",
+      "description": "Styled listbox component.\n\nWraps `BaseListbox` with variant and size styles. Options include a check\nmark selection indicator and focus/hover highlights.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-listbox.json#/components/components-listbox"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-listbox.json#/components/components-listbox"
+      }
+    },
+    "components-loadingbutton": {
+      "id": "components-loadingbutton",
+      "name": "LoadingButton",
+      "description": "Styled button with a built-in loading state.\nComposed on top of Button with its color, treatment, size, and icon props.\n\nWhen `loading` is true:\n- A spinner replaces any icons and is rendered before the label.\n- An sr-only span provides `loadingLabel` as accessible text.\n- `aria-busy=\"true\"` is set on the underlying button element.\n- BaseButton suppresses activation while the button remains the pointer hit target.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-loadingbutton.json#/components/components-loadingbutton"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-loadingbutton.json#/components/components-loadingbutton"
+      }
+    },
+    "components-loadingindicator": {
+      "id": "components-loadingindicator",
+      "name": "LoadingIndicator",
+      "description": "An accessible loading indicator (spinner) that can be used in various contexts\nsuch as buttons, screens, cards, etc.\n\nARIA Compliance:\n- Supplies a named polite status region for the loading state\n- Includes aria-label for context (e.g., \"Loading content…\")\n- Spinner visual is marked aria-hidden (the role=\"status\" communicates the state)\n- Decorative mode suppresses duplicate status semantics while preserving meaningful description content\n- aria-busy alone does not provide a readable loading message",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-loadingindicator.json#/components/components-loadingindicator"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-loadingindicator.json#/components/components-loadingindicator"
+      }
+    },
+    "components-menu": {
+      "id": "components-menu",
+      "name": "Menu",
+      "description": "Pre-styled accessible menu built on `BaseMenu`.\n\nAdds visual design tokens, variant styling, and layout elements (labels,\nshortcuts, indicators, submenu arrows) by injecting styled item components\nvia the `components` prop on `BaseMenu`.\n\nWhen `orientation=\"horizontal\"` (default), renders a `<ul role=\"menubar\">` with\nhorizontal layout and cross-menu keyboard navigation. When `orientation=\"vertical\"`,\nrenders a `<ul role=\"menu\">` with vertical layout.\n\nSupports both controlled and uncontrolled open/checked state.\n\nWhen you need full styling control use `BaseMenu` directly.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-menu.json#/components/components-menu"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-menu.json#/components/components-menu"
+      }
+    },
+    "components-menubutton": {
+      "id": "components-menubutton",
+      "name": "MenuButton",
+      "description": "Styled menu button; open state, dismissal and focus are owned by BaseMenuButton.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-menubutton.json#/components/components-menubutton"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-menubutton.json#/components/components-menubutton"
+      }
+    },
+    "components-meter": {
+      "id": "components-meter",
+      "name": "Meter",
+      "description": "Styled meter component — wraps `BaseMeter` and adds size and color variants.\nThe block-styled wrapper span supports wrapping labels. The native meter\nfills horizontally in the inherited direction and receives the ref and id.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-meter.json#/components/components-meter"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-meter.json#/components/components-meter"
+      }
+    },
+    "components-notificationbanner": {
+      "id": "components-notificationbanner",
+      "name": "NotificationBannerRegion",
+      "description": "Mount once near the app root. Displays the first queued banner and announces\nit through persistent live regions. While a modal is open its feedback is\nowned by that modal, including keyboard access to banner actions.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-notificationbanner.json#/components/components-notificationbanner"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-notificationbanner.json#/components/components-notificationbanner"
+      }
+    },
+    "components-numberinput": {
+      "id": "components-numberinput",
+      "name": "NumberInput",
+      "description": "Styled number input — wraps `BaseNumberInput` with size-based styles\nand themed visual design.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-numberinput.json#/components/components-numberinput"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-numberinput.json#/components/components-numberinput"
+      }
+    },
+    "components-pagination": {
+      "id": "components-pagination",
+      "name": "Pagination",
+      "description": "Styled pagination — wraps `BasePagination` with size-based styles.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-pagination.json#/components/components-pagination"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-pagination.json#/components/components-pagination"
+      }
+    },
+    "components-passwordinput": {
+      "id": "components-passwordinput",
+      "name": "PasswordInput",
+      "description": "Themed native password field with a visibility toggle at the inline end.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-passwordinput.json#/components/components-passwordinput"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-passwordinput.json#/components/components-passwordinput"
+      }
+    },
+    "components-popover": {
+      "id": "components-popover",
+      "name": "Popover",
+      "description": "Interactive dropdown using the themed Popup card in the trigger's portal scope.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-popover.json#/components/components-popover"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-popover.json#/components/components-popover"
+      }
+    },
+    "components-popup": {
+      "id": "components-popup",
+      "name": "Popup",
+      "description": "Pre-styled popup card component built on `BasePopup` and Popper.js.\n\nProvides a card with optional arrow, theme-aware surface/border/foreground\ncolours, entrance animation, and header/footer slots.\n\nUseful for tooltips, context menus, help panels, and similar patterns.\nWhen you need full styling control use `BasePopup` directly.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-popup.json#/components/components-popup"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-popup.json#/components/components-popup"
+      }
+    },
+    "components-progressbar": {
+      "id": "components-progressbar",
+      "name": "ProgressBar",
+      "description": "Styled linear progress bar with variant and size.\nAll ARIA responsibilities are owned by BaseProgressBar.\n\nThe block-styled wrapper and track spans support wrapping labels.\nDeterminate progress fills horizontally in the inherited direction.\n\nAn accessible name (`aria-label`, `aria-labelledby`, or an associated native label) is required.\nA visible label may wrap this component or target its native `id`.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-progressbar.json#/components/components-progressbar"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-progressbar.json#/components/components-progressbar"
+      }
+    },
+    "components-radiogroup": {
+      "id": "components-radiogroup",
+      "name": "RadioGroup",
+      "description": "Styled radio group with a native fieldset, layout variants,\nand visual radio styling.\n\nBaseRadioGroup supplies the group semantics. BaseRadio supplies native options.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-radiogroup.json#/components/components-radiogroup"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-radiogroup.json#/components/components-radiogroup"
+      }
+    },
+    "components-rating": {
+      "id": "components-rating",
+      "name": "Rating",
+      "description": "Styled rating input.\n\nWraps `BaseRating` with themed visual design and size variants.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-rating.json#/components/components-rating"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-rating.json#/components/components-rating"
+      }
+    },
+    "components-routerlink": {
+      "id": "components-routerlink",
+      "name": "RouterLink",
+      "description": "Styled router host. Pass RouterLink to the application’s router factory, for example createLink(RouterLink).",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-routerlink.json#/components/components-routerlink"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-routerlink.json#/components/components-routerlink"
+      }
+    },
+    "components-scrollarea": {
+      "id": "components-scrollarea",
+      "name": "ScrollArea",
+      "description": "Pre-styled scroll area with overlay scrollbars. Wraps `BaseScrollArea` and\napplies CSS Modules for macOS-like scrollbar visuals with design token\nintegration.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-scrollarea.json#/components/components-scrollarea"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-scrollarea.json#/components/components-scrollarea"
+      }
+    },
+    "components-searchinput": {
+      "id": "components-searchinput",
+      "name": "SearchInput",
+      "description": "Styled search field. BaseSearchInput owns native editing, semantics, reset, and clearing.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-searchinput.json#/components/components-searchinput"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-searchinput.json#/components/components-searchinput"
+      }
+    },
+    "components-select": {
+      "id": "components-select",
+      "name": "Select",
+      "description": "Styled select component — wraps `BaseSelect` and adds size variants and a\ncustom chevron indicator. Labels, helper text, and error messages are\ncomposed externally via `useFormField`.\n\nDevelopment builds check committed ARIA and native-label content for a usable\nname. This advisory check does not compute the complete accessible name.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-select.json#/components/components-select"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-select.json#/components/components-select"
+      }
+    },
+    "components-skeleton": {
+      "id": "components-skeleton",
+      "name": "Skeleton",
+      "description": "Decorative placeholder; the collection's single loading status supplies its meaning.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-skeleton.json#/components/components-skeleton"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-skeleton.json#/components/components-skeleton"
+      }
+    },
+    "components-slider": {
+      "id": "components-slider",
+      "name": "Slider",
+      "description": "Styled slider with size variants, value text, marks, and orientation support.\nARIA logic lives in BaseSlider.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-slider.json#/components/components-slider"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-slider.json#/components/components-slider"
+      }
+    },
+    "components-spinbutton": {
+      "id": "components-spinbutton",
+      "name": "SpinButton",
+      "description": "Styled spin button — renders `BaseNumberInput` with size-based styles.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-spinbutton.json#/components/components-spinbutton"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-spinbutton.json#/components/components-spinbutton"
+      }
+    },
+    "components-splitter": {
+      "id": "components-splitter",
+      "name": "Splitter",
+      "description": "Styled window splitter wrapper built on BaseSplitter.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-splitter.json#/components/components-splitter"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-splitter.json#/components/components-splitter"
+      }
+    },
+    "components-statistic": {
+      "id": "components-statistic",
+      "name": "Statistic",
+      "description": "Styled statistic/KPI display.\n\nWraps `BaseStatistic` with themed visual design and size variants.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-statistic.json#/components/components-statistic"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-statistic.json#/components/components-statistic"
+      }
+    },
+    "components-steptracker": {
+      "id": "components-steptracker",
+      "name": "StepTracker",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-steptracker.json#/components/components-steptracker"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-steptracker.json#/components/components-steptracker"
+      }
+    },
+    "components-switch": {
+      "id": "components-switch",
+      "name": "Switch",
+      "description": "Styled toggle switch with size variants and optional loading state.\nARIA logic lives in BaseSwitch — this component owns only visual styling.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-switch.json#/components/components-switch"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-switch.json#/components/components-switch"
+      }
+    },
+    "components-table": {
+      "id": "components-table",
+      "name": "Table",
+      "description": "Styled semantic table — wraps `BaseTable` with size and variant styles.\n\nNative links, buttons, and cell controls keep their browser interaction.\nFor composite cell navigation and selection, use `Grid` instead.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-table.json#/components/components-table"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-table.json#/components/components-table"
+      }
+    },
+    "components-tabs": {
+      "id": "components-tabs",
+      "name": "Tabs",
+      "description": "Styled tabs component built on top of `BaseTabs`.\n\nProvides visual theming (underline and pill variants, three sizes) via CSS\nshared semantic theme values. All ARIA and keyboard behaviour\nis delegated to `BaseTabs`.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-tabs.json#/components/components-tabs"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-tabs.json#/components/components-tabs"
+      }
+    },
+    "components-tag": {
+      "id": "components-tag",
+      "name": "Tag",
+      "description": "Styled tag for categorization labels.\nARIA logic lives in BaseTag.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-tag.json#/components/components-tag"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-tag.json#/components/components-tag"
+      }
+    },
+    "components-taggroup": {
+      "id": "components-taggroup",
+      "name": "TagGroup",
+      "description": "Styled tag group wrapping BaseTagGroup.\nManages focus when tags are added or removed.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-taggroup.json#/components/components-taggroup"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-taggroup.json#/components/components-taggroup"
+      }
+    },
+    "components-text": {
+      "id": "components-text",
+      "name": "Text",
+      "description": "Styled text component for body copy, labels, captions, and inline prose.\n\nDelegates semantic element selection to `BaseText` via the `as` prop.\nInline markup elements (`<strong>`, `<em>`, `<code>`) are automatically\nstyled via scoped CSS — no extra classes are needed.\n\n### Examples\n\n```tsx\n// Default inline text (renders <span>)\n<Text>Hello world</Text>\n\n// Block paragraph with inline bold/italic/code\n<Text as=\"p\">\n  This is <strong>important</strong>, <em>emphasised</em>, and <code>coded</code>.\n</Text>\n\n// Muted caption\n<Text size=\"sm\" variant=\"muted\">Updated 5 minutes ago</Text>\n\n// Truncated single-line label (renders <div>)\n<Text truncate>Very long text that should be clipped</Text>\n```",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-text.json#/components/components-text"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-text.json#/components/components-text"
+      }
+    },
+    "components-textinput": {
+      "id": "components-textinput",
+      "name": "TextInput",
+      "description": "Styled single-line text input — wraps `BaseInput` and adds size variants\nand invalid styling derived from `aria-invalid`. FormField composes the field's\ntitle and feedback.\n\nDevelopment builds check committed ARIA and native-label content for a usable\nname. This advisory check does not compute the complete accessible name.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-textinput.json#/components/components-textinput"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-textinput.json#/components/components-textinput"
+      }
+    },
+    "components-textarea": {
+      "id": "components-textarea",
+      "name": "Textarea",
+      "description": "Styled textarea component — wraps `BaseTextarea` and adds size variants\nand optional character count. FormField composes the field's title and\nfeedback. Invalid styling follows `aria-invalid`.\n\nIn development, a bounded advisory checks for usable naming content in the\nnative control's tree. `aria-labelledby` takes precedence when its targets\nsupply usable content. A nonempty `aria-label` or an associated native\n`<label>` can supply the name when the references yield no usable content.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-textarea.json#/components/components-textarea"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-textarea.json#/components/components-textarea"
+      }
+    },
+    "components-timepicker": {
+      "id": "components-timepicker",
+      "name": "TimePicker",
+      "description": "Styled wrapper for the base picker.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-timepicker.json#/components/components-timepicker"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-timepicker.json#/components/components-timepicker"
+      }
+    },
+    "components-timerangepicker": {
+      "id": "components-timerangepicker",
+      "name": "TimeRangePicker",
+      "description": "Styled wrapper for the base picker.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-timerangepicker.json#/components/components-timerangepicker"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-timerangepicker.json#/components/components-timerangepicker"
+      }
+    },
+    "components-toast": {
+      "id": "components-toast",
+      "name": "ToastRegion",
+      "description": "Styled notification region with Sonner-like stacking behaviour.\n\nPlace one `<ToastRegion />` in your app root. Use `toast.*()` anywhere\nto add notifications imperatively.\n\n```tsx\n// In your app root:\n<ToastRegion />\n\n// Anywhere:\ntoast.success('File saved');\ntoast.error('Upload failed', { description: 'Server returned 500.' });\n```\n\n### Stacking behaviour (Sonner-like)\n- Collapsed (default): toasts stack with a 3D perspective peek.\n  Only the front toast is interactive.\n- Expanded (region hovered/focused): a viewport-bounded native scrolling\n  stack shows full-height cards with a gap. All are interactive, and native\n  Tab/Shift+Tab reveals their controls as focus moves through the queue.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-toast.json#/components/components-toast"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-toast.json#/components/components-toast"
+      }
+    },
+    "components-togglebutton": {
+      "id": "components-togglebutton",
+      "name": "ToggleButton",
+      "description": "Styled toggle button. ARIA logic lives in BaseToggleButton.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-togglebutton.json#/components/components-togglebutton"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-togglebutton.json#/components/components-togglebutton"
+      }
+    },
+    "components-togglegroup": {
+      "id": "components-togglegroup",
+      "name": "ToggleGroup",
+      "description": "Styled toggle button group. ARIA logic lives in BaseToggleGroup.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-togglegroup.json#/components/components-togglegroup"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-togglegroup.json#/components/components-togglegroup"
+      }
+    },
+    "components-toolbar": {
+      "id": "components-toolbar",
+      "name": "Toolbar",
+      "description": "Styled toolbar wrapper around BaseToolbar.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-toolbar.json#/components/components-toolbar"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-toolbar.json#/components/components-toolbar"
+      }
+    },
+    "components-tooltip": {
+      "id": "components-tooltip",
+      "name": "Tooltip",
+      "description": "Pre-styled tooltip built on `BaseTooltip` and `BasePopup`.\n\nAttaches to any element that accepts a `ref`. Without `open`, shows on hover\nand keyboard focus and closes on pointer leave, blur, and Escape. Providing\n`open` makes visibility parent-owned: automatic hover/focus changes are ignored,\nwhile Escape and click-outside request dismissal through `onOpenChange(false)`.\nThe `sticky` prop keeps an uncontrolled tooltip open while the pointer\ntraverses the anchor-to-content gap or hovers the tooltip content.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-tooltip.json#/components/components-tooltip"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-tooltip.json#/components/components-tooltip"
+      }
+    },
+    "components-tree": {
+      "id": "components-tree",
+      "name": "Tree",
+      "description": "Pre-styled accessible tree built on `BaseTree`.\n\nAdds visual design tokens, variant styling, and layout elements (toggle\nicons, indentation, focus rings) via CSS module classes. Renders the same\nARIA structure as `BaseTree`.\n\nSupports both controlled (`expandedSections`) and uncontrolled\n(`defaultExpandedSections`) expansion state.\n\nWhen you need full styling control use `BaseTree` directly.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-tree.json#/components/components-tree"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-tree.json#/components/components-tree"
+      }
+    },
+    "components-treegrid": {
+      "id": "components-treegrid",
+      "name": "TreeGrid",
+      "description": "Pre-styled accessible treegrid built on `BaseTreeGrid`.\n\nAdds design-system tokens for header, row, cell, focus ring, indentation,\nand toggle indicator styling via CSS module classes. Renders the same ARIA\nstructure as `BaseTreeGrid`.\n\nAll `BaseTreeGridProps` (columns, rows, expandedRows, strategy, etc.) are\nforwarded unchanged.\n\nWhen you need full styling control use `BaseTreeGrid` directly.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-treegrid.json#/components/components-treegrid"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-treegrid.json#/components/components-treegrid"
+      }
+    },
+    "components-treegrid-strategies": {
+      "id": "components-treegrid-strategies",
+      "name": "TreeGrid",
+      "description": "Pre-styled accessible treegrid built on `BaseTreeGrid`.\n\nAdds design-system tokens for header, row, cell, focus ring, indentation,\nand toggle indicator styling via CSS module classes. Renders the same ARIA\nstructure as `BaseTreeGrid`.\n\nAll `BaseTreeGridProps` (columns, rows, expandedRows, strategy, etc.) are\nforwarded unchanged.\n\nWhen you need full styling control use `BaseTreeGrid` directly.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-treegrid-strategies.json#/components/components-treegrid-strategies"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-treegrid-strategies.json#/components/components-treegrid-strategies"
+      }
+    },
+    "landmarks-banner": {
+      "id": "landmarks-banner",
+      "name": "Banner",
+      "description": "Styled banner landmark for site headers.\n\nRenders a `<header>` element with flex layout, default height, and border.\nCustomize via CSS custom properties:\n- `--landmark-banner-min-height`\n- `--landmark-banner-padding`\n- `--landmark-banner-bg`\n- `--landmark-banner-color`\n- `--landmark-banner-border`",
+      "docgen": {
+        "$ref": "../services/core/docgen/landmarks-banner.json#/components/landmarks-banner"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/landmarks-banner.json#/components/landmarks-banner"
+      }
+    },
+    "landmarks-complementary": {
+      "id": "landmarks-complementary",
+      "name": "Complementary",
+      "description": "Styled complementary landmark for supporting content.\n\nRenders an `<aside>` element with sidebar or inline styling.\nCustomize via CSS custom properties:\n- `--landmark-complementary-width`\n- `--landmark-complementary-padding`\n- `--landmark-complementary-bg`\n- `--landmark-complementary-color`\n- `--landmark-complementary-border`\n- `--landmark-complementary-border-radius` (inline variant)",
+      "docgen": {
+        "$ref": "../services/core/docgen/landmarks-complementary.json#/components/landmarks-complementary"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/landmarks-complementary.json#/components/landmarks-complementary"
+      }
+    },
+    "landmarks-contentinfo": {
+      "id": "landmarks-contentinfo",
+      "name": "ContentInfo",
+      "description": "Styled contentinfo landmark for site footers.\n\nRenders a `<footer>` element with flex layout, muted colors, and top border.\nCustomize via CSS custom properties:\n- `--landmark-contentinfo-min-height`\n- `--landmark-contentinfo-padding`\n- `--landmark-contentinfo-bg`\n- `--landmark-contentinfo-border`\n- `--landmark-contentinfo-font-size`\n- `--landmark-contentinfo-color`",
+      "docgen": {
+        "$ref": "../services/core/docgen/landmarks-contentinfo.json#/components/landmarks-contentinfo"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/landmarks-contentinfo.json#/components/landmarks-contentinfo"
+      }
+    },
+    "landmarks-form": {
+      "id": "landmarks-form",
+      "name": "Form",
+      "description": "Styled form landmark for significant forms.\n\nRenders a `<form>` element with flex layout. Add an accessible name via\n`label` or `labelledBy` to create a form landmark for navigation.\nCustomize via CSS custom properties:\n- `--landmark-form-gap`\n- `--landmark-form-padding`\n- `--landmark-form-max-width`\n- `--landmark-form-card-*` (card variant, including `--landmark-form-card-color`)",
+      "docgen": {
+        "$ref": "../services/core/docgen/landmarks-form.json#/components/landmarks-form"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/landmarks-form.json#/components/landmarks-form"
+      }
+    },
+    "landmarks-main": {
+      "id": "landmarks-main",
+      "name": "Main",
+      "description": "Styled main landmark for primary page content.\n\nRenders a `<main>` element with optional centering and max-width.\nIncludes skip link support via default `id=\"main-content\"`.\nCustomize via CSS custom properties:\n- `--landmark-main-max-width`\n- `--landmark-main-margin`\n- `--landmark-main-padding`",
+      "docgen": {
+        "$ref": "../services/core/docgen/landmarks-main.json#/components/landmarks-main"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/landmarks-main.json#/components/landmarks-main"
+      }
+    },
+    "landmarks-navigation": {
+      "id": "landmarks-navigation",
+      "name": "Navigation",
+      "description": "Styled navigation landmark for link groups.\n\nRenders a `<nav>` element with flex layout.\nCustomize via CSS custom properties:\n- `--landmark-navigation-gap`",
+      "docgen": {
+        "$ref": "../services/core/docgen/landmarks-navigation.json#/components/landmarks-navigation"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/landmarks-navigation.json#/components/landmarks-navigation"
+      }
+    },
+    "landmarks-region": {
+      "id": "landmarks-region",
+      "name": "Region",
+      "description": "Styled region landmark for important page sections.\n\nRenders a `<section>` element with accessible name (required for landmark status).\nCustomize via CSS custom properties:\n- `--landmark-region-padding`\n- `--landmark-region-margin`\n- `--landmark-region-bg`\n- `--landmark-region-border`\n- `--landmark-region-border-radius`",
+      "docgen": {
+        "$ref": "../services/core/docgen/landmarks-region.json#/components/landmarks-region"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/landmarks-region.json#/components/landmarks-region"
+      }
+    },
+    "landmarks-search": {
+      "id": "landmarks-search",
+      "name": "Search",
+      "description": "Styled search landmark for search functionality.\n\nRenders a native `<search>` landmark containing a native form.\nCustomize via CSS custom properties:\n- `--landmark-search-gap`\n- `--landmark-search-max-width` (when expanded)",
+      "docgen": {
+        "$ref": "../services/core/docgen/landmarks-search.json#/components/landmarks-search"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/landmarks-search.json#/components/landmarks-search"
+      }
+    },
+    "landmarks-skiplink": {
+      "id": "landmarks-skiplink",
+      "name": "SkipLink",
+      "description": "Styled skip link for keyboard navigation.\n\nRenders visually hidden until focused, then appears as a prominent button.\nCustomize via CSS custom properties:\n- `--landmark-skiplink-top`\n- `--landmark-skiplink-left`\n- `--landmark-skiplink-z-index`\n- `--landmark-skiplink-padding`\n- `--landmark-skiplink-bg`\n- `--landmark-skiplink-color`\n- `--landmark-skiplink-font-size`\n- `--landmark-skiplink-border-radius`\n- `--landmark-skiplink-shadow`",
+      "docgen": {
+        "$ref": "../services/core/docgen/landmarks-skiplink.json#/components/landmarks-skiplink"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/landmarks-skiplink.json#/components/landmarks-skiplink"
+      }
+    },
+    "accessibility-announcements": {
+      "id": "accessibility-announcements",
+      "name": "AnnouncementChecks",
+      "docgen": {
+        "$ref": "../services/core/docgen/accessibility-announcements.json#/components/accessibility-announcements"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/accessibility-announcements.json#/components/accessibility-announcements"
+      }
+    },
+    "collections-loading": {
+      "id": "collections-loading",
+      "name": "CollectionLoadingExample",
+      "docgen": {
+        "$ref": "../services/core/docgen/collections-loading.json#/components/collections-loading"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/collections-loading.json#/components/collections-loading"
+      }
+    },
+    "collections-grid-views": {
+      "id": "collections-grid-views",
+      "name": "Gridviews",
+      "docgen": {
+        "$ref": "../services/core/docgen/collections-grid-views.json#/components/collections-grid-views"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/collections-grid-views.json#/components/collections-grid-views"
+      }
+    },
+    "collections-virtualization": {
+      "id": "collections-virtualization",
+      "name": "CollectionsExample",
+      "docgen": {
+        "$ref": "../services/core/docgen/collections-virtualization.json#/components/collections-virtualization"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/collections-virtualization.json#/components/collections-virtualization"
+      }
+    },
+    "theme-scopes": {
+      "id": "theme-scopes",
+      "name": "Scopes",
+      "docgen": {
+        "$ref": "../services/core/docgen/theme-scopes.json#/components/theme-scopes"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/theme-scopes.json#/components/theme-scopes"
+      }
+    }
+  },
+  "meta": {
+    "docgen": "react-component-meta",
+    "durationMs": 0
+  }
+}

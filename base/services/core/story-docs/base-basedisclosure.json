@@ -1,0 +1,268 @@
+{
+  "components": {
+    "base-basedisclosure": {
+      "id": "base-basedisclosure",
+      "name": "BaseDisclosure",
+      "path": "./src/components/BaseDisclosure/stories/BaseDisclosure.stories.tsx",
+      "import": "import { BaseDisclosure } from 'ui-base';",
+      "stories": {
+        "base-basedisclosure--default": {
+          "id": "base-basedisclosure--default",
+          "name": "Default",
+          "snippet": "const Default = () => <BaseDisclosure\n  trigger={() => 'Description'}\n  defaultOpen={false}\n  disabled={false}\n>\n  <p style={{ margin: '0.5rem 0 0', fontFamily: 'sans-serif', fontSize: 14 }}>\n    This content is hidden until the button is pressed. The button receives <code>aria-expanded</code> and{'  '}\n    <code>aria-controls</code> automatically.\n  </p>\n</BaseDisclosure>;",
+          "template": [
+            "const Default = () => <BaseDisclosure",
+            {
+              "kind": "attr",
+              "arg": "trigger",
+              "text": "\n  trigger={() => 'Description'}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultOpen",
+              "text": "\n  defaultOpen={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n  disabled={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "trigger",
+                "defaultOpen",
+                "disabled",
+                "children"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n>\n  <p style={{ margin: '0.5rem 0 0', fontFamily: 'sans-serif', fontSize: 14 }}>\n    This content is hidden until the button is pressed. The button receives <code>aria-expanded</code> and{'  '}\n    <code>aria-controls</code> automatically.\n  </p>\n</BaseDisclosure>;"
+          ]
+        },
+        "base-basedisclosure--default-open": {
+          "id": "base-basedisclosure--default-open",
+          "name": "Default open",
+          "snippet": "const DefaultOpen = () => <BaseDisclosure\n  trigger={() => 'Description'}\n  defaultOpen\n  disabled={false}\n>\n  <p style={{ margin: '0.5rem 0 0', fontFamily: 'sans-serif', fontSize: 14 }}>\n    Starts open — uncontrolled usage with <code>defaultOpen</code>.\n  </p>\n</BaseDisclosure>;",
+          "template": [
+            "const DefaultOpen = () => <BaseDisclosure",
+            {
+              "kind": "attr",
+              "arg": "trigger",
+              "text": "\n  trigger={() => 'Description'}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultOpen",
+              "text": "\n  defaultOpen",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n  disabled={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "trigger",
+                "defaultOpen",
+                "disabled",
+                "children"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n>\n  <p style={{ margin: '0.5rem 0 0', fontFamily: 'sans-serif', fontSize: 14 }}>\n    Starts open — uncontrolled usage with <code>defaultOpen</code>.\n  </p>\n</BaseDisclosure>;"
+          ]
+        },
+        "base-basedisclosure--custom-panel-layout": {
+          "id": "base-basedisclosure--custom-panel-layout",
+          "name": "Custom panel layout",
+          "snippet": "const CustomPanelLayout = () => <>\n  <style>{'.base-disclosure-story-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }'}</style>\n  <BaseDisclosure\n    trigger={() => 'Description'}\n    defaultOpen={false}\n    disabled={false}\n    panelClassName=\"base-disclosure-story-grid\"\n  >\n    <p>First column content.</p>\n    <p>Second column content.</p>\n  </BaseDisclosure>\n</>;",
+          "template": [
+            "const CustomPanelLayout = () => <>\n  <style>{'.base-disclosure-story-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }'}</style>\n  <BaseDisclosure",
+            {
+              "kind": "attr",
+              "arg": "trigger",
+              "text": "\n    trigger={() => 'Description'}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultOpen",
+              "text": "\n    defaultOpen={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "panelClassName",
+                "trigger",
+                "defaultOpen",
+                "disabled",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n    panelClassName=\"base-disclosure-story-grid\"\n  >\n    <p>First column content.</p>\n    <p>Second column content.</p>\n  </BaseDisclosure>\n</>;"
+          ]
+        },
+        "base-basedisclosure--controlled": {
+          "id": "base-basedisclosure--controlled",
+          "name": "Controlled",
+          "snippet": "const Controlled = () => <ControlledTemplate\n  trigger={() => 'Description'}\n  defaultOpen={false}\n  disabled={false}\n/>;",
+          "template": [
+            "const Controlled = () => <ControlledTemplate",
+            {
+              "kind": "attr",
+              "arg": "trigger",
+              "text": "\n  trigger={() => 'Description'}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultOpen",
+              "text": "\n  defaultOpen={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n  disabled={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "trigger",
+                "defaultOpen",
+                "disabled"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "base-basedisclosure--disabled-button": {
+          "id": "base-basedisclosure--disabled-button",
+          "name": "Disabled button",
+          "snippet": "const DisabledButton = () => <BaseDisclosure\n  trigger={() => 'Cannot expand (disabled)'}\n  defaultOpen={false}\n  disabled\n>\n  <p style={{ margin: '0.5rem 0 0', fontFamily: 'sans-serif', fontSize: 14 }}>You should not see this.</p>\n</BaseDisclosure>;",
+          "template": [
+            "const DisabledButton = () => <BaseDisclosure",
+            {
+              "kind": "attr",
+              "arg": "trigger",
+              "text": "\n  trigger={() => 'Cannot expand (disabled)'}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultOpen",
+              "text": "\n  defaultOpen={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n  disabled",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "trigger",
+                "defaultOpen",
+                "disabled",
+                "children"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n>\n  <p style={{ margin: '0.5rem 0 0', fontFamily: 'sans-serif', fontSize: 14 }}>You should not see this.</p>\n</BaseDisclosure>;"
+          ]
+        },
+        "base-basedisclosure--multiple-independent": {
+          "id": "base-basedisclosure--multiple-independent",
+          "name": "Multiple independent disclosures",
+          "snippet": "const MultipleIndependent = () => (\n  <div style={{ display: 'flex', flexDirection: 'column', gap: 8, fontFamily: 'sans-serif', fontSize: 14 }}>\n    {(['Section A', 'Section B', 'Section C'] as const).map((label) => (\n      <BaseDisclosure key={label} trigger={() => label}>\n        <p style={{ margin: '0.5rem 0 0' }}>Content for {label}.</p>\n      </BaseDisclosure>\n    ))}\n  </div>\n);",
+          "template": [
+            "const MultipleIndependent = () => (\n  <div style={{ display: 'flex', flexDirection: 'column', gap: 8, fontFamily: 'sans-serif', fontSize: 14 }}>\n    {(['Section A', 'Section B', 'Section C'] as const).map((label) => (\n      <BaseDisclosure key={label} trigger={() => label}>\n        <p style={{ margin: '0.5rem 0 0' }}>Content for {label}.</p>\n      </BaseDisclosure>\n    ))}\n  </div>\n);"
+          ]
+        },
+        "base-basedisclosure--custom-id": {
+          "id": "base-basedisclosure--custom-id",
+          "name": "Custom stable id",
+          "snippet": "const CustomId = () => <BaseDisclosure\n  trigger={() => 'Toggle (inspect ids in DevTools)'}\n  defaultOpen={false}\n  disabled={false}\n  id=\"my-disclosure\"\n>\n  <p style={{ margin: '0.5rem 0 0', fontFamily: 'sans-serif', fontSize: 14 }}>\n    Button id: <code>my-disclosure-btn</code> — Panel id: <code>my-disclosure-panel</code>\n  </p>\n</BaseDisclosure>;",
+          "template": [
+            "const CustomId = () => <BaseDisclosure",
+            {
+              "kind": "attr",
+              "arg": "trigger",
+              "text": "\n  trigger={() => 'Toggle (inspect ids in DevTools)'}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultOpen",
+              "text": "\n  defaultOpen={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n  disabled={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": "\n  id=\"my-disclosure\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "trigger",
+                "defaultOpen",
+                "disabled",
+                "id",
+                "children"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n>\n  <p style={{ margin: '0.5rem 0 0', fontFamily: 'sans-serif', fontSize: 14 }}>\n    Button id: <code>my-disclosure-btn</code> — Panel id: <code>my-disclosure-panel</code>\n  </p>\n</BaseDisclosure>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

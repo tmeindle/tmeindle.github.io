@@ -1,0 +1,353 @@
+{
+  "components": {
+    "components-tooltip": {
+      "id": "components-tooltip",
+      "name": "Tooltip",
+      "path": "./src/components/Tooltip/stories/Tooltip.stories.tsx",
+      "import": "import { Button, Checkbox, Example, ExampleGrid, FlexLayout, Label, Tooltip } from 'ui-components';",
+      "stories": {
+        "components-tooltip--showcase": {
+          "id": "components-tooltip--showcase",
+          "name": "Tooltip variants",
+          "snippet": "const Showcase = () => (\n  <ExampleGrid>\n    {(['default', 'dark', 'light'] as const).map((variant) => (\n      <Example key={variant} title={exampleLabel(variant)}>\n        <TooltipDemo variant={variant} placement=\"bottom\" openDelay={0} label=\"Export report\">\n          Download the selected date range as a CSV file.\n        </TooltipDemo>\n      </Example>\n    ))}\n  </ExampleGrid>\n);",
+          "template": [
+            "const Showcase = () => (\n  <ExampleGrid>\n    {(['default', 'dark', 'light'] as const).map((variant) => (\n      <Example key={variant} title={exampleLabel(variant)}>\n        <TooltipDemo variant={variant} placement=\"bottom\" openDelay={0} label=\"Export report\">\n          Download the selected date range as a CSV file.\n        </TooltipDemo>\n      </Example>\n    ))}\n  </ExampleGrid>\n);"
+          ]
+        },
+        "components-tooltip--default": {
+          "id": "components-tooltip--default",
+          "name": "Default",
+          "snippet": "const Default = () => <TooltipDemo openDelay={0}>Save your changes</TooltipDemo>;",
+          "template": [
+            "const Default = () => <TooltipDemo",
+            {
+              "kind": "attr",
+              "arg": "openDelay",
+              "text": " openDelay={0}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "openDelay",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Save your changes"
+            },
+            "</TooltipDemo>;"
+          ]
+        },
+        "components-tooltip--controlled": {
+          "id": "components-tooltip--controlled",
+          "name": "Controlled",
+          "snippet": "const Controlled = () => <ControlledTooltipDemo />;",
+          "template": [
+            "const Controlled = () => <ControlledTooltipDemo",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-tooltip--dark-variant": {
+          "id": "components-tooltip--dark-variant",
+          "name": "Dark variant (default)",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected render to be an arrow function or function expression\nsrc/components/Tooltip/stories/Tooltip.stories.tsx: (187:10)\n> 187 |   render: Default.render,\n      |           ^"
+          }
+        },
+        "components-tooltip--default-variant": {
+          "id": "components-tooltip--default-variant",
+          "name": "Default (theme surface) variant",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected render to be an arrow function or function expression\nsrc/components/Tooltip/stories/Tooltip.stories.tsx: (193:10)\n> 193 |   render: Default.render,\n      |           ^"
+          }
+        },
+        "components-tooltip--light-variant": {
+          "id": "components-tooltip--light-variant",
+          "name": "Light variant",
+          "snippet": "const LightVariant = () => <div\n  data-theme=\"dark\"\n  style={{ padding: '5rem 1rem', background: 'var(--ui-color-background)', textAlign: 'center' }}\n>\n  <TooltipLightVariantDemo variant=\"light\" openDelay={0}>Light tooltip on dark background</TooltipLightVariantDemo>\n</div>;",
+          "template": [
+            "const LightVariant = () => <div\n  data-theme=\"dark\"\n  style={{ padding: '5rem 1rem', background: 'var(--ui-color-background)', textAlign: 'center' }}\n>\n  <TooltipLightVariantDemo",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"light\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "openDelay",
+              "text": " openDelay={0}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "openDelay",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Light tooltip on dark background"
+            },
+            "</TooltipLightVariantDemo>\n</div>;"
+          ]
+        },
+        "components-tooltip--with-checkbox": {
+          "id": "components-tooltip--with-checkbox",
+          "name": "Attached to a checkbox",
+          "snippet": "const WithCheckbox = () => <TooltipWithCheckboxDemo\n  placement=\"right\"\n  openDelay={0}\n>\n  Check this box to confirm you agree to the terms\n</TooltipWithCheckboxDemo>;",
+          "template": [
+            "const WithCheckbox = () => <TooltipWithCheckboxDemo",
+            {
+              "kind": "attr",
+              "arg": "placement",
+              "text": "\n  placement=\"right\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "openDelay",
+              "text": "\n  openDelay={0}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "placement",
+                "openDelay",
+                "children"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n>",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n  Check this box to confirm you agree to the terms",
+              "space": "\n  "
+            },
+            "\n</TooltipWithCheckboxDemo>;"
+          ]
+        },
+        "components-tooltip--sticky": {
+          "id": "components-tooltip--sticky",
+          "name": "Sticky (WCAG 1.4.13)",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected render to be an arrow function or function expression\nsrc/components/Tooltip/stories/Tooltip.stories.tsx: (233:10)\n> 233 |   render: Default.render,\n      |           ^"
+          }
+        },
+        "components-tooltip--all-placements": {
+          "id": "components-tooltip--all-placements",
+          "name": "All placements",
+          "snippet": "const AllPlacements = () => <TooltipAllPlacementsDemo openDelay={0} />;",
+          "template": [
+            "const AllPlacements = () => <TooltipAllPlacementsDemo",
+            {
+              "kind": "attr",
+              "arg": "openDelay",
+              "text": " openDelay={0}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "openDelay"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-tooltip--long-delay": {
+          "id": "components-tooltip--long-delay",
+          "name": "Default delay (600 ms hover)",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected render to be an arrow function or function expression\nsrc/components/Tooltip/stories/Tooltip.stories.tsx: (266:10)\n> 266 |   render: Default.render,\n      |           ^"
+          }
+        },
+        "components-tooltip--theme-tokens": {
+          "id": "components-tooltip--theme-tokens",
+          "name": "Scoped theme and fixed-light color overrides",
+          "snippet": "const ThemeTokens = () => <TooltipTokensDemo />;",
+          "template": [
+            "const ThemeTokens = () => <TooltipTokensDemo />;"
+          ]
+        },
+        "components-tooltip--disabled": {
+          "id": "components-tooltip--disabled",
+          "name": "Disabled",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected render to be an arrow function or function expression\nsrc/components/Tooltip/stories/Tooltip.stories.tsx: (277:10)\n> 277 |   render: Default.render,\n      |           ^"
+          }
+        },
+        "components-tooltip--long-content": {
+          "id": "components-tooltip--long-content",
+          "name": "Long content (overflow wrap)",
+          "snippet": "const LongContent = () => <div style={{ display: 'flex', flexDirection: 'column', gap: 60, padding: '80px 120px', alignItems: 'center' }}>\n  <TooltipDemo openDelay={0} placement=\"bottom\">\n    This is a longer tooltip message that demonstrates how the content wraps gracefully within the max-width\n    constraint instead of overflowing.\n  </TooltipDemo>\n  <TooltipDemo openDelay={0} placement=\"bottom\" label=\"Unbreakable string\">\n    Averylongunbreakablewordthatwouldnormallyoverflowbutnowbreakscorrectlyduetothecssrule\n  </TooltipDemo>\n</div>;",
+          "template": [
+            "const LongContent = () => <div style={{ display: 'flex', flexDirection: 'column', gap: 60, padding: '80px 120px', alignItems: 'center' }}>\n  <TooltipDemo",
+            {
+              "kind": "attr",
+              "arg": "openDelay",
+              "text": " openDelay={0}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "placement",
+              "text": " placement=\"bottom\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "openDelay",
+                "placement",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">\n    This is a longer tooltip message that demonstrates how the content wraps gracefully within the max-width\n    constraint instead of overflowing.\n  </TooltipDemo>\n  <TooltipDemo",
+            {
+              "kind": "attr",
+              "arg": "openDelay",
+              "text": " openDelay={0}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "placement",
+              "text": " placement=\"bottom\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "openDelay",
+                "placement",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " label=\"Unbreakable string\">\n    Averylongunbreakablewordthatwouldnormallyoverflowbutnowbreakscorrectlyduetothecssrule\n  </TooltipDemo>\n</div>;"
+          ]
+        },
+        "components-tooltip--no-animation": {
+          "id": "components-tooltip--no-animation",
+          "name": "No animation",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected render to be an arrow function or function expression\nsrc/components/Tooltip/stories/Tooltip.stories.tsx: (307:10)\n> 307 |   render: Default.render,\n      |           ^"
+          }
+        },
+        "components-tooltip--light-mode": {
+          "id": "components-tooltip--light-mode",
+          "name": "Light Mode",
+          "snippet": "const LightMode = () => <TooltipDemo openDelay={0}>Save your changes</TooltipDemo>;",
+          "template": [
+            "const LightMode = () => <TooltipDemo",
+            {
+              "kind": "attr",
+              "arg": "openDelay",
+              "text": " openDelay={0}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "openDelay",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Save your changes"
+            },
+            "</TooltipDemo>;"
+          ]
+        },
+        "components-tooltip--dark-mode": {
+          "id": "components-tooltip--dark-mode",
+          "name": "Dark Mode",
+          "snippet": "const DarkMode = () => <TooltipDemo openDelay={0}>Save your changes</TooltipDemo>;",
+          "template": [
+            "const DarkMode = () => <TooltipDemo",
+            {
+              "kind": "attr",
+              "arg": "openDelay",
+              "text": " openDelay={0}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "openDelay",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Save your changes"
+            },
+            "</TooltipDemo>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

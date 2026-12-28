@@ -1,0 +1,156 @@
+{
+  "components": {
+    "components-skeleton": {
+      "id": "components-skeleton",
+      "name": "Skeleton",
+      "path": "./src/components/Skeleton/stories/Skeleton.stories.tsx",
+      "import": "import { Button, Example, Skeleton } from 'ui-components';",
+      "stories": {
+        "components-skeleton--showcase": {
+          "id": "components-skeleton--showcase",
+          "name": "Loading and loaded content",
+          "snippet": "const Showcase = () => <LoadingRecordPreview />;",
+          "template": [
+            "const Showcase = () => <LoadingRecordPreview />;"
+          ]
+        },
+        "components-skeleton--text": {
+          "id": "components-skeleton--text",
+          "name": "Text",
+          "snippet": "const Text = () => <Skeleton width={240} />;",
+          "template": [
+            "const Text = () => <Skeleton",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": " width={240}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-skeleton--rectangle": {
+          "id": "components-skeleton--rectangle",
+          "name": "Rectangle",
+          "snippet": "const Rectangle = () => <Skeleton shape=\"rectangle\" width={240} height={100} />;",
+          "template": [
+            "const Rectangle = () => <Skeleton",
+            {
+              "kind": "attr",
+              "arg": "shape",
+              "text": " shape=\"rectangle\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": " width={240}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": " height={100}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "shape",
+                "width",
+                "height"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-skeleton--circle": {
+          "id": "components-skeleton--circle",
+          "name": "Circle",
+          "snippet": "const Circle = () => <Skeleton shape=\"circle\" width={48} height={48} />;",
+          "template": [
+            "const Circle = () => <Skeleton",
+            {
+              "kind": "attr",
+              "arg": "shape",
+              "text": " shape=\"circle\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": " width={48}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": " height={48}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "shape",
+                "width",
+                "height"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-skeleton--static": {
+          "id": "components-skeleton--static",
+          "name": "Static",
+          "snippet": "const Static = () => <Skeleton width={240} motion=\"none\" />;",
+          "template": [
+            "const Static = () => <Skeleton",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": " width={240}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "motion",
+              "text": " motion=\"none\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "motion"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

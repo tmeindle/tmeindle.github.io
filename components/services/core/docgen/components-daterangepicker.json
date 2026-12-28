@@ -1,0 +1,1490 @@
+{
+  "components": {
+    "components-daterangepicker": {
+      "id": "components-daterangepicker",
+      "path": "./src/components/DateRangePicker/stories/DateRangePicker.stories.tsx",
+      "name": "DateRangePicker",
+      "description": "Styled wrapper for the base picker.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "DateRangePicker",
+        "exportName": "DateRangePicker",
+        "filePath": "src/components/DateRangePicker/DateRangePicker.tsx",
+        "props": {
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"sm\" | \"md\" | \"lg\"",
+              "value": [
+                {
+                  "value": "\"sm\""
+                },
+                {
+                  "value": "\"md\""
+                },
+                {
+                  "value": "\"lg\""
+                }
+              ]
+            },
+            "description": "Size of the date range picker.",
+            "defaultValue": {
+              "value": "'md'"
+            },
+            "parent": {
+              "name": "DateRangePickerProps",
+              "fileName": "src/components/DateRangePicker/DateRangePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DateRangePickerProps",
+                "fileName": "src/components/DateRangePicker/DateRangePicker.tsx"
+              }
+            ]
+          },
+          "fullWidth": {
+            "name": "fullWidth",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Stretches the picker to fill its container.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "DateRangePickerProps",
+              "fileName": "src/components/DateRangePicker/DateRangePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DateRangePickerProps",
+                "fileName": "src/components/DateRangePicker/DateRangePicker.tsx"
+              }
+            ]
+          },
+          "startDate": {
+            "name": "startDate",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Start Gregorian date as an ASCII ISO string (YYYY-MM-DD). Controlled mode.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDateRangePickerProps",
+              "fileName": "../ui-base/src/components/BaseDateRangePicker/BaseDateRangePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDateRangePickerProps",
+                "fileName": "../ui-base/src/components/BaseDateRangePicker/BaseDateRangePicker.tsx"
+              }
+            ]
+          },
+          "endDate": {
+            "name": "endDate",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "End Gregorian date as an ASCII ISO string (YYYY-MM-DD). Controlled mode.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDateRangePickerProps",
+              "fileName": "../ui-base/src/components/BaseDateRangePicker/BaseDateRangePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDateRangePickerProps",
+                "fileName": "../ui-base/src/components/BaseDateRangePicker/BaseDateRangePicker.tsx"
+              }
+            ]
+          },
+          "defaultStartDate": {
+            "name": "defaultStartDate",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Initial start date for uncontrolled mode.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDateRangePickerProps",
+              "fileName": "../ui-base/src/components/BaseDateRangePicker/BaseDateRangePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDateRangePickerProps",
+                "fileName": "../ui-base/src/components/BaseDateRangePicker/BaseDateRangePicker.tsx"
+              }
+            ]
+          },
+          "defaultEndDate": {
+            "name": "defaultEndDate",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Initial end date for uncontrolled mode.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDateRangePickerProps",
+              "fileName": "../ui-base/src/components/BaseDateRangePicker/BaseDateRangePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDateRangePickerProps",
+                "fileName": "../ui-base/src/components/BaseDateRangePicker/BaseDateRangePicker.tsx"
+              }
+            ]
+          },
+          "onChange": {
+            "name": "onChange",
+            "required": false,
+            "type": {
+              "name": "(range: DateRange) => void"
+            },
+            "description": "Called when the date range changes.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDateRangePickerProps",
+              "fileName": "../ui-base/src/components/BaseDateRangePicker/BaseDateRangePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDateRangePickerProps",
+                "fileName": "../ui-base/src/components/BaseDateRangePicker/BaseDateRangePicker.tsx"
+              }
+            ]
+          },
+          "minDate": {
+            "name": "minDate",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Minimum selectable date (ISO string).",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDateRangePickerProps",
+              "fileName": "../ui-base/src/components/BaseDateRangePicker/BaseDateRangePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDateRangePickerProps",
+                "fileName": "../ui-base/src/components/BaseDateRangePicker/BaseDateRangePicker.tsx"
+              }
+            ]
+          },
+          "maxDate": {
+            "name": "maxDate",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Maximum selectable date (ISO string).",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDateRangePickerProps",
+              "fileName": "../ui-base/src/components/BaseDateRangePicker/BaseDateRangePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDateRangePickerProps",
+                "fileName": "../ui-base/src/components/BaseDateRangePicker/BaseDateRangePicker.tsx"
+              }
+            ]
+          },
+          "isDateDisabled": {
+            "name": "isDateDisabled",
+            "required": false,
+            "type": {
+              "name": "(date: string) => boolean"
+            },
+            "description": "Function to determine if a specific date is disabled.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDateRangePickerProps",
+              "fileName": "../ui-base/src/components/BaseDateRangePicker/BaseDateRangePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDateRangePickerProps",
+                "fileName": "../ui-base/src/components/BaseDateRangePicker/BaseDateRangePicker.tsx"
+              }
+            ]
+          },
+          "disabled": {
+            "name": "disabled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Whether the picker is disabled.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDateRangePickerProps",
+              "fileName": "../ui-base/src/components/BaseDateRangePicker/BaseDateRangePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDateRangePickerProps",
+                "fileName": "../ui-base/src/components/BaseDateRangePicker/BaseDateRangePicker.tsx"
+              }
+            ]
+          },
+          "readOnly": {
+            "name": "readOnly",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Whether the picker is read-only.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDateRangePickerProps",
+              "fileName": "../ui-base/src/components/BaseDateRangePicker/BaseDateRangePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDateRangePickerProps",
+                "fileName": "../ui-base/src/components/BaseDateRangePicker/BaseDateRangePicker.tsx"
+              }
+            ]
+          },
+          "locale": {
+            "name": "locale",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "BCP 47 locale for Gregorian calendar labels and numbering. Inputs and emitted values\nremain ASCII YYYY-MM-DD; locale calendar extensions do not change the calendar.",
+            "defaultValue": {
+              "value": "'en-US'"
+            },
+            "parent": {
+              "name": "BaseDateRangePickerProps",
+              "fileName": "../ui-base/src/components/BaseDateRangePicker/BaseDateRangePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDateRangePickerProps",
+                "fileName": "../ui-base/src/components/BaseDateRangePicker/BaseDateRangePicker.tsx"
+              }
+            ]
+          },
+          "weekStartsOn": {
+            "name": "weekStartsOn",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Day the week starts on.",
+            "defaultValue": {
+              "value": "0"
+            },
+            "parent": {
+              "name": "BaseDateRangePickerProps",
+              "fileName": "../ui-base/src/components/BaseDateRangePicker/BaseDateRangePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDateRangePickerProps",
+                "fileName": "../ui-base/src/components/BaseDateRangePicker/BaseDateRangePicker.tsx"
+              }
+            ]
+          },
+          "startPlaceholder": {
+            "name": "startPlaceholder",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Placeholder for start date input.",
+            "defaultValue": {
+              "value": "'Start date'"
+            },
+            "parent": {
+              "name": "BaseDateRangePickerProps",
+              "fileName": "../ui-base/src/components/BaseDateRangePicker/BaseDateRangePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDateRangePickerProps",
+                "fileName": "../ui-base/src/components/BaseDateRangePicker/BaseDateRangePicker.tsx"
+              }
+            ]
+          },
+          "endPlaceholder": {
+            "name": "endPlaceholder",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Placeholder for end date input.",
+            "defaultValue": {
+              "value": "'End date'"
+            },
+            "parent": {
+              "name": "BaseDateRangePickerProps",
+              "fileName": "../ui-base/src/components/BaseDateRangePicker/BaseDateRangePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDateRangePickerProps",
+                "fileName": "../ui-base/src/components/BaseDateRangePicker/BaseDateRangePicker.tsx"
+              }
+            ]
+          },
+          "separatorContent": {
+            "name": "separatorContent",
+            "required": false,
+            "type": {
+              "name": "() => ReactNode"
+            },
+            "description": "Separator content between inputs.",
+            "defaultValue": {
+              "value": "'→'"
+            },
+            "parent": {
+              "name": "BaseDateRangePickerProps",
+              "fileName": "../ui-base/src/components/BaseDateRangePicker/BaseDateRangePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDateRangePickerProps",
+                "fileName": "../ui-base/src/components/BaseDateRangePicker/BaseDateRangePicker.tsx"
+              }
+            ]
+          },
+          "calendarButtonContent": {
+            "name": "calendarButtonContent",
+            "required": false,
+            "type": {
+              "name": "() => ReactNode"
+            },
+            "description": "Content for the calendar toggle button.",
+            "defaultValue": {
+              "value": "'📅'"
+            },
+            "parent": {
+              "name": "BaseDateRangePickerProps",
+              "fileName": "../ui-base/src/components/BaseDateRangePicker/BaseDateRangePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDateRangePickerProps",
+                "fileName": "../ui-base/src/components/BaseDateRangePicker/BaseDateRangePicker.tsx"
+              }
+            ]
+          },
+          "calendarButtonLabel": {
+            "name": "calendarButtonLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Label for the calendar toggle button.",
+            "defaultValue": {
+              "value": "'Open calendar'"
+            },
+            "parent": {
+              "name": "BaseDateRangePickerProps",
+              "fileName": "../ui-base/src/components/BaseDateRangePicker/BaseDateRangePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDateRangePickerProps",
+                "fileName": "../ui-base/src/components/BaseDateRangePicker/BaseDateRangePicker.tsx"
+              }
+            ]
+          },
+          "cancelButtonContent": {
+            "name": "cancelButtonContent",
+            "required": false,
+            "type": {
+              "name": "() => ReactNode"
+            },
+            "description": "Content for the in-dialog cancellation button.",
+            "defaultValue": {
+              "value": "'Cancel'"
+            },
+            "parent": {
+              "name": "BaseDateRangePickerProps",
+              "fileName": "../ui-base/src/components/BaseDateRangePicker/BaseDateRangePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDateRangePickerProps",
+                "fileName": "../ui-base/src/components/BaseDateRangePicker/BaseDateRangePicker.tsx"
+              }
+            ]
+          },
+          "cancelButtonLabel": {
+            "name": "cancelButtonLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Accessible label override for the in-dialog cancellation button.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDateRangePickerProps",
+              "fileName": "../ui-base/src/components/BaseDateRangePicker/BaseDateRangePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDateRangePickerProps",
+                "fileName": "../ui-base/src/components/BaseDateRangePicker/BaseDateRangePicker.tsx"
+              }
+            ]
+          },
+          "aria-label": {
+            "name": "aria-label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Accessible label for the range group.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDateRangePickerProps",
+              "fileName": "../ui-base/src/components/BaseDateRangePicker/BaseDateRangePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDateRangePickerProps",
+                "fileName": "../ui-base/src/components/BaseDateRangePicker/BaseDateRangePicker.tsx"
+              }
+            ]
+          },
+          "startAriaLabel": {
+            "name": "startAriaLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Accessible label for start date input.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDateRangePickerProps",
+              "fileName": "../ui-base/src/components/BaseDateRangePicker/BaseDateRangePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDateRangePickerProps",
+                "fileName": "../ui-base/src/components/BaseDateRangePicker/BaseDateRangePicker.tsx"
+              }
+            ]
+          },
+          "endAriaLabel": {
+            "name": "endAriaLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Accessible label for end date input.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDateRangePickerProps",
+              "fileName": "../ui-base/src/components/BaseDateRangePicker/BaseDateRangePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDateRangePickerProps",
+                "fileName": "../ui-base/src/components/BaseDateRangePicker/BaseDateRangePicker.tsx"
+              }
+            ]
+          },
+          "aria-labelledby": {
+            "name": "aria-labelledby",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "ID of element labelling the range group.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDateRangePickerProps",
+              "fileName": "../ui-base/src/components/BaseDateRangePicker/BaseDateRangePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDateRangePickerProps",
+                "fileName": "../ui-base/src/components/BaseDateRangePicker/BaseDateRangePicker.tsx"
+              }
+            ]
+          },
+          "aria-describedby": {
+            "name": "aria-describedby",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "IDs of elements describing the range group and both endpoints.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDateRangePickerProps",
+              "fileName": "../ui-base/src/components/BaseDateRangePicker/BaseDateRangePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDateRangePickerProps",
+                "fileName": "../ui-base/src/components/BaseDateRangePicker/BaseDateRangePicker.tsx"
+              }
+            ]
+          },
+          "aria-invalid": {
+            "name": "aria-invalid",
+            "required": false,
+            "type": {
+              "name": "boolean | \"true\" | \"false\" | \"grammar\" | \"spelling\" | undefined"
+            },
+            "description": "Error state.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDateRangePickerProps",
+              "fileName": "../ui-base/src/components/BaseDateRangePicker/BaseDateRangePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDateRangePickerProps",
+                "fileName": "../ui-base/src/components/BaseDateRangePicker/BaseDateRangePicker.tsx"
+              }
+            ]
+          },
+          "required": {
+            "name": "required",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Required field.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDateRangePickerProps",
+              "fileName": "../ui-base/src/components/BaseDateRangePicker/BaseDateRangePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDateRangePickerProps",
+                "fileName": "../ui-base/src/components/BaseDateRangePicker/BaseDateRangePicker.tsx"
+              }
+            ]
+          },
+          "startName": {
+            "name": "startName",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Start input name attribute.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDateRangePickerProps",
+              "fileName": "../ui-base/src/components/BaseDateRangePicker/BaseDateRangePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDateRangePickerProps",
+                "fileName": "../ui-base/src/components/BaseDateRangePicker/BaseDateRangePicker.tsx"
+              }
+            ]
+          },
+          "endName": {
+            "name": "endName",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "End input name attribute.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDateRangePickerProps",
+              "fileName": "../ui-base/src/components/BaseDateRangePicker/BaseDateRangePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDateRangePickerProps",
+                "fileName": "../ui-base/src/components/BaseDateRangePicker/BaseDateRangePicker.tsx"
+              }
+            ]
+          },
+          "formResetRoot": {
+            "name": "formResetRoot",
+            "required": false,
+            "type": {
+              "name": "ShadowRoot | Document | undefined"
+            },
+            "description": "Native tree containing both inputs before their first refs in a hidden subtree. Defaults to document.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDateRangePickerProps",
+              "fileName": "../ui-base/src/components/BaseDateRangePicker/BaseDateRangePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDateRangePickerProps",
+                "fileName": "../ui-base/src/components/BaseDateRangePicker/BaseDateRangePicker.tsx"
+              }
+            ]
+          },
+          "id": {
+            "name": "id",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "ID of the range group.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDateRangePickerProps",
+              "fileName": "../ui-base/src/components/BaseDateRangePicker/BaseDateRangePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDateRangePickerProps",
+                "fileName": "../ui-base/src/components/BaseDateRangePicker/BaseDateRangePicker.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDateRangePickerProps",
+              "fileName": "../ui-base/src/components/BaseDateRangePicker/BaseDateRangePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDateRangePickerProps",
+                "fileName": "../ui-base/src/components/BaseDateRangePicker/BaseDateRangePicker.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "Inline styles applied to the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDateRangePickerProps",
+              "fileName": "../ui-base/src/components/BaseDateRangePicker/BaseDateRangePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDateRangePickerProps",
+                "fileName": "../ui-base/src/components/BaseDateRangePicker/BaseDateRangePicker.tsx"
+              }
+            ]
+          },
+          "inputClassName": {
+            "name": "inputClassName",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDateRangePickerProps",
+              "fileName": "../ui-base/src/components/BaseDateRangePicker/BaseDateRangePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDateRangePickerProps",
+                "fileName": "../ui-base/src/components/BaseDateRangePicker/BaseDateRangePicker.tsx"
+              }
+            ]
+          },
+          "inputGroupClassName": {
+            "name": "inputGroupClassName",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDateRangePickerProps",
+              "fileName": "../ui-base/src/components/BaseDateRangePicker/BaseDateRangePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDateRangePickerProps",
+                "fileName": "../ui-base/src/components/BaseDateRangePicker/BaseDateRangePicker.tsx"
+              }
+            ]
+          },
+          "separatorClassName": {
+            "name": "separatorClassName",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Class hook for the decorative separator.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDateRangePickerProps",
+              "fileName": "../ui-base/src/components/BaseDateRangePicker/BaseDateRangePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDateRangePickerProps",
+                "fileName": "../ui-base/src/components/BaseDateRangePicker/BaseDateRangePicker.tsx"
+              }
+            ]
+          },
+          "calendarButtonClassName": {
+            "name": "calendarButtonClassName",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDateRangePickerProps",
+              "fileName": "../ui-base/src/components/BaseDateRangePicker/BaseDateRangePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDateRangePickerProps",
+                "fileName": "../ui-base/src/components/BaseDateRangePicker/BaseDateRangePicker.tsx"
+              }
+            ]
+          },
+          "cancelButtonClassName": {
+            "name": "cancelButtonClassName",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDateRangePickerProps",
+              "fileName": "../ui-base/src/components/BaseDateRangePicker/BaseDateRangePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDateRangePickerProps",
+                "fileName": "../ui-base/src/components/BaseDateRangePicker/BaseDateRangePicker.tsx"
+              }
+            ]
+          },
+          "popupClassName": {
+            "name": "popupClassName",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDateRangePickerProps",
+              "fileName": "../ui-base/src/components/BaseDateRangePicker/BaseDateRangePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDateRangePickerProps",
+                "fileName": "../ui-base/src/components/BaseDateRangePicker/BaseDateRangePicker.tsx"
+              }
+            ]
+          },
+          "popupDescription": {
+            "name": "popupDescription",
+            "required": false,
+            "type": {
+              "name": "() => ReactNode"
+            },
+            "description": "Relevant help or validation feedback rendered inside the active calendar dialog.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDateRangePickerProps",
+              "fileName": "../ui-base/src/components/BaseDateRangePicker/BaseDateRangePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDateRangePickerProps",
+                "fileName": "../ui-base/src/components/BaseDateRangePicker/BaseDateRangePicker.tsx"
+              }
+            ]
+          },
+          "calendarProps": {
+            "name": "calendarProps",
+            "required": false,
+            "type": {
+              "name": "CalendarPresentationProps"
+            },
+            "description": "Calendar presentation, naming, and month-notification props; the picker owns selection and constraints.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDateRangePickerProps",
+              "fileName": "../ui-base/src/components/BaseDateRangePicker/BaseDateRangePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDateRangePickerProps",
+                "fileName": "../ui-base/src/components/BaseDateRangePicker/BaseDateRangePicker.tsx"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLInputElement> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../ui-base/src/utilities/forwardRef/index.ts"
+              }
+            ]
+          },
+          "key": {
+            "name": "key",
+            "required": false,
+            "type": {
+              "name": "Key | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Attributes",
+              "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Attributes",
+                "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "size": {
+          "name": "size",
+          "description": "Size of the date range picker.",
+          "type": {
+            "required": false,
+            "raw": "\"sm\" | \"md\" | \"lg\"",
+            "name": "enum",
+            "value": [
+              "sm",
+              "md",
+              "lg"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"sm\" | \"md\" | \"lg\""
+            },
+            "defaultValue": {
+              "summary": "'md'"
+            }
+          }
+        },
+        "fullWidth": {
+          "name": "fullWidth",
+          "description": "Stretches the picker to fill its container.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "startDate": {
+          "name": "startDate",
+          "description": "Start Gregorian date as an ASCII ISO string (YYYY-MM-DD). Controlled mode.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "endDate": {
+          "name": "endDate",
+          "description": "End Gregorian date as an ASCII ISO string (YYYY-MM-DD). Controlled mode.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "defaultStartDate": {
+          "name": "defaultStartDate",
+          "description": "Initial start date for uncontrolled mode.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "defaultEndDate": {
+          "name": "defaultEndDate",
+          "description": "Initial end date for uncontrolled mode.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "onChange": {
+          "name": "onChange",
+          "description": "Called when the date range changes.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(range: DateRange) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(range: DateRange) => void"
+            }
+          }
+        },
+        "minDate": {
+          "name": "minDate",
+          "description": "Minimum selectable date (ISO string).",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "maxDate": {
+          "name": "maxDate",
+          "description": "Maximum selectable date (ISO string).",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "isDateDisabled": {
+          "name": "isDateDisabled",
+          "description": "Function to determine if a specific date is disabled.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(date: string) => boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "(date: string) => boolean"
+            }
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "description": "Whether the picker is disabled.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "readOnly": {
+          "name": "readOnly",
+          "description": "Whether the picker is read-only.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "locale": {
+          "name": "locale",
+          "description": "BCP 47 locale for Gregorian calendar labels and numbering. Inputs and emitted values\nremain ASCII YYYY-MM-DD; locale calendar extensions do not change the calendar.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'en-US'"
+            }
+          }
+        },
+        "weekStartsOn": {
+          "name": "weekStartsOn",
+          "description": "Day the week starts on.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "0"
+            }
+          }
+        },
+        "startPlaceholder": {
+          "name": "startPlaceholder",
+          "description": "Placeholder for start date input.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'Start date'"
+            }
+          }
+        },
+        "endPlaceholder": {
+          "name": "endPlaceholder",
+          "description": "Placeholder for end date input.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'End date'"
+            }
+          }
+        },
+        "separatorContent": {
+          "name": "separatorContent",
+          "description": "Separator content between inputs.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "() => ReactNode"
+            },
+            "defaultValue": {
+              "summary": "'→'"
+            }
+          }
+        },
+        "calendarButtonContent": {
+          "name": "calendarButtonContent",
+          "description": "Content for the calendar toggle button.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "() => ReactNode"
+            },
+            "defaultValue": {
+              "summary": "'📅'"
+            }
+          }
+        },
+        "calendarButtonLabel": {
+          "name": "calendarButtonLabel",
+          "description": "Label for the calendar toggle button.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'Open calendar'"
+            }
+          }
+        },
+        "cancelButtonContent": {
+          "name": "cancelButtonContent",
+          "description": "Content for the in-dialog cancellation button.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "() => ReactNode"
+            },
+            "defaultValue": {
+              "summary": "'Cancel'"
+            }
+          }
+        },
+        "cancelButtonLabel": {
+          "name": "cancelButtonLabel",
+          "description": "Accessible label override for the in-dialog cancellation button.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-label": {
+          "name": "aria-label",
+          "description": "Accessible label for the range group.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "startAriaLabel": {
+          "name": "startAriaLabel",
+          "description": "Accessible label for start date input.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "endAriaLabel": {
+          "name": "endAriaLabel",
+          "description": "Accessible label for end date input.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-labelledby": {
+          "name": "aria-labelledby",
+          "description": "ID of element labelling the range group.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-describedby": {
+          "name": "aria-describedby",
+          "description": "IDs of elements describing the range group and both endpoints.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-invalid": {
+          "name": "aria-invalid",
+          "description": "Error state.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "boolean | \"true\" | \"false\" | \"grammar\" | \"spelling\" | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean | \"true\" | \"false\" | \"grammar\" | \"spelling\" | undefined"
+            }
+          }
+        },
+        "required": {
+          "name": "required",
+          "description": "Required field.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "startName": {
+          "name": "startName",
+          "description": "Start input name attribute.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "endName": {
+          "name": "endName",
+          "description": "End input name attribute.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "formResetRoot": {
+          "name": "formResetRoot",
+          "description": "Native tree containing both inputs before their first refs in a hidden subtree. Defaults to document.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ShadowRoot | Document | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "ShadowRoot | Document | undefined"
+            }
+          }
+        },
+        "id": {
+          "name": "id",
+          "description": "ID of the range group.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "Inline styles applied to the root element.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "inputClassName": {
+          "name": "inputClassName",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "inputGroupClassName": {
+          "name": "inputGroupClassName",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "separatorClassName": {
+          "name": "separatorClassName",
+          "description": "Class hook for the decorative separator.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "calendarButtonClassName": {
+          "name": "calendarButtonClassName",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "cancelButtonClassName": {
+          "name": "cancelButtonClassName",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "popupClassName": {
+          "name": "popupClassName",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "popupDescription": {
+          "name": "popupDescription",
+          "description": "Relevant help or validation feedback rendered inside the active calendar dialog.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "() => ReactNode"
+            }
+          }
+        },
+        "calendarProps": {
+          "name": "calendarProps",
+          "description": "Calendar presentation, naming, and month-notification props; the picker owns selection and constraints.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CalendarPresentationProps"
+          },
+          "table": {
+            "type": {
+              "summary": "CalendarPresentationProps"
+            }
+          }
+        },
+        "ref": {
+          "name": "ref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLInputElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLInputElement> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

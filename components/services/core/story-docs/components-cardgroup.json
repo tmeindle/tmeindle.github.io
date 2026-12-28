@@ -1,0 +1,398 @@
+{
+  "components": {
+    "components-cardgroup": {
+      "id": "components-cardgroup",
+      "name": "CardGroup",
+      "path": "./src/components/CardGroup/stories/CardGroup.stories.tsx",
+      "import": "import { Card, CardGroup, Example, ExampleGrid } from 'ui-components';",
+      "stories": {
+        "components-cardgroup--showcase": {
+          "id": "components-cardgroup--showcase",
+          "name": "Layouts at the same width",
+          "snippet": "const Showcase = () => (\n  <ExampleGrid>\n    <Example title=\"Flex with a compact gap\">\n      <CardGroup layout=\"flex\" spacing=\"sm\" aria-label=\"Team members in a flex layout\">\n        {sampleCards}\n      </CardGroup>\n    </Example>\n    <Example title=\"Grid with a wider gap\">\n      <CardGroup layout=\"grid\" spacing=\"lg\" aria-label=\"Team members in a grid layout\">\n        {sampleCards}\n      </CardGroup>\n    </Example>\n  </ExampleGrid>\n);",
+          "template": [
+            "const Showcase = () => (\n  <ExampleGrid>\n    <Example title=\"Flex with a compact gap\">\n      <CardGroup layout=\"flex\" spacing=\"sm\" aria-label=\"Team members in a flex layout\">\n        {sampleCards}\n      </CardGroup>\n    </Example>\n    <Example title=\"Grid with a wider gap\">\n      <CardGroup layout=\"grid\" spacing=\"lg\" aria-label=\"Team members in a grid layout\">\n        {sampleCards}\n      </CardGroup>\n    </Example>\n  </ExampleGrid>\n);"
+          ]
+        },
+        "components-cardgroup--default": {
+          "id": "components-cardgroup--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <CardGroup aria-label=\"Team members\" layout=\"flex\" spacing=\"md\">\n    {[\n      <Card key=\"1\" variant=\"outlined\" header={({ headingId }) => <h3 id={headingId}>Alice Johnson</h3>}>\n        <p>Frontend Engineer with 5 years of experience.</p>\n      </Card>,\n      <Card key=\"2\" variant=\"outlined\" header={({ headingId }) => <h3 id={headingId}>Bob Smith</h3>}>\n        <p>Backend Engineer specializing in distributed systems.</p>\n      </Card>,\n      <Card key=\"3\" variant=\"outlined\" header={({ headingId }) => <h3 id={headingId}>Carol Williams</h3>}>\n        <p>UX Designer focused on accessibility.</p>\n      </Card>,\n      <Card key=\"4\" variant=\"outlined\" header={({ headingId }) => <h3 id={headingId}>Dave Brown</h3>}>\n        <p>DevOps Engineer managing cloud infrastructure.</p>\n      </Card>,\n    ]}\n  </CardGroup>\n);",
+          "template": [
+            "const Default = () => (\n  <CardGroup",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Team members\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "layout",
+              "text": " layout=\"flex\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "spacing",
+              "text": " spacing=\"md\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "layout",
+                "spacing",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    {[\n      <Card key=\"1\" variant=\"outlined\" header={({ headingId }) => <h3 id={headingId}>Alice Johnson</h3>}>\n        <p>Frontend Engineer with 5 years of experience.</p>\n      </Card>,\n      <Card key=\"2\" variant=\"outlined\" header={({ headingId }) => <h3 id={headingId}>Bob Smith</h3>}>\n        <p>Backend Engineer specializing in distributed systems.</p>\n      </Card>,\n      <Card key=\"3\" variant=\"outlined\" header={({ headingId }) => <h3 id={headingId}>Carol Williams</h3>}>\n        <p>UX Designer focused on accessibility.</p>\n      </Card>,\n      <Card key=\"4\" variant=\"outlined\" header={({ headingId }) => <h3 id={headingId}>Dave Brown</h3>}>\n        <p>DevOps Engineer managing cloud infrastructure.</p>\n      </Card>,\n    ]}",
+              "space": "\n    "
+            },
+            "\n  </CardGroup>\n);"
+          ]
+        },
+        "components-cardgroup--grid-layout": {
+          "id": "components-cardgroup--grid-layout",
+          "name": "Grid Layout",
+          "snippet": "const GridLayout = () => (\n  <CardGroup aria-label=\"Team members\" layout=\"grid\" spacing=\"md\">\n    {[\n      <Card key=\"1\" variant=\"outlined\" header={({ headingId }) => <h3 id={headingId}>Alice Johnson</h3>}>\n        <p>Frontend Engineer with 5 years of experience.</p>\n      </Card>,\n      <Card key=\"2\" variant=\"outlined\" header={({ headingId }) => <h3 id={headingId}>Bob Smith</h3>}>\n        <p>Backend Engineer specializing in distributed systems.</p>\n      </Card>,\n      <Card key=\"3\" variant=\"outlined\" header={({ headingId }) => <h3 id={headingId}>Carol Williams</h3>}>\n        <p>UX Designer focused on accessibility.</p>\n      </Card>,\n      <Card key=\"4\" variant=\"outlined\" header={({ headingId }) => <h3 id={headingId}>Dave Brown</h3>}>\n        <p>DevOps Engineer managing cloud infrastructure.</p>\n      </Card>,\n    ]}\n  </CardGroup>\n);",
+          "template": [
+            "const GridLayout = () => (\n  <CardGroup",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Team members\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "layout",
+              "text": " layout=\"grid\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "spacing",
+              "text": " spacing=\"md\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "layout",
+                "spacing",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    {[\n      <Card key=\"1\" variant=\"outlined\" header={({ headingId }) => <h3 id={headingId}>Alice Johnson</h3>}>\n        <p>Frontend Engineer with 5 years of experience.</p>\n      </Card>,\n      <Card key=\"2\" variant=\"outlined\" header={({ headingId }) => <h3 id={headingId}>Bob Smith</h3>}>\n        <p>Backend Engineer specializing in distributed systems.</p>\n      </Card>,\n      <Card key=\"3\" variant=\"outlined\" header={({ headingId }) => <h3 id={headingId}>Carol Williams</h3>}>\n        <p>UX Designer focused on accessibility.</p>\n      </Card>,\n      <Card key=\"4\" variant=\"outlined\" header={({ headingId }) => <h3 id={headingId}>Dave Brown</h3>}>\n        <p>DevOps Engineer managing cloud infrastructure.</p>\n      </Card>,\n    ]}",
+              "space": "\n    "
+            },
+            "\n  </CardGroup>\n);"
+          ]
+        },
+        "components-cardgroup--narrow-grid": {
+          "id": "components-cardgroup--narrow-grid",
+          "name": "Narrow Grid",
+          "snippet": "const NarrowGrid = () => (\n  <CardGroup aria-label=\"Team members\" layout=\"grid\" spacing=\"md\">\n    {[\n      <Card key=\"1\" variant=\"outlined\" header={({ headingId }) => <h3 id={headingId}>Alice Johnson</h3>}>\n        <p>Frontend Engineer with 5 years of experience.</p>\n      </Card>,\n      <Card key=\"2\" variant=\"outlined\" header={({ headingId }) => <h3 id={headingId}>Bob Smith</h3>}>\n        <p>Backend Engineer specializing in distributed systems.</p>\n      </Card>,\n      <Card key=\"3\" variant=\"outlined\" header={({ headingId }) => <h3 id={headingId}>Carol Williams</h3>}>\n        <p>UX Designer focused on accessibility.</p>\n      </Card>,\n      <Card key=\"4\" variant=\"outlined\" header={({ headingId }) => <h3 id={headingId}>Dave Brown</h3>}>\n        <p>DevOps Engineer managing cloud infrastructure.</p>\n      </Card>,\n    ]}\n  </CardGroup>\n);",
+          "template": [
+            "const NarrowGrid = () => (\n  <CardGroup",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Team members\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "layout",
+              "text": " layout=\"grid\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "spacing",
+              "text": " spacing=\"md\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "layout",
+                "spacing",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    {[\n      <Card key=\"1\" variant=\"outlined\" header={({ headingId }) => <h3 id={headingId}>Alice Johnson</h3>}>\n        <p>Frontend Engineer with 5 years of experience.</p>\n      </Card>,\n      <Card key=\"2\" variant=\"outlined\" header={({ headingId }) => <h3 id={headingId}>Bob Smith</h3>}>\n        <p>Backend Engineer specializing in distributed systems.</p>\n      </Card>,\n      <Card key=\"3\" variant=\"outlined\" header={({ headingId }) => <h3 id={headingId}>Carol Williams</h3>}>\n        <p>UX Designer focused on accessibility.</p>\n      </Card>,\n      <Card key=\"4\" variant=\"outlined\" header={({ headingId }) => <h3 id={headingId}>Dave Brown</h3>}>\n        <p>DevOps Engineer managing cloud infrastructure.</p>\n      </Card>,\n    ]}",
+              "space": "\n    "
+            },
+            "\n  </CardGroup>\n);"
+          ],
+          "description": "The preferred grid column minimum is capped at a narrow panel's available width."
+        },
+        "components-cardgroup--small-spacing": {
+          "id": "components-cardgroup--small-spacing",
+          "name": "Small Spacing",
+          "snippet": "const SmallSpacing = () => (\n  <CardGroup aria-label=\"Compact list\" layout=\"grid\" spacing=\"sm\">\n    {[\n      <Card key=\"1\" variant=\"outlined\" header={({ headingId }) => <h3 id={headingId}>Alice Johnson</h3>}>\n        <p>Frontend Engineer with 5 years of experience.</p>\n      </Card>,\n      <Card key=\"2\" variant=\"outlined\" header={({ headingId }) => <h3 id={headingId}>Bob Smith</h3>}>\n        <p>Backend Engineer specializing in distributed systems.</p>\n      </Card>,\n      <Card key=\"3\" variant=\"outlined\" header={({ headingId }) => <h3 id={headingId}>Carol Williams</h3>}>\n        <p>UX Designer focused on accessibility.</p>\n      </Card>,\n      <Card key=\"4\" variant=\"outlined\" header={({ headingId }) => <h3 id={headingId}>Dave Brown</h3>}>\n        <p>DevOps Engineer managing cloud infrastructure.</p>\n      </Card>,\n    ]}\n  </CardGroup>\n);",
+          "template": [
+            "const SmallSpacing = () => (\n  <CardGroup",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Compact list\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "layout",
+              "text": " layout=\"grid\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "spacing",
+              "text": " spacing=\"sm\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "layout",
+                "spacing",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    {[\n      <Card key=\"1\" variant=\"outlined\" header={({ headingId }) => <h3 id={headingId}>Alice Johnson</h3>}>\n        <p>Frontend Engineer with 5 years of experience.</p>\n      </Card>,\n      <Card key=\"2\" variant=\"outlined\" header={({ headingId }) => <h3 id={headingId}>Bob Smith</h3>}>\n        <p>Backend Engineer specializing in distributed systems.</p>\n      </Card>,\n      <Card key=\"3\" variant=\"outlined\" header={({ headingId }) => <h3 id={headingId}>Carol Williams</h3>}>\n        <p>UX Designer focused on accessibility.</p>\n      </Card>,\n      <Card key=\"4\" variant=\"outlined\" header={({ headingId }) => <h3 id={headingId}>Dave Brown</h3>}>\n        <p>DevOps Engineer managing cloud infrastructure.</p>\n      </Card>,\n    ]}",
+              "space": "\n    "
+            },
+            "\n  </CardGroup>\n);"
+          ]
+        },
+        "components-cardgroup--large-spacing": {
+          "id": "components-cardgroup--large-spacing",
+          "name": "Large Spacing",
+          "snippet": "const LargeSpacing = () => (\n  <CardGroup aria-label=\"Spacious list\" layout=\"grid\" spacing=\"lg\">\n    {[\n      <Card key=\"1\" variant=\"outlined\" header={({ headingId }) => <h3 id={headingId}>Alice Johnson</h3>}>\n        <p>Frontend Engineer with 5 years of experience.</p>\n      </Card>,\n      <Card key=\"2\" variant=\"outlined\" header={({ headingId }) => <h3 id={headingId}>Bob Smith</h3>}>\n        <p>Backend Engineer specializing in distributed systems.</p>\n      </Card>,\n      <Card key=\"3\" variant=\"outlined\" header={({ headingId }) => <h3 id={headingId}>Carol Williams</h3>}>\n        <p>UX Designer focused on accessibility.</p>\n      </Card>,\n      <Card key=\"4\" variant=\"outlined\" header={({ headingId }) => <h3 id={headingId}>Dave Brown</h3>}>\n        <p>DevOps Engineer managing cloud infrastructure.</p>\n      </Card>,\n    ]}\n  </CardGroup>\n);",
+          "template": [
+            "const LargeSpacing = () => (\n  <CardGroup",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Spacious list\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "layout",
+              "text": " layout=\"grid\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "spacing",
+              "text": " spacing=\"lg\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "layout",
+                "spacing",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    {[\n      <Card key=\"1\" variant=\"outlined\" header={({ headingId }) => <h3 id={headingId}>Alice Johnson</h3>}>\n        <p>Frontend Engineer with 5 years of experience.</p>\n      </Card>,\n      <Card key=\"2\" variant=\"outlined\" header={({ headingId }) => <h3 id={headingId}>Bob Smith</h3>}>\n        <p>Backend Engineer specializing in distributed systems.</p>\n      </Card>,\n      <Card key=\"3\" variant=\"outlined\" header={({ headingId }) => <h3 id={headingId}>Carol Williams</h3>}>\n        <p>UX Designer focused on accessibility.</p>\n      </Card>,\n      <Card key=\"4\" variant=\"outlined\" header={({ headingId }) => <h3 id={headingId}>Dave Brown</h3>}>\n        <p>DevOps Engineer managing cloud infrastructure.</p>\n      </Card>,\n    ]}",
+              "space": "\n    "
+            },
+            "\n  </CardGroup>\n);"
+          ]
+        },
+        "components-cardgroup--mixed-variants": {
+          "id": "components-cardgroup--mixed-variants",
+          "name": "Mixed Variants",
+          "snippet": "const MixedVariants = () => (\n  <CardGroup aria-label=\"Product showcase\" layout=\"grid\" spacing=\"md\">\n    {[\n      <Card key=\"1\" variant=\"outlined\" header={({ headingId }) => <h3 id={headingId}>Outlined</h3>}>\n        <p>An outlined card in a group.</p>\n      </Card>,\n      <Card key=\"2\" variant=\"elevated\" header={({ headingId }) => <h3 id={headingId}>Elevated</h3>}>\n        <p>An elevated card in a group.</p>\n      </Card>,\n      <Card key=\"3\" variant=\"filled\" header={({ headingId }) => <h3 id={headingId}>Filled</h3>}>\n        <p>A filled card in a group.</p>\n      </Card>,\n    ]}\n  </CardGroup>\n);",
+          "template": [
+            "const MixedVariants = () => (\n  <CardGroup",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Product showcase\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "layout",
+              "text": " layout=\"grid\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "spacing",
+              "text": " spacing=\"md\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "layout",
+                "spacing",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    {[\n      <Card key=\"1\" variant=\"outlined\" header={({ headingId }) => <h3 id={headingId}>Outlined</h3>}>\n        <p>An outlined card in a group.</p>\n      </Card>,\n      <Card key=\"2\" variant=\"elevated\" header={({ headingId }) => <h3 id={headingId}>Elevated</h3>}>\n        <p>An elevated card in a group.</p>\n      </Card>,\n      <Card key=\"3\" variant=\"filled\" header={({ headingId }) => <h3 id={headingId}>Filled</h3>}>\n        <p>A filled card in a group.</p>\n      </Card>,\n    ]}",
+              "space": "\n    "
+            },
+            "\n  </CardGroup>\n);"
+          ]
+        },
+        "components-cardgroup--light-mode": {
+          "id": "components-cardgroup--light-mode",
+          "name": "Light Mode",
+          "snippet": "const LightMode = () => (\n  <CardGroup aria-label=\"Team members\" layout=\"flex\" spacing=\"md\">\n    {[\n      <Card key=\"1\" variant=\"outlined\" header={({ headingId }) => <h3 id={headingId}>Alice Johnson</h3>}>\n        <p>Frontend Engineer with 5 years of experience.</p>\n      </Card>,\n      <Card key=\"2\" variant=\"outlined\" header={({ headingId }) => <h3 id={headingId}>Bob Smith</h3>}>\n        <p>Backend Engineer specializing in distributed systems.</p>\n      </Card>,\n      <Card key=\"3\" variant=\"outlined\" header={({ headingId }) => <h3 id={headingId}>Carol Williams</h3>}>\n        <p>UX Designer focused on accessibility.</p>\n      </Card>,\n      <Card key=\"4\" variant=\"outlined\" header={({ headingId }) => <h3 id={headingId}>Dave Brown</h3>}>\n        <p>DevOps Engineer managing cloud infrastructure.</p>\n      </Card>,\n    ]}\n  </CardGroup>\n);",
+          "template": [
+            "const LightMode = () => (\n  <CardGroup",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Team members\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "layout",
+              "text": " layout=\"flex\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "spacing",
+              "text": " spacing=\"md\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "layout",
+                "spacing",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    {[\n      <Card key=\"1\" variant=\"outlined\" header={({ headingId }) => <h3 id={headingId}>Alice Johnson</h3>}>\n        <p>Frontend Engineer with 5 years of experience.</p>\n      </Card>,\n      <Card key=\"2\" variant=\"outlined\" header={({ headingId }) => <h3 id={headingId}>Bob Smith</h3>}>\n        <p>Backend Engineer specializing in distributed systems.</p>\n      </Card>,\n      <Card key=\"3\" variant=\"outlined\" header={({ headingId }) => <h3 id={headingId}>Carol Williams</h3>}>\n        <p>UX Designer focused on accessibility.</p>\n      </Card>,\n      <Card key=\"4\" variant=\"outlined\" header={({ headingId }) => <h3 id={headingId}>Dave Brown</h3>}>\n        <p>DevOps Engineer managing cloud infrastructure.</p>\n      </Card>,\n    ]}",
+              "space": "\n    "
+            },
+            "\n  </CardGroup>\n);"
+          ]
+        },
+        "components-cardgroup--dark-mode": {
+          "id": "components-cardgroup--dark-mode",
+          "name": "Dark Mode",
+          "snippet": "const DarkMode = () => (\n  <CardGroup aria-label=\"Team members\" layout=\"flex\" spacing=\"md\">\n    {[\n      <Card key=\"1\" variant=\"outlined\" header={({ headingId }) => <h3 id={headingId}>Alice Johnson</h3>}>\n        <p>Frontend Engineer with 5 years of experience.</p>\n      </Card>,\n      <Card key=\"2\" variant=\"outlined\" header={({ headingId }) => <h3 id={headingId}>Bob Smith</h3>}>\n        <p>Backend Engineer specializing in distributed systems.</p>\n      </Card>,\n      <Card key=\"3\" variant=\"outlined\" header={({ headingId }) => <h3 id={headingId}>Carol Williams</h3>}>\n        <p>UX Designer focused on accessibility.</p>\n      </Card>,\n      <Card key=\"4\" variant=\"outlined\" header={({ headingId }) => <h3 id={headingId}>Dave Brown</h3>}>\n        <p>DevOps Engineer managing cloud infrastructure.</p>\n      </Card>,\n    ]}\n  </CardGroup>\n);",
+          "template": [
+            "const DarkMode = () => (\n  <CardGroup",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Team members\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "layout",
+              "text": " layout=\"flex\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "spacing",
+              "text": " spacing=\"md\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "layout",
+                "spacing",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    {[\n      <Card key=\"1\" variant=\"outlined\" header={({ headingId }) => <h3 id={headingId}>Alice Johnson</h3>}>\n        <p>Frontend Engineer with 5 years of experience.</p>\n      </Card>,\n      <Card key=\"2\" variant=\"outlined\" header={({ headingId }) => <h3 id={headingId}>Bob Smith</h3>}>\n        <p>Backend Engineer specializing in distributed systems.</p>\n      </Card>,\n      <Card key=\"3\" variant=\"outlined\" header={({ headingId }) => <h3 id={headingId}>Carol Williams</h3>}>\n        <p>UX Designer focused on accessibility.</p>\n      </Card>,\n      <Card key=\"4\" variant=\"outlined\" header={({ headingId }) => <h3 id={headingId}>Dave Brown</h3>}>\n        <p>DevOps Engineer managing cloud infrastructure.</p>\n      </Card>,\n    ]}",
+              "space": "\n    "
+            },
+            "\n  </CardGroup>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

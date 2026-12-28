@@ -1,0 +1,560 @@
+{
+  "components": {
+    "components-searchinput": {
+      "id": "components-searchinput",
+      "name": "SearchInput",
+      "path": "./src/components/SearchInput/stories/SearchInput.stories.tsx",
+      "import": "import { Example, FlexLayout, FormField, SearchInput } from 'ui-components';",
+      "stories": {
+        "components-searchinput--showcase": {
+          "id": "components-searchinput--showcase",
+          "name": "Live filtering and clearing",
+          "snippet": "const Showcase = () => <ProjectSearchPreview />;",
+          "template": [
+            "const Showcase = () => <ProjectSearchPreview />;"
+          ]
+        },
+        "components-searchinput--default": {
+          "id": "components-searchinput--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <SearchInput\n    placeholder=\"Search products…\"\n    onClear={() => {}}\n    aria-label=\"Search products\"\n  />\n);",
+          "template": [
+            "const Default = () => (\n  <SearchInput",
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Search products…\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClear",
+              "text": "\n    onClear={() => {}}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Search products\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "placeholder",
+                "onClear",
+                "aria-label"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-searchinput--input-local-typography": {
+          "id": "components-searchinput--input-local-typography",
+          "name": "Input-local typography tokens",
+          "snippet": "const InputLocalTypography = () => (\n  <SearchInput\n    placeholder=\"Component typography tokens\"\n    onClear={() => {}}\n    aria-label=\"Monospace search\"\n    style={{\n      '--ui-font-family-body': 'ui-monospace, SFMono-Regular, Menlo, monospace',\n      '--ui-font-weight-body': '600',\n    }}\n  />\n);",
+          "template": [
+            "const InputLocalTypography = () => (\n  <SearchInput",
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Component typography tokens\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClear",
+              "text": "\n    onClear={() => {}}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Monospace search\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "style",
+              "text": "\n    style={{\n      '--ui-font-family-body': 'ui-monospace, SFMono-Regular, Menlo, monospace',\n      '--ui-font-weight-body': '600',\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "placeholder",
+                "onClear",
+                "aria-label",
+                "style"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-searchinput--with-label": {
+          "id": "components-searchinput--with-label",
+          "name": "With label",
+          "snippet": "const WithLabel = () => <SearchField\n  placeholder=\"Type to search…\"\n  onClear={() => {}}\n  title=\"Search docs\"\n/>;",
+          "template": [
+            "const WithLabel = () => <SearchField",
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n  placeholder=\"Type to search…\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClear",
+              "text": "\n  onClear={() => {}}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "placeholder",
+                "onClear"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n  title=\"Search docs\"\n/>;"
+          ]
+        },
+        "components-searchinput--with-helper-text": {
+          "id": "components-searchinput--with-helper-text",
+          "name": "With helper text",
+          "snippet": "const WithHelperText = () => <SearchField\n  placeholder=\"Search…\"\n  onClear={() => {}}\n  title=\"Filter results\"\n  helper=\"Press Escape to clear.\"\n/>;",
+          "template": [
+            "const WithHelperText = () => <SearchField",
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n  placeholder=\"Search…\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClear",
+              "text": "\n  onClear={() => {}}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "helper",
+                "placeholder",
+                "onClear"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n  title=\"Filter results\"\n  helper=\"Press Escape to clear.\"\n/>;"
+          ]
+        },
+        "components-searchinput--with-error": {
+          "id": "components-searchinput--with-error",
+          "name": "With error",
+          "snippet": "const WithError = () => <SearchField\n  placeholder=\"Search…\"\n  onClear={() => {}}\n  defaultValue=\"!!!\"\n  aria-invalid\n  title=\"Search by keyword\"\n  status=\"Special characters are not allowed.\"\n/>;",
+          "template": [
+            "const WithError = () => <SearchField",
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n  placeholder=\"Search…\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClear",
+              "text": "\n  onClear={() => {}}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n  defaultValue=\"!!!\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-invalid",
+              "text": "\n  aria-invalid",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "status",
+                "placeholder",
+                "onClear",
+                "defaultValue",
+                "aria-invalid"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n  title=\"Search by keyword\"\n  status=\"Special characters are not allowed.\"\n/>;"
+          ]
+        },
+        "components-searchinput--disabled": {
+          "id": "components-searchinput--disabled",
+          "name": "Disabled",
+          "snippet": "const Disabled = () => (\n  <SearchInput\n    placeholder=\"Search…\"\n    onClear={() => {}}\n    aria-label=\"Search archived products\"\n    disabled\n    defaultValue=\"Cannot search\"\n  />\n);",
+          "template": [
+            "const Disabled = () => (\n  <SearchInput",
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Search…\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClear",
+              "text": "\n    onClear={() => {}}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Search archived products\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue=\"Cannot search\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "placeholder",
+                "onClear",
+                "aria-label",
+                "disabled",
+                "defaultValue"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-searchinput--read-only": {
+          "id": "components-searchinput--read-only",
+          "name": "Read Only",
+          "snippet": "const ReadOnly = () => (\n  <SearchInput\n    placeholder=\"Search…\"\n    onClear={() => {}}\n    aria-label=\"Search saved results\"\n    readOnly\n    defaultValue=\"Read-only query\"\n  />\n);",
+          "template": [
+            "const ReadOnly = () => (\n  <SearchInput",
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Search…\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClear",
+              "text": "\n    onClear={() => {}}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Search saved results\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "readOnly",
+              "text": "\n    readOnly",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue=\"Read-only query\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "placeholder",
+                "onClear",
+                "aria-label",
+                "readOnly",
+                "defaultValue"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-searchinput--uncontrolled": {
+          "id": "components-searchinput--uncontrolled",
+          "name": "Uncontrolled",
+          "snippet": "const Uncontrolled = () => (\n  <SearchInput\n    placeholder=\"Search…\"\n    onClear={() => {}}\n    aria-label=\"Search documentation topics\"\n    defaultValue=\"react hooks\"\n  />\n);",
+          "template": [
+            "const Uncontrolled = () => (\n  <SearchInput",
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Search…\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClear",
+              "text": "\n    onClear={() => {}}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Search documentation topics\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue=\"react hooks\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "placeholder",
+                "onClear",
+                "aria-label",
+                "defaultValue"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Uncontrolled — no `value` or `onChange` props.\n`defaultValue` sets the initial value; clear button and Escape still work."
+        },
+        "components-searchinput--all-sizes": {
+          "id": "components-searchinput--all-sizes",
+          "name": "All sizes",
+          "snippet": "const AllSizes = () => (\n  <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem', width: '280px' }}>\n    <SearchField size=\"sm\" title=\"Small\" placeholder=\"Small search\" id=\"sz-sm\" onClear={() => {}} />\n    <SearchField size=\"md\" title=\"Medium\" placeholder=\"Medium search\" id=\"sz-md\" onClear={() => {}} />\n    <SearchField size=\"lg\" title=\"Large\" placeholder=\"Large search\" id=\"sz-lg\" onClear={() => {}} />\n  </div>\n);",
+          "template": [
+            "const AllSizes = () => (\n  <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem', width: '280px' }}>\n    <SearchField size=\"sm\" title=\"Small\" placeholder=\"Small search\" id=\"sz-sm\" onClear={() => {}} />\n    <SearchField size=\"md\" title=\"Medium\" placeholder=\"Medium search\" id=\"sz-md\" onClear={() => {}} />\n    <SearchField size=\"lg\" title=\"Large\" placeholder=\"Large search\" id=\"sz-lg\" onClear={() => {}} />\n  </div>\n);"
+          ]
+        },
+        "components-searchinput--with-clear-button": {
+          "id": "components-searchinput--with-clear-button",
+          "name": "With clear button",
+          "snippet": "const WithClearButton = () => (\n  <SearchInput\n    placeholder=\"Search…\"\n    onClear={() => {}}\n    aria-label=\"Search React topics\"\n    defaultValue=\"React hooks\"\n  />\n);",
+          "template": [
+            "const WithClearButton = () => (\n  <SearchInput",
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Search…\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClear",
+              "text": "\n    onClear={() => {}}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Search React topics\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue=\"React hooks\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "placeholder",
+                "onClear",
+                "aria-label",
+                "defaultValue"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-searchinput--full-width": {
+          "id": "components-searchinput--full-width",
+          "name": "Full width",
+          "snippet": "const FullWidth = () => (\n  <SearchInput\n    placeholder=\"Search across everything…\"\n    onClear={() => {}}\n    fullWidth\n    aria-label=\"Full-width search\"\n  />\n);",
+          "template": [
+            "const FullWidth = () => (\n  <SearchInput",
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Search across everything…\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClear",
+              "text": "\n    onClear={() => {}}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fullWidth",
+              "text": "\n    fullWidth",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Full-width search\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "placeholder",
+                "onClear",
+                "fullWidth",
+                "aria-label"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-searchinput--light-and-dark": {
+          "id": "components-searchinput--light-and-dark",
+          "name": "Light & Dark",
+          "snippet": "const LightAndDark = () => (\n  <FlexLayout gap=\"2xl\" wrap>\n    <section\n      role=\"search\"\n      aria-label=\"Light theme examples\"\n      data-theme=\"light\"\n      style={{\n        padding: '2rem',\n        background: '#ffffff',\n        color: '#111827',\n        borderRadius: '8px',\n        display: 'flex',\n        flexDirection: 'column',\n        gap: '1rem',\n        minWidth: '260px',\n      }}\n    >\n      <span style={{ fontWeight: 600, marginBottom: '0.5rem' }}>Light</span>\n      <SearchField title=\"Default\" searchLandmark={false} />\n      <SearchField title=\"With value\" defaultValue=\"react hooks\" searchLandmark={false} />\n      <SearchField title=\"Error\" aria-invalid status=\"Invalid query.\" searchLandmark={false} />\n      <SearchField title=\"Disabled\" disabled defaultValue=\"locked\" searchLandmark={false} />\n    </section>\n\n    <section\n      role=\"search\"\n      aria-label=\"Dark theme examples\"\n      data-theme=\"dark\"\n      style={{\n        padding: '2rem',\n        background: '#111827',\n        color: '#f9fafb',\n        borderRadius: '8px',\n        display: 'flex',\n        flexDirection: 'column',\n        gap: '1rem',\n        minWidth: '260px',\n      }}\n    >\n      <span style={{ fontWeight: 600, marginBottom: '0.5rem' }}>Dark</span>\n      <SearchField title=\"Default\" searchLandmark={false} />\n      <SearchField title=\"With value\" defaultValue=\"react hooks\" searchLandmark={false} />\n      <SearchField title=\"Error\" aria-invalid status=\"Invalid query.\" searchLandmark={false} />\n      <SearchField title=\"Disabled\" disabled defaultValue=\"locked\" searchLandmark={false} />\n    </section>\n  </FlexLayout>\n);",
+          "template": [
+            "const LightAndDark = () => (\n  <FlexLayout gap=\"2xl\" wrap>\n    <section\n      role=\"search\"\n      aria-label=\"Light theme examples\"\n      data-theme=\"light\"\n      style={{\n        padding: '2rem',\n        background: '#ffffff',\n        color: '#111827',\n        borderRadius: '8px',\n        display: 'flex',\n        flexDirection: 'column',\n        gap: '1rem',\n        minWidth: '260px',\n      }}\n    >\n      <span style={{ fontWeight: 600, marginBottom: '0.5rem' }}>Light</span>\n      <SearchField title=\"Default\" searchLandmark={false} />\n      <SearchField title=\"With value\" defaultValue=\"react hooks\" searchLandmark={false} />\n      <SearchField title=\"Error\" aria-invalid status=\"Invalid query.\" searchLandmark={false} />\n      <SearchField title=\"Disabled\" disabled defaultValue=\"locked\" searchLandmark={false} />\n    </section>\n\n    <section\n      role=\"search\"\n      aria-label=\"Dark theme examples\"\n      data-theme=\"dark\"\n      style={{\n        padding: '2rem',\n        background: '#111827',\n        color: '#f9fafb',\n        borderRadius: '8px',\n        display: 'flex',\n        flexDirection: 'column',\n        gap: '1rem',\n        minWidth: '260px',\n      }}\n    >\n      <span style={{ fontWeight: 600, marginBottom: '0.5rem' }}>Dark</span>\n      <SearchField title=\"Default\" searchLandmark={false} />\n      <SearchField title=\"With value\" defaultValue=\"react hooks\" searchLandmark={false} />\n      <SearchField title=\"Error\" aria-invalid status=\"Invalid query.\" searchLandmark={false} />\n      <SearchField title=\"Disabled\" disabled defaultValue=\"locked\" searchLandmark={false} />\n    </section>\n  </FlexLayout>\n);"
+          ]
+        },
+        "components-searchinput--light-mode": {
+          "id": "components-searchinput--light-mode",
+          "name": "Light Mode",
+          "snippet": "const LightMode = () => (\n  <SearchInput\n    placeholder=\"Search products…\"\n    onClear={() => {}}\n    aria-label=\"Search products in light mode\"\n  />\n);",
+          "template": [
+            "const LightMode = () => (\n  <SearchInput",
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Search products…\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClear",
+              "text": "\n    onClear={() => {}}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Search products in light mode\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "placeholder",
+                "onClear",
+                "aria-label"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-searchinput--dark-mode": {
+          "id": "components-searchinput--dark-mode",
+          "name": "Dark Mode",
+          "snippet": "const DarkMode = () => (\n  <SearchInput\n    placeholder=\"Search products…\"\n    onClear={() => {}}\n    aria-label=\"Search products in dark mode\"\n  />\n);",
+          "template": [
+            "const DarkMode = () => (\n  <SearchInput",
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Search products…\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClear",
+              "text": "\n    onClear={() => {}}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Search products in dark mode\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "placeholder",
+                "onClear",
+                "aria-label"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

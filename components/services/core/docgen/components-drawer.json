@@ -1,0 +1,682 @@
+{
+  "components": {
+    "components-drawer": {
+      "id": "components-drawer",
+      "path": "./src/components/Drawer/stories/Drawer.stories.tsx",
+      "name": "Drawer",
+      "description": "Styled drawer component. ARIA logic lives in BaseDrawer / BaseDialog.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Drawer",
+        "exportName": "Drawer",
+        "filePath": "src/components/Drawer/Drawer.tsx",
+        "props": {
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"sm\" | \"md\" | \"lg\" | \"full\"",
+              "value": [
+                {
+                  "value": "\"sm\""
+                },
+                {
+                  "value": "\"md\""
+                },
+                {
+                  "value": "\"lg\""
+                },
+                {
+                  "value": "\"full\""
+                }
+              ]
+            },
+            "description": "Size of the drawer panel.",
+            "defaultValue": {
+              "value": "'md'"
+            },
+            "parent": {
+              "name": "DrawerProps",
+              "fileName": "src/components/Drawer/Drawer.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DrawerProps",
+                "fileName": "src/components/Drawer/Drawer.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Content rendered inside the drawer.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDrawerProps",
+              "fileName": "../ui-base/src/components/BaseDrawer/BaseDrawer.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDrawerProps",
+                "fileName": "../ui-base/src/components/BaseDrawer/BaseDrawer.tsx"
+              }
+            ]
+          },
+          "open": {
+            "name": "open",
+            "required": true,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Whether the drawer is visible.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDrawerProps",
+              "fileName": "../ui-base/src/components/BaseDrawer/BaseDrawer.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDrawerProps",
+                "fileName": "../ui-base/src/components/BaseDrawer/BaseDrawer.tsx"
+              }
+            ]
+          },
+          "onOpenChange": {
+            "name": "onOpenChange",
+            "required": true,
+            "type": {
+              "name": "(open: boolean) => void"
+            },
+            "description": "Called when the drawer requests a visibility change.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDrawerProps",
+              "fileName": "../ui-base/src/components/BaseDrawer/BaseDrawer.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDrawerProps",
+                "fileName": "../ui-base/src/components/BaseDrawer/BaseDrawer.tsx"
+              }
+            ]
+          },
+          "placement": {
+            "name": "placement",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"left\" | \"right\" | \"top\" | \"bottom\"",
+              "value": [
+                {
+                  "value": "\"left\""
+                },
+                {
+                  "value": "\"right\""
+                },
+                {
+                  "value": "\"top\""
+                },
+                {
+                  "value": "\"bottom\""
+                }
+              ]
+            },
+            "description": "Edge the drawer is positioned against.",
+            "defaultValue": {
+              "value": "'right'"
+            },
+            "parent": {
+              "name": "BaseDrawerProps",
+              "fileName": "../ui-base/src/components/BaseDrawer/BaseDrawer.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDrawerProps",
+                "fileName": "../ui-base/src/components/BaseDrawer/BaseDrawer.tsx"
+              }
+            ]
+          },
+          "closeOnBackdropClick": {
+            "name": "closeOnBackdropClick",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Close on backdrop click.",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "BaseDrawerProps",
+              "fileName": "../ui-base/src/components/BaseDrawer/BaseDrawer.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDrawerProps",
+                "fileName": "../ui-base/src/components/BaseDrawer/BaseDrawer.tsx"
+              }
+            ]
+          },
+          "closeOnEscape": {
+            "name": "closeOnEscape",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Close on Escape key.",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "BaseDrawerProps",
+              "fileName": "../ui-base/src/components/BaseDrawer/BaseDrawer.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDrawerProps",
+                "fileName": "../ui-base/src/components/BaseDrawer/BaseDrawer.tsx"
+              }
+            ]
+          },
+          "initialFocusRef": {
+            "name": "initialFocusRef",
+            "required": false,
+            "type": {
+              "name": "RefObject<HTMLElement | null>"
+            },
+            "description": "Ref to an element that receives initial focus.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDrawerProps",
+              "fileName": "../ui-base/src/components/BaseDrawer/BaseDrawer.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDrawerProps",
+                "fileName": "../ui-base/src/components/BaseDrawer/BaseDrawer.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS class on the drawer panel.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDrawerProps",
+              "fileName": "../ui-base/src/components/BaseDrawer/BaseDrawer.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDrawerProps",
+                "fileName": "../ui-base/src/components/BaseDrawer/BaseDrawer.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "Inline styles on the drawer panel.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDrawerProps",
+              "fileName": "../ui-base/src/components/BaseDrawer/BaseDrawer.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDrawerProps",
+                "fileName": "../ui-base/src/components/BaseDrawer/BaseDrawer.tsx"
+              }
+            ]
+          },
+          "backdropClassName": {
+            "name": "backdropClassName",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS class on the backdrop.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDrawerProps",
+              "fileName": "../ui-base/src/components/BaseDrawer/BaseDrawer.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDrawerProps",
+                "fileName": "../ui-base/src/components/BaseDrawer/BaseDrawer.tsx"
+              }
+            ]
+          },
+          "backdropStyle": {
+            "name": "backdropStyle",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "Inline styles on the backdrop.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDrawerProps",
+              "fileName": "../ui-base/src/components/BaseDrawer/BaseDrawer.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDrawerProps",
+                "fileName": "../ui-base/src/components/BaseDrawer/BaseDrawer.tsx"
+              }
+            ]
+          },
+          "id": {
+            "name": "id",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "HTML `id` for the drawer element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDrawerProps",
+              "fileName": "../ui-base/src/components/BaseDrawer/BaseDrawer.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDrawerProps",
+                "fileName": "../ui-base/src/components/BaseDrawer/BaseDrawer.tsx"
+              }
+            ]
+          },
+          "portalTarget": {
+            "name": "portalTarget",
+            "required": false,
+            "type": {
+              "name": "HTMLElement"
+            },
+            "description": "Explicit portal target. The default document host copies the source style scope.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDrawerProps",
+              "fileName": "../ui-base/src/components/BaseDrawer/BaseDrawer.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDrawerProps",
+                "fileName": "../ui-base/src/components/BaseDrawer/BaseDrawer.tsx"
+              }
+            ]
+          },
+          "aria-label": {
+            "name": "aria-label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Accessible label.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDrawerProps",
+              "fileName": "../ui-base/src/components/BaseDrawer/BaseDrawer.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDrawerProps",
+                "fileName": "../ui-base/src/components/BaseDrawer/BaseDrawer.tsx"
+              }
+            ]
+          },
+          "aria-labelledby": {
+            "name": "aria-labelledby",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "ID of the element labelling the drawer.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDrawerProps",
+              "fileName": "../ui-base/src/components/BaseDrawer/BaseDrawer.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDrawerProps",
+                "fileName": "../ui-base/src/components/BaseDrawer/BaseDrawer.tsx"
+              }
+            ]
+          },
+          "aria-describedby": {
+            "name": "aria-describedby",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "ID of the element describing the drawer.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDrawerProps",
+              "fileName": "../ui-base/src/components/BaseDrawer/BaseDrawer.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDrawerProps",
+                "fileName": "../ui-base/src/components/BaseDrawer/BaseDrawer.tsx"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLDivElement> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../ui-base/src/utilities/forwardRef/index.ts"
+              }
+            ]
+          },
+          "key": {
+            "name": "key",
+            "required": false,
+            "type": {
+              "name": "Key | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Attributes",
+              "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Attributes",
+                "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "size": {
+          "name": "size",
+          "description": "Size of the drawer panel.",
+          "type": {
+            "required": false,
+            "raw": "\"sm\" | \"md\" | \"lg\" | \"full\"",
+            "name": "enum",
+            "value": [
+              "sm",
+              "md",
+              "lg",
+              "full"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"sm\" | \"md\" | \"lg\" | \"full\""
+            },
+            "defaultValue": {
+              "summary": "'md'"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "Content rendered inside the drawer.",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "open": {
+          "name": "open",
+          "description": "Whether the drawer is visible.",
+          "type": {
+            "required": true,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "onOpenChange": {
+          "name": "onOpenChange",
+          "description": "Called when the drawer requests a visibility change.",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(open: boolean) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(open: boolean) => void"
+            }
+          }
+        },
+        "placement": {
+          "name": "placement",
+          "description": "Edge the drawer is positioned against.",
+          "type": {
+            "required": false,
+            "raw": "\"left\" | \"right\" | \"top\" | \"bottom\"",
+            "name": "enum",
+            "value": [
+              "left",
+              "right",
+              "top",
+              "bottom"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"left\" | \"right\" | \"top\" | \"bottom\""
+            },
+            "defaultValue": {
+              "summary": "'right'"
+            }
+          }
+        },
+        "closeOnBackdropClick": {
+          "name": "closeOnBackdropClick",
+          "description": "Close on backdrop click.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "closeOnEscape": {
+          "name": "closeOnEscape",
+          "description": "Close on Escape key.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "initialFocusRef": {
+          "name": "initialFocusRef",
+          "description": "Ref to an element that receives initial focus.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "RefObject<HTMLElement | null>"
+          },
+          "table": {
+            "type": {
+              "summary": "RefObject<HTMLElement | null>"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "CSS class on the drawer panel.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "Inline styles on the drawer panel.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "backdropClassName": {
+          "name": "backdropClassName",
+          "description": "CSS class on the backdrop.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "backdropStyle": {
+          "name": "backdropStyle",
+          "description": "Inline styles on the backdrop.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "id": {
+          "name": "id",
+          "description": "HTML `id` for the drawer element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "portalTarget": {
+          "name": "portalTarget",
+          "description": "Explicit portal target. The default document host copies the source style scope.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "HTMLElement"
+          },
+          "table": {
+            "type": {
+              "summary": "HTMLElement"
+            }
+          }
+        },
+        "aria-label": {
+          "name": "aria-label",
+          "description": "Accessible label.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-labelledby": {
+          "name": "aria-labelledby",
+          "description": "ID of the element labelling the drawer.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-describedby": {
+          "name": "aria-describedby",
+          "description": "ID of the element describing the drawer.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "ref": {
+          "name": "ref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLDivElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLDivElement> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

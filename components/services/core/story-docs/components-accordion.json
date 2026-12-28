@@ -1,0 +1,254 @@
+{
+  "components": {
+    "components-accordion": {
+      "id": "components-accordion",
+      "name": "Accordion",
+      "path": "./src/components/Accordion/stories/Accordion.stories.tsx",
+      "import": "import { Accordion, Button, ExampleMatrix, FlexLayout, Heading, Region } from 'ui-components';",
+      "stories": {
+        "components-accordion--showcase": {
+          "id": "components-accordion--showcase",
+          "name": "Variants and sizes",
+          "snippet": "const Showcase = () => (\n  <ExampleMatrix\n    label=\"Accordion comparison\"\n    rowHeading=\"Variant\"\n    rows={['default', 'bordered'] as const}\n    columns={sizes}\n    cell={(variant, size) => (\n      <Accordion items={faqItems} variant={variant} size={size} defaultExpandedKeys={new Set(['what'])} />\n    )}\n  />\n);",
+          "template": [
+            "const Showcase = () => (\n  <ExampleMatrix\n    label=\"Accordion comparison\"\n    rowHeading=\"Variant\"\n    rows={['default', 'bordered'] as const}\n    columns={sizes}\n    cell={(variant, size) => (\n      <Accordion items={faqItems} variant={variant} size={size} defaultExpandedKeys={new Set(['what'])} />\n    )}\n  />\n);"
+          ]
+        },
+        "components-accordion--default": {
+          "id": "components-accordion--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <Accordion\n    items={[\n      {\n        name: 'what',\n        header: () => 'What is an accordion?',\n        children: () => (\n          <p>\n            An accordion is a vertically stacked set of interactive headings that each reveal or hide a section of content.\n          </p>\n        ),\n      },\n      {\n        name: 'when',\n        header: () => 'When should I use an accordion?',\n        children: () => (\n          <p>Use an accordion to reduce scrolling when presenting multiple sections of content on a single page.</p>\n        ),\n      },\n      {\n        name: 'accessibility',\n        header: () => 'Is it accessible?',\n        children: () => (\n          <p>\n            Yes! This accordion implements the WAI-ARIA Accordion Pattern with full keyboard navigation and ARIA attributes.\n          </p>\n        ),\n      },\n    ]}\n  />\n);",
+          "template": [
+            "const Default = () => (\n  <Accordion",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[\n      {\n        name: 'what',\n        header: () => 'What is an accordion?',\n        children: () => (\n          <p>\n            An accordion is a vertically stacked set of interactive headings that each reveal or hide a section of content.\n          </p>\n        ),\n      },\n      {\n        name: 'when',\n        header: () => 'When should I use an accordion?',\n        children: () => (\n          <p>Use an accordion to reduce scrolling when presenting multiple sections of content on a single page.</p>\n        ),\n      },\n      {\n        name: 'accessibility',\n        header: () => 'Is it accessible?',\n        children: () => (\n          <p>\n            Yes! This accordion implements the WAI-ARIA Accordion Pattern with full keyboard navigation and ARIA attributes.\n          </p>\n        ),\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-accordion--bordered": {
+          "id": "components-accordion--bordered",
+          "name": "Bordered",
+          "snippet": "const Bordered = () => (\n  <Accordion\n    items={[\n      {\n        name: 'what',\n        header: () => 'What is an accordion?',\n        children: () => (\n          <p>\n            An accordion is a vertically stacked set of interactive headings that each reveal or hide a section of content.\n          </p>\n        ),\n      },\n      {\n        name: 'when',\n        header: () => 'When should I use an accordion?',\n        children: () => (\n          <p>Use an accordion to reduce scrolling when presenting multiple sections of content on a single page.</p>\n        ),\n      },\n      {\n        name: 'accessibility',\n        header: () => 'Is it accessible?',\n        children: () => (\n          <p>\n            Yes! This accordion implements the WAI-ARIA Accordion Pattern with full keyboard navigation and ARIA attributes.\n          </p>\n        ),\n      },\n    ]}\n    variant=\"bordered\"\n  />\n);",
+          "template": [
+            "const Bordered = () => (\n  <Accordion",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[\n      {\n        name: 'what',\n        header: () => 'What is an accordion?',\n        children: () => (\n          <p>\n            An accordion is a vertically stacked set of interactive headings that each reveal or hide a section of content.\n          </p>\n        ),\n      },\n      {\n        name: 'when',\n        header: () => 'When should I use an accordion?',\n        children: () => (\n          <p>Use an accordion to reduce scrolling when presenting multiple sections of content on a single page.</p>\n        ),\n      },\n      {\n        name: 'accessibility',\n        header: () => 'Is it accessible?',\n        children: () => (\n          <p>\n            Yes! This accordion implements the WAI-ARIA Accordion Pattern with full keyboard navigation and ARIA attributes.\n          </p>\n        ),\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"bordered\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items",
+                "variant"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-accordion--default-open": {
+          "id": "components-accordion--default-open",
+          "name": "Default Open",
+          "snippet": "const DefaultOpen = () => (\n  <Accordion\n    items={[\n      {\n        name: 'what',\n        header: () => 'What is an accordion?',\n        children: () => (\n          <p>\n            An accordion is a vertically stacked set of interactive headings that each reveal or hide a section of content.\n          </p>\n        ),\n      },\n      {\n        name: 'when',\n        header: () => 'When should I use an accordion?',\n        children: () => (\n          <p>Use an accordion to reduce scrolling when presenting multiple sections of content on a single page.</p>\n        ),\n      },\n      {\n        name: 'accessibility',\n        header: () => 'Is it accessible?',\n        children: () => (\n          <p>\n            Yes! This accordion implements the WAI-ARIA Accordion Pattern with full keyboard navigation and ARIA attributes.\n          </p>\n        ),\n      },\n    ]}\n    variant=\"bordered\"\n    defaultExpandedKeys={new Set(['what'])}\n  />\n);",
+          "template": [
+            "const DefaultOpen = () => (\n  <Accordion",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[\n      {\n        name: 'what',\n        header: () => 'What is an accordion?',\n        children: () => (\n          <p>\n            An accordion is a vertically stacked set of interactive headings that each reveal or hide a section of content.\n          </p>\n        ),\n      },\n      {\n        name: 'when',\n        header: () => 'When should I use an accordion?',\n        children: () => (\n          <p>Use an accordion to reduce scrolling when presenting multiple sections of content on a single page.</p>\n        ),\n      },\n      {\n        name: 'accessibility',\n        header: () => 'Is it accessible?',\n        children: () => (\n          <p>\n            Yes! This accordion implements the WAI-ARIA Accordion Pattern with full keyboard navigation and ARIA attributes.\n          </p>\n        ),\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"bordered\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultExpandedKeys",
+              "text": "\n    defaultExpandedKeys={new Set(['what'])}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items",
+                "variant",
+                "defaultExpandedKeys"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-accordion--sizes": {
+          "id": "components-accordion--sizes",
+          "name": "Sizes",
+          "snippet": "const Sizes = () => (\n  <FlexLayout direction=\"column\" gap=\"2xl\">\n    {(['sm', 'md', 'lg'] as const).map((size) => (\n      <div key={size}>\n        <Heading level={3} style={{ marginBottom: 8 }}>\n          Size: {size}\n        </Heading>\n        <Accordion items={faqItems} size={size} variant=\"bordered\" defaultExpandedKeys={new Set(['what'])} />\n      </div>\n    ))}\n  </FlexLayout>\n);",
+          "template": [
+            "const Sizes = () => (\n  <FlexLayout direction=\"column\" gap=\"2xl\">\n    {(['sm', 'md', 'lg'] as const).map((size) => (\n      <div key={size}>\n        <Heading level={3} style={{ marginBottom: 8 }}>\n          Size: {size}\n        </Heading>\n        <Accordion items={faqItems} size={size} variant=\"bordered\" defaultExpandedKeys={new Set(['what'])} />\n      </div>\n    ))}\n  </FlexLayout>\n);"
+          ]
+        },
+        "components-accordion--theme-token-overrides": {
+          "id": "components-accordion--theme-token-overrides",
+          "name": "Theme Token Overrides",
+          "snippet": "const ThemeTokenOverrides = () => (\n  <Region\n    variant=\"flush\"\n    label=\"Accordion with custom theme tokens\"\n    style={{\n      '--ui-spacing-md': '24px',\n      '--ui-size-sm': '20px',\n      '--ui-control-font-size-body': '1.125rem',\n      '--ui-duration-interaction': '250ms',\n    }}\n  >\n    <Accordion items={faqItems} variant=\"bordered\" defaultExpandedKeys={new Set(['what'])} />\n  </Region>\n);",
+          "template": [
+            "const ThemeTokenOverrides = () => (\n  <Region\n    variant=\"flush\"\n    label=\"Accordion with custom theme tokens\"\n    style={{\n      '--ui-spacing-md': '24px',\n      '--ui-size-sm': '20px',\n      '--ui-control-font-size-body': '1.125rem',\n      '--ui-duration-interaction': '250ms',\n    }}\n  >\n    <Accordion items={faqItems} variant=\"bordered\" defaultExpandedKeys={new Set(['what'])} />\n  </Region>\n);"
+          ]
+        },
+        "components-accordion--single-expand": {
+          "id": "components-accordion--single-expand",
+          "name": "Single Expand",
+          "snippet": "const SingleExpand = () => (\n  <Accordion\n    items={[\n      {\n        name: 'what',\n        header: () => 'What is an accordion?',\n        children: () => (\n          <p>\n            An accordion is a vertically stacked set of interactive headings that each reveal or hide a section of content.\n          </p>\n        ),\n      },\n      {\n        name: 'when',\n        header: () => 'When should I use an accordion?',\n        children: () => (\n          <p>Use an accordion to reduce scrolling when presenting multiple sections of content on a single page.</p>\n        ),\n      },\n      {\n        name: 'accessibility',\n        header: () => 'Is it accessible?',\n        children: () => (\n          <p>\n            Yes! This accordion implements the WAI-ARIA Accordion Pattern with full keyboard navigation and ARIA attributes.\n          </p>\n        ),\n      },\n    ]}\n    variant=\"bordered\"\n    multiple={false}\n    defaultExpandedKeys={new Set(['what'])}\n  />\n);",
+          "template": [
+            "const SingleExpand = () => (\n  <Accordion",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[\n      {\n        name: 'what',\n        header: () => 'What is an accordion?',\n        children: () => (\n          <p>\n            An accordion is a vertically stacked set of interactive headings that each reveal or hide a section of content.\n          </p>\n        ),\n      },\n      {\n        name: 'when',\n        header: () => 'When should I use an accordion?',\n        children: () => (\n          <p>Use an accordion to reduce scrolling when presenting multiple sections of content on a single page.</p>\n        ),\n      },\n      {\n        name: 'accessibility',\n        header: () => 'Is it accessible?',\n        children: () => (\n          <p>\n            Yes! This accordion implements the WAI-ARIA Accordion Pattern with full keyboard navigation and ARIA attributes.\n          </p>\n        ),\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"bordered\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "multiple",
+              "text": "\n    multiple={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultExpandedKeys",
+              "text": "\n    defaultExpandedKeys={new Set(['what'])}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items",
+                "variant",
+                "multiple",
+                "defaultExpandedKeys"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-accordion--controlled": {
+          "id": "components-accordion--controlled",
+          "name": "Controlled",
+          "snippet": "const Controlled = () => <ControlledTemplate\n  items={[\n    {\n      name: 'what',\n      header: () => 'What is an accordion?',\n      children: () => (\n        <p>\n          An accordion is a vertically stacked set of interactive headings that each reveal or hide a section of content.\n        </p>\n      ),\n    },\n    {\n      name: 'when',\n      header: () => 'When should I use an accordion?',\n      children: () => (\n        <p>Use an accordion to reduce scrolling when presenting multiple sections of content on a single page.</p>\n      ),\n    },\n    {\n      name: 'accessibility',\n      header: () => 'Is it accessible?',\n      children: () => (\n        <p>\n          Yes! This accordion implements the WAI-ARIA Accordion Pattern with full keyboard navigation and ARIA attributes.\n        </p>\n      ),\n    },\n  ]}\n/>;",
+          "template": [
+            "const Controlled = () => <ControlledTemplate",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n  items={[\n    {\n      name: 'what',\n      header: () => 'What is an accordion?',\n      children: () => (\n        <p>\n          An accordion is a vertically stacked set of interactive headings that each reveal or hide a section of content.\n        </p>\n      ),\n    },\n    {\n      name: 'when',\n      header: () => 'When should I use an accordion?',\n      children: () => (\n        <p>Use an accordion to reduce scrolling when presenting multiple sections of content on a single page.</p>\n      ),\n    },\n    {\n      name: 'accessibility',\n      header: () => 'Is it accessible?',\n      children: () => (\n        <p>\n          Yes! This accordion implements the WAI-ARIA Accordion Pattern with full keyboard navigation and ARIA attributes.\n        </p>\n      ),\n    },\n  ]}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "components-accordion--light-mode": {
+          "id": "components-accordion--light-mode",
+          "name": "Light Mode",
+          "snippet": "const LightMode = () => (\n  <Accordion\n    items={[\n      {\n        name: 'what',\n        header: () => 'What is an accordion?',\n        children: () => (\n          <p>\n            An accordion is a vertically stacked set of interactive headings that each reveal or hide a section of content.\n          </p>\n        ),\n      },\n      {\n        name: 'when',\n        header: () => 'When should I use an accordion?',\n        children: () => (\n          <p>Use an accordion to reduce scrolling when presenting multiple sections of content on a single page.</p>\n        ),\n      },\n      {\n        name: 'accessibility',\n        header: () => 'Is it accessible?',\n        children: () => (\n          <p>\n            Yes! This accordion implements the WAI-ARIA Accordion Pattern with full keyboard navigation and ARIA attributes.\n          </p>\n        ),\n      },\n    ]}\n  />\n);",
+          "template": [
+            "const LightMode = () => (\n  <Accordion",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[\n      {\n        name: 'what',\n        header: () => 'What is an accordion?',\n        children: () => (\n          <p>\n            An accordion is a vertically stacked set of interactive headings that each reveal or hide a section of content.\n          </p>\n        ),\n      },\n      {\n        name: 'when',\n        header: () => 'When should I use an accordion?',\n        children: () => (\n          <p>Use an accordion to reduce scrolling when presenting multiple sections of content on a single page.</p>\n        ),\n      },\n      {\n        name: 'accessibility',\n        header: () => 'Is it accessible?',\n        children: () => (\n          <p>\n            Yes! This accordion implements the WAI-ARIA Accordion Pattern with full keyboard navigation and ARIA attributes.\n          </p>\n        ),\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-accordion--dark-mode": {
+          "id": "components-accordion--dark-mode",
+          "name": "Dark Mode",
+          "snippet": "const DarkMode = () => (\n  <Accordion\n    items={[\n      {\n        name: 'what',\n        header: () => 'What is an accordion?',\n        children: () => (\n          <p>\n            An accordion is a vertically stacked set of interactive headings that each reveal or hide a section of content.\n          </p>\n        ),\n      },\n      {\n        name: 'when',\n        header: () => 'When should I use an accordion?',\n        children: () => (\n          <p>Use an accordion to reduce scrolling when presenting multiple sections of content on a single page.</p>\n        ),\n      },\n      {\n        name: 'accessibility',\n        header: () => 'Is it accessible?',\n        children: () => (\n          <p>\n            Yes! This accordion implements the WAI-ARIA Accordion Pattern with full keyboard navigation and ARIA attributes.\n          </p>\n        ),\n      },\n    ]}\n  />\n);",
+          "template": [
+            "const DarkMode = () => (\n  <Accordion",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[\n      {\n        name: 'what',\n        header: () => 'What is an accordion?',\n        children: () => (\n          <p>\n            An accordion is a vertically stacked set of interactive headings that each reveal or hide a section of content.\n          </p>\n        ),\n      },\n      {\n        name: 'when',\n        header: () => 'When should I use an accordion?',\n        children: () => (\n          <p>Use an accordion to reduce scrolling when presenting multiple sections of content on a single page.</p>\n        ),\n      },\n      {\n        name: 'accessibility',\n        header: () => 'Is it accessible?',\n        children: () => (\n          <p>\n            Yes! This accordion implements the WAI-ARIA Accordion Pattern with full keyboard navigation and ARIA attributes.\n          </p>\n        ),\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,746 @@
+{
+  "components": {
+    "components-treegrid": {
+      "id": "components-treegrid",
+      "name": "TreeGrid",
+      "path": "./src/components/TreeGrid/stories/TreeGrid.stories.tsx",
+      "import": "import {\n  Button,\n  Example,\n  HeaderAction,\n  LoadingExample,\n  RowPinningExample,\n  SavedViewExample,\n  SelectionMode,\n  SparseRowsExample,\n  ToggleButton,\n  TreeGrid,\n  VirtualGridExample,\n} from 'ui-components';",
+      "stories": {
+        "components-treegrid--showcase": {
+          "id": "components-treegrid--showcase",
+          "name": "Browse folders and select files",
+          "snippet": "const Showcase = () => <Example title=\"Workspace files\">\n  <div style={{ width: '100%', maxWidth: 420 }}>\n    <SelectionTemplate\n      aria-label=\"Workspace files\"\n      columnPinning={{ name: 'left' }}\n      initialColumnSizing={{ name: 200 }}\n      scrollable={{ x: true, y: true, maxBodyHeight: 350 }}\n    />\n  </div>\n</Example>;",
+          "template": [
+            "const Showcase = () => <Example title=\"Workspace files\">\n  <div style={{ width: '100%', maxWidth: 420 }}>\n    <SelectionTemplate",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "columnPinning",
+                "initialColumnSizing",
+                "scrollable"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n      aria-label=\"Workspace files\"\n      columnPinning={{ name: 'left' }}\n      initialColumnSizing={{ name: 200 }}\n      scrollable={{ x: true, y: true, maxBodyHeight: 350 }}\n    />\n  </div>\n</Example>;"
+          ]
+        },
+        "components-treegrid--default": {
+          "id": "components-treegrid--default",
+          "name": "Default",
+          "snippet": "const Default = () => <TreeGrid\n  scrollable={{ x: true }}\n  aria-label=\"File browser\"\n  columns={fileColumns}\n  rows={createFileTreeRows()}\n/>;",
+          "template": [
+            "const Default = () => <TreeGrid",
+            {
+              "kind": "attr",
+              "arg": "scrollable",
+              "text": "\n  scrollable={{ x: true }}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"File browser\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "columns",
+                "rows",
+                "scrollable",
+                "aria-label"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n  columns={fileColumns}\n  rows={createFileTreeRows()}\n/>;"
+          ],
+          "description": "Styled treegrid with design-system tokens (colors, spacing, hover, focus ring)."
+        },
+        "components-treegrid--default-expanded": {
+          "id": "components-treegrid--default-expanded",
+          "name": "Default expanded",
+          "snippet": "const DefaultExpanded = () => <TreeGrid\n  scrollable={{ x: true }} aria-label=\"File browser\"\n  columns={fileColumns}\n  rows={createFileTreeRows()}\n  defaultExpandedRows={new Set(['documents', 'images'])}\n/>;",
+          "template": [
+            "const DefaultExpanded = () => <TreeGrid",
+            {
+              "kind": "attr",
+              "arg": "scrollable",
+              "text": "\n  scrollable={{ x: true }}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"File browser\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "columns",
+                "rows",
+                "defaultExpandedRows",
+                "scrollable",
+                "aria-label"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n  columns={fileColumns}\n  rows={createFileTreeRows()}\n  defaultExpandedRows={new Set(['documents', 'images'])}\n/>;"
+          ],
+          "description": "With some branches pre-expanded."
+        },
+        "components-treegrid--deep-expansion": {
+          "id": "components-treegrid--deep-expansion",
+          "name": "Deep expansion",
+          "snippet": "const DeepExpansion = () => <TreeGrid\n  scrollable={{ x: true }} aria-label=\"File browser\"\n  columns={fileColumns}\n  rows={createFileTreeRows()}\n  defaultExpandedRows={new Set(['documents', 'images', 'presentations'])}\n/>;",
+          "template": [
+            "const DeepExpansion = () => <TreeGrid",
+            {
+              "kind": "attr",
+              "arg": "scrollable",
+              "text": "\n  scrollable={{ x: true }}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"File browser\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "columns",
+                "rows",
+                "defaultExpandedRows",
+                "scrollable",
+                "aria-label"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n  columns={fileColumns}\n  rows={createFileTreeRows()}\n  defaultExpandedRows={new Set(['documents', 'images', 'presentations'])}\n/>;"
+          ],
+          "description": "All hierarchy levels expanded so the deepest nodes are visible."
+        },
+        "components-treegrid--deep-nesting": {
+          "id": "components-treegrid--deep-nesting",
+          "name": "Deep nesting",
+          "snippet": "const DeepNesting = () => {\n  function nest(level: number, max: number): TreeGridRowModel[] {\n    const row = treeGridRow<unknown>({\n      key: `level-${level}`,\n      data: {},\n      cells: [\n        treeGridCell({ columnKey: 'name', content: () => `Level ${level}` }),\n        treeGridCell({ columnKey: 'size', content: () => '—' }),\n        treeGridCell({ columnKey: 'modified', content: () => '—' }),\n      ],\n      children: level < max ? nest(level + 1, max) : undefined,\n    });\n    return [row];\n  }\n\n  const expanded = new Set<string>();\n  for (let i = 1; i <= 5; i += 1) {\n    expanded.add(`level-${i}`);\n  }\n\n  return <TreeGrid\n    scrollable={{ x: true }}\n    aria-label=\"File browser\"\n    columns={fileColumns}\n    rows={nest(1, 5)}\n    defaultExpandedRows={expanded}\n  />;\n};",
+          "template": [
+            "const DeepNesting = () => {\n  function nest(level: number, max: number): TreeGridRowModel[] {\n    const row = treeGridRow<unknown>({\n      key: `level-${level}`,\n      data: {},\n      cells: [\n        treeGridCell({ columnKey: 'name', content: () => `Level ${level}` }),\n        treeGridCell({ columnKey: 'size', content: () => '—' }),\n        treeGridCell({ columnKey: 'modified', content: () => '—' }),\n      ],\n      children: level < max ? nest(level + 1, max) : undefined,\n    });\n    return [row];\n  }\n\n  const expanded = new Set<string>();\n  for (let i = 1; i <= 5; i += 1) {\n    expanded.add(`level-${i}`);\n  }\n\n  return <TreeGrid",
+            {
+              "kind": "attr",
+              "arg": "scrollable",
+              "text": "\n    scrollable={{ x: true }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"File browser\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "columns",
+                "rows",
+                "defaultExpandedRows",
+                "scrollable",
+                "aria-label"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n    columns={fileColumns}\n    rows={nest(1, 5)}\n    defaultExpandedRows={expanded}\n  />;\n};"
+          ],
+          "description": "Deep nesting (5 levels) to verify indentation scales."
+        },
+        "components-treegrid--controlled-expansion": {
+          "id": "components-treegrid--controlled-expansion",
+          "name": "Controlled expansion",
+          "snippet": "const ControlledExpansion = () => <ControlledTemplate\n  scrollable={{ x: true }}\n  aria-label=\"File browser\"\n/>;",
+          "template": [
+            "const ControlledExpansion = () => <ControlledTemplate",
+            {
+              "kind": "attr",
+              "arg": "scrollable",
+              "text": "\n  scrollable={{ x: true }}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"File browser\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "scrollable",
+                "aria-label"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "components-treegrid--with-activation": {
+          "id": "components-treegrid--with-activation",
+          "name": "With activation callback",
+          "snippet": "const WithActivation = () => <ActivationTemplate\n  scrollable={{ x: true }}\n  aria-label=\"File browser\"\n/>;",
+          "template": [
+            "const WithActivation = () => <ActivationTemplate",
+            {
+              "kind": "attr",
+              "arg": "scrollable",
+              "text": "\n  scrollable={{ x: true }}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"File browser\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "scrollable",
+                "aria-label"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "components-treegrid--flat-rows": {
+          "id": "components-treegrid--flat-rows",
+          "name": "Flat rows (no hierarchy)",
+          "snippet": "const FlatRows = () => {\n  const rows: TreeGridRowModel[] = [\n    treeGridRow<unknown>({\n      key: 'file-1',\n      data: {},\n      cells: [\n        treeGridCell({ columnKey: 'name', content: () => 'README.md' }),\n        treeGridCell({ columnKey: 'size', content: () => '4 KB' }),\n        treeGridCell({ columnKey: 'modified', content: () => '2026-03-20' }),\n      ],\n    }),\n    treeGridRow<unknown>({\n      key: 'file-2',\n      data: {},\n      cells: [\n        treeGridCell({ columnKey: 'name', content: () => 'package.json' }),\n        treeGridCell({ columnKey: 'size', content: () => '2 KB' }),\n        treeGridCell({ columnKey: 'modified', content: () => '2026-03-19' }),\n      ],\n    }),\n    treeGridRow<unknown>({\n      key: 'file-3',\n      data: {},\n      cells: [\n        treeGridCell({ columnKey: 'name', content: () => 'tsconfig.json' }),\n        treeGridCell({ columnKey: 'size', content: () => '1 KB' }),\n        treeGridCell({ columnKey: 'modified', content: () => '2026-03-18' }),\n      ],\n    }),\n  ];\n\n  return <TreeGrid\n    scrollable={{ x: true }}\n    aria-label=\"File browser\"\n    columns={fileColumns}\n    rows={rows}\n  />;\n};",
+          "template": [
+            "const FlatRows = () => {\n  const rows: TreeGridRowModel[] = [\n    treeGridRow<unknown>({\n      key: 'file-1',\n      data: {},\n      cells: [\n        treeGridCell({ columnKey: 'name', content: () => 'README.md' }),\n        treeGridCell({ columnKey: 'size', content: () => '4 KB' }),\n        treeGridCell({ columnKey: 'modified', content: () => '2026-03-20' }),\n      ],\n    }),\n    treeGridRow<unknown>({\n      key: 'file-2',\n      data: {},\n      cells: [\n        treeGridCell({ columnKey: 'name', content: () => 'package.json' }),\n        treeGridCell({ columnKey: 'size', content: () => '2 KB' }),\n        treeGridCell({ columnKey: 'modified', content: () => '2026-03-19' }),\n      ],\n    }),\n    treeGridRow<unknown>({\n      key: 'file-3',\n      data: {},\n      cells: [\n        treeGridCell({ columnKey: 'name', content: () => 'tsconfig.json' }),\n        treeGridCell({ columnKey: 'size', content: () => '1 KB' }),\n        treeGridCell({ columnKey: 'modified', content: () => '2026-03-18' }),\n      ],\n    }),\n  ];\n\n  return <TreeGrid",
+            {
+              "kind": "attr",
+              "arg": "scrollable",
+              "text": "\n    scrollable={{ x: true }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"File browser\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "columns",
+                "rows",
+                "scrollable",
+                "aria-label"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n    columns={fileColumns}\n    rows={rows}\n  />;\n};"
+          ],
+          "description": "Flat rows (no hierarchy) — treegrid still renders correct ARIA semantics."
+        },
+        "components-treegrid--vertical-scroll": {
+          "id": "components-treegrid--vertical-scroll",
+          "name": "Y-axis scroll",
+          "snippet": "const VerticalScroll = () => <TreeGrid\n  aria-label=\"File browser\"\n  columns={[\n    treeGridColumn({ key: 'name', header: () => 'Name', width: '65%' }),\n    treeGridColumn({ key: 'size', header: () => 'Size', width: '35%' }),\n  ]}\n  rows={createFileTreeRows()}\n  defaultExpandedRows={new Set(['documents', 'images', 'presentations'])}\n  scrollable={{ y: true, maxBodyHeight: 180 }}\n/>;",
+          "template": [
+            "const VerticalScroll = () => <TreeGrid",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"File browser\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "columns",
+                "rows",
+                "defaultExpandedRows",
+                "scrollable",
+                "aria-label"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n  columns={[\n    treeGridColumn({ key: 'name', header: () => 'Name', width: '65%' }),\n    treeGridColumn({ key: 'size', header: () => 'Size', width: '35%' }),\n  ]}\n  rows={createFileTreeRows()}\n  defaultExpandedRows={new Set(['documents', 'images', 'presentations'])}\n  scrollable={{ y: true, maxBodyHeight: 180 }}\n/>;"
+          ],
+          "description": "Vertical scrolling with maxBodyHeight — body scrolls while header stays fixed."
+        },
+        "components-treegrid--horizontal-sync": {
+          "id": "components-treegrid--horizontal-sync",
+          "name": "XY scroll + horizontal sync",
+          "snippet": "const HorizontalSync = () => {\n  const wideColumns: TreeGridLeafColumn[] = [\n    treeGridColumn({ key: 'name', header: () => 'Name', width: 250 }),\n    treeGridColumn({ key: 'size', header: () => 'Size', width: 120 }),\n    treeGridColumn({ key: 'modified', header: () => 'Modified', width: 160 }),\n    treeGridColumn({ key: 'type', header: () => 'Type', width: 120 }),\n    treeGridColumn({ key: 'owner', header: () => 'Owner', width: 150 }),\n    treeGridColumn({ key: 'permissions', header: () => 'Permissions', width: 140 }),\n  ];\n\n  const wideRows: TreeGridRowModel[] = [\n    treeGridRow<unknown>({\n      key: 'src',\n      data: { type: 'folder' },\n      cells: [\n        treeGridCell({ columnKey: 'name', content: () => '📁 src' }),\n        treeGridCell({ columnKey: 'size', content: () => '—' }),\n        treeGridCell({ columnKey: 'modified', content: () => '2026-03-15' }),\n        treeGridCell({ columnKey: 'type', content: () => 'Directory' }),\n        treeGridCell({ columnKey: 'owner', content: () => 'admin' }),\n        treeGridCell({ columnKey: 'permissions', content: () => 'rwxr-xr-x' }),\n      ],\n      children: [\n        treeGridRow<unknown>({\n          key: 'app-tsx',\n          data: { type: 'file' },\n          cells: [\n            treeGridCell({ columnKey: 'name', content: () => '📄 App.tsx' }),\n            treeGridCell({ columnKey: 'size', content: () => '3.2 KB' }),\n            treeGridCell({ columnKey: 'modified', content: () => '2026-03-14' }),\n            treeGridCell({ columnKey: 'type', content: () => 'TypeScript' }),\n            treeGridCell({ columnKey: 'owner', content: () => 'alice' }),\n            treeGridCell({ columnKey: 'permissions', content: () => 'rw-r--r--' }),\n          ],\n        }),\n        treeGridRow<unknown>({\n          key: 'index-tsx',\n          data: { type: 'file' },\n          cells: [\n            treeGridCell({ columnKey: 'name', content: () => '📄 index.tsx' }),\n            treeGridCell({ columnKey: 'size', content: () => '0.5 KB' }),\n            treeGridCell({ columnKey: 'modified', content: () => '2026-03-10' }),\n            treeGridCell({ columnKey: 'type', content: () => 'TypeScript' }),\n            treeGridCell({ columnKey: 'owner', content: () => 'alice' }),\n            treeGridCell({ columnKey: 'permissions', content: () => 'rw-r--r--' }),\n          ],\n        }),\n      ],\n    }),\n    treeGridRow<unknown>({\n      key: 'readme-wide',\n      data: { type: 'file' },\n      cells: [\n        treeGridCell({ columnKey: 'name', content: () => '📄 README.md' }),\n        treeGridCell({ columnKey: 'size', content: () => '4 KB' }),\n        treeGridCell({ columnKey: 'modified', content: () => '2026-03-20' }),\n        treeGridCell({ columnKey: 'type', content: () => 'Markdown' }),\n        treeGridCell({ columnKey: 'owner', content: () => 'admin' }),\n        treeGridCell({ columnKey: 'permissions', content: () => 'rw-r--r--' }),\n      ],\n    }),\n  ];\n\n  return (\n    <div style={{ maxWidth: 500 }}>\n      <TreeGrid\n        aria-label=\"File browser\"\n        columns={wideColumns}\n        rows={wideRows}\n        defaultExpandedRows={new Set(['src'])}\n        scrollable={{ x: true, y: true, maxBodyHeight: 250 }}\n      />\n    </div>\n  );\n};",
+          "template": [
+            "const HorizontalSync = () => {\n  const wideColumns: TreeGridLeafColumn[] = [\n    treeGridColumn({ key: 'name', header: () => 'Name', width: 250 }),\n    treeGridColumn({ key: 'size', header: () => 'Size', width: 120 }),\n    treeGridColumn({ key: 'modified', header: () => 'Modified', width: 160 }),\n    treeGridColumn({ key: 'type', header: () => 'Type', width: 120 }),\n    treeGridColumn({ key: 'owner', header: () => 'Owner', width: 150 }),\n    treeGridColumn({ key: 'permissions', header: () => 'Permissions', width: 140 }),\n  ];\n\n  const wideRows: TreeGridRowModel[] = [\n    treeGridRow<unknown>({\n      key: 'src',\n      data: { type: 'folder' },\n      cells: [\n        treeGridCell({ columnKey: 'name', content: () => '📁 src' }),\n        treeGridCell({ columnKey: 'size', content: () => '—' }),\n        treeGridCell({ columnKey: 'modified', content: () => '2026-03-15' }),\n        treeGridCell({ columnKey: 'type', content: () => 'Directory' }),\n        treeGridCell({ columnKey: 'owner', content: () => 'admin' }),\n        treeGridCell({ columnKey: 'permissions', content: () => 'rwxr-xr-x' }),\n      ],\n      children: [\n        treeGridRow<unknown>({\n          key: 'app-tsx',\n          data: { type: 'file' },\n          cells: [\n            treeGridCell({ columnKey: 'name', content: () => '📄 App.tsx' }),\n            treeGridCell({ columnKey: 'size', content: () => '3.2 KB' }),\n            treeGridCell({ columnKey: 'modified', content: () => '2026-03-14' }),\n            treeGridCell({ columnKey: 'type', content: () => 'TypeScript' }),\n            treeGridCell({ columnKey: 'owner', content: () => 'alice' }),\n            treeGridCell({ columnKey: 'permissions', content: () => 'rw-r--r--' }),\n          ],\n        }),\n        treeGridRow<unknown>({\n          key: 'index-tsx',\n          data: { type: 'file' },\n          cells: [\n            treeGridCell({ columnKey: 'name', content: () => '📄 index.tsx' }),\n            treeGridCell({ columnKey: 'size', content: () => '0.5 KB' }),\n            treeGridCell({ columnKey: 'modified', content: () => '2026-03-10' }),\n            treeGridCell({ columnKey: 'type', content: () => 'TypeScript' }),\n            treeGridCell({ columnKey: 'owner', content: () => 'alice' }),\n            treeGridCell({ columnKey: 'permissions', content: () => 'rw-r--r--' }),\n          ],\n        }),\n      ],\n    }),\n    treeGridRow<unknown>({\n      key: 'readme-wide',\n      data: { type: 'file' },\n      cells: [\n        treeGridCell({ columnKey: 'name', content: () => '📄 README.md' }),\n        treeGridCell({ columnKey: 'size', content: () => '4 KB' }),\n        treeGridCell({ columnKey: 'modified', content: () => '2026-03-20' }),\n        treeGridCell({ columnKey: 'type', content: () => 'Markdown' }),\n        treeGridCell({ columnKey: 'owner', content: () => 'admin' }),\n        treeGridCell({ columnKey: 'permissions', content: () => 'rw-r--r--' }),\n      ],\n    }),\n  ];\n\n  return (\n    <div style={{ maxWidth: 500 }}>\n      <TreeGrid",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n        aria-label=\"File browser\"",
+              "space": "\n        "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "columns",
+                "rows",
+                "defaultExpandedRows",
+                "scrollable",
+                "aria-label"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n        columns={wideColumns}\n        rows={wideRows}\n        defaultExpandedRows={new Set(['src'])}\n        scrollable={{ x: true, y: true, maxBodyHeight: 250 }}\n      />\n    </div>\n  );\n};"
+          ],
+          "description": "Both axes scrollable with wide columns and synchronized header/body scroll."
+        },
+        "components-treegrid--column-pinning-story": {
+          "id": "components-treegrid--column-pinning-story",
+          "name": "Column pinning",
+          "snippet": "const ColumnPinningStory = () => <ColumnPinningTemplate\n  scrollable={{ x: true }}\n  aria-label=\"File browser\"\n/>;",
+          "template": [
+            "const ColumnPinningStory = () => <ColumnPinningTemplate",
+            {
+              "kind": "attr",
+              "arg": "scrollable",
+              "text": "\n  scrollable={{ x: true }}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"File browser\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "scrollable",
+                "aria-label"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ],
+          "description": "Column pinning with interactive header controls.\nName starts on the left and Actions on the right when both fit.\nPins take effect in request order. Waiting pins return when the viewport has room."
+        },
+        "components-treegrid--overlay-scrollbars": {
+          "id": "components-treegrid--overlay-scrollbars",
+          "name": "Overlay scrollbars",
+          "snippet": "const OverlayScrollbars = () => <TreeGrid\n  aria-label=\"File browser\"\n  columns={fileColumns}\n  rows={createFileTreeRows()}\n  defaultExpandedRows={new Set(['documents', 'images', 'presentations'])}\n  scrollable={{ x: true, y: true, maxBodyHeight: 180 }}\n/>;",
+          "template": [
+            "const OverlayScrollbars = () => <TreeGrid",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"File browser\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "columns",
+                "rows",
+                "defaultExpandedRows",
+                "scrollable",
+                "aria-label"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n  columns={fileColumns}\n  rows={createFileTreeRows()}\n  defaultExpandedRows={new Set(['documents', 'images', 'presentations'])}\n  scrollable={{ x: true, y: true, maxBodyHeight: 180 }}\n/>;"
+          ],
+          "description": "Overlay scrollbar styling with thin scrollbar and styled thumb."
+        },
+        "components-treegrid--large-row-count": {
+          "id": "components-treegrid--large-row-count",
+          "name": "Large row count (1000)",
+          "snippet": "const LargeRowCount = () => <LargeRowCountTemplate\n  scrollable={{ x: true }}\n  aria-label=\"File browser\"\n/>;",
+          "template": [
+            "const LargeRowCount = () => <LargeRowCountTemplate",
+            {
+              "kind": "attr",
+              "arg": "scrollable",
+              "text": "\n  scrollable={{ x: true }}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"File browser\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "scrollable",
+                "aria-label"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ],
+          "description": "Large row count demonstrating viability with design styling at scale."
+        },
+        "components-treegrid--custom-renderers": {
+          "id": "components-treegrid--custom-renderers",
+          "name": "Custom cell renderers",
+          "snippet": "const CustomRenderers = () => {\n  const columns: TreeGridLeafColumn[] = [\n    treeGridColumn({ key: 'name', header: () => 'Name', width: 180 }),\n    treeGridColumn({\n      key: 'salary',\n      header: () => 'Salary',\n      width: 120,\n      alignment: 'right',\n      cellRenderer: (content) => `$${Number(content()).toLocaleString()}`,\n    }),\n    treeGridColumn({ key: 'status', header: () => 'Status', width: 100 }),\n  ];\n\n  const rows: TreeGridRowModel[] = [\n    treeGridRow<unknown>({\n      key: 'eng',\n      data: {},\n      cells: [\n        treeGridCell({ columnKey: 'name', content: () => '📁 Engineering' }),\n        treeGridCell({ columnKey: 'salary', content: () => '' }),\n        treeGridCell({ columnKey: 'status', content: () => '' }),\n      ],\n      children: [\n        treeGridRow<unknown>({\n          key: 'alice',\n          data: {},\n          cells: [\n            treeGridCell({ columnKey: 'name', content: () => 'Alice' }),\n            treeGridCell({ columnKey: 'salary', content: () => 95000 }),\n            treeGridCell({ columnKey: 'status', content: () => 'Active' }),\n          ],\n        }),\n        treeGridRow<unknown>({\n          key: 'bob',\n          data: {},\n          cells: [\n            treeGridCell({ columnKey: 'name', content: () => 'Bob' }),\n            treeGridCell({ columnKey: 'salary', content: () => 72000 }),\n            treeGridCell({ columnKey: 'status', content: () => 'Inactive' }),\n          ],\n        }),\n      ],\n    }),\n  ];\n\n  return <TreeGrid\n    scrollable={{ x: true }}\n    aria-label=\"File browser\"\n    columns={columns}\n    rows={rows}\n    defaultExpandedRows={new Set(['eng'])}\n  />;\n};",
+          "template": [
+            "const CustomRenderers = () => {\n  const columns: TreeGridLeafColumn[] = [\n    treeGridColumn({ key: 'name', header: () => 'Name', width: 180 }),\n    treeGridColumn({\n      key: 'salary',\n      header: () => 'Salary',\n      width: 120,\n      alignment: 'right',\n      cellRenderer: (content) => `$${Number(content()).toLocaleString()}`,\n    }),\n    treeGridColumn({ key: 'status', header: () => 'Status', width: 100 }),\n  ];\n\n  const rows: TreeGridRowModel[] = [\n    treeGridRow<unknown>({\n      key: 'eng',\n      data: {},\n      cells: [\n        treeGridCell({ columnKey: 'name', content: () => '📁 Engineering' }),\n        treeGridCell({ columnKey: 'salary', content: () => '' }),\n        treeGridCell({ columnKey: 'status', content: () => '' }),\n      ],\n      children: [\n        treeGridRow<unknown>({\n          key: 'alice',\n          data: {},\n          cells: [\n            treeGridCell({ columnKey: 'name', content: () => 'Alice' }),\n            treeGridCell({ columnKey: 'salary', content: () => 95000 }),\n            treeGridCell({ columnKey: 'status', content: () => 'Active' }),\n          ],\n        }),\n        treeGridRow<unknown>({\n          key: 'bob',\n          data: {},\n          cells: [\n            treeGridCell({ columnKey: 'name', content: () => 'Bob' }),\n            treeGridCell({ columnKey: 'salary', content: () => 72000 }),\n            treeGridCell({ columnKey: 'status', content: () => 'Inactive' }),\n          ],\n        }),\n      ],\n    }),\n  ];\n\n  return <TreeGrid",
+            {
+              "kind": "attr",
+              "arg": "scrollable",
+              "text": "\n    scrollable={{ x: true }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"File browser\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "columns",
+                "rows",
+                "defaultExpandedRows",
+                "scrollable",
+                "aria-label"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n    columns={columns}\n    rows={rows}\n    defaultExpandedRows={new Set(['eng'])}\n  />;\n};"
+          ],
+          "description": "Custom cell renderer showing styled numeric formatting."
+        },
+        "components-treegrid--column-sizing-story": {
+          "id": "components-treegrid--column-sizing-story",
+          "name": "Column sizing",
+          "snippet": "const ColumnSizingStory = () => <ColumnSizingTemplate\n  scrollable={{ x: true }}\n  aria-label=\"File browser\"\n/>;",
+          "template": [
+            "const ColumnSizingStory = () => <ColumnSizingTemplate",
+            {
+              "kind": "attr",
+              "arg": "scrollable",
+              "text": "\n  scrollable={{ x: true }}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"File browser\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "scrollable",
+                "aria-label"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ],
+          "description": "Drag a header edge or click or tap a width slider below the grid to resize a column or group.\nLeft and Right move the focused edge by 10 pixels. Plain Home and End apply the 40–600 pixel\nlimits per column. Keyboard resizing keeps the focused edge visible."
+        },
+        "components-treegrid--column-order-story": {
+          "id": "components-treegrid--column-order-story",
+          "name": "Column order",
+          "snippet": "const ColumnOrderStory = () => <ColumnOrderTemplate\n  scrollable={{ x: true }}\n  aria-label=\"File browser\"\n/>;",
+          "template": [
+            "const ColumnOrderStory = () => <ColumnOrderTemplate",
+            {
+              "kind": "attr",
+              "arg": "scrollable",
+              "text": "\n  scrollable={{ x: true }}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"File browser\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "scrollable",
+                "aria-label"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ],
+          "description": "Column order — click ← / → in any column header to move it left or right.\nKeyboard moves keep the focused button visible. The preset button swaps between arrangements."
+        },
+        "components-treegrid--sorting-state": {
+          "id": "components-treegrid--sorting-state",
+          "name": "Sorting state",
+          "snippet": "const SortingState = () => <SortingStateTemplate\n  scrollable={{ x: true }}\n  aria-label=\"File browser\"\n/>;",
+          "template": [
+            "const SortingState = () => <SortingStateTemplate",
+            {
+              "kind": "attr",
+              "arg": "scrollable",
+              "text": "\n  scrollable={{ x: true }}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"File browser\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "scrollable",
+                "aria-label"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ],
+          "description": "Header actions sort each set of siblings by name, numeric size (folders count as zero),\nor ISO date. Clearing the sort restores source order at every level."
+        },
+        "components-treegrid--grouping-story": {
+          "id": "components-treegrid--grouping-story",
+          "name": "Grouping",
+          "snippet": "const GroupingStory = () => <GroupedTemplate\n  scrollable={{ x: true }}\n  aria-label=\"File browser\"\n/>;",
+          "template": [
+            "const GroupingStory = () => <GroupedTemplate",
+            {
+              "kind": "attr",
+              "arg": "scrollable",
+              "text": "\n  scrollable={{ x: true }}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"File browser\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "scrollable",
+                "aria-label"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ],
+          "description": "Grouping with per-group aggregation — shows how to build grouped rows\nexternally and pass them to TreeGrid. Column headers show a group-by\ncontrol (⊞); an active group shows a clear button."
+        },
+        "components-treegrid--selection": {
+          "id": "components-treegrid--selection",
+          "name": "Selection",
+          "snippet": "const Selection = () => <SelectionTemplate\n  scrollable={{ x: true }}\n  aria-label=\"File browser\"\n/>;",
+          "template": [
+            "const Selection = () => <SelectionTemplate",
+            {
+              "kind": "attr",
+              "arg": "scrollable",
+              "text": "\n  scrollable={{ x: true }}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"File browser\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "scrollable",
+                "aria-label"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ],
+          "description": "Row selection with multi-select support — demonstrates the selection\nhandlers in context. Select buttons let you select/clear all rows, and\nkeyboard shortcuts work: Ctrl/Cmd+Click to toggle, Shift+Up or Shift+Down to extend,\nCtrl/Cmd+A to select all visible enabled rows. Selected keys are displayed below."
+        },
+        "components-treegrid--light-mode": {
+          "id": "components-treegrid--light-mode",
+          "name": "Light Mode",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected render to be an arrow function or function expression\nsrc/components/TreeGrid/stories/TreeGrid.stories.tsx: (1196:10)\n> 1196 |   render: Default.render,\n       |           ^"
+          }
+        },
+        "components-treegrid--dark-mode": {
+          "id": "components-treegrid--dark-mode",
+          "name": "Dark Mode",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected render to be an arrow function or function expression\nsrc/components/TreeGrid/stories/TreeGrid.stories.tsx: (1211:10)\n> 1211 |   render: Default.render,\n       |           ^"
+          }
+        },
+        "components-treegrid--grouped-headers": {
+          "id": "components-treegrid--grouped-headers",
+          "name": "Grouped Headers",
+          "snippet": "const GroupedHeaders = () => <GroupedHeadersTemplate\n  scrollable={{ x: true }}\n  aria-label=\"File browser\"\n/>;",
+          "template": [
+            "const GroupedHeaders = () => <GroupedHeadersTemplate",
+            {
+              "kind": "attr",
+              "arg": "scrollable",
+              "text": "\n  scrollable={{ x: true }}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"File browser\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "scrollable",
+                "aria-label"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "components-treegrid--saved-view": {
+          "id": "components-treegrid--saved-view",
+          "name": "Controlled filters, visibility and saved views",
+          "snippet": "const SavedView = () => <SavedViewExample controls={styledGridControls} treeGrid={TreeGrid} />;",
+          "template": [
+            "const SavedView = () => <SavedViewExample controls={styledGridControls} treeGrid={TreeGrid} />;"
+          ]
+        },
+        "components-treegrid--uncontrolled-state": {
+          "id": "components-treegrid--uncontrolled-state",
+          "name": "Uncontrolled sorting, filters and visibility",
+          "snippet": "const UncontrolledState = () => <SavedViewExample controls={styledGridControls} controlled={false} treeGrid={TreeGrid} />;",
+          "template": [
+            "const UncontrolledState = () => <SavedViewExample controls={styledGridControls} controlled={false} treeGrid={TreeGrid} />;"
+          ]
+        },
+        "components-treegrid--virtualized-rows": {
+          "id": "components-treegrid--virtualized-rows",
+          "name": "Row virtualization",
+          "snippet": "const VirtualizedRows = () => <VirtualGridExample controls={styledGridControls} axis=\"rows\" treeGrid={TreeGrid} />;",
+          "template": [
+            "const VirtualizedRows = () => <VirtualGridExample controls={styledGridControls} axis=\"rows\" treeGrid={TreeGrid} />;"
+          ]
+        },
+        "components-treegrid--virtualized-columns": {
+          "id": "components-treegrid--virtualized-columns",
+          "name": "Column virtualization",
+          "snippet": "const VirtualizedColumns = () => <VirtualGridExample controls={styledGridControls} axis=\"columns\" treeGrid={TreeGrid} />;",
+          "template": [
+            "const VirtualizedColumns = () => <VirtualGridExample controls={styledGridControls} axis=\"columns\" treeGrid={TreeGrid} />;"
+          ]
+        },
+        "components-treegrid--virtualized-rows-and-columns": {
+          "id": "components-treegrid--virtualized-rows-and-columns",
+          "name": "Row and column virtualization",
+          "snippet": "const VirtualizedRowsAndColumns = () => <VirtualGridExample controls={styledGridControls} axis=\"both\" treeGrid={TreeGrid} />;",
+          "template": [
+            "const VirtualizedRowsAndColumns = () => <VirtualGridExample controls={styledGridControls} axis=\"both\" treeGrid={TreeGrid} />;"
+          ]
+        },
+        "components-treegrid--interactive-row-pinning": {
+          "id": "components-treegrid--interactive-row-pinning",
+          "name": "Row pinning controls and copies",
+          "snippet": "const InteractiveRowPinning = () => <RowPinningExample controls={styledGridControls} treeGrid={TreeGrid} />;",
+          "template": [
+            "const InteractiveRowPinning = () => <RowPinningExample controls={styledGridControls} treeGrid={TreeGrid} />;"
+          ]
+        },
+        "components-treegrid--loading": {
+          "id": "components-treegrid--loading",
+          "name": "Loading, refresh and append",
+          "snippet": "const Loading = () => <LoadingExample controls={styledGridControls} treeGrid={TreeGrid} />;",
+          "template": [
+            "const Loading = () => <LoadingExample controls={styledGridControls} treeGrid={TreeGrid} />;"
+          ]
+        },
+        "components-treegrid--sparse-rows": {
+          "id": "components-treegrid--sparse-rows",
+          "name": "Sparse cells, disabled rows and focus",
+          "snippet": "const SparseRows = () => <SparseRowsExample controls={styledGridControls} treeGrid={TreeGrid} />;",
+          "template": [
+            "const SparseRows = () => <SparseRowsExample controls={styledGridControls} treeGrid={TreeGrid} />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

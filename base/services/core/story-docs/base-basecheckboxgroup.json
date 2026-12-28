@@ -1,0 +1,126 @@
+{
+  "components": {
+    "base-basecheckboxgroup": {
+      "id": "base-basecheckboxgroup",
+      "name": "BaseCheckboxGroup",
+      "path": "./src/components/BaseCheckboxGroup/stories/BaseCheckboxGroup.stories.tsx",
+      "import": "import { BaseCheckboxGroup } from 'ui-base';",
+      "stories": {
+        "base-basecheckboxgroup--default": {
+          "id": "base-basecheckboxgroup--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <BaseCheckboxGroup\n    legend={() => 'Topics'}\n    description={() => 'Choose the topics you want to follow.'}\n    name=\"topic\"\n    options={[\n      { value: 'products', label: () => 'Product announcements' },\n      { value: 'events', label: () => 'Upcoming events' },\n      { value: 'news', label: () => 'Company news', disabled: true },\n    ]}\n    defaultValue={['products']}\n  />\n);",
+          "template": [
+            "const Default = () => (\n  <BaseCheckboxGroup",
+            {
+              "kind": "attr",
+              "arg": "legend",
+              "text": "\n    legend={() => 'Topics'}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n    description={() => 'Choose the topics you want to follow.'}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"topic\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "options",
+              "text": "\n    options={[\n      { value: 'products', label: () => 'Product announcements' },\n      { value: 'events', label: () => 'Upcoming events' },\n      { value: 'news', label: () => 'Company news', disabled: true },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue={['products']}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "legend",
+                "description",
+                "name",
+                "options",
+                "defaultValue"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "base-basecheckboxgroup--disabled": {
+          "id": "base-basecheckboxgroup--disabled",
+          "name": "Disabled",
+          "snippet": "const Disabled = () => (\n  <BaseCheckboxGroup\n    legend={() => 'Topics'}\n    description={() => 'Choose the topics you want to follow.'}\n    name=\"topic\"\n    options={[\n      { value: 'products', label: () => 'Product announcements' },\n      { value: 'events', label: () => 'Upcoming events' },\n      { value: 'news', label: () => 'Company news', disabled: true },\n    ]}\n    defaultValue={['products']}\n    disabled\n  />\n);",
+          "template": [
+            "const Disabled = () => (\n  <BaseCheckboxGroup",
+            {
+              "kind": "attr",
+              "arg": "legend",
+              "text": "\n    legend={() => 'Topics'}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n    description={() => 'Choose the topics you want to follow.'}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"topic\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "options",
+              "text": "\n    options={[\n      { value: 'products', label: () => 'Product announcements' },\n      { value: 'events', label: () => 'Upcoming events' },\n      { value: 'news', label: () => 'Company news', disabled: true },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue={['products']}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "legend",
+                "description",
+                "name",
+                "options",
+                "defaultValue",
+                "disabled"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

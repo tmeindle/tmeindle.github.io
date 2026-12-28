@@ -1,0 +1,107 @@
+{
+  "components": {
+    "landmarks-main": {
+      "id": "landmarks-main",
+      "name": "Main",
+      "path": "./src/landmarks/Main/stories/Main.stories.tsx",
+      "import": "import { LandmarkExample, Main, SkipLink } from 'ui-components';",
+      "stories": {
+        "landmarks-main--showcase": {
+          "id": "landmarks-main--showcase",
+          "name": "Main content in a workspace",
+          "snippet": "const Showcase = () => (\n  <LandmarkExample title=\"Order workspace\">\n    <Main label=\"Order overview\">\n      <h1>Orders awaiting pickup</h1>\n      <section>\n        <h2>Ready today</h2>\n        <ul>\n          <li>Order ORD-1052</li>\n          <li>Order ORD-1053</li>\n        </ul>\n      </section>\n      <section>\n        <h2>Waiting for carrier scan</h2>\n        <p>Order ORD-1051 was collected at 14:40.</p>\n      </section>\n    </Main>\n  </LandmarkExample>\n);",
+          "template": [
+            "const Showcase = () => (\n  <LandmarkExample title=\"Order workspace\">\n    <Main label=\"Order overview\">\n      <h1>Orders awaiting pickup</h1>\n      <section>\n        <h2>Ready today</h2>\n        <ul>\n          <li>Order ORD-1052</li>\n          <li>Order ORD-1053</li>\n        </ul>\n      </section>\n      <section>\n        <h2>Waiting for carrier scan</h2>\n        <p>Order ORD-1051 was collected at 14:40.</p>\n      </section>\n    </Main>\n  </LandmarkExample>\n);"
+          ]
+        },
+        "landmarks-main--default": {
+          "id": "landmarks-main--default",
+          "name": "Default",
+          "snippet": "const Default = () => <Main>\n  <h1>Page Title</h1>\n  <p>\n    This is the primary content area of the page. The main landmark should contain the dominant content of the\n    document.\n  </p>\n  <p>\n    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore\n    magna aliqua.\n  </p>\n</Main>;",
+          "template": [
+            "const Default = () => <Main",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">\n  <h1>Page Title</h1>\n  <p>\n    This is the primary content area of the page. The main landmark should contain the dominant content of the\n    document.\n  </p>\n  <p>\n    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore\n    magna aliqua.\n  </p>\n</Main>;"
+          ]
+        },
+        "landmarks-main--with-skip-link": {
+          "id": "landmarks-main--with-skip-link",
+          "name": "With Skip Link",
+          "snippet": "const WithSkipLink = () => <div>\n  <SkipLink />\n  <header\n    style={{ padding: '16px', background: '#f5f5f5', color: '#111827', colorScheme: 'light', marginBottom: '16px' }}\n  >\n    <p style={{ margin: 0 }}>Press Tab to reveal the skip link, then press Enter to reach the main content.</p>\n  </header>\n  <Main id=\"main-content\">\n    <h1>Main Content</h1>\n    <p>Use the skip link (visible when focused) to jump directly to this content.</p>\n  </Main>\n</div>;",
+          "template": [
+            "const WithSkipLink = () => <div>\n  <SkipLink />\n  <header\n    style={{ padding: '16px', background: '#f5f5f5', color: '#111827', colorScheme: 'light', marginBottom: '16px' }}\n  >\n    <p style={{ margin: 0 }}>Press Tab to reveal the skip link, then press Enter to reach the main content.</p>\n  </header>\n  <Main",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "id",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " id=\"main-content\">\n    <h1>Main Content</h1>\n    <p>Use the skip link (visible when focused) to jump directly to this content.</p>\n  </Main>\n</div>;"
+          ]
+        },
+        "landmarks-main--custom-width": {
+          "id": "landmarks-main--custom-width",
+          "name": "Custom Max Width",
+          "snippet": "const CustomWidth = () => <Main\n  centered\n  style={{\n    '--landmark-main-max-width': '800px',\n    '--landmark-main-padding': '32px',\n    background: '#f9f9f9',\n    color: '#111827',\n    colorScheme: 'light',\n  }}\n>\n  <h1>Constrained Width</h1>\n  <p>\n    This main content has a max-width of 800px and is centered. Useful for readable text content that shouldn&apos;t\n    span the full viewport width.\n  </p>\n  <p>\n    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore\n    magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo\n    consequat.\n  </p>\n</Main>;",
+          "template": [
+            "const CustomWidth = () => <Main",
+            {
+              "kind": "attr",
+              "arg": "centered",
+              "text": "\n  centered",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "style",
+                "centered",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n  style={{\n    '--landmark-main-max-width': '800px',\n    '--landmark-main-padding': '32px',\n    background: '#f9f9f9',\n    color: '#111827',\n    colorScheme: 'light',\n  }}\n>\n  <h1>Constrained Width</h1>\n  <p>\n    This main content has a max-width of 800px and is centered. Useful for readable text content that shouldn&apos;t\n    span the full viewport width.\n  </p>\n  <p>\n    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore\n    magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo\n    consequat.\n  </p>\n</Main>;"
+          ]
+        },
+        "landmarks-main--full-page-layout": {
+          "id": "landmarks-main--full-page-layout",
+          "name": "Full Page Layout",
+          "snippet": "const FullPageLayout = () => <div style={{ display: 'flex', flexDirection: 'column', minHeight: '400px' }}>\n  <header style={{ padding: '16px', background: '#1a1a2e', color: '#fff' }}>Site Header</header>\n  <Main style={{ flex: 1 }}>\n    <h1>Welcome</h1>\n    <p>This demonstrates how Main fills available vertical space in a flex layout.</p>\n  </Main>\n  <footer style={{ padding: '16px', background: '#f5f5f5', color: '#111827', colorScheme: 'light' }}>\n    Site Footer\n  </footer>\n</div>;",
+          "template": [
+            "const FullPageLayout = () => <div style={{ display: 'flex', flexDirection: 'column', minHeight: '400px' }}>\n  <header style={{ padding: '16px', background: '#1a1a2e', color: '#fff' }}>Site Header</header>\n  <Main",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "style",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " style={{ flex: 1 }}>\n    <h1>Welcome</h1>\n    <p>This demonstrates how Main fills available vertical space in a flex layout.</p>\n  </Main>\n  <footer style={{ padding: '16px', background: '#f5f5f5', color: '#111827', colorScheme: 'light' }}>\n    Site Footer\n  </footer>\n</div>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

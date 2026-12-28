@@ -1,0 +1,141 @@
+{
+  "components": {
+    "base-baseradio": {
+      "id": "base-baseradio",
+      "name": "BaseRadio",
+      "path": "./src/components/BaseRadio/stories/BaseRadio.stories.tsx",
+      "import": "import { BaseRadio } from 'ui-base';",
+      "stories": {
+        "base-baseradio--default": {
+          "id": "base-baseradio--default",
+          "name": "Default",
+          "snippet": "const Default = () => <DeliveryExample\n  name=\"default-delivery\"\n  value=\"standard\"\n/>;",
+          "template": [
+            "const Default = () => <DeliveryExample",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n  name=\"default-delivery\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n  value=\"standard\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "value"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "base-baseradio--checked": {
+          "id": "base-baseradio--checked",
+          "name": "Checked",
+          "snippet": "const Checked = () => <DeliveryExample\n  name=\"checked-delivery\"\n  defaultChecked\n  value=\"standard\"\n/>;",
+          "template": [
+            "const Checked = () => <DeliveryExample",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n  name=\"checked-delivery\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultChecked",
+              "text": "\n  defaultChecked",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n  value=\"standard\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "defaultChecked",
+                "value"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "base-baseradio--disabled": {
+          "id": "base-baseradio--disabled",
+          "name": "Disabled",
+          "snippet": "const Disabled = () => <DeliveryExample\n  name=\"disabled-delivery\"\n  disabled\n  value=\"standard\"\n/>;",
+          "template": [
+            "const Disabled = () => <DeliveryExample",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n  name=\"disabled-delivery\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n  disabled",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n  value=\"standard\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "disabled",
+                "value"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "base-baseradio--uncontrolled-group": {
+          "id": "base-baseradio--uncontrolled-group",
+          "name": "Uncontrolled group",
+          "snippet": "const UncontrolledGroup = () => (\n  <fieldset style={{ border: 'none', padding: 0, margin: 0 }}>\n    <legend>Choose a color</legend>\n    <div style={{ display: 'flex', flexDirection: 'column', gap: '0.5rem', marginTop: '0.5rem' }}>\n      {/* eslint-disable-next-line jsx-a11y/label-has-associated-control */}\n      <label style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>\n        <BaseRadio name=\"color-uncontrolled\" value=\"red\" />\n        Red\n      </label>\n      {/* eslint-disable-next-line jsx-a11y/label-has-associated-control */}\n      <label style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>\n        <BaseRadio name=\"color-uncontrolled\" value=\"green\" defaultChecked />\n        Green (default)\n      </label>\n      {/* eslint-disable-next-line jsx-a11y/label-has-associated-control */}\n      <label style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>\n        <BaseRadio name=\"color-uncontrolled\" value=\"blue\" />\n        Blue\n      </label>\n    </div>\n  </fieldset>\n);",
+          "template": [
+            "const UncontrolledGroup = () => (\n  <fieldset style={{ border: 'none', padding: 0, margin: 0 }}>\n    <legend>Choose a color</legend>\n    <div style={{ display: 'flex', flexDirection: 'column', gap: '0.5rem', marginTop: '0.5rem' }}>\n      {/* eslint-disable-next-line jsx-a11y/label-has-associated-control */}\n      <label style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>\n        <BaseRadio name=\"color-uncontrolled\" value=\"red\" />\n        Red\n      </label>\n      {/* eslint-disable-next-line jsx-a11y/label-has-associated-control */}\n      <label style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>\n        <BaseRadio name=\"color-uncontrolled\" value=\"green\" defaultChecked />\n        Green (default)\n      </label>\n      {/* eslint-disable-next-line jsx-a11y/label-has-associated-control */}\n      <label style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>\n        <BaseRadio name=\"color-uncontrolled\" value=\"blue\" />\n        Blue\n      </label>\n    </div>\n  </fieldset>\n);"
+          ],
+          "description": "Uncontrolled group — no `checked` or `onChange` props.\n`defaultChecked` sets which radio is initially selected; the browser manages state."
+        },
+        "base-baseradio--group": {
+          "id": "base-baseradio--group",
+          "name": "Group",
+          "snippet": "const Group = () => (\n  <fieldset style={{ border: 'none', padding: 0, margin: 0 }}>\n    <legend>Choose a color</legend>\n    <div style={{ display: 'flex', flexDirection: 'column', gap: '0.5rem', marginTop: '0.5rem' }}>\n      {/* eslint-disable-next-line jsx-a11y/label-has-associated-control */}\n      <label style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>\n        <BaseRadio name=\"color\" value=\"red\" />\n        Red\n      </label>\n      {/* eslint-disable-next-line jsx-a11y/label-has-associated-control */}\n      <label style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>\n        <BaseRadio name=\"color\" value=\"green\" />\n        Green\n      </label>\n      {/* eslint-disable-next-line jsx-a11y/label-has-associated-control */}\n      <label style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>\n        <BaseRadio name=\"color\" value=\"blue\" />\n        Blue\n      </label>\n    </div>\n  </fieldset>\n);",
+          "template": [
+            "const Group = () => (\n  <fieldset style={{ border: 'none', padding: 0, margin: 0 }}>\n    <legend>Choose a color</legend>\n    <div style={{ display: 'flex', flexDirection: 'column', gap: '0.5rem', marginTop: '0.5rem' }}>\n      {/* eslint-disable-next-line jsx-a11y/label-has-associated-control */}\n      <label style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>\n        <BaseRadio name=\"color\" value=\"red\" />\n        Red\n      </label>\n      {/* eslint-disable-next-line jsx-a11y/label-has-associated-control */}\n      <label style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>\n        <BaseRadio name=\"color\" value=\"green\" />\n        Green\n      </label>\n      {/* eslint-disable-next-line jsx-a11y/label-has-associated-control */}\n      <label style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>\n        <BaseRadio name=\"color\" value=\"blue\" />\n        Blue\n      </label>\n    </div>\n  </fieldset>\n);"
+          ],
+          "description": "Group of native radios — arrow keys navigate between them."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

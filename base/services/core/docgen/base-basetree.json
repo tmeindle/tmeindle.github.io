@@ -1,0 +1,651 @@
+{
+  "components": {
+    "base-basetree": {
+      "id": "base-basetree",
+      "path": "./src/components/BaseTree/stories/BaseTree.stories.tsx",
+      "name": "BaseTree",
+      "description": "Unstyled tree primitive implementing the W3C APG TreeView pattern.\n\nHandles:\n- Roving tabindex focus management\n- Keyboard navigation (arrows, Home/End, Enter/Space, type-ahead)\n- Mouse interaction (click, intent tracking)\n- Controlled and uncontrolled expansion state\n- Flat treeitem rows with explicit hierarchy metadata\n- Pluggable interaction strategies\n\nRenders a `<ul role=\"tree\">` with only structural CSS resets.\nUse the styled `Tree` wrapper for production use, or compose `BaseTree`\ndirectly for fully custom styling.",
+      "jsDocTags": {
+        "example": [
+          "```tsx\n<BaseTree items={items} aria-label=\"File browser\" />\n```"
+        ],
+        "see": [
+          "ADR 0001 — Tree Component Design"
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "BaseTree",
+        "exportName": "BaseTree",
+        "filePath": "src/components/BaseTree/BaseTree.tsx",
+        "props": {
+          "loading": {
+            "name": "loading",
+            "required": false,
+            "type": {
+              "name": "CollectionLoadingOptions | undefined"
+            },
+            "description": "Application-owned initial, refresh, or append loading operation.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TreeOptions",
+              "fileName": "src/components/BaseTree/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TreeOptions",
+                "fileName": "src/components/BaseTree/types.ts"
+              }
+            ]
+          },
+          "skeleton": {
+            "name": "skeleton",
+            "required": false,
+            "type": {
+              "name": "CollectionSkeleton"
+            },
+            "description": "Decorative content only; the owner supplies a noninteractive placeholder host.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TreeOptions",
+              "fileName": "src/components/BaseTree/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TreeOptions",
+                "fileName": "src/components/BaseTree/types.ts"
+              }
+            ]
+          },
+          "virtualization": {
+            "name": "virtualization",
+            "required": false,
+            "type": {
+              "name": "VirtualCollectionOptions"
+            },
+            "description": "Opt in to measured vertical row windowing. Requires a constrained viewport.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TreeOptions",
+              "fileName": "src/components/BaseTree/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TreeOptions",
+                "fileName": "src/components/BaseTree/types.ts"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "Inline root styles, including the virtual viewport size. Strategy styles override individual declarations.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TreeOptions",
+              "fileName": "src/components/BaseTree/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TreeOptions",
+                "fileName": "src/components/BaseTree/types.ts"
+              }
+            ]
+          },
+          "components": {
+            "name": "components",
+            "required": false,
+            "type": {
+              "name": "{ TreeItem?: JSXElementConstructor<Omit<TreeItemProps<Record<string, unknown>>, \"ref\">> | undefined; SubTree?: JSXElementConstructor<Omit<BaseSubTreeProps<Record<string, unknown>>, \"ref\">> | undefined; }"
+            },
+            "description": "Default renderers. Explicit itemComponent values take precedence.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TreeOptions",
+              "fileName": "src/components/BaseTree/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TreeOptions",
+                "fileName": "src/components/BaseTree/types.ts"
+              }
+            ]
+          },
+          "items": {
+            "name": "items",
+            "required": true,
+            "type": {
+              "name": "TreeItemConfig<TreeItemComponent>[]",
+              "element": {
+                "name": "TreeItemConfig<TreeItemComponent>"
+              }
+            },
+            "description": "Tree node configurations.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TreeOptions",
+              "fileName": "src/components/BaseTree/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TreeOptions",
+                "fileName": "src/components/BaseTree/types.ts"
+              }
+            ]
+          },
+          "expandedSections": {
+            "name": "expandedSections",
+            "required": false,
+            "type": {
+              "name": "Record<string, boolean>"
+            },
+            "description": "Controlled expansion state: key → boolean.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TreeOptions",
+              "fileName": "src/components/BaseTree/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TreeOptions",
+                "fileName": "src/components/BaseTree/types.ts"
+              }
+            ]
+          },
+          "defaultExpandedSections": {
+            "name": "defaultExpandedSections",
+            "required": false,
+            "type": {
+              "name": "Record<string, boolean>"
+            },
+            "description": "Initial expansion state for uncontrolled usage.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TreeOptions",
+              "fileName": "src/components/BaseTree/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TreeOptions",
+                "fileName": "src/components/BaseTree/types.ts"
+              }
+            ]
+          },
+          "onToggleCollapse": {
+            "name": "onToggleCollapse",
+            "required": false,
+            "type": {
+              "name": "(key: string, isExpanded: boolean) => void"
+            },
+            "description": "Called when a branch item is expanded or collapsed.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TreeOptions",
+              "fileName": "src/components/BaseTree/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TreeOptions",
+                "fileName": "src/components/BaseTree/types.ts"
+              }
+            ]
+          },
+          "onActivate": {
+            "name": "onActivate",
+            "required": false,
+            "type": {
+              "name": "(key: string) => void"
+            },
+            "description": "Called when a leaf item is activated (Enter/Space/Click).",
+            "defaultValue": null,
+            "parent": {
+              "name": "TreeOptions",
+              "fileName": "src/components/BaseTree/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TreeOptions",
+                "fileName": "src/components/BaseTree/types.ts"
+              }
+            ]
+          },
+          "strategy": {
+            "name": "strategy",
+            "required": false,
+            "type": {
+              "name": "TreeInteractionStrategy"
+            },
+            "description": "Custom interaction strategy. Replaces the default composed strategy.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TreeOptions",
+              "fileName": "src/components/BaseTree/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TreeOptions",
+                "fileName": "src/components/BaseTree/types.ts"
+              }
+            ]
+          },
+          "rovingFocus": {
+            "name": "rovingFocus",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Enable roving focus (single tabindex=\"0\").",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "TreeOptions",
+              "fileName": "src/components/BaseTree/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TreeOptions",
+                "fileName": "src/components/BaseTree/types.ts"
+              }
+            ]
+          },
+          "interactiveItemComponents": {
+            "name": "interactiveItemComponents",
+            "required": false,
+            "type": {
+              "name": "ComponentType<any>[]",
+              "element": {
+                "name": "ComponentType<any>"
+              }
+            },
+            "description": "Additional interactive component types for the whitelist.\nMerged with default interactive components (TreeItem, SubTree, TreeLink).",
+            "defaultValue": null,
+            "parent": {
+              "name": "TreeOptions",
+              "fileName": "src/components/BaseTree/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TreeOptions",
+                "fileName": "src/components/BaseTree/types.ts"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS class applied to the root `<ul>` element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TreeOptions",
+              "fileName": "src/components/BaseTree/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TreeOptions",
+                "fileName": "src/components/BaseTree/types.ts"
+              }
+            ]
+          },
+          "id": {
+            "name": "id",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "ID applied to the root `<ul>` element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TreeOptions",
+              "fileName": "src/components/BaseTree/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TreeOptions",
+                "fileName": "src/components/BaseTree/types.ts"
+              }
+            ]
+          },
+          "aria-label": {
+            "name": "aria-label",
+            "required": false,
+            "type": {
+              "name": "string | undefined"
+            },
+            "description": "Accessible label for the tree.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TreeProps",
+              "fileName": "src/components/BaseTree/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/BaseTree/types.ts"
+              }
+            ]
+          },
+          "aria-labelledby": {
+            "name": "aria-labelledby",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "IDs of elements that label the tree.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TreeProps",
+              "fileName": "src/components/BaseTree/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/BaseTree/types.ts"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLUListElement> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/utilities/forwardRef/index.ts"
+              }
+            ]
+          },
+          "key": {
+            "name": "key",
+            "required": false,
+            "type": {
+              "name": "Key | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Attributes",
+              "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Attributes",
+                "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "loading": {
+          "name": "loading",
+          "description": "Application-owned initial, refresh, or append loading operation.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CollectionLoadingOptions | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "CollectionLoadingOptions | undefined"
+            }
+          }
+        },
+        "skeleton": {
+          "name": "skeleton",
+          "description": "Decorative content only; the owner supplies a noninteractive placeholder host.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CollectionSkeleton"
+          },
+          "table": {
+            "type": {
+              "summary": "CollectionSkeleton"
+            }
+          }
+        },
+        "virtualization": {
+          "name": "virtualization",
+          "description": "Opt in to measured vertical row windowing. Requires a constrained viewport.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "VirtualCollectionOptions"
+          },
+          "table": {
+            "type": {
+              "summary": "VirtualCollectionOptions"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "Inline root styles, including the virtual viewport size. Strategy styles override individual declarations.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "components": {
+          "name": "components",
+          "description": "Default renderers. Explicit itemComponent values take precedence.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "{ TreeItem?: JSXElementConstructor<Omit<TreeItemProps<Record<string, unknown>>, \"ref\">> | undefined; SubTree?: JSXElementConstructor<Omit<BaseSubTreeProps<Record<string, unknown>>, \"ref\">> | undefined; }"
+          },
+          "table": {
+            "type": {
+              "summary": "{ TreeItem?: JSXElementConstructor<Omit<TreeItemProps<Record<string, unknown>>, \"ref\">> | undefined; SubTree?: JSXElementConstructor<Omit<BaseSubTreeProps<Record<string, unknown>>, \"ref\">> | undefined; }"
+            }
+          }
+        },
+        "items": {
+          "name": "items",
+          "description": "Tree node configurations.",
+          "type": {
+            "required": true,
+            "raw": "TreeItemConfig<TreeItemComponent>[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "TreeItemConfig<TreeItemComponent>"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "TreeItemConfig<TreeItemComponent>[]"
+            }
+          }
+        },
+        "expandedSections": {
+          "name": "expandedSections",
+          "description": "Controlled expansion state: key → boolean.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Record<string, boolean>"
+          },
+          "table": {
+            "type": {
+              "summary": "Record<string, boolean>"
+            }
+          }
+        },
+        "defaultExpandedSections": {
+          "name": "defaultExpandedSections",
+          "description": "Initial expansion state for uncontrolled usage.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Record<string, boolean>"
+          },
+          "table": {
+            "type": {
+              "summary": "Record<string, boolean>"
+            }
+          }
+        },
+        "onToggleCollapse": {
+          "name": "onToggleCollapse",
+          "description": "Called when a branch item is expanded or collapsed.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(key: string, isExpanded: boolean) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(key: string, isExpanded: boolean) => void"
+            }
+          }
+        },
+        "onActivate": {
+          "name": "onActivate",
+          "description": "Called when a leaf item is activated (Enter/Space/Click).",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(key: string) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(key: string) => void"
+            }
+          }
+        },
+        "strategy": {
+          "name": "strategy",
+          "description": "Custom interaction strategy. Replaces the default composed strategy.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "TreeInteractionStrategy"
+          },
+          "table": {
+            "type": {
+              "summary": "TreeInteractionStrategy"
+            }
+          }
+        },
+        "rovingFocus": {
+          "name": "rovingFocus",
+          "description": "Enable roving focus (single tabindex=\"0\").",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "interactiveItemComponents": {
+          "name": "interactiveItemComponents",
+          "description": "Additional interactive component types for the whitelist.\nMerged with default interactive components (TreeItem, SubTree, TreeLink).",
+          "type": {
+            "required": false,
+            "raw": "ComponentType<any>[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "ComponentType<any>"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "ComponentType<any>[]"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "CSS class applied to the root `<ul>` element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "id": {
+          "name": "id",
+          "description": "ID applied to the root `<ul>` element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-label": {
+          "name": "aria-label",
+          "description": "Accessible label for the tree.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "string | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "string | undefined"
+            }
+          }
+        },
+        "aria-labelledby": {
+          "name": "aria-labelledby",
+          "description": "IDs of elements that label the tree.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "ref": {
+          "name": "ref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLUListElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLUListElement> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

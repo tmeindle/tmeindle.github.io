@@ -1,0 +1,133 @@
+{
+  "components": {
+    "components-menubutton": {
+      "id": "components-menubutton",
+      "name": "MenuButton",
+      "path": "./src/components/MenuButton/stories/MenuButton.stories.tsx",
+      "import": "import {\n  Button,\n  Checkbox,\n  Example,\n  ExampleGrid,\n  FlexLayout,\n  Label,\n  MenuButton,\n  TextInput,\n} from 'ui-components';\nimport { menuItem, menuSeparator, subMenu } from '../../Menu';",
+      "stories": {
+        "components-menubutton--showcase": {
+          "id": "components-menubutton--showcase",
+          "name": "Triggers and commands",
+          "snippet": "const Showcase = () => (\n  <ExampleGrid>\n    <Example title=\"Nested actions\">\n      <MenuCommandsPreview />\n    </Example>\n    <Example title=\"Changing availability\">\n      <DynamicCommandsExample />\n    </Example>\n  </ExampleGrid>\n);",
+          "template": [
+            "const Showcase = () => (\n  <ExampleGrid>\n    <Example title=\"Nested actions\">\n      <MenuCommandsPreview />\n    </Example>\n    <Example title=\"Changing availability\">\n      <DynamicCommandsExample />\n    </Example>\n  </ExampleGrid>\n);"
+          ]
+        },
+        "components-menubutton--default": {
+          "id": "components-menubutton--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <MenuButton\n    items={[\n      menuItem({ name: 'copy', content: 'Copy', shortcut: 'Ctrl+C' }),\n      menuItem({ name: 'paste', content: 'Paste', shortcut: 'Ctrl+V' }),\n      menuSeparator(),\n      subMenu({\n        name: 'share',\n        content: 'Share',\n        items: [menuItem({ name: 'email', content: 'By email' }), menuItem({ name: 'link', content: 'Copy link' })],\n      }),\n    ]}\n    trigger={({ ref, ...props }) => (\n      <Button ref={ref} {...props}>\n        More\n      </Button>\n    )}\n  />\n);",
+          "template": [
+            "const Default = () => (\n  <MenuButton",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[\n      menuItem({ name: 'copy', content: 'Copy', shortcut: 'Ctrl+C' }),\n      menuItem({ name: 'paste', content: 'Paste', shortcut: 'Ctrl+V' }),\n      menuSeparator(),\n      subMenu({\n        name: 'share',\n        content: 'Share',\n        items: [menuItem({ name: 'email', content: 'By email' }), menuItem({ name: 'link', content: 'Copy link' })],\n      }),\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "trigger",
+              "text": "\n    trigger={({ ref, ...props }) => (\n      <Button ref={ref} {...props}>\n        More\n      </Button>\n    )}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items",
+                "trigger"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-menubutton--controlled": {
+          "id": "components-menubutton--controlled",
+          "name": "Controlled",
+          "snippet": "const Controlled = () => <ControlledMenuExample />;",
+          "template": [
+            "const Controlled = () => <ControlledMenuExample />;"
+          ]
+        },
+        "components-menubutton--dynamic-commands": {
+          "id": "components-menubutton--dynamic-commands",
+          "name": "Dynamic Commands",
+          "snippet": "const DynamicCommands = () => <DynamicCommandsExample />;",
+          "template": [
+            "const DynamicCommands = () => <DynamicCommandsExample />;"
+          ]
+        },
+        "components-menubutton--light-mode": {
+          "id": "components-menubutton--light-mode",
+          "name": "Light Mode",
+          "snippet": "const LightMode = () => (\n  <MenuButton\n    items={[\n      menuItem({ name: 'copy', content: 'Copy', shortcut: 'Ctrl+C' }),\n      menuItem({ name: 'paste', content: 'Paste', shortcut: 'Ctrl+V' }),\n      menuSeparator(),\n      subMenu({\n        name: 'share',\n        content: 'Share',\n        items: [menuItem({ name: 'email', content: 'By email' }), menuItem({ name: 'link', content: 'Copy link' })],\n      }),\n    ]}\n    trigger={({ ref, ...props }) => (\n      <Button ref={ref} {...props}>\n        More\n      </Button>\n    )}\n  />\n);",
+          "template": [
+            "const LightMode = () => (\n  <MenuButton",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[\n      menuItem({ name: 'copy', content: 'Copy', shortcut: 'Ctrl+C' }),\n      menuItem({ name: 'paste', content: 'Paste', shortcut: 'Ctrl+V' }),\n      menuSeparator(),\n      subMenu({\n        name: 'share',\n        content: 'Share',\n        items: [menuItem({ name: 'email', content: 'By email' }), menuItem({ name: 'link', content: 'Copy link' })],\n      }),\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "trigger",
+              "text": "\n    trigger={({ ref, ...props }) => (\n      <Button ref={ref} {...props}>\n        More\n      </Button>\n    )}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items",
+                "trigger"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-menubutton--dark-mode": {
+          "id": "components-menubutton--dark-mode",
+          "name": "Dark Mode",
+          "snippet": "const DarkMode = () => (\n  <MenuButton\n    items={[\n      menuItem({ name: 'copy', content: 'Copy', shortcut: 'Ctrl+C' }),\n      menuItem({ name: 'paste', content: 'Paste', shortcut: 'Ctrl+V' }),\n      menuSeparator(),\n      subMenu({\n        name: 'share',\n        content: 'Share',\n        items: [menuItem({ name: 'email', content: 'By email' }), menuItem({ name: 'link', content: 'Copy link' })],\n      }),\n    ]}\n    trigger={({ ref, ...props }) => (\n      <Button ref={ref} {...props}>\n        More\n      </Button>\n    )}\n  />\n);",
+          "template": [
+            "const DarkMode = () => (\n  <MenuButton",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[\n      menuItem({ name: 'copy', content: 'Copy', shortcut: 'Ctrl+C' }),\n      menuItem({ name: 'paste', content: 'Paste', shortcut: 'Ctrl+V' }),\n      menuSeparator(),\n      subMenu({\n        name: 'share',\n        content: 'Share',\n        items: [menuItem({ name: 'email', content: 'By email' }), menuItem({ name: 'link', content: 'Copy link' })],\n      }),\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "trigger",
+              "text": "\n    trigger={({ ref, ...props }) => (\n      <Button ref={ref} {...props}>\n        More\n      </Button>\n    )}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items",
+                "trigger"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

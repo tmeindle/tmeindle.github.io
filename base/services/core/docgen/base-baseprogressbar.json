@@ -1,0 +1,406 @@
+{
+  "components": {
+    "base-baseprogressbar": {
+      "id": "base-baseprogressbar",
+      "path": "./src/components/BaseProgressBar/stories/BaseProgressBar.stories.tsx",
+      "name": "BaseProgressBar",
+      "description": "Unstyled accessible progress-bar primitive.\n\nRenders a native `<progress>` element. The browser derives `aria-valuenow`,\n`aria-valuemin`, and `aria-valuemax` automatically from `value` / `max`\nattributes — never set these manually on `<progress>`.\n\n- `value` present   → determinate (CSS `:not(:indeterminate)`)\n- `value` undefined → indeterminate (CSS `:indeterminate`)\n- `liveAnnouncements` opt-in renders a sibling `aria-live=\"polite\"` region.\n\nAn accessible name (`aria-label`, `aria-labelledby`, or an associated native label) is required.\nCompose a visible label separately — e.g. `<label htmlFor={id}>` pointing at\nthe `id` prop, or an external label associated with `aria-labelledby`.\n\nRef is forwarded to the `<progress>` element.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "BaseProgressBar",
+        "exportName": "BaseProgressBar",
+        "filePath": "src/components/BaseProgressBar/BaseProgressBar.tsx",
+        "props": {
+          "value": {
+            "name": "value",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Current progress value. When `undefined`, the bar is indeterminate.\nMust be finite and between `0` and `max` (inclusive).",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseProgressBarProps",
+              "fileName": "src/components/BaseProgressBar/BaseProgressBar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseProgressBarProps",
+                "fileName": "src/components/BaseProgressBar/BaseProgressBar.tsx"
+              }
+            ]
+          },
+          "max": {
+            "name": "max",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Positive finite maximum value of the progress bar.",
+            "defaultValue": {
+              "value": "100"
+            },
+            "parent": {
+              "name": "BaseProgressBarProps",
+              "fileName": "src/components/BaseProgressBar/BaseProgressBar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseProgressBarProps",
+                "fileName": "src/components/BaseProgressBar/BaseProgressBar.tsx"
+              }
+            ]
+          },
+          "aria-valuetext": {
+            "name": "aria-valuetext",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Human-readable value text announced by screen readers in place of the\nnumeric percentage (e.g. \"3 of 10 files uploaded\").",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseProgressBarProps",
+              "fileName": "src/components/BaseProgressBar/BaseProgressBar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseProgressBarProps",
+                "fileName": "src/components/BaseProgressBar/BaseProgressBar.tsx"
+              }
+            ]
+          },
+          "aria-label": {
+            "name": "aria-label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Accessible label for the progress bar.\nRequired unless `aria-labelledby` or an associated native label supplies the name.\nCompose a visible label separately using `<label htmlFor={id}>` or an\nexternal label associated with `aria-labelledby`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseProgressBarProps",
+              "fileName": "src/components/BaseProgressBar/BaseProgressBar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseProgressBarProps",
+                "fileName": "src/components/BaseProgressBar/BaseProgressBar.tsx"
+              }
+            ]
+          },
+          "aria-labelledby": {
+            "name": "aria-labelledby",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Space-separated IDs of elements that label this progress bar.\nAn associated native label or `aria-label` can also supply the required name.\nReference separate authored naming content when using live announcements;\na referenced ancestor also includes its generated live text.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseProgressBarProps",
+              "fileName": "src/components/BaseProgressBar/BaseProgressBar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseProgressBarProps",
+                "fileName": "src/components/BaseProgressBar/BaseProgressBar.tsx"
+              }
+            ]
+          },
+          "liveAnnouncements": {
+            "name": "liveAnnouncements",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "When `true`, a visually-hidden `aria-live=\"polite\"` region is rendered as\na sibling status and updated when its formatted text changes. Useful for screen readers\nthat do not auto-poll `progressbar` state.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "BaseProgressBarProps",
+              "fileName": "src/components/BaseProgressBar/BaseProgressBar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseProgressBarProps",
+                "fileName": "src/components/BaseProgressBar/BaseProgressBar.tsx"
+              }
+            ]
+          },
+          "announceFormatter": {
+            "name": "announceFormatter",
+            "required": false,
+            "type": {
+              "name": "(value: number, max: number) => string"
+            },
+            "description": "Formats the text injected into the live region.\nOnly used when `liveAnnouncements` is `true`.",
+            "defaultValue": {
+              "value": "(value, max) => `${Math.round((value / max) * 100)}%`"
+            },
+            "parent": {
+              "name": "BaseProgressBarProps",
+              "fileName": "src/components/BaseProgressBar/BaseProgressBar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseProgressBarProps",
+                "fileName": "src/components/BaseProgressBar/BaseProgressBar.tsx"
+              }
+            ]
+          },
+          "id": {
+            "name": "id",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "HTML `id` applied to the `<progress>` element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseProgressBarProps",
+              "fileName": "src/components/BaseProgressBar/BaseProgressBar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseProgressBarProps",
+                "fileName": "src/components/BaseProgressBar/BaseProgressBar.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS class applied to the `<progress>` element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseProgressBarProps",
+              "fileName": "src/components/BaseProgressBar/BaseProgressBar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseProgressBarProps",
+                "fileName": "src/components/BaseProgressBar/BaseProgressBar.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "Inline styles applied to the `<progress>` element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseProgressBarProps",
+              "fileName": "src/components/BaseProgressBar/BaseProgressBar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseProgressBarProps",
+                "fileName": "src/components/BaseProgressBar/BaseProgressBar.tsx"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLProgressElement> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/utilities/forwardRef/index.ts"
+              }
+            ]
+          },
+          "key": {
+            "name": "key",
+            "required": false,
+            "type": {
+              "name": "Key | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Attributes",
+              "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Attributes",
+                "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "value": {
+          "name": "value",
+          "description": "Current progress value. When `undefined`, the bar is indeterminate.\nMust be finite and between `0` and `max` (inclusive).",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "max": {
+          "name": "max",
+          "description": "Positive finite maximum value of the progress bar.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "100"
+            }
+          }
+        },
+        "aria-valuetext": {
+          "name": "aria-valuetext",
+          "description": "Human-readable value text announced by screen readers in place of the\nnumeric percentage (e.g. \"3 of 10 files uploaded\").",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-label": {
+          "name": "aria-label",
+          "description": "Accessible label for the progress bar.\nRequired unless `aria-labelledby` or an associated native label supplies the name.\nCompose a visible label separately using `<label htmlFor={id}>` or an\nexternal label associated with `aria-labelledby`.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-labelledby": {
+          "name": "aria-labelledby",
+          "description": "Space-separated IDs of elements that label this progress bar.\nAn associated native label or `aria-label` can also supply the required name.\nReference separate authored naming content when using live announcements;\na referenced ancestor also includes its generated live text.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "liveAnnouncements": {
+          "name": "liveAnnouncements",
+          "description": "When `true`, a visually-hidden `aria-live=\"polite\"` region is rendered as\na sibling status and updated when its formatted text changes. Useful for screen readers\nthat do not auto-poll `progressbar` state.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "announceFormatter": {
+          "name": "announceFormatter",
+          "description": "Formats the text injected into the live region.\nOnly used when `liveAnnouncements` is `true`.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(value: number, max: number) => string"
+          },
+          "table": {
+            "type": {
+              "summary": "(value: number, max: number) => string"
+            },
+            "defaultValue": {
+              "summary": "func",
+              "detail": "(value, max) => `${ Math.round(value / max * 100) }%`"
+            }
+          }
+        },
+        "id": {
+          "name": "id",
+          "description": "HTML `id` applied to the `<progress>` element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "CSS class applied to the `<progress>` element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "Inline styles applied to the `<progress>` element.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "ref": {
+          "name": "ref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLProgressElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLProgressElement> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

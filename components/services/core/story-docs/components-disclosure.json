@@ -1,0 +1,248 @@
+{
+  "components": {
+    "components-disclosure": {
+      "id": "components-disclosure",
+      "name": "Disclosure",
+      "path": "./src/components/Disclosure/stories/Disclosure.stories.tsx",
+      "import": "import { Button, Disclosure, ExampleMatrix, FlexLayout } from 'ui-components';",
+      "stories": {
+        "components-disclosure--showcase": {
+          "id": "components-disclosure--showcase",
+          "name": "Variants and sizes",
+          "snippet": "const Showcase = () => (\n  <ExampleMatrix\n    label=\"Disclosure comparison\"\n    rowHeading=\"Variant\"\n    rows={['default', 'bordered'] as const}\n    columns={sizes}\n    cell={(variant, size) => (\n      <Disclosure size={size} variant={variant} trigger={() => 'Shipping details'} defaultOpen>\n        Orders usually arrive in two business days.\n      </Disclosure>\n    )}\n  />\n);",
+          "template": [
+            "const Showcase = () => (\n  <ExampleMatrix\n    label=\"Disclosure comparison\"\n    rowHeading=\"Variant\"\n    rows={['default', 'bordered'] as const}\n    columns={sizes}\n    cell={(variant, size) => (\n      <Disclosure size={size} variant={variant} trigger={() => 'Shipping details'} defaultOpen>\n        Orders usually arrive in two business days.\n      </Disclosure>\n    )}\n  />\n);"
+          ]
+        },
+        "components-disclosure--default": {
+          "id": "components-disclosure--default",
+          "name": "Default",
+          "snippet": "const Default = () => <Disclosure\n  trigger={() => 'What is a disclosure widget?'}\n  variant=\"default\"\n  size=\"md\"\n  defaultOpen={false}\n>\n  <p>\n    A disclosure widget shows or hides a section of content. A button controls visibility. When hidden the button\n    reads &#8220;collapsed&#8221;; when visible it reads &#8220;expanded&#8221; &#8212; communicated to assistive\n    technology via <code>aria-expanded</code>.\n  </p>\n</Disclosure>;",
+          "template": [
+            "const Default = () => <Disclosure",
+            {
+              "kind": "attr",
+              "arg": "trigger",
+              "text": "\n  trigger={() => 'What is a disclosure widget?'}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n  variant=\"default\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n  size=\"md\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultOpen",
+              "text": "\n  defaultOpen={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "trigger",
+                "variant",
+                "size",
+                "defaultOpen",
+                "children"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n>\n  <p>\n    A disclosure widget shows or hides a section of content. A button controls visibility. When hidden the button\n    reads &#8220;collapsed&#8221;; when visible it reads &#8220;expanded&#8221; &#8212; communicated to assistive\n    technology via <code>aria-expanded</code>.\n  </p>\n</Disclosure>;"
+          ]
+        },
+        "components-disclosure--bordered": {
+          "id": "components-disclosure--bordered",
+          "name": "Bordered",
+          "snippet": "const Bordered = () => <Disclosure\n  trigger={() => 'Bordered variant'}\n  variant=\"bordered\"\n  size=\"md\"\n  defaultOpen={false}\n>\n  <p>This disclosure uses the bordered variant — useful for FAQ lists or structured content.</p>\n</Disclosure>;",
+          "template": [
+            "const Bordered = () => <Disclosure",
+            {
+              "kind": "attr",
+              "arg": "trigger",
+              "text": "\n  trigger={() => 'Bordered variant'}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n  variant=\"bordered\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n  size=\"md\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultOpen",
+              "text": "\n  defaultOpen={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "trigger",
+                "variant",
+                "size",
+                "defaultOpen",
+                "children"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n>\n  <p>This disclosure uses the bordered variant — useful for FAQ lists or structured content.</p>\n</Disclosure>;"
+          ]
+        },
+        "components-disclosure--default-open": {
+          "id": "components-disclosure--default-open",
+          "name": "Default open",
+          "snippet": "const DefaultOpen = () => <Disclosure\n  trigger={() => 'Section details'}\n  variant=\"default\"\n  size=\"md\"\n  defaultOpen\n>\n  <p>This panel starts expanded — useful for always-visible-first content.</p>\n</Disclosure>;",
+          "template": [
+            "const DefaultOpen = () => <Disclosure",
+            {
+              "kind": "attr",
+              "arg": "trigger",
+              "text": "\n  trigger={() => 'Section details'}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n  variant=\"default\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n  size=\"md\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultOpen",
+              "text": "\n  defaultOpen",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "trigger",
+                "variant",
+                "size",
+                "defaultOpen",
+                "children"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n>\n  <p>This panel starts expanded — useful for always-visible-first content.</p>\n</Disclosure>;"
+          ]
+        },
+        "components-disclosure--sizes": {
+          "id": "components-disclosure--sizes",
+          "name": "Sizes (sm / md / lg)",
+          "snippet": "const Sizes = () => (\n  <FlexLayout direction=\"column\" gap=\"md\">\n    {(['sm', 'md', 'lg'] as const).map((size) => (\n      <Disclosure key={size} size={size} variant=\"bordered\" trigger={() => `Size: ${size}`}>\n        <p>Content using the {size} size variant.</p>\n      </Disclosure>\n    ))}\n  </FlexLayout>\n);",
+          "template": [
+            "const Sizes = () => (\n  <FlexLayout direction=\"column\" gap=\"md\">\n    {(['sm', 'md', 'lg'] as const).map((size) => (\n      <Disclosure key={size} size={size} variant=\"bordered\" trigger={() => `Size: ${size}`}>\n        <p>Content using the {size} size variant.</p>\n      </Disclosure>\n    ))}\n  </FlexLayout>\n);"
+          ]
+        },
+        "components-disclosure--controlled": {
+          "id": "components-disclosure--controlled",
+          "name": "Controlled",
+          "snippet": "const Controlled = () => <ControlledTemplate\n  trigger={() => 'Controlled disclosure'}\n  variant=\"default\"\n  size=\"md\"\n  defaultOpen={false}\n/>;",
+          "template": [
+            "const Controlled = () => <ControlledTemplate",
+            {
+              "kind": "attr",
+              "arg": "trigger",
+              "text": "\n  trigger={() => 'Controlled disclosure'}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n  variant=\"default\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n  size=\"md\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultOpen",
+              "text": "\n  defaultOpen={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "trigger",
+                "variant",
+                "size",
+                "defaultOpen"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "components-disclosure--faq-list": {
+          "id": "components-disclosure--faq-list",
+          "name": "FAQ list",
+          "snippet": "const FaqList = () => (\n  <FlexLayout direction=\"column\" gap=\"xs\">\n    {faqs.map(({ q, a }) => (\n      <Disclosure key={q} variant=\"bordered\" trigger={() => q}>\n        <p>{a}</p>\n      </Disclosure>\n    ))}\n  </FlexLayout>\n);",
+          "template": [
+            "const FaqList = () => (\n  <FlexLayout direction=\"column\" gap=\"xs\">\n    {faqs.map(({ q, a }) => (\n      <Disclosure key={q} variant=\"bordered\" trigger={() => q}>\n        <p>{a}</p>\n      </Disclosure>\n    ))}\n  </FlexLayout>\n);"
+          ]
+        },
+        "components-disclosure--light-and-dark-side-by-side": {
+          "id": "components-disclosure--light-and-dark-side-by-side",
+          "name": "Light & Dark (side by side)",
+          "snippet": "const LightAndDarkSideBySide = () => (\n  <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', minHeight: '100vh' }}>\n    <ThemeBlock theme=\"light\" />\n    <ThemeBlock theme=\"dark\" />\n  </div>\n);",
+          "template": [
+            "const LightAndDarkSideBySide = () => (\n  <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', minHeight: '100vh' }}>\n    <ThemeBlock theme=\"light\" />\n    <ThemeBlock theme=\"dark\" />\n  </div>\n);"
+          ]
+        },
+        "components-disclosure--light-mode": {
+          "id": "components-disclosure--light-mode",
+          "name": "Light Mode",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected render to be an arrow function or function expression\nsrc/components/Disclosure/stories/Disclosure.stories.tsx: (259:10)\n> 259 |   render: Default.render,\n      |           ^"
+          }
+        },
+        "components-disclosure--dark-mode": {
+          "id": "components-disclosure--dark-mode",
+          "name": "Dark Mode",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected render to be an arrow function or function expression\nsrc/components/Disclosure/stories/Disclosure.stories.tsx: (274:10)\n> 274 |   render: Default.render,\n      |           ^"
+          }
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

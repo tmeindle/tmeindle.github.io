@@ -1,0 +1,147 @@
+{
+  "components": {
+    "base-baseemptystate": {
+      "id": "base-baseemptystate",
+      "name": "BaseEmptyState",
+      "path": "./src/components/BaseEmptyState/stories/BaseEmptyState.stories.tsx",
+      "import": "import { BaseEmptyState } from 'ui-base';",
+      "stories": {
+        "base-baseemptystate--default": {
+          "id": "base-baseemptystate--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <BaseEmptyState\n    illustration={() => (\n      <span aria-hidden=\"true\" style={{ fontSize: '3rem' }}>\n        📭\n      </span>\n    )}\n    heading={() => <h2>No results found</h2>}\n    description={() => <p>Try adjusting your search or filter criteria.</p>}\n    action={() => <button type=\"button\">Clear filters</button>}\n    aria-label=\"No results\"\n  />\n);",
+          "template": [
+            "const Default = () => (\n  <BaseEmptyState",
+            {
+              "kind": "attr",
+              "arg": "illustration",
+              "text": "\n    illustration={() => (\n      <span aria-hidden=\"true\" style={{ fontSize: '3rem' }}>\n        📭\n      </span>\n    )}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "heading",
+              "text": "\n    heading={() => <h2>No results found</h2>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n    description={() => <p>Try adjusting your search or filter criteria.</p>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "action",
+              "text": "\n    action={() => <button type=\"button\">Clear filters</button>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"No results\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "illustration",
+                "heading",
+                "description",
+                "action",
+                "aria-label"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Bare empty state — unstyled layout with all slots."
+        },
+        "base-baseemptystate--heading-only": {
+          "id": "base-baseemptystate--heading-only",
+          "name": "Heading Only",
+          "snippet": "const HeadingOnly = () => (\n  <BaseEmptyState\n    heading={() => <h2>Nothing here yet</h2>}\n    aria-label=\"Empty\"\n  />\n);",
+          "template": [
+            "const HeadingOnly = () => (\n  <BaseEmptyState",
+            {
+              "kind": "attr",
+              "arg": "heading",
+              "text": "\n    heading={() => <h2>Nothing here yet</h2>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Empty\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "heading",
+                "aria-label"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Empty state with heading only."
+        },
+        "base-baseemptystate--with-illustration": {
+          "id": "base-baseemptystate--with-illustration",
+          "name": "With Illustration",
+          "snippet": "const WithIllustration = () => (\n  <BaseEmptyState\n    illustration={() => (\n      <svg aria-hidden=\"true\" width=\"64\" height=\"64\" viewBox=\"0 0 64 64\" fill=\"none\">\n        <circle cx=\"32\" cy=\"32\" r=\"30\" stroke=\"currentColor\" strokeWidth=\"2\" />\n        <path d=\"M20 40 Q32 28 44 40\" stroke=\"currentColor\" strokeWidth=\"2\" fill=\"none\" />\n        <circle cx=\"22\" cy=\"26\" r=\"3\" fill=\"currentColor\" />\n        <circle cx=\"42\" cy=\"26\" r=\"3\" fill=\"currentColor\" />\n      </svg>\n    )}\n    heading={() => <h2>No items</h2>}\n    description={() => <p>Your collection is empty.</p>}\n    aria-label=\"No items in collection\"\n  />\n);",
+          "template": [
+            "const WithIllustration = () => (\n  <BaseEmptyState",
+            {
+              "kind": "attr",
+              "arg": "illustration",
+              "text": "\n    illustration={() => (\n      <svg aria-hidden=\"true\" width=\"64\" height=\"64\" viewBox=\"0 0 64 64\" fill=\"none\">\n        <circle cx=\"32\" cy=\"32\" r=\"30\" stroke=\"currentColor\" strokeWidth=\"2\" />\n        <path d=\"M20 40 Q32 28 44 40\" stroke=\"currentColor\" strokeWidth=\"2\" fill=\"none\" />\n        <circle cx=\"22\" cy=\"26\" r=\"3\" fill=\"currentColor\" />\n        <circle cx=\"42\" cy=\"26\" r=\"3\" fill=\"currentColor\" />\n      </svg>\n    )}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "heading",
+              "text": "\n    heading={() => <h2>No items</h2>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n    description={() => <p>Your collection is empty.</p>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"No items in collection\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "illustration",
+                "heading",
+                "description",
+                "aria-label"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Empty state with illustration and heading."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

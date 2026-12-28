@@ -1,0 +1,169 @@
+{
+  "components": {
+    "base-basetimepicker": {
+      "id": "base-basetimepicker",
+      "name": "BaseTimePicker",
+      "path": "./src/components/BaseTimePicker/stories/BaseTimePicker.stories.tsx",
+      "import": "import { BaseTimePicker } from 'ui-base';",
+      "stories": {
+        "base-basetimepicker--default": {
+          "id": "base-basetimepicker--default",
+          "name": "Default",
+          "snippet": "const Default = () => <div>\n  <BaseTimePicker aria-label=\"Select time\" defaultValue=\"09:00\" />\n  <p>\n    Focus the time field and press ↓ to open. Use ← and → to move between columns and Done. Use ↑ and ↓ to change a\n    value. On Done, press Enter or Space to confirm.\n  </p>\n</div>;",
+          "template": [
+            "const Default = () => <div>\n  <BaseTimePicker",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Select time\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": " defaultValue=\"09:00\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "defaultValue"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n  <p>\n    Focus the time field and press ↓ to open. Use ← and → to move between columns and Done. Use ↑ and ↓ to change a\n    value. On Done, press Enter or Space to confirm.\n  </p>\n</div>;"
+          ]
+        },
+        "base-basetimepicker--with-min-max": {
+          "id": "base-basetimepicker--with-min-max",
+          "name": "With min/max",
+          "snippet": "const WithMinMax = () => (\n  <BaseTimePicker\n    aria-label=\"Business hours\"\n    min=\"09:00\"\n    max=\"17:00\"\n    defaultValue=\"12:00\"\n  />\n);",
+          "template": [
+            "const WithMinMax = () => (\n  <BaseTimePicker",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Business hours\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "min",
+              "text": "\n    min=\"09:00\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": "\n    max=\"17:00\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue=\"12:00\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "min",
+                "max",
+                "defaultValue"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "base-basetimepicker--with-seconds": {
+          "id": "base-basetimepicker--with-seconds",
+          "name": "With seconds",
+          "snippet": "const WithSeconds = () => (\n  <BaseTimePicker aria-label=\"Precise time\" step={1} defaultValue=\"14:30:00\" />\n);",
+          "template": [
+            "const WithSeconds = () => (\n  <BaseTimePicker",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Precise time\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "step",
+              "text": " step={1}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": " defaultValue=\"14:30:00\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "step",
+                "defaultValue"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "base-basetimepicker--disabled": {
+          "id": "base-basetimepicker--disabled",
+          "name": "Disabled",
+          "snippet": "const Disabled = () => (\n  <BaseTimePicker aria-label=\"Time (disabled)\" disabled defaultValue=\"10:00\" />\n);",
+          "template": [
+            "const Disabled = () => (\n  <BaseTimePicker",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Time (disabled)\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": " defaultValue=\"10:00\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "disabled",
+                "defaultValue"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

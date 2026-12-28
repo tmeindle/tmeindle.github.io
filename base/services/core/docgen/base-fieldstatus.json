@@ -1,0 +1,147 @@
+{
+  "components": {
+    "base-fieldstatus": {
+      "id": "base-fieldstatus",
+      "path": "./src/components/FieldStatus/stories/FieldStatus.stories.tsx",
+      "name": "FieldStatus",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "FieldStatus",
+        "exportName": "FieldStatus",
+        "filePath": "src/components/FieldStatus/FieldStatus.tsx",
+        "props": {
+          "id": {
+            "name": "id",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "FieldStatusProps",
+              "fileName": "src/components/FieldStatus/FieldStatus.tsx"
+            },
+            "declarations": [
+              {
+                "name": "FieldStatusProps",
+                "fileName": "src/components/FieldStatus/FieldStatus.tsx"
+              }
+            ]
+          },
+          "tone": {
+            "name": "tone",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"neutral\" | \"warning\" | \"error\"",
+              "value": [
+                {
+                  "value": "\"neutral\""
+                },
+                {
+                  "value": "\"warning\""
+                },
+                {
+                  "value": "\"error\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'neutral'"
+            },
+            "parent": {
+              "name": "FieldStatusProps",
+              "fileName": "src/components/FieldStatus/FieldStatus.tsx"
+            },
+            "declarations": [
+              {
+                "name": "FieldStatusProps",
+                "fileName": "src/components/FieldStatus/FieldStatus.tsx"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLDivElement> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/utilities/forwardRef/index.ts"
+              }
+            ]
+          }
+        },
+        "hiddenProps": [
+          {
+            "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts",
+            "types": [
+              "DOMAttributes",
+              "AriaAttributes",
+              "HTMLAttributes",
+              "Attributes"
+            ],
+            "count": 264
+          }
+        ]
+      },
+      "argTypes": {
+        "id": {
+          "name": "id",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "tone": {
+          "name": "tone",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"neutral\" | \"warning\" | \"error\"",
+            "name": "enum",
+            "value": [
+              "neutral",
+              "warning",
+              "error"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"neutral\" | \"warning\" | \"error\""
+            },
+            "defaultValue": {
+              "summary": "'neutral'"
+            }
+          }
+        },
+        "ref": {
+          "name": "ref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLDivElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLDivElement> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

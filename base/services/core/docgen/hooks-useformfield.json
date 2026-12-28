@@ -1,0 +1,14 @@
+{
+  "components": {
+    "hooks-useformfield": {
+      "id": "hooks-useformfield",
+      "path": "./src/hooks/useFormField/stories/useFormField.stories.tsx",
+      "name": "CallerOwnedField",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component import found",
+        "message": "No component file found for the \"CallerOwnedField\" component.\nsrc/hooks/useFormField/stories/useFormField.stories.tsx: (59:0)\n> 59 | const meta: Meta<typeof CallerOwnedField> = {\n     | ^\n\n./src/hooks/useFormField/stories/useFormField.stories.tsx:\nimport type { Meta, StoryObj } from '@stack/storybook-config/react';\nimport { useState } from 'react';\n\nimport { FieldLabel } from '../../../components/FieldLabel';\nimport { FieldStatus } from '../../../components/FieldStatus';\nimport { FieldText } from '../../../components/FieldText';\nimport { BaseButton } from '../../../components/BaseButton';\nimport { BaseInput } from '../../../components/BaseInput';\nimport { useFormField } from '../useFormField';\n\nfunction CallerOwnedField() {\n  const helperText = 'Use the email address where you want to receive receipts.';\n  const [error, setError] = useState<string>();\n  const [valid, setValid] = useState(false);\n  const field = useFormField({ helperText, error });\n\n  return (\n    <form\n      style={{ display: 'grid', justifyItems: 'start', gap: 8, maxWidth: 380 }}\n      onSubmit={(event) => {\n        event.preventDefault();\n        setValid(true);\n      }}\n    >\n      <FieldLabel {...field.labelProps} required>\n        Receipt email\n      </FieldLabel>\n      <BaseInput\n        {...field.controlProps}\n        name=\"email\"\n        type=\"email\"\n        required\n        style={{ width: '100%' }}\n        onInvalid={(event) => {\n          setError(event.currentTarget.validationMessage);\n          setValid(false);\n        }}\n        onChange={() => {\n          setError(undefined);\n          setValid(false);\n        }}\n      />\n      {field.helperId && (\n        <FieldText {...field.helperProps} part=\"helper\">\n          {helperText}\n        </FieldText>\n      )}\n      {field.errorMessage && (\n        <FieldStatus {...field.errorProps} tone=\"error\">\n          {field.errorMessage}\n        </FieldStatus>\n      )}\n      <BaseButton type=\"submit\">Check email</BaseButton>\n      {valid && <output>Email is valid.</output>}\n    </form>\n  );\n}\n\nconst meta: Meta<typeof CallerOwnedField> = {\n  title: 'Hooks/useFormField',\n  component: CallerOwnedField,\n};\n\nexport default meta;\ntype Story = StoryObj<typeof CallerOwnedField>;\n\nexport const CallerOwnedValidation: Story = {};\n"
+      }
+    }
+  }
+}

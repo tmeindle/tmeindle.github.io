@@ -1,0 +1,372 @@
+{
+  "components": {
+    "components-avatar": {
+      "id": "components-avatar",
+      "path": "./src/components/Avatar/stories/Avatar.stories.tsx",
+      "name": "Avatar",
+      "description": "Styled avatar component. ARIA logic lives in BaseAvatar.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Avatar",
+        "exportName": "Avatar",
+        "filePath": "src/components/Avatar/Avatar.tsx",
+        "props": {
+          "variant": {
+            "name": "variant",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"circle\" | \"square\"",
+              "value": [
+                {
+                  "value": "\"circle\""
+                },
+                {
+                  "value": "\"square\""
+                }
+              ]
+            },
+            "description": "Shape of the avatar.",
+            "defaultValue": {
+              "value": "'circle'"
+            },
+            "parent": {
+              "name": "AvatarProps",
+              "fileName": "src/components/Avatar/Avatar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AvatarProps",
+                "fileName": "src/components/Avatar/Avatar.tsx"
+              }
+            ]
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"sm\" | \"md\" | \"lg\" | \"xl\"",
+              "value": [
+                {
+                  "value": "\"sm\""
+                },
+                {
+                  "value": "\"md\""
+                },
+                {
+                  "value": "\"lg\""
+                },
+                {
+                  "value": "\"xl\""
+                }
+              ]
+            },
+            "description": "Size of the avatar.",
+            "defaultValue": {
+              "value": "'md'"
+            },
+            "parent": {
+              "name": "AvatarProps",
+              "fileName": "src/components/Avatar/Avatar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AvatarProps",
+                "fileName": "src/components/Avatar/Avatar.tsx"
+              }
+            ]
+          },
+          "name": {
+            "name": "name",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "Full name used for the accessible name and initials fallback. Blank names make the avatar decorative.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseAvatarProps",
+              "fileName": "../ui-base/src/components/BaseAvatar/BaseAvatar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseAvatarProps",
+                "fileName": "../ui-base/src/components/BaseAvatar/BaseAvatar.tsx"
+              }
+            ]
+          },
+          "src": {
+            "name": "src",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Image URL. Falls back to initials when omitted or on load error.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseAvatarProps",
+              "fileName": "../ui-base/src/components/BaseAvatar/BaseAvatar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseAvatarProps",
+                "fileName": "../ui-base/src/components/BaseAvatar/BaseAvatar.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS class applied to the root `<div>`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseAvatarProps",
+              "fileName": "../ui-base/src/components/BaseAvatar/BaseAvatar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseAvatarProps",
+                "fileName": "../ui-base/src/components/BaseAvatar/BaseAvatar.tsx"
+              }
+            ]
+          },
+          "id": {
+            "name": "id",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "HTML `id` attribute.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseAvatarProps",
+              "fileName": "../ui-base/src/components/BaseAvatar/BaseAvatar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseAvatarProps",
+                "fileName": "../ui-base/src/components/BaseAvatar/BaseAvatar.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "Inline styles on the root `<div>`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseAvatarProps",
+              "fileName": "../ui-base/src/components/BaseAvatar/BaseAvatar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseAvatarProps",
+                "fileName": "../ui-base/src/components/BaseAvatar/BaseAvatar.tsx"
+              }
+            ]
+          },
+          "fallback": {
+            "name": "fallback",
+            "required": false,
+            "type": {
+              "name": "() => ReactNode"
+            },
+            "description": "Custom fallback content instead of auto-generated initials.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseAvatarProps",
+              "fileName": "../ui-base/src/components/BaseAvatar/BaseAvatar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseAvatarProps",
+                "fileName": "../ui-base/src/components/BaseAvatar/BaseAvatar.tsx"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLDivElement> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../ui-base/src/utilities/forwardRef/index.ts"
+              }
+            ]
+          },
+          "key": {
+            "name": "key",
+            "required": false,
+            "type": {
+              "name": "Key | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Attributes",
+              "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Attributes",
+                "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "variant": {
+          "name": "variant",
+          "description": "Shape of the avatar.",
+          "type": {
+            "required": false,
+            "raw": "\"circle\" | \"square\"",
+            "name": "enum",
+            "value": [
+              "circle",
+              "square"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"circle\" | \"square\""
+            },
+            "defaultValue": {
+              "summary": "'circle'"
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "Size of the avatar.",
+          "type": {
+            "required": false,
+            "raw": "\"sm\" | \"md\" | \"lg\" | \"xl\"",
+            "name": "enum",
+            "value": [
+              "sm",
+              "md",
+              "lg",
+              "xl"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"sm\" | \"md\" | \"lg\" | \"xl\""
+            },
+            "defaultValue": {
+              "summary": "'md'"
+            }
+          }
+        },
+        "name": {
+          "name": "name",
+          "description": "Full name used for the accessible name and initials fallback. Blank names make the avatar decorative.",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "src": {
+          "name": "src",
+          "description": "Image URL. Falls back to initials when omitted or on load error.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "CSS class applied to the root `<div>`.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "id": {
+          "name": "id",
+          "description": "HTML `id` attribute.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "Inline styles on the root `<div>`.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "fallback": {
+          "name": "fallback",
+          "description": "Custom fallback content instead of auto-generated initials.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "() => ReactNode"
+            }
+          }
+        },
+        "ref": {
+          "name": "ref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLDivElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLDivElement> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,749 @@
+{
+  "components": {
+    "components-formfield": {
+      "id": "components-formfield",
+      "path": "./src/components/FormField/stories/FormField.stories.tsx",
+      "name": "FormField",
+      "description": "Theme-aware field layout with native naming and explicit submission entries.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "FormField",
+        "exportName": "FormField",
+        "filePath": "src/components/FormField/FormField.tsx",
+        "props": {
+          "title": {
+            "name": "title",
+            "required": false,
+            "type": {
+              "name": "(context: { required: boolean; }) => ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseFormFieldProps",
+              "fileName": "../ui-base/src/components/BaseFormField/BaseFormField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseFormFieldProps",
+                "fileName": "../ui-base/src/components/BaseFormField/BaseFormField.tsx"
+              }
+            ]
+          },
+          "description": {
+            "name": "description",
+            "required": false,
+            "type": {
+              "name": "() => ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseFormFieldProps",
+              "fileName": "../ui-base/src/components/BaseFormField/BaseFormField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseFormFieldProps",
+                "fileName": "../ui-base/src/components/BaseFormField/BaseFormField.tsx"
+              }
+            ]
+          },
+          "control": {
+            "name": "control",
+            "required": true,
+            "type": {
+              "name": "(context: { controlProps: FormFieldControlProps; }) => ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseFormFieldProps",
+              "fileName": "../ui-base/src/components/BaseFormField/BaseFormField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseFormFieldProps",
+                "fileName": "../ui-base/src/components/BaseFormField/BaseFormField.tsx"
+              }
+            ]
+          },
+          "helper": {
+            "name": "helper",
+            "required": false,
+            "type": {
+              "name": "() => ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseFormFieldProps",
+              "fileName": "../ui-base/src/components/BaseFormField/BaseFormField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseFormFieldProps",
+                "fileName": "../ui-base/src/components/BaseFormField/BaseFormField.tsx"
+              }
+            ]
+          },
+          "status": {
+            "name": "status",
+            "required": false,
+            "type": {
+              "name": "() => ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseFormFieldProps",
+              "fileName": "../ui-base/src/components/BaseFormField/BaseFormField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseFormFieldProps",
+                "fileName": "../ui-base/src/components/BaseFormField/BaseFormField.tsx"
+              }
+            ]
+          },
+          "order": {
+            "name": "order",
+            "required": false,
+            "type": {
+              "name": "readonly (\"title\" | \"description\" | \"control\" | \"helper\" | \"status\")[]",
+              "element": {
+                "name": "enum",
+                "raw": "\"control\" | \"description\" | \"helper\" | \"status\" | \"title\"",
+                "value": [
+                  {
+                    "value": "\"control\""
+                  },
+                  {
+                    "value": "\"description\""
+                  },
+                  {
+                    "value": "\"helper\""
+                  },
+                  {
+                    "value": "\"status\""
+                  },
+                  {
+                    "value": "\"title\""
+                  }
+                ]
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseFormFieldProps",
+              "fileName": "../ui-base/src/components/BaseFormField/BaseFormField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseFormFieldProps",
+                "fileName": "../ui-base/src/components/BaseFormField/BaseFormField.tsx"
+              }
+            ]
+          },
+          "labelMode": {
+            "name": "labelMode",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"native\" | \"aria\"",
+              "value": [
+                {
+                  "value": "\"native\""
+                },
+                {
+                  "value": "\"aria\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseFormFieldProps",
+              "fileName": "../ui-base/src/components/BaseFormField/BaseFormField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseFormFieldProps",
+                "fileName": "../ui-base/src/components/BaseFormField/BaseFormField.tsx"
+              }
+            ]
+          },
+          "statusTone": {
+            "name": "statusTone",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"error\" | \"neutral\" | \"warning\"",
+              "value": [
+                {
+                  "value": "\"error\""
+                },
+                {
+                  "value": "\"neutral\""
+                },
+                {
+                  "value": "\"warning\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseFormFieldProps",
+              "fileName": "../ui-base/src/components/BaseFormField/BaseFormField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseFormFieldProps",
+                "fileName": "../ui-base/src/components/BaseFormField/BaseFormField.tsx"
+              }
+            ]
+          },
+          "required": {
+            "name": "required",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Show the title's required indicator. Set the native constraint on the control.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseFormFieldProps",
+              "fileName": "../ui-base/src/components/BaseFormField/BaseFormField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseFormFieldProps",
+                "fileName": "../ui-base/src/components/BaseFormField/BaseFormField.tsx"
+              }
+            ]
+          },
+          "disabled": {
+            "name": "disabled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseFormFieldProps",
+              "fileName": "../ui-base/src/components/BaseFormField/BaseFormField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseFormFieldProps",
+                "fileName": "../ui-base/src/components/BaseFormField/BaseFormField.tsx"
+              }
+            ]
+          },
+          "readOnly": {
+            "name": "readOnly",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseFormFieldProps",
+              "fileName": "../ui-base/src/components/BaseFormField/BaseFormField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseFormFieldProps",
+                "fileName": "../ui-base/src/components/BaseFormField/BaseFormField.tsx"
+              }
+            ]
+          },
+          "submission": {
+            "name": "submission",
+            "required": false,
+            "type": {
+              "name": "FormFieldSubmission"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseFormFieldProps",
+              "fileName": "../ui-base/src/components/BaseFormField/BaseFormField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseFormFieldProps",
+                "fileName": "../ui-base/src/components/BaseFormField/BaseFormField.tsx"
+              }
+            ]
+          },
+          "id": {
+            "name": "id",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "ID of the wrapper element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseFormFieldProps",
+              "fileName": "../ui-base/src/components/BaseFormField/BaseFormField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseFormFieldProps",
+                "fileName": "../ui-base/src/components/BaseFormField/BaseFormField.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseFormFieldProps",
+              "fileName": "../ui-base/src/components/BaseFormField/BaseFormField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseFormFieldProps",
+                "fileName": "../ui-base/src/components/BaseFormField/BaseFormField.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseFormFieldProps",
+              "fileName": "../ui-base/src/components/BaseFormField/BaseFormField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseFormFieldProps",
+                "fileName": "../ui-base/src/components/BaseFormField/BaseFormField.tsx"
+              }
+            ]
+          },
+          "aria-describedby": {
+            "name": "aria-describedby",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Identifies the element (or elements) that describes the object.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AriaAttributes",
+              "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "AriaAttributes",
+                "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "aria-invalid": {
+            "name": "aria-invalid",
+            "required": false,
+            "type": {
+              "name": "boolean | \"true\" | \"false\" | \"grammar\" | \"spelling\" | undefined"
+            },
+            "description": "Indicates the entered value does not conform to the format expected by the application.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AriaAttributes",
+              "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "AriaAttributes",
+                "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "aria-label": {
+            "name": "aria-label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Defines a string value that labels the current element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AriaAttributes",
+              "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "AriaAttributes",
+                "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "aria-labelledby": {
+            "name": "aria-labelledby",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Identifies the element (or elements) that labels the current element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AriaAttributes",
+              "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "AriaAttributes",
+                "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLDivElement> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../ui-base/src/utilities/forwardRef/index.ts"
+              }
+            ]
+          },
+          "key": {
+            "name": "key",
+            "required": false,
+            "type": {
+              "name": "Key | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Attributes",
+              "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Attributes",
+                "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "title": {
+          "name": "title",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(context: { required: boolean; }) => ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "(context: { required: boolean; }) => ReactNode"
+            }
+          }
+        },
+        "description": {
+          "name": "description",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "() => ReactNode"
+            }
+          }
+        },
+        "control": {
+          "name": "control",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(context: { controlProps: FormFieldControlProps; }) => ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "(context: { controlProps: FormFieldControlProps; }) => ReactNode"
+            }
+          }
+        },
+        "helper": {
+          "name": "helper",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "() => ReactNode"
+            }
+          }
+        },
+        "status": {
+          "name": "status",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "() => ReactNode"
+            }
+          }
+        },
+        "order": {
+          "name": "order",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "readonly (\"title\" | \"description\" | \"control\" | \"helper\" | \"status\")[]",
+            "name": "array",
+            "value": {
+              "raw": "\"control\" | \"description\" | \"helper\" | \"status\" | \"title\"",
+              "name": "enum",
+              "value": [
+                "control",
+                "description",
+                "helper",
+                "status",
+                "title"
+              ]
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "readonly (\"title\" | \"description\" | \"control\" | \"helper\" | \"status\")[]"
+            }
+          }
+        },
+        "labelMode": {
+          "name": "labelMode",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"native\" | \"aria\"",
+            "name": "enum",
+            "value": [
+              "native",
+              "aria"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"native\" | \"aria\""
+            }
+          }
+        },
+        "statusTone": {
+          "name": "statusTone",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"error\" | \"neutral\" | \"warning\"",
+            "name": "enum",
+            "value": [
+              "error",
+              "neutral",
+              "warning"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"error\" | \"neutral\" | \"warning\""
+            }
+          }
+        },
+        "required": {
+          "name": "required",
+          "description": "Show the title's required indicator. Set the native constraint on the control.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "readOnly": {
+          "name": "readOnly",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "submission": {
+          "name": "submission",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "FormFieldSubmission"
+          },
+          "table": {
+            "type": {
+              "summary": "FormFieldSubmission"
+            }
+          }
+        },
+        "id": {
+          "name": "id",
+          "description": "ID of the wrapper element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "aria-describedby": {
+          "name": "aria-describedby",
+          "description": "Identifies the element (or elements) that describes the object.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-invalid": {
+          "name": "aria-invalid",
+          "description": "Indicates the entered value does not conform to the format expected by the application.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "boolean | \"true\" | \"false\" | \"grammar\" | \"spelling\" | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean | \"true\" | \"false\" | \"grammar\" | \"spelling\" | undefined"
+            }
+          }
+        },
+        "aria-label": {
+          "name": "aria-label",
+          "description": "Defines a string value that labels the current element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-labelledby": {
+          "name": "aria-labelledby",
+          "description": "Identifies the element (or elements) that labels the current element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "ref": {
+          "name": "ref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLDivElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLDivElement> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

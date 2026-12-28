@@ -1,0 +1,48 @@
+{
+  "components": {
+    "base-basetag": {
+      "id": "base-basetag",
+      "name": "BaseTag",
+      "path": "./src/components/BaseTag/stories/BaseTag.stories.tsx",
+      "import": "import { BaseButton, BaseTag, RemovableTagDemo } from 'ui-base';",
+      "stories": {
+        "base-basetag--default": {
+          "id": "base-basetag--default",
+          "name": "Default",
+          "snippet": "const Default = () => <BaseTag>Unstyled Tag</BaseTag>;",
+          "template": [
+            "const Default = () => <BaseTag",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Unstyled Tag"
+            },
+            "</BaseTag>;"
+          ],
+          "description": "Bare tag with no styling — just a `<span>` with text."
+        },
+        "base-basetag--removable": {
+          "id": "base-basetag--removable",
+          "name": "Removable",
+          "snippet": "const Removable = (args) => (\n  <RemovableTagDemo\n    renderTag={(remove) => (\n      <BaseTag\n        {...args}\n        onSelect={undefined}\n        selectionRole={undefined}\n        onRemove={remove}\n        removeLabel={args.removeLabel ?? 'Remove tag'}\n      />\n    )}\n    renderRestore={(restore) => <BaseButton onClick={restore}>Restore tag</BaseButton>}\n  />\n);",
+          "template": [
+            "const Removable = (args) => (\n  <RemovableTagDemo\n    renderTag={(remove) => (\n      <BaseTag\n        {...args}\n        onSelect={undefined}\n        selectionRole={undefined}\n        onRemove={remove}\n        removeLabel={args.removeLabel ?? 'Remove tag'}\n      />\n    )}\n    renderRestore={(restore) => <BaseButton onClick={restore}>Restore tag</BaseButton>}\n  />\n);"
+          ],
+          "description": "Removable tag with dismiss button."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

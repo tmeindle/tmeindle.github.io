@@ -1,0 +1,37 @@
+{
+  "components": {
+    "base-basetogglegroup": {
+      "id": "base-basetogglegroup",
+      "name": "BaseToggleGroup",
+      "path": "./src/components/BaseToggleGroup/stories/BaseToggleGroup.stories.tsx",
+      "import": "import { BaseToggleButton, BaseToggleGroup } from 'ui-base';",
+      "stories": {
+        "base-basetogglegroup--single": {
+          "id": "base-basetogglegroup--single",
+          "name": "Single",
+          "snippet": "const Single = () => (\n  <BaseToggleGroup aria-label=\"Text formatting\">\n    <BaseToggleButton value=\"bold\" aria-label=\"Bold\">\n      B\n    </BaseToggleButton>\n    <BaseToggleButton value=\"italic\" aria-label=\"Italic\">\n      I\n    </BaseToggleButton>\n    <BaseToggleButton value=\"underline\" aria-label=\"Underline\">\n      U\n    </BaseToggleButton>\n  </BaseToggleGroup>\n);",
+          "template": [
+            "const Single = () => (\n  <BaseToggleGroup aria-label=\"Text formatting\">\n    <BaseToggleButton value=\"bold\" aria-label=\"Bold\">\n      B\n    </BaseToggleButton>\n    <BaseToggleButton value=\"italic\" aria-label=\"Italic\">\n      I\n    </BaseToggleButton>\n    <BaseToggleButton value=\"underline\" aria-label=\"Underline\">\n      U\n    </BaseToggleButton>\n  </BaseToggleGroup>\n);"
+          ]
+        },
+        "base-basetogglegroup--multiple": {
+          "id": "base-basetogglegroup--multiple",
+          "name": "Multiple",
+          "snippet": "const Multiple = () => (\n  <BaseToggleGroup aria-label=\"Text formatting\" type=\"multiple\">\n    <BaseToggleButton value=\"bold\" aria-label=\"Bold\">\n      B\n    </BaseToggleButton>\n    <BaseToggleButton value=\"italic\" aria-label=\"Italic\">\n      I\n    </BaseToggleButton>\n    <BaseToggleButton value=\"underline\" aria-label=\"Underline\">\n      U\n    </BaseToggleButton>\n  </BaseToggleGroup>\n);",
+          "template": [
+            "const Multiple = () => (\n  <BaseToggleGroup aria-label=\"Text formatting\" type=\"multiple\">\n    <BaseToggleButton value=\"bold\" aria-label=\"Bold\">\n      B\n    </BaseToggleButton>\n    <BaseToggleButton value=\"italic\" aria-label=\"Italic\">\n      I\n    </BaseToggleButton>\n    <BaseToggleButton value=\"underline\" aria-label=\"Underline\">\n      U\n    </BaseToggleButton>\n  </BaseToggleGroup>\n);"
+          ]
+        },
+        "base-basetogglegroup--shadow-root-focus": {
+          "id": "base-basetogglegroup--shadow-root-focus",
+          "name": "Shadow Root Focus",
+          "snippet": "const ShadowRootFocus = () => <ShadowRootDemo />;",
+          "template": [
+            "const ShadowRootFocus = () => <ShadowRootDemo />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

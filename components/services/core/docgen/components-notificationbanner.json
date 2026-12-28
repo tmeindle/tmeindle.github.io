@@ -1,0 +1,95 @@
+{
+  "components": {
+    "components-notificationbanner": {
+      "id": "components-notificationbanner",
+      "path": "./src/components/NotificationBanner/stories/NotificationBanner.stories.tsx",
+      "name": "NotificationBannerRegion",
+      "description": "Mount once near the app root. Displays the first queued banner and announces\nit through persistent live regions. While a modal is open its feedback is\nowned by that modal, including keyboard access to banner actions.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "NotificationBannerRegion",
+        "exportName": "NotificationBannerRegion",
+        "filePath": "src/components/NotificationBanner/NotificationBannerRegion.tsx",
+        "props": {
+          "aria-label": {
+            "name": "aria-label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Accessible region label.",
+            "defaultValue": {
+              "value": "'Site banner'"
+            },
+            "parent": {
+              "name": "NotificationBannerRegionProps",
+              "fileName": "src/components/NotificationBanner/NotificationBannerRegion.tsx"
+            },
+            "declarations": [
+              {
+                "name": "NotificationBannerRegionProps",
+                "fileName": "src/components/NotificationBanner/NotificationBannerRegion.tsx"
+              }
+            ]
+          },
+          "portalTarget": {
+            "name": "portalTarget",
+            "required": false,
+            "type": {
+              "name": "HTMLElement"
+            },
+            "description": "Host used when no modal is active.",
+            "defaultValue": {
+              "value": "document.body"
+            },
+            "parent": {
+              "name": "NotificationBannerRegionProps",
+              "fileName": "src/components/NotificationBanner/NotificationBannerRegion.tsx"
+            },
+            "declarations": [
+              {
+                "name": "NotificationBannerRegionProps",
+                "fileName": "src/components/NotificationBanner/NotificationBannerRegion.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "aria-label": {
+          "name": "aria-label",
+          "description": "Accessible region label.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'Site banner'"
+            }
+          }
+        },
+        "portalTarget": {
+          "name": "portalTarget",
+          "description": "Host used when no modal is active.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "HTMLElement"
+          },
+          "table": {
+            "type": {
+              "summary": "HTMLElement"
+            },
+            "defaultValue": {
+              "summary": "document.body"
+            }
+          }
+        }
+      }
+    }
+  }
+}

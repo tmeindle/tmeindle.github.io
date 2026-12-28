@@ -1,0 +1,279 @@
+{
+  "components": {
+    "landmarks-complementary": {
+      "id": "landmarks-complementary",
+      "path": "./src/landmarks/Complementary/stories/Complementary.stories.tsx",
+      "name": "Complementary",
+      "description": "Styled complementary landmark for supporting content.\n\nRenders an `<aside>` element with sidebar or inline styling.\nCustomize via CSS custom properties:\n- `--landmark-complementary-width`\n- `--landmark-complementary-padding`\n- `--landmark-complementary-bg`\n- `--landmark-complementary-color`\n- `--landmark-complementary-border`\n- `--landmark-complementary-border-radius` (inline variant)",
+      "jsDocTags": {
+        "example": [
+          "<Complementary label=\"Related articles\">\n  <h2>You might also like</h2>\n  <ul>...</ul>\n</Complementary>",
+          "<Complementary label=\"Note\" variant=\"inline\">\n  <p>This is an important note.</p>\n</Complementary>"
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "Complementary",
+        "exportName": "Complementary",
+        "filePath": "src/landmarks/Complementary/Complementary.tsx",
+        "props": {
+          "variant": {
+            "name": "variant",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"sidebar\" | \"inline\"",
+              "value": [
+                {
+                  "value": "\"sidebar\""
+                },
+                {
+                  "value": "\"inline\""
+                }
+              ]
+            },
+            "description": "Variant style.\n- `'sidebar'` — fixed width with left border, for page sidebars\n- `'inline'` — auto width with rounded corners, for inline callouts",
+            "defaultValue": {
+              "value": "'sidebar'"
+            },
+            "parent": {
+              "name": "ComplementaryProps",
+              "fileName": "src/landmarks/Complementary/Complementary.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ComplementaryProps",
+                "fileName": "src/landmarks/Complementary/Complementary.tsx"
+              }
+            ]
+          },
+          "label": {
+            "name": "label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Accessible label for the landmark (aria-label).\nUse when no visible heading exists for the landmark.\nDo NOT include the landmark role in the label (screen readers announce it).",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseLandmarkProps",
+              "fileName": "../ui-base/src/landmarks/BaseLandmarks.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseLandmarkProps",
+                "fileName": "../ui-base/src/landmarks/BaseLandmarks.tsx"
+              }
+            ]
+          },
+          "labelledBy": {
+            "name": "labelledBy",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "ID of element providing the accessible name (aria-labelledby).\nPreferred over `label` when a visible heading exists.\nCan reference multiple IDs separated by spaces for compound labels.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseLandmarkProps",
+              "fileName": "../ui-base/src/landmarks/BaseLandmarks.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseLandmarkProps",
+                "fileName": "../ui-base/src/landmarks/BaseLandmarks.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS class applied to the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseLandmarkProps",
+              "fileName": "../ui-base/src/landmarks/BaseLandmarks.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseLandmarkProps",
+                "fileName": "../ui-base/src/landmarks/BaseLandmarks.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "Inline styles.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseLandmarkProps",
+              "fileName": "../ui-base/src/landmarks/BaseLandmarks.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseLandmarkProps",
+                "fileName": "../ui-base/src/landmarks/BaseLandmarks.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Child content.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseLandmarkProps",
+              "fileName": "../ui-base/src/landmarks/BaseLandmarks.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseLandmarkProps",
+                "fileName": "../ui-base/src/landmarks/BaseLandmarks.tsx"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLElement> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../ui-base/src/utilities/forwardRef/index.ts"
+              }
+            ]
+          }
+        },
+        "hiddenProps": [
+          {
+            "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts",
+            "types": [
+              "DOMAttributes",
+              "AriaAttributes",
+              "HTMLAttributes",
+              "Attributes"
+            ],
+            "count": 261
+          }
+        ]
+      },
+      "argTypes": {
+        "variant": {
+          "name": "variant",
+          "description": "Variant style.\n- `'sidebar'` — fixed width with left border, for page sidebars\n- `'inline'` — auto width with rounded corners, for inline callouts",
+          "type": {
+            "required": false,
+            "raw": "\"sidebar\" | \"inline\"",
+            "name": "enum",
+            "value": [
+              "sidebar",
+              "inline"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"sidebar\" | \"inline\""
+            },
+            "defaultValue": {
+              "summary": "'sidebar'"
+            }
+          }
+        },
+        "label": {
+          "name": "label",
+          "description": "Accessible label for the landmark (aria-label).\nUse when no visible heading exists for the landmark.\nDo NOT include the landmark role in the label (screen readers announce it).",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "labelledBy": {
+          "name": "labelledBy",
+          "description": "ID of element providing the accessible name (aria-labelledby).\nPreferred over `label` when a visible heading exists.\nCan reference multiple IDs separated by spaces for compound labels.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "CSS class applied to the root element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "Inline styles.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "Child content.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "ref": {
+          "name": "ref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLElement> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

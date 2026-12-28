@@ -1,0 +1,352 @@
+{
+  "components": {
+    "components-togglegroup": {
+      "id": "components-togglegroup",
+      "name": "ToggleGroup",
+      "path": "./src/components/ToggleGroup/stories/ToggleGroup.stories.tsx",
+      "import": "import { ExampleMatrix, ToggleButton, ToggleGroup } from 'ui-components';",
+      "stories": {
+        "components-togglegroup--showcase": {
+          "id": "components-togglegroup--showcase",
+          "name": "Selection modes and sizes",
+          "snippet": "const Showcase = () => (\n  <ExampleMatrix\n    label=\"Toggle group comparison\"\n    rowHeading=\"Selection\"\n    rows={['single', 'multiple'] as const}\n    columns={sizes}\n    cell={(type, size) => (\n      <ToggleGroup\n        size={size}\n        aria-label=\"Formatting\"\n        {...(type === 'single'\n          ? { type: 'single' as const, defaultValue: 'bold' }\n          : { type: 'multiple' as const, defaultValue: ['bold', 'italic'] })}\n      >\n        <ToggleButton value=\"bold\" size={size}>\n          Bold\n        </ToggleButton>\n        <ToggleButton value=\"italic\" size={size}>\n          Italic\n        </ToggleButton>\n        <ToggleButton value=\"underline\" size={size}>\n          Underline\n        </ToggleButton>\n      </ToggleGroup>\n    )}\n  />\n);",
+          "template": [
+            "const Showcase = () => (\n  <ExampleMatrix\n    label=\"Toggle group comparison\"\n    rowHeading=\"Selection\"\n    rows={['single', 'multiple'] as const}\n    columns={sizes}\n    cell={(type, size) => (\n      <ToggleGroup\n        size={size}\n        aria-label=\"Formatting\"\n        {...(type === 'single'\n          ? { type: 'single' as const, defaultValue: 'bold' }\n          : { type: 'multiple' as const, defaultValue: ['bold', 'italic'] })}\n      >\n        <ToggleButton value=\"bold\" size={size}>\n          Bold\n        </ToggleButton>\n        <ToggleButton value=\"italic\" size={size}>\n          Italic\n        </ToggleButton>\n        <ToggleButton value=\"underline\" size={size}>\n          Underline\n        </ToggleButton>\n      </ToggleGroup>\n    )}\n  />\n);"
+          ]
+        },
+        "components-togglegroup--single": {
+          "id": "components-togglegroup--single",
+          "name": "Single",
+          "snippet": "const Single = (args) => <ToggleGroup type=\"single\" aria-label=\"Text formatting\">\n  <ToggleButton value=\"bold\" aria-label=\"Bold\" size={args.size}>\n    B\n  </ToggleButton>\n  <ToggleButton value=\"italic\" aria-label=\"Italic\" size={args.size}>\n    I\n  </ToggleButton>\n  <ToggleButton value=\"underline\" aria-label=\"Underline\" size={args.size}>\n    U\n  </ToggleButton>\n</ToggleGroup>;",
+          "template": [
+            "const Single = (args) => <ToggleGroup",
+            {
+              "kind": "attr",
+              "arg": "type",
+              "text": " type=\"single\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Text formatting\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "type",
+                "aria-label",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">\n  <ToggleButton value=\"bold\" aria-label=\"Bold\"",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size={args.size}",
+              "space": " "
+            },
+            ">\n    B\n  </ToggleButton>\n  <ToggleButton value=\"italic\" aria-label=\"Italic\"",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size={args.size}",
+              "space": " "
+            },
+            ">\n    I\n  </ToggleButton>\n  <ToggleButton value=\"underline\" aria-label=\"Underline\"",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size={args.size}",
+              "space": " "
+            },
+            ">\n    U\n  </ToggleButton>\n</ToggleGroup>;"
+          ]
+        },
+        "components-togglegroup--multiple": {
+          "id": "components-togglegroup--multiple",
+          "name": "Multiple",
+          "snippet": "const Multiple = (args) => <ToggleGroup\n  type=\"multiple\"\n  aria-label=\"Text formatting\"\n>\n  <ToggleButton value=\"bold\" aria-label=\"Bold\" size={args.size}>\n    B\n  </ToggleButton>\n  <ToggleButton value=\"italic\" aria-label=\"Italic\" size={args.size}>\n    I\n  </ToggleButton>\n  <ToggleButton value=\"underline\" aria-label=\"Underline\" size={args.size}>\n    U\n  </ToggleButton>\n</ToggleGroup>;",
+          "template": [
+            "const Multiple = (args) => <ToggleGroup",
+            {
+              "kind": "attr",
+              "arg": "type",
+              "text": "\n  type=\"multiple\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Text formatting\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "type",
+                "aria-label",
+                "children"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n>\n  <ToggleButton value=\"bold\" aria-label=\"Bold\"",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size={args.size}",
+              "space": " "
+            },
+            ">\n    B\n  </ToggleButton>\n  <ToggleButton value=\"italic\" aria-label=\"Italic\"",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size={args.size}",
+              "space": " "
+            },
+            ">\n    I\n  </ToggleButton>\n  <ToggleButton value=\"underline\" aria-label=\"Underline\"",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size={args.size}",
+              "space": " "
+            },
+            ">\n    U\n  </ToggleButton>\n</ToggleGroup>;"
+          ]
+        },
+        "components-togglegroup--vertical": {
+          "id": "components-togglegroup--vertical",
+          "name": "Vertical",
+          "snippet": "const Vertical = (args) => <ToggleGroup\n  type=\"single\"\n  aria-label=\"Text formatting\"\n  orientation=\"vertical\"\n  style={{ flexDirection: 'column' }}\n>\n  <ToggleButton value=\"bold\" aria-label=\"Bold\" size={args.size}>\n    B\n  </ToggleButton>\n  <ToggleButton value=\"italic\" aria-label=\"Italic\" size={args.size}>\n    I\n  </ToggleButton>\n  <ToggleButton value=\"underline\" aria-label=\"Underline\" size={args.size}>\n    U\n  </ToggleButton>\n</ToggleGroup>;",
+          "template": [
+            "const Vertical = (args) => <ToggleGroup",
+            {
+              "kind": "attr",
+              "arg": "type",
+              "text": "\n  type=\"single\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Text formatting\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "orientation",
+              "text": "\n  orientation=\"vertical\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "style",
+              "text": "\n  style={{ flexDirection: 'column' }}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "type",
+                "aria-label",
+                "orientation",
+                "style",
+                "children"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n>\n  <ToggleButton value=\"bold\" aria-label=\"Bold\"",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size={args.size}",
+              "space": " "
+            },
+            ">\n    B\n  </ToggleButton>\n  <ToggleButton value=\"italic\" aria-label=\"Italic\"",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size={args.size}",
+              "space": " "
+            },
+            ">\n    I\n  </ToggleButton>\n  <ToggleButton value=\"underline\" aria-label=\"Underline\"",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size={args.size}",
+              "space": " "
+            },
+            ">\n    U\n  </ToggleButton>\n</ToggleGroup>;"
+          ]
+        },
+        "components-togglegroup--small": {
+          "id": "components-togglegroup--small",
+          "name": "Small",
+          "snippet": "const Small = () => <ToggleGroup size=\"sm\" aria-label=\"Text formatting\">\n  <ToggleButton value=\"bold\" aria-label=\"Bold\" size=\"sm\">\n    B\n  </ToggleButton>\n  <ToggleButton value=\"italic\" aria-label=\"Italic\" size=\"sm\">\n    I\n  </ToggleButton>\n</ToggleGroup>;",
+          "template": [
+            "const Small = () => <ToggleGroup",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"sm\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Text formatting\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "size",
+                "aria-label",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">\n  <ToggleButton value=\"bold\" aria-label=\"Bold\"",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"sm\"",
+              "space": " "
+            },
+            ">\n    B\n  </ToggleButton>\n  <ToggleButton value=\"italic\" aria-label=\"Italic\"",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"sm\"",
+              "space": " "
+            },
+            ">\n    I\n  </ToggleButton>\n</ToggleGroup>;"
+          ]
+        },
+        "components-togglegroup--light-mode": {
+          "id": "components-togglegroup--light-mode",
+          "name": "Light Mode",
+          "snippet": "const LightMode = (args) => <ToggleGroup type=\"single\" aria-label=\"Text formatting\">\n  <ToggleButton value=\"bold\" aria-label=\"Bold\" size={args.size}>\n    B\n  </ToggleButton>\n  <ToggleButton value=\"italic\" aria-label=\"Italic\" size={args.size}>\n    I\n  </ToggleButton>\n  <ToggleButton value=\"underline\" aria-label=\"Underline\" size={args.size}>\n    U\n  </ToggleButton>\n</ToggleGroup>;",
+          "template": [
+            "const LightMode = (args) => <ToggleGroup",
+            {
+              "kind": "attr",
+              "arg": "type",
+              "text": " type=\"single\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Text formatting\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "type",
+                "aria-label",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">\n  <ToggleButton value=\"bold\" aria-label=\"Bold\"",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size={args.size}",
+              "space": " "
+            },
+            ">\n    B\n  </ToggleButton>\n  <ToggleButton value=\"italic\" aria-label=\"Italic\"",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size={args.size}",
+              "space": " "
+            },
+            ">\n    I\n  </ToggleButton>\n  <ToggleButton value=\"underline\" aria-label=\"Underline\"",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size={args.size}",
+              "space": " "
+            },
+            ">\n    U\n  </ToggleButton>\n</ToggleGroup>;"
+          ]
+        },
+        "components-togglegroup--dark-mode": {
+          "id": "components-togglegroup--dark-mode",
+          "name": "Dark Mode",
+          "snippet": "const DarkMode = (args) => <ToggleGroup type=\"single\" aria-label=\"Text formatting\">\n  <ToggleButton value=\"bold\" aria-label=\"Bold\" size={args.size}>\n    B\n  </ToggleButton>\n  <ToggleButton value=\"italic\" aria-label=\"Italic\" size={args.size}>\n    I\n  </ToggleButton>\n  <ToggleButton value=\"underline\" aria-label=\"Underline\" size={args.size}>\n    U\n  </ToggleButton>\n</ToggleGroup>;",
+          "template": [
+            "const DarkMode = (args) => <ToggleGroup",
+            {
+              "kind": "attr",
+              "arg": "type",
+              "text": " type=\"single\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Text formatting\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "type",
+                "aria-label",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">\n  <ToggleButton value=\"bold\" aria-label=\"Bold\"",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size={args.size}",
+              "space": " "
+            },
+            ">\n    B\n  </ToggleButton>\n  <ToggleButton value=\"italic\" aria-label=\"Italic\"",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size={args.size}",
+              "space": " "
+            },
+            ">\n    I\n  </ToggleButton>\n  <ToggleButton value=\"underline\" aria-label=\"Underline\"",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size={args.size}",
+              "space": " "
+            },
+            ">\n    U\n  </ToggleButton>\n</ToggleGroup>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

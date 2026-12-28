@@ -1,0 +1,106 @@
+{
+  "components": {
+    "base-basedialog": {
+      "id": "base-basedialog",
+      "name": "BaseDialog",
+      "path": "./src/components/BaseDialog/stories/BaseDialog.stories.tsx",
+      "import": "import { BaseDialog } from 'ui-base';",
+      "stories": {
+        "base-basedialog--default": {
+          "id": "base-basedialog--default",
+          "name": "Default",
+          "snippet": "const Default = () => <DialogDemo />;",
+          "template": [
+            "const Default = () => <DialogDemo",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "base-basedialog--no-backdrop-close": {
+          "id": "base-basedialog--no-backdrop-close",
+          "name": "Backdrop click disabled",
+          "snippet": "const NoBackdropClose = () => <DialogDemo\n  closeOnBackdropClick={false}\n  label=\"No backdrop close\"\n/>;",
+          "template": [
+            "const NoBackdropClose = () => <DialogDemo",
+            {
+              "kind": "attr",
+              "arg": "closeOnBackdropClick",
+              "text": "\n  closeOnBackdropClick={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "closeOnBackdropClick"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n  label=\"No backdrop close\"\n/>;"
+          ]
+        },
+        "base-basedialog--no-escape-close": {
+          "id": "base-basedialog--no-escape-close",
+          "name": "Escape key disabled",
+          "snippet": "const NoEscapeClose = () => <DialogDemo\n  closeOnEscape={false}\n  label=\"No Escape close\"\n/>;",
+          "template": [
+            "const NoEscapeClose = () => <DialogDemo",
+            {
+              "kind": "attr",
+              "arg": "closeOnEscape",
+              "text": "\n  closeOnEscape={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "closeOnEscape"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n  label=\"No Escape close\"\n/>;"
+          ]
+        },
+        "base-basedialog--with-aria-labelled-by": {
+          "id": "base-basedialog--with-aria-labelled-by",
+          "name": "With aria-labelledby",
+          "snippet": "const WithAriaLabelledBy = () => <LabelledDialogDemo />;",
+          "template": [
+            "const WithAriaLabelledBy = () => <LabelledDialogDemo />;"
+          ]
+        },
+        "base-basedialog--initial-focus": {
+          "id": "base-basedialog--initial-focus",
+          "name": "Custom initial focus",
+          "snippet": "const InitialFocus = () => <InitialFocusDialogDemo />;",
+          "template": [
+            "const InitialFocus = () => <InitialFocusDialogDemo />;"
+          ]
+        },
+        "base-basedialog--stacked-dialogs": {
+          "id": "base-basedialog--stacked-dialogs",
+          "name": "Stacked dialogs",
+          "snippet": "const StackedDialogs = () => <StackedDialogsDemo />;",
+          "template": [
+            "const StackedDialogs = () => <StackedDialogsDemo />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

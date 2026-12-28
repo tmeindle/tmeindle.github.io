@@ -1,0 +1,332 @@
+{
+  "components": {
+    "components-timepicker": {
+      "id": "components-timepicker",
+      "name": "TimePicker",
+      "path": "./src/components/TimePicker/stories/TimePicker.stories.tsx",
+      "import": "import { Example, ExampleGrid, FormField, Text, TimePicker } from 'ui-components';",
+      "stories": {
+        "components-timepicker--showcase": {
+          "id": "components-timepicker--showcase",
+          "name": "Time picker sizes",
+          "snippet": "const Showcase = () => (\n  <ExampleGrid>\n    {sizes.map((size) => (\n      <Example key={size} title={exampleLabel(size)}>\n        <TimePicker size={size} aria-label=\"Meeting time\" defaultValue=\"09:30\" />\n      </Example>\n    ))}\n  </ExampleGrid>\n);",
+          "template": [
+            "const Showcase = () => (\n  <ExampleGrid>\n    {sizes.map((size) => (\n      <Example key={size} title={exampleLabel(size)}>\n        <TimePicker size={size} aria-label=\"Meeting time\" defaultValue=\"09:30\" />\n      </Example>\n    ))}\n  </ExampleGrid>\n);"
+          ]
+        },
+        "components-timepicker--default": {
+          "id": "components-timepicker--default",
+          "name": "Default",
+          "snippet": "const Default = () => <div>\n  <TimePicker aria-label=\"Meeting time\" defaultValue=\"09:00\" />\n  <Text as=\"p\" size=\"sm\">\n    Focus the time field and press ↓ to open. Use ← and → to move between columns and Done. Use ↑ and ↓ to change a\n    value. On Done, press Enter or Space to confirm.\n  </Text>\n</div>;",
+          "template": [
+            "const Default = () => <div>\n  <TimePicker",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Meeting time\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": " defaultValue=\"09:00\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "defaultValue"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n  <Text as=\"p\" size=\"sm\">\n    Focus the time field and press ↓ to open. Use ← and → to move between columns and Done. Use ↑ and ↓ to change a\n    value. On Done, press Enter or Space to confirm.\n  </Text>\n</div>;"
+          ]
+        },
+        "components-timepicker--with-helper-text": {
+          "id": "components-timepicker--with-helper-text",
+          "name": "With Helper Text",
+          "snippet": "const WithHelperText = () => (\n  <FormField\n    title={() => 'Start time'}\n    helper={() => 'Select a time between 9 AM and 5 PM.'}\n    control={({ controlProps }) => <TimePicker {...controlProps} min=\"09:00\" max=\"17:00\" defaultValue=\"09:00\" />}\n  />\n);",
+          "template": [
+            "const WithHelperText = () => (\n  <FormField\n    title={() => 'Start time'}\n    helper={() => 'Select a time between 9 AM and 5 PM.'}\n    control={({ controlProps }) => <TimePicker {...controlProps} min=\"09:00\" max=\"17:00\" defaultValue=\"09:00\" />}\n  />\n);"
+          ]
+        },
+        "components-timepicker--with-seconds": {
+          "id": "components-timepicker--with-seconds",
+          "name": "With seconds",
+          "snippet": "const WithSeconds = () => (\n  <TimePicker\n    aria-label=\"Precise meeting time\"\n    defaultValue=\"09:00:00\"\n    min=\"09:00:00\"\n    max=\"10:01:30\"\n    step={90}\n    popupDescription={() => 'Choose a time in 90-second steps. The chooser scrolls in a short viewport.'}\n  />\n);",
+          "template": [
+            "const WithSeconds = () => (\n  <TimePicker",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Precise meeting time\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue=\"09:00:00\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "min",
+              "text": "\n    min=\"09:00:00\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": "\n    max=\"10:01:30\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "step",
+              "text": "\n    step={90}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "popupDescription",
+              "text": "\n    popupDescription={() => 'Choose a time in 90-second steps. The chooser scrolls in a short viewport.'}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "defaultValue",
+                "min",
+                "max",
+                "step",
+                "popupDescription"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-timepicker--error-state": {
+          "id": "components-timepicker--error-state",
+          "name": "Error State",
+          "snippet": "const ErrorState = () => (\n  <FormField\n    title={() => 'Appointment time'}\n    aria-invalid\n    statusTone=\"error\"\n    status={() => 'This time slot is unavailable.'}\n    control={({ controlProps }) => <TimePicker {...controlProps} defaultValue=\"13:00\" />}\n  />\n);",
+          "template": [
+            "const ErrorState = () => (\n  <FormField\n    title={() => 'Appointment time'}\n    aria-invalid\n    statusTone=\"error\"\n    status={() => 'This time slot is unavailable.'}\n    control={({ controlProps }) => <TimePicker {...controlProps} defaultValue=\"13:00\" />}\n  />\n);"
+          ]
+        },
+        "components-timepicker--small": {
+          "id": "components-timepicker--small",
+          "name": "Small",
+          "snippet": "const Small = () => (\n  <TimePicker size=\"sm\" aria-label=\"Time (small)\" defaultValue=\"10:30\" />\n);",
+          "template": [
+            "const Small = () => (\n  <TimePicker",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"sm\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Time (small)\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": " defaultValue=\"10:30\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "size",
+                "aria-label",
+                "defaultValue"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "components-timepicker--large": {
+          "id": "components-timepicker--large",
+          "name": "Large",
+          "snippet": "const Large = () => (\n  <TimePicker size=\"lg\" aria-label=\"Time (large)\" defaultValue=\"16:00\" />\n);",
+          "template": [
+            "const Large = () => (\n  <TimePicker",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"lg\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Time (large)\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": " defaultValue=\"16:00\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "size",
+                "aria-label",
+                "defaultValue"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "components-timepicker--full-width": {
+          "id": "components-timepicker--full-width",
+          "name": "Full width",
+          "snippet": "const FullWidth = () => (\n  <TimePicker fullWidth aria-label=\"Time\" defaultValue=\"08:00\" />\n);",
+          "template": [
+            "const FullWidth = () => (\n  <TimePicker",
+            {
+              "kind": "attr",
+              "arg": "fullWidth",
+              "text": " fullWidth",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Time\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": " defaultValue=\"08:00\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "fullWidth",
+                "aria-label",
+                "defaultValue"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "components-timepicker--disabled": {
+          "id": "components-timepicker--disabled",
+          "name": "Disabled",
+          "snippet": "const Disabled = () => (\n  <TimePicker disabled aria-label=\"Time (disabled)\" defaultValue=\"12:00\" />\n);",
+          "template": [
+            "const Disabled = () => (\n  <TimePicker",
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Time (disabled)\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": " defaultValue=\"12:00\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "disabled",
+                "aria-label",
+                "defaultValue"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "components-timepicker--live-chooser-validation": {
+          "id": "components-timepicker--live-chooser-validation",
+          "name": "Live Chooser Validation",
+          "snippet": "const LiveChooserValidation = () => <ChooserValidationExample />;",
+          "template": [
+            "const LiveChooserValidation = () => <ChooserValidationExample />;"
+          ]
+        },
+        "components-timepicker--inline-tokens": {
+          "id": "components-timepicker--inline-tokens",
+          "name": "Inline Tokens",
+          "snippet": "const InlineTokens = () => (\n  <TimePicker\n    aria-label=\"Locally themed time\"\n    defaultValue=\"09:00\"\n    style={{\n      '--ui-time-picker-selected-bg': 'rgb(3, 63, 83)',\n      '--ui-time-picker-selected-color': 'rgb(255, 255, 255)',\n    }}\n  />\n);",
+          "template": [
+            "const InlineTokens = () => (\n  <TimePicker",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Locally themed time\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue=\"09:00\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "style",
+              "text": "\n    style={{\n      '--ui-time-picker-selected-bg': 'rgb(3, 63, 83)',\n      '--ui-time-picker-selected-color': 'rgb(255, 255, 255)',\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "defaultValue",
+                "style"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,423 @@
+{
+  "components": {
+    "base-basenumberinput": {
+      "id": "base-basenumberinput",
+      "name": "BaseNumberInput",
+      "path": "./src/components/BaseNumberInput/stories/BaseNumberInput.stories.tsx",
+      "import": "import { BaseNumberInput } from 'ui-base';",
+      "stories": {
+        "base-basenumberinput--default": {
+          "id": "base-basenumberinput--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <BaseNumberInput\n    aria-label=\"Quantity\"\n    defaultValue={0}\n    min={0}\n    max={100}\n    step={1}\n  />\n);",
+          "template": [
+            "const Default = () => (\n  <BaseNumberInput",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Quantity\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "min",
+              "text": "\n    min={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": "\n    max={100}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "step",
+              "text": "\n    step={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "defaultValue",
+                "min",
+                "max",
+                "step"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "base-basenumberinput--with-prefix": {
+          "id": "base-basenumberinput--with-prefix",
+          "name": "With Prefix",
+          "snippet": "const WithPrefix = () => (\n  <BaseNumberInput\n    aria-label=\"Price in US dollars\"\n    defaultValue={10}\n    min={0}\n    prefix={() => '$'}\n  />\n);",
+          "template": [
+            "const WithPrefix = () => (\n  <BaseNumberInput",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Price in US dollars\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue={10}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "min",
+              "text": "\n    min={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "prefix",
+              "text": "\n    prefix={() => '$'}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "defaultValue",
+                "min",
+                "prefix"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "base-basenumberinput--with-suffix": {
+          "id": "base-basenumberinput--with-suffix",
+          "name": "With Suffix",
+          "snippet": "const WithSuffix = () => (\n  <BaseNumberInput\n    aria-label=\"Weight in kilograms\"\n    defaultValue={5}\n    min={0}\n    suffix={() => 'kg'}\n  />\n);",
+          "template": [
+            "const WithSuffix = () => (\n  <BaseNumberInput",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Weight in kilograms\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue={5}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "min",
+              "text": "\n    min={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "suffix",
+              "text": "\n    suffix={() => 'kg'}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "defaultValue",
+                "min",
+                "suffix"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "base-basenumberinput--localized-decimal": {
+          "id": "base-basenumberinput--localized-decimal",
+          "name": "Localized Decimal",
+          "snippet": "const LocalizedDecimal = () => (\n  <BaseNumberInput\n    aria-label=\"Price in euros\"\n    defaultValue={10.5}\n    min={0}\n    step={0.01}\n    inputMode=\"decimal\"\n    formatValue={(value) => value.toFixed(2).replace('.', ',')}\n    parseValue={(text) => Number.parseFloat(text.replace(',', '.'))}\n    prefix={() => '€'}\n  />\n);",
+          "template": [
+            "const LocalizedDecimal = () => (\n  <BaseNumberInput",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Price in euros\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue={10.5}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "min",
+              "text": "\n    min={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "step",
+              "text": "\n    step={0.01}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "inputMode",
+              "text": "\n    inputMode=\"decimal\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "formatValue",
+              "text": "\n    formatValue={(value) => value.toFixed(2).replace('.', ',')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "parseValue",
+              "text": "\n    parseValue={(text) => Number.parseFloat(text.replace(',', '.'))}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "prefix",
+              "text": "\n    prefix={() => '€'}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "defaultValue",
+                "min",
+                "step",
+                "inputMode",
+                "formatValue",
+                "parseValue",
+                "prefix"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "base-basenumberinput--text-keyboard": {
+          "id": "base-basenumberinput--text-keyboard",
+          "name": "Text Keyboard",
+          "snippet": "const TextKeyboard = () => (\n  <BaseNumberInput\n    aria-label=\"Signed decimal amount\"\n    defaultValue={-10.5}\n    step={0.01}\n    inputMode=\"text\"\n  />\n);",
+          "template": [
+            "const TextKeyboard = () => (\n  <BaseNumberInput",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Signed decimal amount\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue={-10.5}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "step",
+              "text": "\n    step={0.01}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "inputMode",
+              "text": "\n    inputMode=\"text\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "defaultValue",
+                "step",
+                "inputMode"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "base-basenumberinput--with-prefix-and-suffix": {
+          "id": "base-basenumberinput--with-prefix-and-suffix",
+          "name": "With Prefix And Suffix",
+          "snippet": "const WithPrefixAndSuffix = () => (\n  <BaseNumberInput\n    aria-label=\"Approximate percentage\"\n    defaultValue={50}\n    min={0}\n    max={100}\n    prefix={() => '~'}\n    suffix={() => '%'}\n  />\n);",
+          "template": [
+            "const WithPrefixAndSuffix = () => (\n  <BaseNumberInput",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Approximate percentage\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue={50}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "min",
+              "text": "\n    min={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": "\n    max={100}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "prefix",
+              "text": "\n    prefix={() => '~'}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "suffix",
+              "text": "\n    suffix={() => '%'}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "defaultValue",
+                "min",
+                "max",
+                "prefix",
+                "suffix"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "base-basenumberinput--disabled": {
+          "id": "base-basenumberinput--disabled",
+          "name": "Disabled",
+          "snippet": "const Disabled = () => (\n  <BaseNumberInput aria-label=\"Disabled\" defaultValue={42} disabled />\n);",
+          "template": [
+            "const Disabled = () => (\n  <BaseNumberInput",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Disabled\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": " defaultValue={42}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "defaultValue",
+                "disabled"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "base-basenumberinput--draft-at-bound": {
+          "id": "base-basenumberinput--draft-at-bound",
+          "name": "Draft At Bound",
+          "snippet": "const DraftAtBound = () => <DraftAtBoundTemplate\n  key={10}\n  aria-label=\"Quantity\"\n  min={0}\n  max={10}\n/>;",
+          "template": [
+            "const DraftAtBound = () => <DraftAtBoundTemplate",
+            {
+              "kind": "attr",
+              "arg": "key",
+              "text": "\n  key={10}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Quantity\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "min",
+              "text": "\n  min={0}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": "\n  max={10}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "key",
+                "aria-label",
+                "min",
+                "max"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

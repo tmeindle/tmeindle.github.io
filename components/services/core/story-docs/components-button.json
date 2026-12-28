@@ -1,0 +1,94 @@
+{
+  "components": {
+    "components-button": {
+      "id": "components-button",
+      "name": "Button",
+      "path": "./src/components/Button/stories/Button.stories.tsx",
+      "import": "import { Button, Example, ExampleGrid, ExampleMatrix, FlexLayout } from 'ui-components';",
+      "stories": {
+        "components-button--showcase": {
+          "id": "components-button--showcase",
+          "name": "Color and treatment combinations",
+          "snippet": "const Showcase = () => <ButtonPalette />;",
+          "template": [
+            "const Showcase = () => <ButtonPalette />;"
+          ]
+        },
+        "components-button--primary": {
+          "id": "components-button--primary",
+          "name": "Primary",
+          "snippet": "const Primary = () => <Button>Save</Button>;",
+          "template": [
+            "const Primary = () => <Button",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Save"
+            },
+            "</Button>;"
+          ]
+        },
+        "components-button--sizes": {
+          "id": "components-button--sizes",
+          "name": "Sizes",
+          "snippet": "const Sizes = () => (\n  <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: 'var(--ui-control-field-gap)' }}>\n    {(['sm', 'md', 'lg'] as const).map((size) => (\n      <div key={size} style={{ display: 'flex', flexWrap: 'wrap', gap: 'var(--ui-control-inline-gap)' }}>\n        <Button size={size}>Save</Button>\n        <Button size={size} variant=\"outline\" icon={() => <span>+</span>} aria-label=\"Add\" />\n      </div>\n    ))}\n  </div>\n);",
+          "template": [
+            "const Sizes = () => (\n  <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: 'var(--ui-control-field-gap)' }}>\n    {(['sm', 'md', 'lg'] as const).map((size) => (\n      <div key={size} style={{ display: 'flex', flexWrap: 'wrap', gap: 'var(--ui-control-inline-gap)' }}>\n        <Button size={size}>Save</Button>\n        <Button size={size} variant=\"outline\" icon={() => <span>+</span>} aria-label=\"Add\" />\n      </div>\n    ))}\n  </div>\n);"
+          ]
+        },
+        "components-button--disabled": {
+          "id": "components-button--disabled",
+          "name": "Disabled",
+          "snippet": "const Disabled = () => (\n  <FlexLayout gap=\"sm\" wrap>\n    {variants.map((variant) => (\n      <Button key={variant} variant={variant} disabled>\n        {variant}\n      </Button>\n    ))}\n  </FlexLayout>\n);",
+          "template": [
+            "const Disabled = () => (\n  <FlexLayout gap=\"sm\" wrap>\n    {variants.map((variant) => (\n      <Button key={variant} variant={variant} disabled>\n        {variant}\n      </Button>\n    ))}\n  </FlexLayout>\n);"
+          ]
+        },
+        "components-button--action-layouts": {
+          "id": "components-button--action-layouts",
+          "name": "Action Layouts",
+          "snippet": "const ActionLayouts = () => <ButtonActionsPreview />;",
+          "template": [
+            "const ActionLayouts = () => <ButtonActionsPreview />;"
+          ]
+        },
+        "components-button--light-mode": {
+          "id": "components-button--light-mode",
+          "name": "Light Mode",
+          "snippet": "const LightMode = () => <ButtonPalette theme=\"light\" />;",
+          "template": [
+            "const LightMode = () => <ButtonPalette theme=\"light\" />;"
+          ]
+        },
+        "components-button--dark-mode": {
+          "id": "components-button--dark-mode",
+          "name": "Dark Mode",
+          "snippet": "const DarkMode = () => <ButtonPalette theme=\"dark\" />;",
+          "template": [
+            "const DarkMode = () => <ButtonPalette theme=\"dark\" />;"
+          ]
+        },
+        "components-button--light-and-dark-side-by-side": {
+          "id": "components-button--light-and-dark-side-by-side",
+          "name": "Light And Dark Side By Side",
+          "snippet": "const LightAndDarkSideBySide = () => (\n  <FlexLayout gap=\"md\" wrap>\n    <ButtonPalette theme=\"light\" />\n    <ButtonPalette theme=\"dark\" />\n  </FlexLayout>\n);",
+          "template": [
+            "const LightAndDarkSideBySide = () => (\n  <FlexLayout gap=\"md\" wrap>\n    <ButtonPalette theme=\"light\" />\n    <ButtonPalette theme=\"dark\" />\n  </FlexLayout>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

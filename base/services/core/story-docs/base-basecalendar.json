@@ -1,0 +1,279 @@
+{
+  "components": {
+    "base-basecalendar": {
+      "id": "base-basecalendar",
+      "name": "BaseCalendar",
+      "path": "./src/components/BaseCalendar/stories/BaseCalendar.stories.tsx",
+      "import": "import { BaseCalendar } from 'ui-base';",
+      "stories": {
+        "base-basecalendar--default": {
+          "id": "base-basecalendar--default",
+          "name": "Default",
+          "snippet": "const Default = () => <BaseCalendar locale=\"en-US\" weekStartsOn={0} />;",
+          "template": [
+            "const Default = () => <BaseCalendar",
+            {
+              "kind": "attr",
+              "arg": "locale",
+              "text": " locale=\"en-US\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "weekStartsOn",
+              "text": " weekStartsOn={0}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "locale",
+                "weekStartsOn"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "base-basecalendar--with-selected-date": {
+          "id": "base-basecalendar--with-selected-date",
+          "name": "With Selected Date",
+          "snippet": "const WithSelectedDate = () => (\n  <BaseCalendar\n    locale=\"en-US\"\n    weekStartsOn={0}\n    defaultSelectedDate=\"2026-03-15\"\n  />\n);",
+          "template": [
+            "const WithSelectedDate = () => (\n  <BaseCalendar",
+            {
+              "kind": "attr",
+              "arg": "locale",
+              "text": "\n    locale=\"en-US\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "weekStartsOn",
+              "text": "\n    weekStartsOn={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultSelectedDate",
+              "text": "\n    defaultSelectedDate=\"2026-03-15\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "locale",
+                "weekStartsOn",
+                "defaultSelectedDate"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "base-basecalendar--with-min-max": {
+          "id": "base-basecalendar--with-min-max",
+          "name": "With Min Max",
+          "snippet": "const WithMinMax = () => (\n  <BaseCalendar\n    locale=\"en-US\"\n    weekStartsOn={0}\n    minDate=\"2026-03-05\"\n    maxDate=\"2026-03-25\"\n    defaultSelectedDate=\"2026-03-15\"\n  />\n);",
+          "template": [
+            "const WithMinMax = () => (\n  <BaseCalendar",
+            {
+              "kind": "attr",
+              "arg": "locale",
+              "text": "\n    locale=\"en-US\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "weekStartsOn",
+              "text": "\n    weekStartsOn={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "minDate",
+              "text": "\n    minDate=\"2026-03-05\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "maxDate",
+              "text": "\n    maxDate=\"2026-03-25\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultSelectedDate",
+              "text": "\n    defaultSelectedDate=\"2026-03-15\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "locale",
+                "weekStartsOn",
+                "minDate",
+                "maxDate",
+                "defaultSelectedDate"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "base-basecalendar--monday-start": {
+          "id": "base-basecalendar--monday-start",
+          "name": "Monday Start",
+          "snippet": "const MondayStart = () => <BaseCalendar locale=\"en-US\" weekStartsOn={1} />;",
+          "template": [
+            "const MondayStart = () => <BaseCalendar",
+            {
+              "kind": "attr",
+              "arg": "locale",
+              "text": " locale=\"en-US\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "weekStartsOn",
+              "text": " weekStartsOn={1}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "locale",
+                "weekStartsOn"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "base-basecalendar--german-locale": {
+          "id": "base-basecalendar--german-locale",
+          "name": "German Locale",
+          "snippet": "const GermanLocale = () => <BaseCalendar locale=\"de-DE\" weekStartsOn={1} />;",
+          "template": [
+            "const GermanLocale = () => <BaseCalendar",
+            {
+              "kind": "attr",
+              "arg": "locale",
+              "text": " locale=\"de-DE\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "weekStartsOn",
+              "text": " weekStartsOn={1}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "locale",
+                "weekStartsOn"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "base-basecalendar--first-supported-year": {
+          "id": "base-basecalendar--first-supported-year",
+          "name": "First Supported Year",
+          "snippet": "const FirstSupportedYear = () => (\n  <BaseCalendar\n    locale=\"en-US\"\n    weekStartsOn={0}\n    defaultSelectedDate=\"0000-01-01\"\n  />\n);",
+          "template": [
+            "const FirstSupportedYear = () => (\n  <BaseCalendar",
+            {
+              "kind": "attr",
+              "arg": "locale",
+              "text": "\n    locale=\"en-US\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "weekStartsOn",
+              "text": "\n    weekStartsOn={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultSelectedDate",
+              "text": "\n    defaultSelectedDate=\"0000-01-01\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "locale",
+                "weekStartsOn",
+                "defaultSelectedDate"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "base-basecalendar--last-supported-year": {
+          "id": "base-basecalendar--last-supported-year",
+          "name": "Last Supported Year",
+          "snippet": "const LastSupportedYear = () => (\n  <BaseCalendar\n    locale=\"en-US\"\n    weekStartsOn={0}\n    defaultSelectedDate=\"9999-12-31\"\n  />\n);",
+          "template": [
+            "const LastSupportedYear = () => (\n  <BaseCalendar",
+            {
+              "kind": "attr",
+              "arg": "locale",
+              "text": "\n    locale=\"en-US\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "weekStartsOn",
+              "text": "\n    weekStartsOn={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultSelectedDate",
+              "text": "\n    defaultSelectedDate=\"9999-12-31\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "locale",
+                "weekStartsOn",
+                "defaultSelectedDate"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

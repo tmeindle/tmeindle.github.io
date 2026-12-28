@@ -1,0 +1,833 @@
+{
+  "components": {
+    "base-basetooltip": {
+      "id": "base-basetooltip",
+      "path": "./src/components/BaseTooltip/stories/BaseTooltip.stories.tsx",
+      "name": "BaseTooltip",
+      "description": "Unstyled tooltip primitive built on `BasePopup`.\n\nHandles:\n- Hover (pointer) and focus (keyboard) triggers via imperative event\n  listeners on the anchor element — no DOM wrapper needed around the trigger\n- Configurable `openDelay` for uncontrolled hover (default 600 ms);\n  uncontrolled focus opens immediately\n- Configurable `closeDelay` (default 100 ms) after the final interaction reason ends\n- `sticky` mode: the connecting pointer corridor and tooltip content retain hover\n- Escape key dismissal (via `BasePopup`)\n- `aria-describedby` wired from anchor to tooltip automatically\n- Auto-generated `id` via `useId` when not provided\n- Controlled/uncontrolled modes: provide `open` and `onOpenChange` for\n  parent-owned visibility and dismissal requests. Omit `open` to enable\n  automatic hover/focus visibility, optionally observing `onOpenChange`.",
+      "jsDocTags": {
+        "example": [
+          "```tsx\nimport { useRef } from 'react';\nimport { BaseTooltip } from 'ui-base/components/BaseTooltip';\n\nexport function SaveAction() {\n  const ref = useRef<HTMLButtonElement>(null);\n  return (\n    <>\n      <button type=\"button\" ref={ref}>\n        Save\n      </button>\n      <BaseTooltip anchorRef={ref}>\n        Saves your changes\n      </BaseTooltip>\n    </>\n  );\n}\n```",
+          "```tsx\nimport { useRef, useState } from 'react';\nimport { BaseTooltip } from 'ui-base/components/BaseTooltip';\n\nexport function HelpAction() {\n  const ref = useRef<HTMLButtonElement>(null);\n  const [open, setOpen] = useState(false);\n  return (\n    <>\n      <button type=\"button\" ref={ref} onClick={() => setOpen(true)}>\n        Show help\n      </button>\n      <BaseTooltip anchorRef={ref} open={open} onOpenChange={setOpen}>\n        Press Escape to close this hint.\n      </BaseTooltip>\n    </>\n  );\n}\n```"
+        ],
+        "see": [
+          "ADR-001 BaseTooltip Component"
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "BaseTooltip",
+        "exportName": "BaseTooltip",
+        "filePath": "src/components/BaseTooltip/BaseTooltip.tsx",
+        "props": {
+          "children": {
+            "name": "children",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Content rendered inside the tooltip.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTooltipProps",
+              "fileName": "src/components/BaseTooltip/BaseTooltip.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTooltipProps",
+                "fileName": "src/components/BaseTooltip/BaseTooltip.tsx"
+              }
+            ]
+          },
+          "anchorRef": {
+            "name": "anchorRef",
+            "required": true,
+            "type": {
+              "name": "RefObject<HTMLElement | null>"
+            },
+            "description": "Ref pointing to the anchor (trigger) element. The tooltip is positioned\nrelative to this element and listens for hover and focus events on it.\nAny element that accepts a `ref` can be used: button, checkbox, link, etc.\nAttachment and replacement in independently updating children are observed\nwhile enabled, including while the tooltip is closed.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTooltipProps",
+              "fileName": "src/components/BaseTooltip/BaseTooltip.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTooltipProps",
+                "fileName": "src/components/BaseTooltip/BaseTooltip.tsx"
+              }
+            ]
+          },
+          "placement": {
+            "name": "placement",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"auto\" | \"auto-start\" | \"auto-end\" | \"top-start\" | \"top-end\" | \"bottom-start\" | \"bottom-end\" | \"right-start\" | \"right-end\" | \"left-start\" | \"left-end\" | \"bottom\" | \"left\" | \"right\" | \"top\"",
+              "value": [
+                {
+                  "value": "\"auto\""
+                },
+                {
+                  "value": "\"auto-start\""
+                },
+                {
+                  "value": "\"auto-end\""
+                },
+                {
+                  "value": "\"top-start\""
+                },
+                {
+                  "value": "\"top-end\""
+                },
+                {
+                  "value": "\"bottom-start\""
+                },
+                {
+                  "value": "\"bottom-end\""
+                },
+                {
+                  "value": "\"right-start\""
+                },
+                {
+                  "value": "\"right-end\""
+                },
+                {
+                  "value": "\"left-start\""
+                },
+                {
+                  "value": "\"left-end\""
+                },
+                {
+                  "value": "\"bottom\""
+                },
+                {
+                  "value": "\"left\""
+                },
+                {
+                  "value": "\"right\""
+                },
+                {
+                  "value": "\"top\""
+                }
+              ]
+            },
+            "description": "Preferred placement of the tooltip relative to the anchor.\nPopper.js may flip to the opposite side when there is insufficient viewport space.",
+            "defaultValue": {
+              "value": "'top'"
+            },
+            "parent": {
+              "name": "BaseTooltipProps",
+              "fileName": "src/components/BaseTooltip/BaseTooltip.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTooltipProps",
+                "fileName": "src/components/BaseTooltip/BaseTooltip.tsx"
+              }
+            ]
+          },
+          "offset": {
+            "name": "offset",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Distance (in pixels) between the tooltip and the anchor element.",
+            "defaultValue": {
+              "value": "8"
+            },
+            "parent": {
+              "name": "BaseTooltipProps",
+              "fileName": "src/components/BaseTooltip/BaseTooltip.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTooltipProps",
+                "fileName": "src/components/BaseTooltip/BaseTooltip.tsx"
+              }
+            ]
+          },
+          "flip": {
+            "name": "flip",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Automatically flip the tooltip to the opposite side if it would overflow the viewport.",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "BaseTooltipProps",
+              "fileName": "src/components/BaseTooltip/BaseTooltip.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTooltipProps",
+                "fileName": "src/components/BaseTooltip/BaseTooltip.tsx"
+              }
+            ]
+          },
+          "shift": {
+            "name": "shift",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Shift the tooltip along its axis to keep it within the viewport.",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "BaseTooltipProps",
+              "fileName": "src/components/BaseTooltip/BaseTooltip.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTooltipProps",
+                "fileName": "src/components/BaseTooltip/BaseTooltip.tsx"
+              }
+            ]
+          },
+          "showArrow": {
+            "name": "showArrow",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Show a directional arrow pointing from the tooltip toward the anchor.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "BaseTooltipProps",
+              "fileName": "src/components/BaseTooltip/BaseTooltip.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTooltipProps",
+                "fileName": "src/components/BaseTooltip/BaseTooltip.tsx"
+              }
+            ]
+          },
+          "arrowClassName": {
+            "name": "arrowClassName",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS class applied to the arrow `<div>` element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTooltipProps",
+              "fileName": "src/components/BaseTooltip/BaseTooltip.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTooltipProps",
+                "fileName": "src/components/BaseTooltip/BaseTooltip.tsx"
+              }
+            ]
+          },
+          "contentClassName": {
+            "name": "contentClassName",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS class applied to the inner content wrapper `<div>`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTooltipProps",
+              "fileName": "src/components/BaseTooltip/BaseTooltip.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTooltipProps",
+                "fileName": "src/components/BaseTooltip/BaseTooltip.tsx"
+              }
+            ]
+          },
+          "contentStyle": {
+            "name": "contentStyle",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "Inline styles applied to the inner content wrapper `<div>`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTooltipProps",
+              "fileName": "src/components/BaseTooltip/BaseTooltip.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTooltipProps",
+                "fileName": "src/components/BaseTooltip/BaseTooltip.tsx"
+              }
+            ]
+          },
+          "sticky": {
+            "name": "sticky",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "In uncontrolled mode, keeps the tooltip open while the pointer crosses\nbetween the anchor and tooltip or hovers the content. Traversal uses their\nactual connecting geometry and has no pointer-speed deadline, supporting\nthe hoverability requirement of WCAG SC 1.4.13.",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "BaseTooltipProps",
+              "fileName": "src/components/BaseTooltip/BaseTooltip.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTooltipProps",
+                "fileName": "src/components/BaseTooltip/BaseTooltip.tsx"
+              }
+            ]
+          },
+          "open": {
+            "name": "open",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Controlled open state. When not provided, the tooltip is uncontrolled and\nopens/closes automatically on hover/focus. When provided, only the parent\ncontrols visibility: hover, focus, pointer leave, and blur do not request\nchanges. Escape and click-outside still call `onOpenChange(false)`; the\nparent must update `open` to accept dismissal. Adding `open` cancels any\npending automatic open or close timer. `isDisabled` hides either mode.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTooltipProps",
+              "fileName": "src/components/BaseTooltip/BaseTooltip.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTooltipProps",
+                "fileName": "src/components/BaseTooltip/BaseTooltip.tsx"
+              }
+            ]
+          },
+          "onOpenChange": {
+            "name": "onOpenChange",
+            "required": false,
+            "type": {
+              "name": "(open: boolean) => void"
+            },
+            "description": "In uncontrolled mode, observes automatic hover/focus changes and dismissal;\nthe tooltip also updates its internal state. In controlled mode, only Escape\nand click-outside request dismissal with `false`; automatic hover/focus\ninteractions do not call this callback or change `open`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTooltipProps",
+              "fileName": "src/components/BaseTooltip/BaseTooltip.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTooltipProps",
+                "fileName": "src/components/BaseTooltip/BaseTooltip.tsx"
+              }
+            ]
+          },
+          "openDelay": {
+            "name": "openDelay",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Delay in milliseconds before the tooltip opens after the pointer enters\nthe anchor element in uncontrolled mode. Uncontrolled keyboard focus opens\nthe tooltip immediately regardless of this value. Ignored in controlled mode.",
+            "defaultValue": {
+              "value": "600"
+            },
+            "parent": {
+              "name": "BaseTooltipProps",
+              "fileName": "src/components/BaseTooltip/BaseTooltip.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTooltipProps",
+                "fileName": "src/components/BaseTooltip/BaseTooltip.tsx"
+              }
+            ]
+          },
+          "closeDelay": {
+            "name": "closeDelay",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Delay in milliseconds before the tooltip closes after its final hover or\nfocus reason ends. Sticky pointer traversal between the anchor and tooltip\nremains available independently of this delay, including when it is zero.\nIgnored in controlled mode.",
+            "defaultValue": {
+              "value": "100"
+            },
+            "parent": {
+              "name": "BaseTooltipProps",
+              "fileName": "src/components/BaseTooltip/BaseTooltip.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTooltipProps",
+                "fileName": "src/components/BaseTooltip/BaseTooltip.tsx"
+              }
+            ]
+          },
+          "isDisabled": {
+            "name": "isDisabled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "When `true`, no tooltip is shown and no event listeners are installed\non the anchor.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "BaseTooltipProps",
+              "fileName": "src/components/BaseTooltip/BaseTooltip.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTooltipProps",
+                "fileName": "src/components/BaseTooltip/BaseTooltip.tsx"
+              }
+            ]
+          },
+          "id": {
+            "name": "id",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "HTML `id` for the tooltip element. Used for the `aria-describedby` link\nfrom the anchor. A provided value must be a non-empty HTML ID without\nASCII whitespace. Auto-generated via React's `useId` when not provided.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTooltipProps",
+              "fileName": "src/components/BaseTooltip/BaseTooltip.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTooltipProps",
+                "fileName": "src/components/BaseTooltip/BaseTooltip.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS class applied to the floating tooltip element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTooltipProps",
+              "fileName": "src/components/BaseTooltip/BaseTooltip.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTooltipProps",
+                "fileName": "src/components/BaseTooltip/BaseTooltip.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "Inline styles applied to the floating tooltip element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTooltipProps",
+              "fileName": "src/components/BaseTooltip/BaseTooltip.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTooltipProps",
+                "fileName": "src/components/BaseTooltip/BaseTooltip.tsx"
+              }
+            ]
+          },
+          "portalTarget": {
+            "name": "portalTarget",
+            "required": false,
+            "type": {
+              "name": "HTMLElement"
+            },
+            "description": "Target element for the portal container. Defaults to the anchor's tree scope\n(`document.body` for light DOM). An explicit target in another tree is ignored. Within a modal,\nan assigned light-DOM trigger keeps the tooltip host in the trigger's document ID tree and projects\nit through the same slot, preserving native description resolution and composed modal containment.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTooltipProps",
+              "fileName": "src/components/BaseTooltip/BaseTooltip.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTooltipProps",
+                "fileName": "src/components/BaseTooltip/BaseTooltip.tsx"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLDivElement> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/utilities/forwardRef/index.ts"
+              }
+            ]
+          },
+          "key": {
+            "name": "key",
+            "required": false,
+            "type": {
+              "name": "Key | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Attributes",
+              "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Attributes",
+                "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "children": {
+          "name": "children",
+          "description": "Content rendered inside the tooltip.",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "anchorRef": {
+          "name": "anchorRef",
+          "description": "Ref pointing to the anchor (trigger) element. The tooltip is positioned\nrelative to this element and listens for hover and focus events on it.\nAny element that accepts a `ref` can be used: button, checkbox, link, etc.\nAttachment and replacement in independently updating children are observed\nwhile enabled, including while the tooltip is closed.",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "RefObject<HTMLElement | null>"
+          },
+          "table": {
+            "type": {
+              "summary": "RefObject<HTMLElement | null>"
+            }
+          }
+        },
+        "placement": {
+          "name": "placement",
+          "description": "Preferred placement of the tooltip relative to the anchor.\nPopper.js may flip to the opposite side when there is insufficient viewport space.",
+          "type": {
+            "required": false,
+            "raw": "\"auto\" | \"auto-start\" | \"auto-end\" | \"top-start\" | \"top-end\" | \"bottom-start\" | \"bottom-end\" | \"right-start\" | \"right-end\" | \"left-start\" | \"left-end\" | \"bottom\" | \"left\" | \"right\" | \"top\"",
+            "name": "enum",
+            "value": [
+              "auto",
+              "auto-start",
+              "auto-end",
+              "top-start",
+              "top-end",
+              "bottom-start",
+              "bottom-end",
+              "right-start",
+              "right-end",
+              "left-start",
+              "left-end",
+              "bottom",
+              "left",
+              "right",
+              "top"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"auto\" | \"auto-start\" | \"auto-end\" | \"top-start\" | \"top-end\" | \"bottom-start\" | \"bottom-end\" | \"right-start\" | \"right-end\" | \"left-start\" | \"left-end\" | \"bottom\" | \"left\" | \"right\" | \"top\""
+            },
+            "defaultValue": {
+              "summary": "'top'"
+            }
+          }
+        },
+        "offset": {
+          "name": "offset",
+          "description": "Distance (in pixels) between the tooltip and the anchor element.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "8"
+            }
+          }
+        },
+        "flip": {
+          "name": "flip",
+          "description": "Automatically flip the tooltip to the opposite side if it would overflow the viewport.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "shift": {
+          "name": "shift",
+          "description": "Shift the tooltip along its axis to keep it within the viewport.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "showArrow": {
+          "name": "showArrow",
+          "description": "Show a directional arrow pointing from the tooltip toward the anchor.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "arrowClassName": {
+          "name": "arrowClassName",
+          "description": "CSS class applied to the arrow `<div>` element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "contentClassName": {
+          "name": "contentClassName",
+          "description": "CSS class applied to the inner content wrapper `<div>`.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "contentStyle": {
+          "name": "contentStyle",
+          "description": "Inline styles applied to the inner content wrapper `<div>`.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "sticky": {
+          "name": "sticky",
+          "description": "In uncontrolled mode, keeps the tooltip open while the pointer crosses\nbetween the anchor and tooltip or hovers the content. Traversal uses their\nactual connecting geometry and has no pointer-speed deadline, supporting\nthe hoverability requirement of WCAG SC 1.4.13.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "open": {
+          "name": "open",
+          "description": "Controlled open state. When not provided, the tooltip is uncontrolled and\nopens/closes automatically on hover/focus. When provided, only the parent\ncontrols visibility: hover, focus, pointer leave, and blur do not request\nchanges. Escape and click-outside still call `onOpenChange(false)`; the\nparent must update `open` to accept dismissal. Adding `open` cancels any\npending automatic open or close timer. `isDisabled` hides either mode.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "onOpenChange": {
+          "name": "onOpenChange",
+          "description": "In uncontrolled mode, observes automatic hover/focus changes and dismissal;\nthe tooltip also updates its internal state. In controlled mode, only Escape\nand click-outside request dismissal with `false`; automatic hover/focus\ninteractions do not call this callback or change `open`.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(open: boolean) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(open: boolean) => void"
+            }
+          }
+        },
+        "openDelay": {
+          "name": "openDelay",
+          "description": "Delay in milliseconds before the tooltip opens after the pointer enters\nthe anchor element in uncontrolled mode. Uncontrolled keyboard focus opens\nthe tooltip immediately regardless of this value. Ignored in controlled mode.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "600"
+            }
+          }
+        },
+        "closeDelay": {
+          "name": "closeDelay",
+          "description": "Delay in milliseconds before the tooltip closes after its final hover or\nfocus reason ends. Sticky pointer traversal between the anchor and tooltip\nremains available independently of this delay, including when it is zero.\nIgnored in controlled mode.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "100"
+            }
+          }
+        },
+        "isDisabled": {
+          "name": "isDisabled",
+          "description": "When `true`, no tooltip is shown and no event listeners are installed\non the anchor.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "id": {
+          "name": "id",
+          "description": "HTML `id` for the tooltip element. Used for the `aria-describedby` link\nfrom the anchor. A provided value must be a non-empty HTML ID without\nASCII whitespace. Auto-generated via React's `useId` when not provided.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "CSS class applied to the floating tooltip element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "Inline styles applied to the floating tooltip element.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "portalTarget": {
+          "name": "portalTarget",
+          "description": "Target element for the portal container. Defaults to the anchor's tree scope\n(`document.body` for light DOM). An explicit target in another tree is ignored. Within a modal,\nan assigned light-DOM trigger keeps the tooltip host in the trigger's document ID tree and projects\nit through the same slot, preserving native description resolution and composed modal containment.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "HTMLElement"
+          },
+          "table": {
+            "type": {
+              "summary": "HTMLElement"
+            }
+          }
+        },
+        "ref": {
+          "name": "ref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLDivElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLDivElement> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

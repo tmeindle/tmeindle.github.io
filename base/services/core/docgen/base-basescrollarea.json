@@ -1,0 +1,708 @@
+{
+  "components": {
+    "base-basescrollarea": {
+      "id": "base-basescrollarea",
+      "path": "./src/components/BaseScrollArea/stories/BaseScrollArea.stories.tsx",
+      "name": "BaseScrollArea",
+      "description": "Unstyled scroll area primitive. Composes `useScrollArea` and renders the\nrequired DOM structure for overlay scrollbars. All visual styling is\ncontrolled through consumer classes/root styles and the CSS custom properties\nset by the hook.",
+      "jsDocTags": {
+        "see": [
+          "ADR-012 — ScrollArea component design"
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "BaseScrollArea",
+        "exportName": "BaseScrollArea",
+        "filePath": "src/components/BaseScrollArea/BaseScrollArea.tsx",
+        "props": {
+          "viewportRef": {
+            "name": "viewportRef",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLDivElement> | undefined"
+            },
+            "description": "The native scrolling viewport. The ordinary ref identifies the outer root.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseScrollAreaProps",
+              "fileName": "src/components/BaseScrollArea/BaseScrollArea.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseScrollAreaProps",
+                "fileName": "src/components/BaseScrollArea/BaseScrollArea.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Content inside the scrollable viewport.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseScrollAreaProps",
+              "fileName": "src/components/BaseScrollArea/BaseScrollArea.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseScrollAreaProps",
+                "fileName": "src/components/BaseScrollArea/BaseScrollArea.tsx"
+              }
+            ]
+          },
+          "type": {
+            "name": "type",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"hover\" | \"scroll\" | \"auto\" | \"always\"",
+              "value": [
+                {
+                  "value": "\"hover\""
+                },
+                {
+                  "value": "\"scroll\""
+                },
+                {
+                  "value": "\"auto\""
+                },
+                {
+                  "value": "\"always\""
+                }
+              ]
+            },
+            "description": "Scrollbar visibility mode.",
+            "defaultValue": {
+              "value": "'hover'"
+            },
+            "parent": {
+              "name": "BaseScrollAreaProps",
+              "fileName": "src/components/BaseScrollArea/BaseScrollArea.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseScrollAreaProps",
+                "fileName": "src/components/BaseScrollArea/BaseScrollArea.tsx"
+              }
+            ]
+          },
+          "scrollHideDelay": {
+            "name": "scrollHideDelay",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Milliseconds before scrollbars auto-hide.",
+            "defaultValue": {
+              "value": "600"
+            },
+            "parent": {
+              "name": "BaseScrollAreaProps",
+              "fileName": "src/components/BaseScrollArea/BaseScrollArea.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseScrollAreaProps",
+                "fileName": "src/components/BaseScrollArea/BaseScrollArea.tsx"
+              }
+            ]
+          },
+          "dir": {
+            "name": "dir",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"ltr\" | \"rtl\"",
+              "value": [
+                {
+                  "value": "\"ltr\""
+                },
+                {
+                  "value": "\"rtl\""
+                }
+              ]
+            },
+            "description": "Text direction for horizontal axis calculations.",
+            "defaultValue": {
+              "value": "'ltr'"
+            },
+            "parent": {
+              "name": "BaseScrollAreaProps",
+              "fileName": "src/components/BaseScrollArea/BaseScrollArea.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseScrollAreaProps",
+                "fileName": "src/components/BaseScrollArea/BaseScrollArea.tsx"
+              }
+            ]
+          },
+          "aria-label": {
+            "name": "aria-label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Accessible name for the scrolling viewport.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseScrollAreaProps",
+              "fileName": "src/components/BaseScrollArea/BaseScrollArea.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseScrollAreaProps",
+                "fileName": "src/components/BaseScrollArea/BaseScrollArea.tsx"
+              }
+            ]
+          },
+          "overflowX": {
+            "name": "overflowX",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"scroll\" | \"hidden\"",
+              "value": [
+                {
+                  "value": "\"scroll\""
+                },
+                {
+                  "value": "\"hidden\""
+                }
+              ]
+            },
+            "description": "Enable/disable horizontal scrolling.",
+            "defaultValue": {
+              "value": "'scroll'"
+            },
+            "parent": {
+              "name": "BaseScrollAreaProps",
+              "fileName": "src/components/BaseScrollArea/BaseScrollArea.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseScrollAreaProps",
+                "fileName": "src/components/BaseScrollArea/BaseScrollArea.tsx"
+              }
+            ]
+          },
+          "overflowY": {
+            "name": "overflowY",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"scroll\" | \"hidden\"",
+              "value": [
+                {
+                  "value": "\"scroll\""
+                },
+                {
+                  "value": "\"hidden\""
+                }
+              ]
+            },
+            "description": "Enable/disable vertical scrolling.",
+            "defaultValue": {
+              "value": "'scroll'"
+            },
+            "parent": {
+              "name": "BaseScrollAreaProps",
+              "fileName": "src/components/BaseScrollArea/BaseScrollArea.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseScrollAreaProps",
+                "fileName": "src/components/BaseScrollArea/BaseScrollArea.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS class for the root container.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseScrollAreaProps",
+              "fileName": "src/components/BaseScrollArea/BaseScrollArea.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseScrollAreaProps",
+                "fileName": "src/components/BaseScrollArea/BaseScrollArea.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "Inline styles for the root container (e.g. CSS custom properties).",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseScrollAreaProps",
+              "fileName": "src/components/BaseScrollArea/BaseScrollArea.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseScrollAreaProps",
+                "fileName": "src/components/BaseScrollArea/BaseScrollArea.tsx"
+              }
+            ]
+          },
+          "viewportClassName": {
+            "name": "viewportClassName",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS class for the viewport element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseScrollAreaProps",
+              "fileName": "src/components/BaseScrollArea/BaseScrollArea.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseScrollAreaProps",
+                "fileName": "src/components/BaseScrollArea/BaseScrollArea.tsx"
+              }
+            ]
+          },
+          "contentClassName": {
+            "name": "contentClassName",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS class for the content wrapper div.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseScrollAreaProps",
+              "fileName": "src/components/BaseScrollArea/BaseScrollArea.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseScrollAreaProps",
+                "fileName": "src/components/BaseScrollArea/BaseScrollArea.tsx"
+              }
+            ]
+          },
+          "scrollbarXClassName": {
+            "name": "scrollbarXClassName",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS class for horizontal scrollbar track.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseScrollAreaProps",
+              "fileName": "src/components/BaseScrollArea/BaseScrollArea.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseScrollAreaProps",
+                "fileName": "src/components/BaseScrollArea/BaseScrollArea.tsx"
+              }
+            ]
+          },
+          "scrollbarYClassName": {
+            "name": "scrollbarYClassName",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS class for vertical scrollbar track.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseScrollAreaProps",
+              "fileName": "src/components/BaseScrollArea/BaseScrollArea.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseScrollAreaProps",
+                "fileName": "src/components/BaseScrollArea/BaseScrollArea.tsx"
+              }
+            ]
+          },
+          "thumbXClassName": {
+            "name": "thumbXClassName",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS class for horizontal thumb.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseScrollAreaProps",
+              "fileName": "src/components/BaseScrollArea/BaseScrollArea.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseScrollAreaProps",
+                "fileName": "src/components/BaseScrollArea/BaseScrollArea.tsx"
+              }
+            ]
+          },
+          "thumbYClassName": {
+            "name": "thumbYClassName",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS class for vertical thumb.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseScrollAreaProps",
+              "fileName": "src/components/BaseScrollArea/BaseScrollArea.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseScrollAreaProps",
+                "fileName": "src/components/BaseScrollArea/BaseScrollArea.tsx"
+              }
+            ]
+          },
+          "cornerClassName": {
+            "name": "cornerClassName",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS class for the corner element (visible when both scrollbars are shown).",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseScrollAreaProps",
+              "fileName": "src/components/BaseScrollArea/BaseScrollArea.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseScrollAreaProps",
+                "fileName": "src/components/BaseScrollArea/BaseScrollArea.tsx"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLDivElement> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/utilities/forwardRef/index.ts"
+              }
+            ]
+          },
+          "key": {
+            "name": "key",
+            "required": false,
+            "type": {
+              "name": "Key | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Attributes",
+              "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Attributes",
+                "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "viewportRef": {
+          "name": "viewportRef",
+          "description": "The native scrolling viewport. The ordinary ref identifies the outer root.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLDivElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLDivElement> | undefined"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "Content inside the scrollable viewport.",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "type": {
+          "name": "type",
+          "description": "Scrollbar visibility mode.",
+          "type": {
+            "required": false,
+            "raw": "\"hover\" | \"scroll\" | \"auto\" | \"always\"",
+            "name": "enum",
+            "value": [
+              "hover",
+              "scroll",
+              "auto",
+              "always"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"hover\" | \"scroll\" | \"auto\" | \"always\""
+            },
+            "defaultValue": {
+              "summary": "'hover'"
+            }
+          }
+        },
+        "scrollHideDelay": {
+          "name": "scrollHideDelay",
+          "description": "Milliseconds before scrollbars auto-hide.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "600"
+            }
+          }
+        },
+        "dir": {
+          "name": "dir",
+          "description": "Text direction for horizontal axis calculations.",
+          "type": {
+            "required": false,
+            "raw": "\"ltr\" | \"rtl\"",
+            "name": "enum",
+            "value": [
+              "ltr",
+              "rtl"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"ltr\" | \"rtl\""
+            },
+            "defaultValue": {
+              "summary": "'ltr'"
+            }
+          }
+        },
+        "aria-label": {
+          "name": "aria-label",
+          "description": "Accessible name for the scrolling viewport.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "overflowX": {
+          "name": "overflowX",
+          "description": "Enable/disable horizontal scrolling.",
+          "type": {
+            "required": false,
+            "raw": "\"scroll\" | \"hidden\"",
+            "name": "enum",
+            "value": [
+              "scroll",
+              "hidden"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"scroll\" | \"hidden\""
+            },
+            "defaultValue": {
+              "summary": "'scroll'"
+            }
+          }
+        },
+        "overflowY": {
+          "name": "overflowY",
+          "description": "Enable/disable vertical scrolling.",
+          "type": {
+            "required": false,
+            "raw": "\"scroll\" | \"hidden\"",
+            "name": "enum",
+            "value": [
+              "scroll",
+              "hidden"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"scroll\" | \"hidden\""
+            },
+            "defaultValue": {
+              "summary": "'scroll'"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "CSS class for the root container.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "Inline styles for the root container (e.g. CSS custom properties).",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "viewportClassName": {
+          "name": "viewportClassName",
+          "description": "CSS class for the viewport element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "contentClassName": {
+          "name": "contentClassName",
+          "description": "CSS class for the content wrapper div.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "scrollbarXClassName": {
+          "name": "scrollbarXClassName",
+          "description": "CSS class for horizontal scrollbar track.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "scrollbarYClassName": {
+          "name": "scrollbarYClassName",
+          "description": "CSS class for vertical scrollbar track.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "thumbXClassName": {
+          "name": "thumbXClassName",
+          "description": "CSS class for horizontal thumb.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "thumbYClassName": {
+          "name": "thumbYClassName",
+          "description": "CSS class for vertical thumb.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "cornerClassName": {
+          "name": "cornerClassName",
+          "description": "CSS class for the corner element (visible when both scrollbars are shown).",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "ref": {
+          "name": "ref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLDivElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLDivElement> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

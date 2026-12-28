@@ -1,0 +1,304 @@
+{
+  "components": {
+    "base-baserating": {
+      "id": "base-baserating",
+      "name": "BaseRating",
+      "path": "./src/components/BaseRating/stories/BaseRating.stories.tsx",
+      "import": "import { BaseRating } from 'ui-base';",
+      "stories": {
+        "base-baserating--default": {
+          "id": "base-baserating--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <BaseRating aria-label=\"Product rating\" defaultValue={3} max={5} step={1} />\n);",
+          "template": [
+            "const Default = () => (\n  <BaseRating",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Product rating\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": " defaultValue={3}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": " max={5}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "step",
+              "text": " step={1}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "defaultValue",
+                "max",
+                "step"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "base-baserating--half-stars": {
+          "id": "base-baserating--half-stars",
+          "name": "Half Stars",
+          "snippet": "const HalfStars = () => (\n  <BaseRating\n    aria-label=\"Rating with half stars\"\n    defaultValue={2.5}\n    max={5}\n    step={0.5}\n  />\n);",
+          "template": [
+            "const HalfStars = () => (\n  <BaseRating",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Rating with half stars\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue={2.5}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": "\n    max={5}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "step",
+              "text": "\n    step={0.5}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "defaultValue",
+                "max",
+                "step"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "base-baserating--css-direction": {
+          "id": "base-baserating--css-direction",
+          "name": "CSS Direction",
+          "snippet": "const CSSDirection = () => (\n  <BaseRating\n    aria-label=\"Rating with CSS direction\"\n    defaultValue={2.5}\n    max={5}\n    step={0.5}\n    style={{ direction: 'rtl' }}\n  />\n);",
+          "template": [
+            "const CSSDirection = () => (\n  <BaseRating",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Rating with CSS direction\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue={2.5}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": "\n    max={5}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "step",
+              "text": "\n    step={0.5}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "style",
+              "text": "\n    style={{ direction: 'rtl' }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "defaultValue",
+                "max",
+                "step",
+                "style"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "base-baserating--read-only": {
+          "id": "base-baserating--read-only",
+          "name": "Read Only",
+          "snippet": "const ReadOnly = () => (\n  <BaseRating aria-label=\"Read-only rating\" value={4} max={5} readOnly />\n);",
+          "template": [
+            "const ReadOnly = () => (\n  <BaseRating",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Read-only rating\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": " value={4}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": " max={5}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "readOnly",
+              "text": " readOnly",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "value",
+                "max",
+                "readOnly"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "base-baserating--disabled": {
+          "id": "base-baserating--disabled",
+          "name": "Disabled",
+          "snippet": "const Disabled = () => (\n  <BaseRating aria-label=\"Disabled rating\" value={3} max={5} disabled />\n);",
+          "template": [
+            "const Disabled = () => (\n  <BaseRating",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Disabled rating\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": " value={3}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": " max={5}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "value",
+                "max",
+                "disabled"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "base-baserating--ten-stars": {
+          "id": "base-baserating--ten-stars",
+          "name": "Ten Stars",
+          "snippet": "const TenStars = () => (\n  <BaseRating\n    aria-label=\"Rating out of ten\"\n    defaultValue={7}\n    max={10}\n    step={1}\n  />\n);",
+          "template": [
+            "const TenStars = () => (\n  <BaseRating",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Rating out of ten\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue={7}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": "\n    max={10}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "step",
+              "text": "\n    step={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "defaultValue",
+                "max",
+                "step"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "base-baserating--closed-slot-owner": {
+          "id": "base-baserating--closed-slot-owner",
+          "name": "Closed Slot Owner",
+          "snippet": "const ClosedSlotOwner = () => <ClosedSlotOwnerExample />;",
+          "template": [
+            "const ClosedSlotOwner = () => <ClosedSlotOwnerExample />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

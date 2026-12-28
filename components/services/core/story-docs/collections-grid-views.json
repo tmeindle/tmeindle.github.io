@@ -1,0 +1,37 @@
+{
+  "components": {
+    "collections-grid-views": {
+      "id": "collections-grid-views",
+      "name": "Gridviews",
+      "path": "./stories/collections/GridViews.stories.tsx",
+      "import": "import { SavedViewExample, VirtualGridExample } from 'ui-components';",
+      "stories": {
+        "collections-grid-views--saved-view": {
+          "id": "collections-grid-views--saved-view",
+          "name": "Saved View",
+          "snippet": "const SavedView = () => <SavedViewExample controls={styledGridControls} grid={Grid} />;",
+          "template": [
+            "const SavedView = () => <SavedViewExample controls={styledGridControls} grid={Grid} />;"
+          ]
+        },
+        "collections-grid-views--weekly-hours": {
+          "id": "collections-grid-views--weekly-hours",
+          "name": "Weekly Hours",
+          "snippet": "const WeeklyHours = () => <VirtualGridExample controls={styledGridControls} grid={Grid} axis=\"both\" />;",
+          "template": [
+            "const WeeklyHours = () => <VirtualGridExample controls={styledGridControls} grid={Grid} axis=\"both\" />;"
+          ]
+        },
+        "collections-grid-views--team-hierarchy": {
+          "id": "collections-grid-views--team-hierarchy",
+          "name": "Team Hierarchy",
+          "snippet": "const TeamHierarchy = () => <VirtualGridExample controls={styledGridControls} treeGrid={TreeGrid} axis=\"both\" />;",
+          "template": [
+            "const TeamHierarchy = () => <VirtualGridExample controls={styledGridControls} treeGrid={TreeGrid} axis=\"both\" />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

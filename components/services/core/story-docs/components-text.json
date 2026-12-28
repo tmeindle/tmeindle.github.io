@@ -1,0 +1,278 @@
+{
+  "components": {
+    "components-text": {
+      "id": "components-text",
+      "name": "Text",
+      "path": "./src/components/Text/stories/Text.stories.tsx",
+      "import": "import {\n  Button,\n  Disclosure,\n  Example,\n  ExampleGrid,\n  FlexLayout,\n  Form,\n  Heading,\n  Label,\n  Text,\n  TextInput,\n} from 'ui-components';",
+      "stories": {
+        "components-text--showcase": {
+          "id": "components-text--showcase",
+          "name": "Text styles in context",
+          "snippet": "const Showcase = () => (\n  <ExampleGrid>\n    <Example title=\"Report notes\">\n      <Text as=\"p\" size=\"lg\" weight=\"semibold\">\n        Weekly shipping report\n      </Text>\n      <Text as=\"p\" variant=\"muted\" size=\"sm\">\n        Updated Monday at 09:00\n      </Text>\n      <Text as=\"p\" variant=\"success\">\n        18 shipments arrived on time.\n      </Text>\n      <Text as=\"p\" variant=\"danger\">\n        Two shipments need attention.\n      </Text>\n    </Example>\n    <Example title=\"Truncated label\">\n      <div style={{ width: '12rem' }}>\n        <Text as=\"p\" truncate>\n          {longOrderLabel}\n        </Text>\n      </div>\n      <Disclosure trigger={() => 'Show full label'}>\n        <Text as=\"p\" size=\"sm\">\n          {longOrderLabel}\n        </Text>\n      </Disclosure>\n    </Example>\n  </ExampleGrid>\n);",
+          "template": [
+            "const Showcase = () => (\n  <ExampleGrid>\n    <Example title=\"Report notes\">\n      <Text as=\"p\" size=\"lg\" weight=\"semibold\">\n        Weekly shipping report\n      </Text>\n      <Text as=\"p\" variant=\"muted\" size=\"sm\">\n        Updated Monday at 09:00\n      </Text>\n      <Text as=\"p\" variant=\"success\">\n        18 shipments arrived on time.\n      </Text>\n      <Text as=\"p\" variant=\"danger\">\n        Two shipments need attention.\n      </Text>\n    </Example>\n    <Example title=\"Truncated label\">\n      <div style={{ width: '12rem' }}>\n        <Text as=\"p\" truncate>\n          {longOrderLabel}\n        </Text>\n      </div>\n      <Disclosure trigger={() => 'Show full label'}>\n        <Text as=\"p\" size=\"sm\">\n          {longOrderLabel}\n        </Text>\n      </Disclosure>\n    </Example>\n  </ExampleGrid>\n);"
+          ]
+        },
+        "components-text--default": {
+          "id": "components-text--default",
+          "name": "Default",
+          "snippet": "const Default = () => <Text\n  size=\"md\"\n  weight=\"regular\"\n  variant=\"default\"\n  truncate={false}\n>\n  The quick brown fox jumps over the lazy dog.\n</Text>;",
+          "template": [
+            "const Default = () => <Text",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n  size=\"md\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "weight",
+              "text": "\n  weight=\"regular\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n  variant=\"default\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "truncate",
+                "size",
+                "weight",
+                "variant",
+                "children"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n  truncate={false}\n>",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n  The quick brown fox jumps over the lazy dog.",
+              "space": "\n  "
+            },
+            "\n</Text>;"
+          ]
+        },
+        "components-text--all-sizes": {
+          "id": "components-text--all-sizes",
+          "name": "All sizes",
+          "snippet": "const AllSizes = () => (\n  <FlexLayout direction=\"column\" gap=\"sm\">\n    {(['sm', 'md', 'lg'] as const).map((size) => (\n      <Text key={size} as=\"p\" size={size}>\n        {size} — The quick brown fox jumps over the lazy dog.\n      </Text>\n    ))}\n  </FlexLayout>\n);",
+          "template": [
+            "const AllSizes = () => (\n  <FlexLayout direction=\"column\" gap=\"sm\">\n    {(['sm', 'md', 'lg'] as const).map((size) => (\n      <Text key={size} as=\"p\" size={size}>\n        {size} — The quick brown fox jumps over the lazy dog.\n      </Text>\n    ))}\n  </FlexLayout>\n);"
+          ],
+          "description": "The supporting, body and subheading sizes follow the active density."
+        },
+        "components-text--all-weights": {
+          "id": "components-text--all-weights",
+          "name": "All weights",
+          "snippet": "const AllWeights = () => (\n  <FlexLayout direction=\"column\" gap=\"sm\">\n    {(['regular', 'medium', 'semibold', 'bold'] as const).map((weight) => (\n      <Text key={weight} as=\"p\" weight={weight}>\n        {weight} — The quick brown fox jumps over the lazy dog.\n      </Text>\n    ))}\n  </FlexLayout>\n);",
+          "template": [
+            "const AllWeights = () => (\n  <FlexLayout direction=\"column\" gap=\"sm\">\n    {(['regular', 'medium', 'semibold', 'bold'] as const).map((weight) => (\n      <Text key={weight} as=\"p\" weight={weight}>\n        {weight} — The quick brown fox jumps over the lazy dog.\n      </Text>\n    ))}\n  </FlexLayout>\n);"
+          ],
+          "description": "Four weight variants."
+        },
+        "components-text--all-variants": {
+          "id": "components-text--all-variants",
+          "name": "All variants",
+          "snippet": "const AllVariants = () => (\n  <FlexLayout direction=\"column\" gap=\"sm\">\n    {(['default', 'muted', 'danger', 'success'] as const).map((variant) => (\n      <Text key={variant} as=\"p\" variant={variant}>\n        {variant} — The quick brown fox jumps over the lazy dog.\n      </Text>\n    ))}\n  </FlexLayout>\n);",
+          "template": [
+            "const AllVariants = () => (\n  <FlexLayout direction=\"column\" gap=\"sm\">\n    {(['default', 'muted', 'danger', 'success'] as const).map((variant) => (\n      <Text key={variant} as=\"p\" variant={variant}>\n        {variant} — The quick brown fox jumps over the lazy dog.\n      </Text>\n    ))}\n  </FlexLayout>\n);"
+          ],
+          "description": "Color intent variants for different semantic contexts."
+        },
+        "components-text--element-variants": {
+          "id": "components-text--element-variants",
+          "name": "Element variants (span / p / div)",
+          "snippet": "const ElementVariants = () => (\n  <FlexLayout direction=\"column\" gap=\"sm\">\n    <div>\n      Before the <Text as=\"span\">inline span</Text> and after it.\n    </div>\n    <Text as=\"p\">Block paragraph — standalone prose content</Text>\n    <Text as=\"div\">Block div — generic block container</Text>\n  </FlexLayout>\n);",
+          "template": [
+            "const ElementVariants = () => (\n  <FlexLayout direction=\"column\" gap=\"sm\">\n    <div>\n      Before the <Text as=\"span\">inline span</Text> and after it.\n    </div>\n    <Text as=\"p\">Block paragraph — standalone prose content</Text>\n    <Text as=\"div\">Block div — generic block container</Text>\n  </FlexLayout>\n);"
+          ],
+          "description": "The `as` prop controls which HTML element is rendered. All three produce\nthe same typography, with native inline or block flow and semantics.\n\nUse `as=\"p\"` for standalone prose, `as=\"span\"` for inline fragments."
+        },
+        "components-text--inline-rich-content": {
+          "id": "components-text--inline-rich-content",
+          "name": "Inline rich content (strong, em, code)",
+          "snippet": "const InlineRichContent = () => (\n  <Text as=\"p\">\n    This sentence contains <strong>bold text</strong>, <em>italic text</em>, and <code>inline code</code> — all styled\n    automatically.\n  </Text>\n);",
+          "template": [
+            "const InlineRichContent = () => (\n  <Text as=\"p\">\n    This sentence contains <strong>bold text</strong>, <em>italic text</em>, and <code>inline code</code> — all styled\n    automatically.\n  </Text>\n);"
+          ],
+          "description": "`<strong>`, `<em>`, and `<code>` inside a `Text` are automatically styled\nby the component's CSS module — no extra classes required."
+        },
+        "components-text--truncate": {
+          "id": "components-text--truncate",
+          "name": "Truncate",
+          "snippet": "const Truncate = (args) => <div style={{ width: '200px' }}>\n  <Text\n    size=\"md\"\n    weight=\"regular\"\n    variant=\"default\"\n    as={args.as === 'p' ? 'p' : 'div'}\n    truncate\n  >\n    This text is very long and will be clipped at the container edge.\n  </Text>\n</div>;",
+          "template": [
+            "const Truncate = (args) => <div style={{ width: '200px' }}>\n  <Text",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"md\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "weight",
+              "text": "\n    weight=\"regular\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"default\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "as",
+                "truncate",
+                "size",
+                "weight",
+                "variant",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n    as={args.as === 'p' ? 'p' : 'div'}\n    truncate\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    This text is very long and will be clipped at the container edge.",
+              "space": "\n    "
+            },
+            "\n  </Text>\n</div>;"
+          ],
+          "description": "`truncate` clips overflow with an ellipsis. Requires the container to have\na bounded width. The default host is a div; use as=\"p\" for a paragraph."
+        },
+        "components-text--caption": {
+          "id": "components-text--caption",
+          "name": "Caption (sm + muted)",
+          "snippet": "const Caption = () => (\n  <Text size=\"sm\" variant=\"muted\">\n    Updated 5 minutes ago\n  </Text>\n);",
+          "template": [
+            "const Caption = () => (\n  <Text size=\"sm\" variant=\"muted\">\n    Updated 5 minutes ago\n  </Text>\n);"
+          ],
+          "description": "A common pattern for secondary metadata: small, muted text."
+        },
+        "components-text--light-mode": {
+          "id": "components-text--light-mode",
+          "name": "Light Mode",
+          "snippet": "const LightMode = () => <Text\n  size=\"md\"\n  weight=\"regular\"\n  variant=\"default\"\n  truncate={false}\n>\n  The quick brown fox jumps over the lazy dog.\n</Text>;",
+          "template": [
+            "const LightMode = () => <Text",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n  size=\"md\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "weight",
+              "text": "\n  weight=\"regular\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n  variant=\"default\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "truncate",
+                "size",
+                "weight",
+                "variant",
+                "children"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n  truncate={false}\n>",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n  The quick brown fox jumps over the lazy dog.",
+              "space": "\n  "
+            },
+            "\n</Text>;"
+          ]
+        },
+        "components-text--dark-mode": {
+          "id": "components-text--dark-mode",
+          "name": "Dark Mode",
+          "snippet": "const DarkMode = () => <Text\n  size=\"md\"\n  weight=\"regular\"\n  variant=\"default\"\n  truncate={false}\n>\n  The quick brown fox jumps over the lazy dog.\n</Text>;",
+          "template": [
+            "const DarkMode = () => <Text",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n  size=\"md\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "weight",
+              "text": "\n  weight=\"regular\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n  variant=\"default\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "truncate",
+                "size",
+                "weight",
+                "variant",
+                "children"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n  truncate={false}\n>",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n  The quick brown fox jumps over the lazy dog.",
+              "space": "\n  "
+            },
+            "\n</Text>;"
+          ]
+        },
+        "components-text--text-spacing": {
+          "id": "components-text--text-spacing",
+          "name": "Text Spacing",
+          "snippet": "const TextSpacing = () => <ReleaseNotifications />;",
+          "template": [
+            "const TextSpacing = () => <ReleaseNotifications />;"
+          ],
+          "description": "Open in Canvas and switch Density to check wrapping, field labels and action height."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

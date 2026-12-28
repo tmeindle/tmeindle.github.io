@@ -1,0 +1,30 @@
+{
+  "components": {
+    "accessibility-announcements": {
+      "id": "accessibility-announcements",
+      "name": "AnnouncementChecks",
+      "path": "./stories/accessibility/Announcements.stories.tsx",
+      "import": "import {\n  Button,\n  Dialog,\n  EmptyState,\n  LoadingIndicator,\n  NotificationBannerRegion,\n  ToastRegion,\n} from 'ui-components';\nimport { LiveRegion } from 'ui-base/components/LiveRegion';",
+      "stories": {
+        "accessibility-announcements--manual-checks": {
+          "id": "accessibility-announcements--manual-checks",
+          "name": "Status and alert announcements",
+          "snippet": "const ManualChecks = () => <AnnouncementChecks />;",
+          "template": [
+            "const ManualChecks = () => <AnnouncementChecks",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

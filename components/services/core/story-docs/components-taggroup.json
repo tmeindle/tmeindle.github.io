@@ -1,0 +1,304 @@
+{
+  "components": {
+    "components-taggroup": {
+      "id": "components-taggroup",
+      "name": "TagGroup",
+      "path": "./src/components/TagGroup/stories/TagGroup.stories.tsx",
+      "import": "import { Button, Example, ExampleGrid, Tag, TagGroup } from 'ui-components';",
+      "stories": {
+        "components-taggroup--showcase": {
+          "id": "components-taggroup--showcase",
+          "name": "Selecting and removing tags",
+          "snippet": "const Showcase = () => <ExampleGrid>\n  <Example title=\"Choose one\">\n    <SingleSelectTemplate aria-label=\"Choose one filter\" />\n  </Example>\n  <Example title=\"Choose several\">\n    <MultiSelectVariantsTemplate aria-label=\"Choose multiple filters\" />\n  </Example>\n  <Example title=\"Remove tags\">\n    <RemovableTemplate aria-label=\"Active filters\" />\n  </Example>\n</ExampleGrid>;",
+          "template": [
+            "const Showcase = () => <ExampleGrid>\n  <Example title=\"Choose one\">\n    <SingleSelectTemplate",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " aria-label=\"Choose one filter\" />\n  </Example>\n  <Example title=\"Choose several\">\n    <MultiSelectVariantsTemplate",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " aria-label=\"Choose multiple filters\" />\n  </Example>\n  <Example title=\"Remove tags\">\n    <RemovableTemplate",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " aria-label=\"Active filters\" />\n  </Example>\n</ExampleGrid>;"
+          ]
+        },
+        "components-taggroup--default": {
+          "id": "components-taggroup--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <TagGroup aria-label=\"Categories\" gap=\"md\">\n    <>\n      <Tag>Frontend</Tag>\n      <Tag>Backend</Tag>\n      <Tag>Design</Tag>\n    </>\n  </TagGroup>\n);",
+          "template": [
+            "const Default = () => (\n  <TagGroup",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Categories\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "gap",
+              "text": " gap=\"md\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "gap",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <>\n      <Tag>Frontend</Tag>\n      <Tag>Backend</Tag>\n      <Tag>Design</Tag>\n    </>",
+              "space": "\n    "
+            },
+            "\n  </TagGroup>\n);"
+          ],
+          "description": "Static category labels use group semantics and do not add a Tab stop."
+        },
+        "components-taggroup--variants": {
+          "id": "components-taggroup--variants",
+          "name": "Variants",
+          "snippet": "const Variants = () => <TagGroup aria-label=\"Status tags\">\n  <Tag variant=\"default\">Default</Tag>\n  <Tag variant=\"info\">Info</Tag>\n  <Tag variant=\"success\">Success</Tag>\n  <Tag variant=\"warning\">Warning</Tag>\n  <Tag variant=\"danger\">Danger</Tag>\n</TagGroup>;",
+          "template": [
+            "const Variants = () => <TagGroup",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Status tags\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">\n  <Tag variant=\"default\">Default</Tag>\n  <Tag variant=\"info\">Info</Tag>\n  <Tag variant=\"success\">Success</Tag>\n  <Tag variant=\"warning\">Warning</Tag>\n  <Tag variant=\"danger\">Danger</Tag>\n</TagGroup>;"
+          ]
+        },
+        "components-taggroup--removable": {
+          "id": "components-taggroup--removable",
+          "name": "Removable",
+          "snippet": "const Removable = () => <RemovableTemplate />;",
+          "template": [
+            "const Removable = () => <RemovableTemplate",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "Keyboard: Tab into a tag's remove button, then use Arrow keys to move\nbetween buttons, and Enter / Space to remove. When a tag is\nremoved, focus automatically advances to the next tag (or leaves the\ngroup when the last tag is removed)."
+        },
+        "components-taggroup--removable-selection": {
+          "id": "components-taggroup--removable-selection",
+          "name": "Removable Selection",
+          "snippet": "const RemovableSelection = () => <RemovableChoice />;",
+          "template": [
+            "const RemovableSelection = () => <RemovableChoice",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-taggroup--removable-danger": {
+          "id": "components-taggroup--removable-danger",
+          "name": "Removable (danger)",
+          "snippet": "const RemovableDanger = () => <RemovableDangerTemplate />;",
+          "template": [
+            "const RemovableDanger = () => <RemovableDangerTemplate",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-taggroup--single-select": {
+          "id": "components-taggroup--single-select",
+          "name": "Single Select",
+          "snippet": "const SingleSelect = () => <SingleSelectTemplate />;",
+          "template": [
+            "const SingleSelect = () => <SingleSelectTemplate",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-taggroup--multi-select": {
+          "id": "components-taggroup--multi-select",
+          "name": "Multi Select",
+          "snippet": "const MultiSelect = () => <MultiSelectTemplate />;",
+          "template": [
+            "const MultiSelect = () => <MultiSelectTemplate",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-taggroup--multi-select-variants": {
+          "id": "components-taggroup--multi-select-variants",
+          "name": "Multi-select (variants)",
+          "snippet": "const MultiSelectVariants = () => <MultiSelectVariantsTemplate />;",
+          "template": [
+            "const MultiSelectVariants = () => <MultiSelectVariantsTemplate",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-taggroup--light-mode": {
+          "id": "components-taggroup--light-mode",
+          "name": "Light Mode",
+          "snippet": "const LightMode = () => (\n  <TagGroup aria-label=\"Categories\" gap=\"md\">\n    <>\n      <Tag>Frontend</Tag>\n      <Tag>Backend</Tag>\n      <Tag>Design</Tag>\n    </>\n  </TagGroup>\n);",
+          "template": [
+            "const LightMode = () => (\n  <TagGroup",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Categories\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "gap",
+              "text": " gap=\"md\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "gap",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <>\n      <Tag>Frontend</Tag>\n      <Tag>Backend</Tag>\n      <Tag>Design</Tag>\n    </>",
+              "space": "\n    "
+            },
+            "\n  </TagGroup>\n);"
+          ]
+        },
+        "components-taggroup--dark-mode": {
+          "id": "components-taggroup--dark-mode",
+          "name": "Dark Mode",
+          "snippet": "const DarkMode = () => (\n  <TagGroup aria-label=\"Categories\" gap=\"md\">\n    <>\n      <Tag>Frontend</Tag>\n      <Tag>Backend</Tag>\n      <Tag>Design</Tag>\n    </>\n  </TagGroup>\n);",
+          "template": [
+            "const DarkMode = () => (\n  <TagGroup",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Categories\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "gap",
+              "text": " gap=\"md\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "gap",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <>\n      <Tag>Frontend</Tag>\n      <Tag>Backend</Tag>\n      <Tag>Design</Tag>\n    </>",
+              "space": "\n    "
+            },
+            "\n  </TagGroup>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,61 @@
+{
+  "components": {
+    "components-popover": {
+      "id": "components-popover",
+      "name": "Popover",
+      "path": "./src/components/Popover/stories/Popover.stories.tsx",
+      "import": "import { Button, CheckboxGroup, FlexLayout, FormField, Popover, TextInput } from 'ui-components';",
+      "stories": {
+        "components-popover--default": {
+          "id": "components-popover--default",
+          "name": "Default",
+          "snippet": "const Default = () => <ProjectFilters />;",
+          "template": [
+            "const Default = () => <ProjectFilters />;"
+          ]
+        },
+        "components-popover--controlled": {
+          "id": "components-popover--controlled",
+          "name": "Controlled",
+          "snippet": "const Controlled = () => <RenameProject />;",
+          "template": [
+            "const Controlled = () => <RenameProject />;"
+          ]
+        },
+        "components-popover--static-content": {
+          "id": "components-popover--static-content",
+          "name": "Static Content",
+          "snippet": "const StaticContent = () => (\n  <Popover\n    trigger={(props) => <Button {...props}>Activity</Button>}\n    content={() => 'No recent updates.'}\n  />\n);",
+          "template": [
+            "const StaticContent = () => (\n  <Popover",
+            {
+              "kind": "attr",
+              "arg": "trigger",
+              "text": "\n    trigger={(props) => <Button {...props}>Activity</Button>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "content",
+              "text": "\n    content={() => 'No recent updates.'}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "trigger",
+                "content"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

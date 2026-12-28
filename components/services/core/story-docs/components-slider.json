@@ -1,0 +1,606 @@
+{
+  "components": {
+    "components-slider": {
+      "id": "components-slider",
+      "name": "Slider",
+      "path": "./src/components/Slider/stories/Slider.stories.tsx",
+      "import": "import { ExampleMatrix, FormField, MultiThumbSlider, Slider } from 'ui-components';",
+      "stories": {
+        "components-slider--showcase": {
+          "id": "components-slider--showcase",
+          "name": "Orientations and sizes",
+          "snippet": "const Showcase = () => (\n  <ExampleMatrix\n    label=\"Slider comparison\"\n    rowHeading=\"Orientation\"\n    rows={['horizontal', 'vertical'] as const}\n    columns={sizes}\n    cell={(orientation, size) => (\n      <div style={{ minWidth: '9rem', minHeight: orientation === 'vertical' ? '10rem' : undefined }}>\n        <SliderField size={size} orientation={orientation} defaultValue={40} showValueLabel title={() => 'Volume'} />\n      </div>\n    )}\n  />\n);",
+          "template": [
+            "const Showcase = () => (\n  <ExampleMatrix\n    label=\"Slider comparison\"\n    rowHeading=\"Orientation\"\n    rows={['horizontal', 'vertical'] as const}\n    columns={sizes}\n    cell={(orientation, size) => (\n      <div style={{ minWidth: '9rem', minHeight: orientation === 'vertical' ? '10rem' : undefined }}>\n        <SliderField size={size} orientation={orientation} defaultValue={40} showValueLabel title={() => 'Volume'} />\n      </div>\n    )}\n  />\n);"
+          ]
+        },
+        "components-slider--default": {
+          "id": "components-slider--default",
+          "name": "Default",
+          "snippet": "const Default = () => <SliderField\n  defaultValue={50}\n  aria-label=\"Volume\"\n  showValueLabel\n  title={() => label}\n/>;",
+          "template": [
+            "const Default = () => <SliderField",
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n  defaultValue={50}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Volume\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "showValueLabel",
+              "text": "\n  showValueLabel",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "defaultValue",
+                "aria-label",
+                "showValueLabel"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n  title={() => label}\n/>;"
+          ]
+        },
+        "components-slider--with-value-label": {
+          "id": "components-slider--with-value-label",
+          "name": "With value label",
+          "snippet": "const WithValueLabel = () => <SliderField\n  defaultValue={75}\n  aria-label=\"Brightness\"\n  showValueLabel\n  formatValue={(v: number) => `${v}%`}\n  title={() => label}\n/>;",
+          "template": [
+            "const WithValueLabel = () => <SliderField",
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n  defaultValue={75}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Brightness\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "showValueLabel",
+              "text": "\n  showValueLabel",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "formatValue",
+              "text": "\n  formatValue={(v: number) => `${v}%`}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "defaultValue",
+                "aria-label",
+                "showValueLabel",
+                "formatValue"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n  title={() => label}\n/>;"
+          ]
+        },
+        "components-slider--fractional-steps": {
+          "id": "components-slider--fractional-steps",
+          "name": "Fractional Steps",
+          "snippet": "const FractionalSteps = () => <SliderField\n  defaultValue={0}\n  aria-label=\"Fine adjustment\"\n  min={-0.25}\n  max={0.5}\n  step={0.1}\n  showValueLabel\n  title={() => label}\n/>;",
+          "template": [
+            "const FractionalSteps = () => <SliderField",
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n  defaultValue={0}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Fine adjustment\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "min",
+              "text": "\n  min={-0.25}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": "\n  max={0.5}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "step",
+              "text": "\n  step={0.1}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "showValueLabel",
+              "text": "\n  showValueLabel",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "defaultValue",
+                "aria-label",
+                "min",
+                "max",
+                "step",
+                "showValueLabel"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n  title={() => label}\n/>;"
+          ]
+        },
+        "components-slider--with-marks": {
+          "id": "components-slider--with-marks",
+          "name": "With marks",
+          "snippet": "const WithMarks = () => <SliderField\n  defaultValue={50}\n  aria-label=\"Opacity\"\n  min={0}\n  max={100}\n  step={25}\n  showValueLabel\n  formatValue={(v: number) => `${v}%`}\n  marks={[\n    { value: 0, label: () => '0%' },\n    { value: 25, label: () => '25%' },\n    { value: 50, label: () => '50%' },\n    { value: 75, label: () => '75%' },\n    { value: 100, label: () => '100%' },\n  ]}\n  title={() => label}\n/>;",
+          "template": [
+            "const WithMarks = () => <SliderField",
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n  defaultValue={50}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Opacity\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "min",
+              "text": "\n  min={0}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": "\n  max={100}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "step",
+              "text": "\n  step={25}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "showValueLabel",
+              "text": "\n  showValueLabel",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "formatValue",
+              "text": "\n  formatValue={(v: number) => `${v}%`}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "marks",
+              "text": "\n  marks={[\n    { value: 0, label: () => '0%' },\n    { value: 25, label: () => '25%' },\n    { value: 50, label: () => '50%' },\n    { value: 75, label: () => '75%' },\n    { value: 100, label: () => '100%' },\n  ]}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "defaultValue",
+                "aria-label",
+                "min",
+                "max",
+                "step",
+                "showValueLabel",
+                "formatValue",
+                "marks"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n  title={() => label}\n/>;"
+          ]
+        },
+        "components-slider--small": {
+          "id": "components-slider--small",
+          "name": "Small",
+          "snippet": "const Small = () => <SliderField\n  defaultValue={30}\n  aria-label=\"Small slider\"\n  size=\"sm\"\n  title={() => label}\n/>;",
+          "template": [
+            "const Small = () => <SliderField",
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n  defaultValue={30}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Small slider\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n  size=\"sm\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "defaultValue",
+                "aria-label",
+                "size"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n  title={() => label}\n/>;"
+          ]
+        },
+        "components-slider--large": {
+          "id": "components-slider--large",
+          "name": "Large",
+          "snippet": "const Large = () => <SliderField\n  defaultValue={70}\n  aria-label=\"Large slider\"\n  size=\"lg\"\n  title={() => label}\n/>;",
+          "template": [
+            "const Large = () => <SliderField",
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n  defaultValue={70}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Large slider\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n  size=\"lg\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "defaultValue",
+                "aria-label",
+                "size"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n  title={() => label}\n/>;"
+          ]
+        },
+        "components-slider--disabled": {
+          "id": "components-slider--disabled",
+          "name": "Disabled",
+          "snippet": "const Disabled = () => <SliderField\n  defaultValue={60}\n  aria-label=\"Disabled\"\n  disabled\n  title={() => label}\n/>;",
+          "template": [
+            "const Disabled = () => <SliderField",
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n  defaultValue={60}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Disabled\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n  disabled",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "defaultValue",
+                "aria-label",
+                "disabled"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n  title={() => label}\n/>;"
+          ]
+        },
+        "components-slider--css-direction": {
+          "id": "components-slider--css-direction",
+          "name": "Css Direction",
+          "snippet": "const CssDirection = () => (\n  <div dir=\"ltr\" style={{ display: 'grid', gap: '1.5rem', maxWidth: 400 }}>\n    <SliderField\n      title={() => 'CSS RTL over HTML LTR'}\n      defaultValue={25}\n      style={{ direction: 'rtl' }}\n      marks={[\n        { value: 0, label: () => '0' },\n        { value: 25, label: () => '25' },\n        { value: 100, label: () => '100' },\n      ]}\n      showValueLabel\n    />\n    <div dir=\"rtl\">\n      <SliderField\n        title={() => 'CSS LTR over HTML RTL'}\n        defaultValue={25}\n        style={{ direction: 'ltr' }}\n        marks={[\n          { value: 0, label: () => '0' },\n          { value: 25, label: () => '25' },\n          { value: 100, label: () => '100' },\n        ]}\n        showValueLabel\n      />\n    </div>\n  </div>\n);",
+          "template": [
+            "const CssDirection = () => (\n  <div dir=\"ltr\" style={{ display: 'grid', gap: '1.5rem', maxWidth: 400 }}>\n    <SliderField\n      title={() => 'CSS RTL over HTML LTR'}\n      defaultValue={25}\n      style={{ direction: 'rtl' }}\n      marks={[\n        { value: 0, label: () => '0' },\n        { value: 25, label: () => '25' },\n        { value: 100, label: () => '100' },\n      ]}\n      showValueLabel\n    />\n    <div dir=\"rtl\">\n      <SliderField\n        title={() => 'CSS LTR over HTML RTL'}\n        defaultValue={25}\n        style={{ direction: 'ltr' }}\n        marks={[\n          { value: 0, label: () => '0' },\n          { value: 25, label: () => '25' },\n          { value: 100, label: () => '100' },\n        ]}\n        showValueLabel\n      />\n    </div>\n  </div>\n);"
+          ],
+          "description": "Native travel, logical fill and centered marks share the wrapper's CSS direction."
+        },
+        "components-slider--vertical-ancestor": {
+          "id": "components-slider--vertical-ancestor",
+          "name": "Vertical Ancestor",
+          "snippet": "const VerticalAncestor = () => (\n  <div style={{ writingMode: 'vertical-rl', direction: 'rtl', padding: '2rem' }}>\n    <div style={{ display: 'grid', gap: '2rem', width: 280 }}>\n      <SliderField\n        title={() => 'Horizontal volume'}\n        defaultValue={25}\n        showValueLabel\n        marks={[\n          { value: 0, label: () => 'Quiet' },\n          { value: 100, label: () => 'Loud' },\n        ]}\n      />\n      <RangeField title={() => 'Horizontal range'} defaultMinValue={25} defaultMaxValue={75} showValueLabel />\n      <SliderField title={() => 'Vertical volume'} orientation=\"vertical\" defaultValue={25} showValueLabel />\n    </div>\n  </div>\n);",
+          "template": [
+            "const VerticalAncestor = () => (\n  <div style={{ writingMode: 'vertical-rl', direction: 'rtl', padding: '2rem' }}>\n    <div style={{ display: 'grid', gap: '2rem', width: 280 }}>\n      <SliderField\n        title={() => 'Horizontal volume'}\n        defaultValue={25}\n        showValueLabel\n        marks={[\n          { value: 0, label: () => 'Quiet' },\n          { value: 100, label: () => 'Loud' },\n        ]}\n      />\n      <RangeField title={() => 'Horizontal range'} defaultMinValue={25} defaultMaxValue={75} showValueLabel />\n      <SliderField title={() => 'Vertical volume'} orientation=\"vertical\" defaultValue={25} showValueLabel />\n    </div>\n  </div>\n);"
+          ],
+          "description": "The selected native axis and decoration stay aligned inside vertical text flow."
+        },
+        "components-slider--uncontrolled": {
+          "id": "components-slider--uncontrolled",
+          "name": "Uncontrolled",
+          "snippet": "const Uncontrolled = () => <SliderField defaultValue={30} title={() => 'Volume (uncontrolled)'} showValueLabel />;",
+          "template": [
+            "const Uncontrolled = () => <SliderField defaultValue={30} title={() => 'Volume (uncontrolled)'} showValueLabel />;"
+          ],
+          "description": "Uncontrolled slider — no `value` or `onChange` props.\n`defaultValue` sets the initial thumb position; the value label updates on interaction."
+        },
+        "components-slider--minimum-default": {
+          "id": "components-slider--minimum-default",
+          "name": "Omitted defaultValue (starts at min)",
+          "snippet": "const MinimumDefault = () => <SliderField min={20} max={80} title={() => 'Volume'} showValueLabel />;",
+          "template": [
+            "const MinimumDefault = () => <SliderField min={20} max={80} title={() => 'Volume'} showValueLabel />;"
+          ],
+          "description": "The styled composition uses its minimum as the initial uncontrolled value."
+        },
+        "components-slider--range-slider-uncontrolled": {
+          "id": "components-slider--range-slider-uncontrolled",
+          "name": "Range Slider (uncontrolled)",
+          "snippet": "const RangeSliderUncontrolled = () => (\n  <div style={{ maxWidth: 400 }}>\n    <RangeField\n      defaultMinValue={25}\n      defaultMaxValue={75}\n      title={() => 'Price range (uncontrolled)'}\n      showValueLabel\n      formatValue={(v) => `$${v}`}\n    />\n  </div>\n);",
+          "template": [
+            "const RangeSliderUncontrolled = () => (\n  <div style={{ maxWidth: 400 }}>\n    <RangeField\n      defaultMinValue={25}\n      defaultMaxValue={75}\n      title={() => 'Price range (uncontrolled)'}\n      showValueLabel\n      formatValue={(v) => `$${v}`}\n    />\n  </div>\n);"
+          ],
+          "description": "Uncontrolled range slider — no `minValue`/`maxValue` or `onChange` props.\n`defaultMinValue`/`defaultMaxValue` set initial positions; both labels update on interaction."
+        },
+        "components-slider--range-slider": {
+          "id": "components-slider--range-slider",
+          "name": "Range Slider (MultiThumb)",
+          "snippet": "const RangeSlider = () => (\n  <div style={{ maxWidth: 400 }}>\n    <RangeField\n      min={0}\n      max={100}\n      defaultMinValue={25}\n      defaultMaxValue={75}\n      title={() => 'Price range'}\n      showValueLabel\n      formatValue={(v) => `$${v}`}\n    />\n  </div>\n);",
+          "template": [
+            "const RangeSlider = () => (\n  <div style={{ maxWidth: 400 }}>\n    <RangeField\n      min={0}\n      max={100}\n      defaultMinValue={25}\n      defaultMaxValue={75}\n      title={() => 'Price range'}\n      showValueLabel\n      formatValue={(v) => `$${v}`}\n    />\n  </div>\n);"
+          ]
+        },
+        "components-slider--decimal-precision": {
+          "id": "components-slider--decimal-precision",
+          "name": "Decimal precision and ties",
+          "snippet": "const DecimalPrecision = () => (\n  <div style={{ display: 'grid', gap: '1.5rem', maxWidth: 400 }}>\n    <SliderField\n      min={1000}\n      max={1000.3}\n      step={0.1}\n      defaultValue={1000.05}\n      title={() => 'Single value at a decimal tie'}\n      showValueLabel\n      formatValue={(value) => `$${value}`}\n    />\n    <RangeField\n      min={1000}\n      max={1000.3}\n      step={0.1}\n      defaultMinValue={1000.05}\n      defaultMaxValue={1000.25}\n      title={() => 'Range values at decimal ties'}\n      showValueLabel\n      formatValue={(value) => `$${value}`}\n    />\n  </div>\n);",
+          "template": [
+            "const DecimalPrecision = () => (\n  <div style={{ display: 'grid', gap: '1.5rem', maxWidth: 400 }}>\n    <SliderField\n      min={1000}\n      max={1000.3}\n      step={0.1}\n      defaultValue={1000.05}\n      title={() => 'Single value at a decimal tie'}\n      showValueLabel\n      formatValue={(value) => `$${value}`}\n    />\n    <RangeField\n      min={1000}\n      max={1000.3}\n      step={0.1}\n      defaultMinValue={1000.05}\n      defaultMaxValue={1000.25}\n      title={() => 'Range values at decimal ties'}\n      showValueLabel\n      formatValue={(value) => `$${value}`}\n    />\n  </div>\n);"
+          ]
+        },
+        "components-slider--range-slider-disabled": {
+          "id": "components-slider--range-slider-disabled",
+          "name": "Range Slider (disabled)",
+          "snippet": "const RangeSliderDisabled = () => (\n  <div style={{ maxWidth: 400 }}>\n    <RangeField\n      min={0}\n      max={100}\n      defaultMinValue={20}\n      defaultMaxValue={80}\n      disabled\n      title={() => 'Disabled range'}\n      showValueLabel\n    />\n  </div>\n);",
+          "template": [
+            "const RangeSliderDisabled = () => (\n  <div style={{ maxWidth: 400 }}>\n    <RangeField\n      min={0}\n      max={100}\n      defaultMinValue={20}\n      defaultMaxValue={80}\n      disabled\n      title={() => 'Disabled range'}\n      showValueLabel\n    />\n  </div>\n);"
+          ]
+        },
+        "components-slider--light-and-dark-side-by-side": {
+          "id": "components-slider--light-and-dark-side-by-side",
+          "name": "Light & Dark (side by side)",
+          "snippet": "const LightAndDarkSideBySide = () => (\n  <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', minHeight: '100vh' }}>\n    <div\n      data-theme=\"light\"\n      style={{\n        display: 'flex',\n        flexDirection: 'column',\n        gap: '1.5rem',\n        padding: '2rem',\n        background: 'var(--ui-color-background)',\n      }}\n    >\n      <p\n        style={{\n          color: 'var(--ui-color-text-secondary)',\n          fontSize: '0.75rem',\n          fontWeight: 600,\n          textTransform: 'uppercase',\n          letterSpacing: '0.05em',\n          margin: 0,\n        }}\n      >\n        Light Mode\n      </p>\n      <SliderField defaultValue={50} title={() => 'Volume'} showValueLabel />\n      <SliderField\n        defaultValue={75}\n        title={() => 'Brightness'}\n        showValueLabel\n        formatValue={(v) => `${v}%`}\n        size=\"sm\"\n      />\n      <SliderField defaultValue={30} title={() => 'Large'} size=\"lg\" />\n      <SliderField defaultValue={60} title={() => 'Disabled'} disabled />\n      <RangeField min={0} max={100} defaultMinValue={25} defaultMaxValue={75} title={() => 'Range'} showValueLabel />\n    </div>\n    <div\n      data-theme=\"dark\"\n      style={{\n        display: 'flex',\n        flexDirection: 'column',\n        gap: '1.5rem',\n        padding: '2rem',\n        background: 'var(--ui-color-background)',\n      }}\n    >\n      <p\n        style={{\n          color: 'var(--ui-color-text-secondary)',\n          fontSize: '0.75rem',\n          fontWeight: 600,\n          textTransform: 'uppercase',\n          letterSpacing: '0.05em',\n          margin: 0,\n        }}\n      >\n        Dark Mode\n      </p>\n      <SliderField defaultValue={50} title={() => 'Volume'} showValueLabel />\n      <SliderField\n        defaultValue={75}\n        title={() => 'Brightness'}\n        showValueLabel\n        formatValue={(v) => `${v}%`}\n        size=\"sm\"\n      />\n      <SliderField defaultValue={30} title={() => 'Large'} size=\"lg\" />\n      <SliderField defaultValue={60} title={() => 'Disabled'} disabled />\n      <RangeField min={0} max={100} defaultMinValue={25} defaultMaxValue={75} title={() => 'Range'} showValueLabel />\n    </div>\n  </div>\n);",
+          "template": [
+            "const LightAndDarkSideBySide = () => (\n  <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', minHeight: '100vh' }}>\n    <div\n      data-theme=\"light\"\n      style={{\n        display: 'flex',\n        flexDirection: 'column',\n        gap: '1.5rem',\n        padding: '2rem',\n        background: 'var(--ui-color-background)',\n      }}\n    >\n      <p\n        style={{\n          color: 'var(--ui-color-text-secondary)',\n          fontSize: '0.75rem',\n          fontWeight: 600,\n          textTransform: 'uppercase',\n          letterSpacing: '0.05em',\n          margin: 0,\n        }}\n      >\n        Light Mode\n      </p>\n      <SliderField defaultValue={50} title={() => 'Volume'} showValueLabel />\n      <SliderField\n        defaultValue={75}\n        title={() => 'Brightness'}\n        showValueLabel\n        formatValue={(v) => `${v}%`}\n        size=\"sm\"\n      />\n      <SliderField defaultValue={30} title={() => 'Large'} size=\"lg\" />\n      <SliderField defaultValue={60} title={() => 'Disabled'} disabled />\n      <RangeField min={0} max={100} defaultMinValue={25} defaultMaxValue={75} title={() => 'Range'} showValueLabel />\n    </div>\n    <div\n      data-theme=\"dark\"\n      style={{\n        display: 'flex',\n        flexDirection: 'column',\n        gap: '1.5rem',\n        padding: '2rem',\n        background: 'var(--ui-color-background)',\n      }}\n    >\n      <p\n        style={{\n          color: 'var(--ui-color-text-secondary)',\n          fontSize: '0.75rem',\n          fontWeight: 600,\n          textTransform: 'uppercase',\n          letterSpacing: '0.05em',\n          margin: 0,\n        }}\n      >\n        Dark Mode\n      </p>\n      <SliderField defaultValue={50} title={() => 'Volume'} showValueLabel />\n      <SliderField\n        defaultValue={75}\n        title={() => 'Brightness'}\n        showValueLabel\n        formatValue={(v) => `${v}%`}\n        size=\"sm\"\n      />\n      <SliderField defaultValue={30} title={() => 'Large'} size=\"lg\" />\n      <SliderField defaultValue={60} title={() => 'Disabled'} disabled />\n      <RangeField min={0} max={100} defaultMinValue={25} defaultMaxValue={75} title={() => 'Range'} showValueLabel />\n    </div>\n  </div>\n);"
+          ]
+        },
+        "components-slider--light-mode": {
+          "id": "components-slider--light-mode",
+          "name": "Light Mode",
+          "snippet": "const LightMode = () => <SliderField\n  defaultValue={50}\n  aria-label=\"Volume\"\n  showValueLabel\n  title={() => label}\n/>;",
+          "template": [
+            "const LightMode = () => <SliderField",
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n  defaultValue={50}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Volume\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "showValueLabel",
+              "text": "\n  showValueLabel",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "defaultValue",
+                "aria-label",
+                "showValueLabel"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n  title={() => label}\n/>;"
+          ]
+        },
+        "components-slider--dark-mode": {
+          "id": "components-slider--dark-mode",
+          "name": "Dark Mode",
+          "snippet": "const DarkMode = () => <SliderField\n  defaultValue={50}\n  aria-label=\"Volume\"\n  showValueLabel\n  title={() => label}\n/>;",
+          "template": [
+            "const DarkMode = () => <SliderField",
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n  defaultValue={50}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Volume\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "showValueLabel",
+              "text": "\n  showValueLabel",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "defaultValue",
+                "aria-label",
+                "showValueLabel"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n  title={() => label}\n/>;"
+          ]
+        },
+        "components-slider--vertical-with-marks": {
+          "id": "components-slider--vertical-with-marks",
+          "name": "Vertical With Marks",
+          "snippet": "const VerticalWithMarks = () => <SliderField\n  defaultValue={25}\n  aria-label=\"Volume\"\n  value={undefined}\n  orientation=\"vertical\"\n  showValueLabel\n  step={25}\n  marks={[\n    { value: 0, label: () => 'Quiet' },\n    { value: 50, label: () => 'Medium' },\n    { value: 100, label: () => 'Loud' },\n  ]}\n  title={() => label}\n/>;",
+          "template": [
+            "const VerticalWithMarks = () => <SliderField",
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n  defaultValue={25}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Volume\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n  value={undefined}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "orientation",
+              "text": "\n  orientation=\"vertical\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "showValueLabel",
+              "text": "\n  showValueLabel",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "step",
+              "text": "\n  step={25}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "marks",
+              "text": "\n  marks={[\n    { value: 0, label: () => 'Quiet' },\n    { value: 50, label: () => 'Medium' },\n    { value: 100, label: () => 'Loud' },\n  ]}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "defaultValue",
+                "aria-label",
+                "value",
+                "orientation",
+                "showValueLabel",
+                "step",
+                "marks"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n  title={() => label}\n/>;"
+          ],
+          "description": "Rotated native range: bottom-to-top pointer travel, Up/Right increase, Down/Left decrease, and Home/End endpoints."
+        },
+        "components-slider--independent-ranges": {
+          "id": "components-slider--independent-ranges",
+          "name": "Independent Ranges",
+          "snippet": "const IndependentRanges = () => (\n  <div style={{ display: 'grid', gap: '1.5rem', maxWidth: 400 }}>\n    <RangeField\n      title={() => 'Price range'}\n      defaultMinValue={20}\n      defaultMaxValue={80}\n      showValueLabel\n      formatValue={(value) => `$${value}`}\n    />\n    <RangeField\n      title={() => 'Delivery window'}\n      minLabel=\"Earliest\"\n      maxLabel=\"Latest\"\n      defaultMinValue={10}\n      defaultMaxValue={90}\n      showValueLabel\n    />\n  </div>\n);",
+          "template": [
+            "const IndependentRanges = () => (\n  <div style={{ display: 'grid', gap: '1.5rem', maxWidth: 400 }}>\n    <RangeField\n      title={() => 'Price range'}\n      defaultMinValue={20}\n      defaultMaxValue={80}\n      showValueLabel\n      formatValue={(value) => `$${value}`}\n    />\n    <RangeField\n      title={() => 'Delivery window'}\n      minLabel=\"Earliest\"\n      maxLabel=\"Latest\"\n      defaultMinValue={10}\n      defaultMaxValue={90}\n      showValueLabel\n    />\n  </div>\n);"
+          ]
+        },
+        "components-slider--large-finite-ranges": {
+          "id": "components-slider--large-finite-ranges",
+          "name": "Large Finite Ranges",
+          "snippet": "const LargeFiniteRanges = () => (\n  <div style={{ display: 'grid', gap: '1.5rem', maxWidth: 400, paddingInline: '2rem' }}>\n    <SliderField\n      title={() => 'Magnitude'}\n      min={-1e308}\n      max={1e308}\n      step={1e308}\n      defaultValue={0}\n      showValueLabel\n      formatValue={(value) => value.toExponential()}\n      marks={[\n        { value: -1e308, label: () => 'Minimum' },\n        { value: 0, label: () => 'Zero' },\n        { value: 1e308, label: () => 'Maximum' },\n      ]}\n    />\n    <RangeField\n      title={() => 'Magnitude interval'}\n      min={-1e308}\n      max={1e308}\n      step={1e308}\n      defaultMinValue={-1e308}\n      defaultMaxValue={-1e308}\n      showValueLabel\n      formatValue={(value) => value.toExponential()}\n    />\n  </div>\n);",
+          "template": [
+            "const LargeFiniteRanges = () => (\n  <div style={{ display: 'grid', gap: '1.5rem', maxWidth: 400, paddingInline: '2rem' }}>\n    <SliderField\n      title={() => 'Magnitude'}\n      min={-1e308}\n      max={1e308}\n      step={1e308}\n      defaultValue={0}\n      showValueLabel\n      formatValue={(value) => value.toExponential()}\n      marks={[\n        { value: -1e308, label: () => 'Minimum' },\n        { value: 0, label: () => 'Zero' },\n        { value: 1e308, label: () => 'Maximum' },\n      ]}\n    />\n    <RangeField\n      title={() => 'Magnitude interval'}\n      min={-1e308}\n      max={1e308}\n      step={1e308}\n      defaultMinValue={-1e308}\n      defaultMaxValue={-1e308}\n      showValueLabel\n      formatValue={(value) => value.toExponential()}\n    />\n  </div>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

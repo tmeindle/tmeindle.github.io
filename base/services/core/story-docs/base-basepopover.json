@@ -1,0 +1,53 @@
+{
+  "components": {
+    "base-basepopover": {
+      "id": "base-basepopover",
+      "name": "BasePopover",
+      "path": "./src/components/BasePopover/stories/BasePopover.stories.tsx",
+      "import": "import { BasePopover } from 'ui-base';",
+      "stories": {
+        "base-basepopover--default": {
+          "id": "base-basepopover--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <BasePopover\n    trigger={(props) => (\n      <button type=\"button\" {...props}>\n        Project settings\n      </button>\n    )}\n    content={({ close }) => (\n      <>\n        <label>\n          <input type=\"checkbox\" /> Show archived projects\n        </label>\n        <button type=\"button\" onClick={close}>\n          Done\n        </button>\n      </>\n    )}\n  />\n);",
+          "template": [
+            "const Default = () => (\n  <BasePopover",
+            {
+              "kind": "attr",
+              "arg": "trigger",
+              "text": "\n    trigger={(props) => (\n      <button type=\"button\" {...props}>\n        Project settings\n      </button>\n    )}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "content",
+              "text": "\n    content={({ close }) => (\n      <>\n        <label>\n          <input type=\"checkbox\" /> Show archived projects\n        </label>\n        <button type=\"button\" onClick={close}>\n          Done\n        </button>\n      </>\n    )}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "trigger",
+                "content"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "base-basepopover--controlled": {
+          "id": "base-basepopover--controlled",
+          "name": "Controlled",
+          "snippet": "const Controlled = () => <RenameProject />;",
+          "template": [
+            "const Controlled = () => <RenameProject />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

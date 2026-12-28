@@ -1,0 +1,104 @@
+{
+  "components": {
+    "base-basetoolbar": {
+      "id": "base-basetoolbar",
+      "name": "BaseToolbar",
+      "path": "./src/components/BaseToolbar/stories/BaseToolbar.stories.tsx",
+      "import": "import { BaseToolbar } from 'ui-base';",
+      "stories": {
+        "base-basetoolbar--default": {
+          "id": "base-basetoolbar--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <BaseToolbar aria-label=\"Formatting toolbar\">\n    <>\n      <button type=\"button\">Bold</button>\n      <button type=\"button\">Italic</button>\n      <button type=\"button\">Underline</button>\n    </>\n  </BaseToolbar>\n);",
+          "template": [
+            "const Default = () => (\n  <BaseToolbar",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Formatting toolbar\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <>\n      <button type=\"button\">Bold</button>\n      <button type=\"button\">Italic</button>\n      <button type=\"button\">Underline</button>\n    </>",
+              "space": "\n    "
+            },
+            "\n  </BaseToolbar>\n);"
+          ]
+        },
+        "base-basetoolbar--vertical": {
+          "id": "base-basetoolbar--vertical",
+          "name": "Vertical",
+          "snippet": "const Vertical = () => (\n  <BaseToolbar orientation=\"vertical\" aria-label=\"Vertical toolbar\">\n    <>\n      <button type=\"button\">Move up</button>\n      <button type=\"button\">Move down</button>\n      <button type=\"button\">Duplicate</button>\n    </>\n  </BaseToolbar>\n);",
+          "template": [
+            "const Vertical = () => (\n  <BaseToolbar",
+            {
+              "kind": "attr",
+              "arg": "orientation",
+              "text": " orientation=\"vertical\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Vertical toolbar\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "orientation",
+                "aria-label",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <>\n      <button type=\"button\">Move up</button>\n      <button type=\"button\">Move down</button>\n      <button type=\"button\">Duplicate</button>\n    </>",
+              "space": "\n    "
+            },
+            "\n  </BaseToolbar>\n);"
+          ]
+        },
+        "base-basetoolbar--external-availability": {
+          "id": "base-basetoolbar--external-availability",
+          "name": "External Availability",
+          "snippet": "const ExternalAvailability = () => <ExternalAvailabilityExample />;",
+          "template": [
+            "const ExternalAvailability = () => <ExternalAvailabilityExample />;"
+          ],
+          "description": "An external stylesheet change commits the matching availability revision."
+        },
+        "base-basetoolbar--preference-availability": {
+          "id": "base-basetoolbar--preference-availability",
+          "name": "Preference Availability",
+          "snippet": "const PreferenceAvailability = () => <PreferenceAvailabilityExample />;",
+          "template": [
+            "const PreferenceAvailability = () => <PreferenceAvailabilityExample />;"
+          ],
+          "description": "The preview controls follow the browser's reduced-motion preference."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

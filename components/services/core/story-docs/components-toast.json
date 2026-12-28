@@ -1,0 +1,226 @@
+{
+  "components": {
+    "components-toast": {
+      "id": "components-toast",
+      "name": "ToastRegion",
+      "path": "./src/components/Toast/stories/Toast.stories.tsx",
+      "import": "import {\n  BaseToast,\n  BaseToastRegion,\n  Button,\n  Example,\n  FlexLayout,\n  ToastRegion,\n  ToggleButton,\n  ToggleGroup,\n} from 'ui-components';",
+      "stories": {
+        "components-toast--all-variants": {
+          "id": "components-toast--all-variants",
+          "name": "All variants",
+          "snippet": "const AllVariants = () => <AllToastVariants defaultDuration={0} />;",
+          "template": [
+            "const AllVariants = () => <AllToastVariants",
+            {
+              "kind": "attr",
+              "arg": "defaultDuration",
+              "text": " defaultDuration={0}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "defaultDuration"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "All four semantic variants. Each button fires the corresponding `toast.*()` call.\nHover or focus within the stack to expand it."
+        },
+        "components-toast--success-status": {
+          "id": "components-toast--success-status",
+          "name": "Success (polite / status)",
+          "snippet": "const SuccessStatus = () => <ToastSuccessStatusDemo />;",
+          "template": [
+            "const SuccessStatus = () => <ToastSuccessStatusDemo",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "`toast.success` uses `role=\"status\"` to request polite delivery at a convenient pause."
+        },
+        "components-toast--error-alert": {
+          "id": "components-toast--error-alert",
+          "name": "Error (assertive / alert)",
+          "snippet": "const ErrorAlert = () => <ToastErrorAlertDemo />;",
+          "template": [
+            "const ErrorAlert = () => <ToastErrorAlertDemo",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "`toast.error` uses `role=\"alert\"` to request higher priority for urgent messages."
+        },
+        "components-toast--with-action": {
+          "id": "components-toast--with-action",
+          "name": "With action button",
+          "snippet": "const WithAction = () => <ToastActionDemo />;",
+          "template": [
+            "const WithAction = () => <ToastActionDemo",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "Toasts with an action button — e.g. \"Undo\" after a destructive action."
+        },
+        "components-toast--persistent": {
+          "id": "components-toast--persistent",
+          "name": "Persistent (no auto-dismiss)",
+          "snippet": "const Persistent = () => <ToastPersistentDemo />;",
+          "template": [
+            "const Persistent = () => <ToastPersistentDemo",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "Persistent toast (`duration: 0`) — must be dismissed manually."
+        },
+        "components-toast--stack-behaviour": {
+          "id": "components-toast--stack-behaviour",
+          "name": "Stack — collapse / expand",
+          "snippet": "const StackBehaviour = () => <ToastStackBehaviourDemo />;",
+          "template": [
+            "const StackBehaviour = () => <ToastStackBehaviourDemo",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "Stack multiple toasts to demonstrate the Sonner-like collapse/expand behaviour.\nHover or tab into the region to expand."
+        },
+        "components-toast--long-queue": {
+          "id": "components-toast--long-queue",
+          "name": "Long queue with scrolling",
+          "snippet": "const LongQueue = () => <LongToastQueueDemo />;",
+          "template": [
+            "const LongQueue = () => <LongToastQueueDemo",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "A persistent queue that exceeds the viewport; hover or Tab into it, then scroll or use Tab/Shift+Tab."
+        },
+        "components-toast--positions": {
+          "id": "components-toast--positions",
+          "name": "All positions",
+          "snippet": "const Positions = () => <ToastPositionsDemo />;",
+          "template": [
+            "const Positions = () => <ToastPositionsDemo",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "Demonstrates all six position variants using one region. Choosing a\nposition moves the existing stack and adds one notification there."
+        },
+        "components-toast--short-duration": {
+          "id": "components-toast--short-duration",
+          "name": "Short duration (1.5 s)",
+          "snippet": "const ShortDuration = () => <ToastShortDurationDemo />;",
+          "template": [
+            "const ShortDuration = () => <ToastShortDurationDemo",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "Quick duration — shows very briefly to demonstrate timing."
+        },
+        "components-toast--programmatic-dismiss": {
+          "id": "components-toast--programmatic-dismiss",
+          "name": "Programmatic dismiss",
+          "snippet": "const ProgrammaticDismiss = () => <ToastProgrammaticDismissDemo />;",
+          "template": [
+            "const ProgrammaticDismiss = () => <ToastProgrammaticDismissDemo",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "Programmatic dismiss — fire a toast and dismiss it with its returned ID."
+        },
+        "components-toast--base-toast-region-usage": {
+          "id": "components-toast--base-toast-region-usage",
+          "name": "BaseToastRegion (unstyled)",
+          "snippet": "const BaseToastRegionUsage = () => <ToastBaseToastRegionUsageDemo />;",
+          "template": [
+            "const BaseToastRegionUsage = () => <ToastBaseToastRegionUsageDemo />;"
+          ],
+          "description": "Supply `BaseToastRegion` with the newest toast first. Prepend each item\nso the first pending toast of each priority supplies the live update."
+        },
+        "components-toast--light-mode": {
+          "id": "components-toast--light-mode",
+          "name": "Light Mode",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected render to be an arrow function or function expression\nsrc/components/Toast/stories/Toast.stories.tsx: (371:10)\n> 371 |   render: AllVariants.render,\n      |           ^"
+          }
+        },
+        "components-toast--dark-mode": {
+          "id": "components-toast--dark-mode",
+          "name": "Dark Mode",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected render to be an arrow function or function expression\nsrc/components/Toast/stories/Toast.stories.tsx: (386:10)\n> 386 |   render: AllVariants.render,\n      |           ^"
+          }
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

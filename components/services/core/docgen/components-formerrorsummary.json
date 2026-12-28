@@ -1,0 +1,304 @@
+{
+  "components": {
+    "components-formerrorsummary": {
+      "id": "components-formerrorsummary",
+      "path": "./src/components/FormErrorSummary/stories/FormErrorSummary.stories.tsx",
+      "name": "FormErrorSummary",
+      "description": "A themed list of validation errors with actions that focus their fields.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "FormErrorSummary",
+        "exportName": "FormErrorSummary",
+        "filePath": "src/components/FormErrorSummary/index.ts",
+        "props": {
+          "title": {
+            "name": "title",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "Visible, localized heading and accessible name of the summary.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseFormErrorSummaryProps",
+              "fileName": "../ui-base/src/components/BaseFormErrorSummary/BaseFormErrorSummary.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseFormErrorSummaryProps",
+                "fileName": "../ui-base/src/components/BaseFormErrorSummary/BaseFormErrorSummary.tsx"
+              }
+            ]
+          },
+          "errors": {
+            "name": "errors",
+            "required": true,
+            "type": {
+              "name": "readonly FormErrorSummaryItem[]",
+              "element": {
+                "name": "FormErrorSummaryItem"
+              }
+            },
+            "description": "Errors in the order they should be addressed. An empty list renders nothing.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseFormErrorSummaryProps",
+              "fileName": "../ui-base/src/components/BaseFormErrorSummary/BaseFormErrorSummary.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseFormErrorSummaryProps",
+                "fileName": "../ui-base/src/components/BaseFormErrorSummary/BaseFormErrorSummary.tsx"
+              }
+            ]
+          },
+          "headingLevel": {
+            "name": "headingLevel",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "1 | 2 | 3 | 4 | 5 | 6",
+              "value": [
+                {
+                  "value": "1"
+                },
+                {
+                  "value": "2"
+                },
+                {
+                  "value": "3"
+                },
+                {
+                  "value": "4"
+                },
+                {
+                  "value": "5"
+                },
+                {
+                  "value": "6"
+                }
+              ]
+            },
+            "description": "Semantic level of the heading.",
+            "defaultValue": {
+              "value": "2"
+            },
+            "parent": {
+              "name": "BaseFormErrorSummaryProps",
+              "fileName": "../ui-base/src/components/BaseFormErrorSummary/BaseFormErrorSummary.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseFormErrorSummaryProps",
+                "fileName": "../ui-base/src/components/BaseFormErrorSummary/BaseFormErrorSummary.tsx"
+              }
+            ]
+          },
+          "id": {
+            "name": "id",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseFormErrorSummaryProps",
+              "fileName": "../ui-base/src/components/BaseFormErrorSummary/BaseFormErrorSummary.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseFormErrorSummaryProps",
+                "fileName": "../ui-base/src/components/BaseFormErrorSummary/BaseFormErrorSummary.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseFormErrorSummaryProps",
+              "fileName": "../ui-base/src/components/BaseFormErrorSummary/BaseFormErrorSummary.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseFormErrorSummaryProps",
+                "fileName": "../ui-base/src/components/BaseFormErrorSummary/BaseFormErrorSummary.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseFormErrorSummaryProps",
+              "fileName": "../ui-base/src/components/BaseFormErrorSummary/BaseFormErrorSummary.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseFormErrorSummaryProps",
+                "fileName": "../ui-base/src/components/BaseFormErrorSummary/BaseFormErrorSummary.tsx"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLElement> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../ui-base/src/utilities/forwardRef/index.ts"
+              }
+            ]
+          },
+          "key": {
+            "name": "key",
+            "required": false,
+            "type": {
+              "name": "Key | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Attributes",
+              "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Attributes",
+                "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "title": {
+          "name": "title",
+          "description": "Visible, localized heading and accessible name of the summary.",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "errors": {
+          "name": "errors",
+          "description": "Errors in the order they should be addressed. An empty list renders nothing.",
+          "type": {
+            "required": true,
+            "raw": "readonly FormErrorSummaryItem[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "FormErrorSummaryItem"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "readonly FormErrorSummaryItem[]"
+            }
+          }
+        },
+        "headingLevel": {
+          "name": "headingLevel",
+          "description": "Semantic level of the heading.",
+          "type": {
+            "required": false,
+            "raw": "1 | 2 | 3 | 4 | 5 | 6",
+            "name": "enum",
+            "value": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "1 | 2 | 3 | 4 | 5 | 6"
+            },
+            "defaultValue": {
+              "summary": "2"
+            }
+          }
+        },
+        "id": {
+          "name": "id",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "ref": {
+          "name": "ref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLElement> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

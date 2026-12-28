@@ -1,0 +1,143 @@
+{
+  "components": {
+    "base-baseheading": {
+      "id": "base-baseheading",
+      "name": "BaseHeading",
+      "path": "./src/components/BaseHeading/stories/BaseHeading.stories.tsx",
+      "import": "import { BaseHeading } from 'ui-base';",
+      "stories": {
+        "base-baseheading--default": {
+          "id": "base-baseheading--default",
+          "name": "Default",
+          "snippet": "const Default = () => <BaseHeading level={2}>Page title</BaseHeading>;",
+          "template": [
+            "const Default = () => <BaseHeading",
+            {
+              "kind": "attr",
+              "arg": "level",
+              "text": " level={2}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "level",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Page title"
+            },
+            "</BaseHeading>;"
+          ],
+          "description": "Bare heading with no styling — just an `<h2>` element.\nThe `reset` class strips all browser default heading styles."
+        },
+        "base-baseheading--all-levels": {
+          "id": "base-baseheading--all-levels",
+          "name": "All levels (h1–h6)",
+          "snippet": "const AllLevels = () => (\n  <div style={{ display: 'flex', flexDirection: 'column', gap: '0.5rem' }}>\n    {([1, 2, 3, 4, 5, 6] as const).map((level) => (\n      <BaseHeading key={level} level={level}>\n        Heading level {level}\n      </BaseHeading>\n    ))}\n  </div>\n);",
+          "template": [
+            "const AllLevels = () => (\n  <div style={{ display: 'flex', flexDirection: 'column', gap: '0.5rem' }}>\n    {([1, 2, 3, 4, 5, 6] as const).map((level) => (\n      <BaseHeading key={level} level={level}>\n        Heading level {level}\n      </BaseHeading>\n    ))}\n  </div>\n);"
+          ],
+          "description": "The `level` prop selects the rendered heading element (h1–h6) and carries\nthe implicit `role=\"heading\"` and `aria-level` automatically."
+        },
+        "base-baseheading--programmatic-focus": {
+          "id": "base-baseheading--programmatic-focus",
+          "name": "Programmatic focus target",
+          "snippet": "const ProgrammaticFocus = () => <ProgrammaticFocusExample\n  level={1}\n  tabIndex={-1}\n  id=\"main-heading\"\n>\n  Main content\n</ProgrammaticFocusExample>;",
+          "template": [
+            "const ProgrammaticFocus = () => <ProgrammaticFocusExample",
+            {
+              "kind": "attr",
+              "arg": "level",
+              "text": "\n  level={1}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "tabIndex",
+              "text": "\n  tabIndex={-1}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": "\n  id=\"main-heading\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "level",
+                "tabIndex",
+                "id",
+                "children"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n>",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n  Main content",
+              "space": "\n  "
+            },
+            "\n</ProgrammaticFocusExample>;"
+          ]
+        },
+        "base-baseheading--with-aria-label": {
+          "id": "base-baseheading--with-aria-label",
+          "name": "Custom aria-label",
+          "snippet": "const WithAriaLabel = () => (\n  <BaseHeading level={2} aria-label=\"Q3 2025 financial results summary\">\n    Q3 Results\n  </BaseHeading>\n);",
+          "template": [
+            "const WithAriaLabel = () => (\n  <BaseHeading",
+            {
+              "kind": "attr",
+              "arg": "level",
+              "text": " level={2}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Q3 2025 financial results summary\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "level",
+                "aria-label",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Q3 Results",
+              "space": "\n    "
+            },
+            "\n  </BaseHeading>\n);"
+          ],
+          "description": "An accessible label overrides the accessible name when the visible text\nalone is insufficient. Prefer visible text where possible."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

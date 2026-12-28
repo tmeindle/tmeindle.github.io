@@ -1,0 +1,266 @@
+{
+  "components": {
+    "base-baseavatar": {
+      "id": "base-baseavatar",
+      "path": "./src/components/BaseAvatar/stories/BaseAvatar.stories.tsx",
+      "name": "BaseAvatar",
+      "description": "Unstyled accessible avatar primitive.\n\nRenders a named image when `name` is meaningful and a decorative avatar\notherwise. Displays an image when `src` is provided, falling back to initials\non error or when omitted.",
+      "jsDocTags": {
+        "see": [
+          "./docs/adr/0001-base-avatar.md"
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "BaseAvatar",
+        "exportName": "BaseAvatar",
+        "filePath": "src/components/BaseAvatar/BaseAvatar.tsx",
+        "props": {
+          "name": {
+            "name": "name",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "Full name used for the accessible name and initials fallback. Blank names make the avatar decorative.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseAvatarProps",
+              "fileName": "src/components/BaseAvatar/BaseAvatar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseAvatarProps",
+                "fileName": "src/components/BaseAvatar/BaseAvatar.tsx"
+              }
+            ]
+          },
+          "src": {
+            "name": "src",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Image URL. Falls back to initials when omitted or on load error.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseAvatarProps",
+              "fileName": "src/components/BaseAvatar/BaseAvatar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseAvatarProps",
+                "fileName": "src/components/BaseAvatar/BaseAvatar.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS class applied to the root `<div>`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseAvatarProps",
+              "fileName": "src/components/BaseAvatar/BaseAvatar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseAvatarProps",
+                "fileName": "src/components/BaseAvatar/BaseAvatar.tsx"
+              }
+            ]
+          },
+          "id": {
+            "name": "id",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "HTML `id` attribute.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseAvatarProps",
+              "fileName": "src/components/BaseAvatar/BaseAvatar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseAvatarProps",
+                "fileName": "src/components/BaseAvatar/BaseAvatar.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "Inline styles on the root `<div>`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseAvatarProps",
+              "fileName": "src/components/BaseAvatar/BaseAvatar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseAvatarProps",
+                "fileName": "src/components/BaseAvatar/BaseAvatar.tsx"
+              }
+            ]
+          },
+          "fallback": {
+            "name": "fallback",
+            "required": false,
+            "type": {
+              "name": "() => ReactNode"
+            },
+            "description": "Custom fallback content instead of auto-generated initials.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseAvatarProps",
+              "fileName": "src/components/BaseAvatar/BaseAvatar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseAvatarProps",
+                "fileName": "src/components/BaseAvatar/BaseAvatar.tsx"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLDivElement> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/utilities/forwardRef/index.ts"
+              }
+            ]
+          },
+          "key": {
+            "name": "key",
+            "required": false,
+            "type": {
+              "name": "Key | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Attributes",
+              "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Attributes",
+                "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "name": {
+          "name": "name",
+          "description": "Full name used for the accessible name and initials fallback. Blank names make the avatar decorative.",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "src": {
+          "name": "src",
+          "description": "Image URL. Falls back to initials when omitted or on load error.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "CSS class applied to the root `<div>`.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "id": {
+          "name": "id",
+          "description": "HTML `id` attribute.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "Inline styles on the root `<div>`.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "fallback": {
+          "name": "fallback",
+          "description": "Custom fallback content instead of auto-generated initials.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "() => ReactNode"
+            }
+          }
+        },
+        "ref": {
+          "name": "ref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLDivElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLDivElement> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

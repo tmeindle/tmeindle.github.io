@@ -1,0 +1,47 @@
+{
+  "components": {
+    "base-basecardgroup": {
+      "id": "base-basecardgroup",
+      "name": "BaseCardGroup",
+      "path": "./src/components/BaseCardGroup/stories/BaseCardGroup.stories.tsx",
+      "import": "import { BaseCard, BaseCardGroup } from 'ui-base';",
+      "stories": {
+        "base-basecardgroup--default": {
+          "id": "base-basecardgroup--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <BaseCardGroup aria-label=\"Team members\">\n    {[\n      <BaseCard key=\"1\" header={({ headingId }) => <h3 id={headingId}>Alice</h3>}>\n        <p>Frontend Engineer</p>\n      </BaseCard>,\n      <BaseCard key=\"2\" header={({ headingId }) => <h3 id={headingId}>Bob</h3>}>\n        <p>Backend Engineer</p>\n      </BaseCard>,\n      <BaseCard key=\"3\" header={({ headingId }) => <h3 id={headingId}>Carol</h3>}>\n        <p>Designer</p>\n      </BaseCard>,\n    ]}\n  </BaseCardGroup>\n);",
+          "template": [
+            "const Default = () => (\n  <BaseCardGroup",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Team members\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    {[\n      <BaseCard key=\"1\" header={({ headingId }) => <h3 id={headingId}>Alice</h3>}>\n        <p>Frontend Engineer</p>\n      </BaseCard>,\n      <BaseCard key=\"2\" header={({ headingId }) => <h3 id={headingId}>Bob</h3>}>\n        <p>Backend Engineer</p>\n      </BaseCard>,\n      <BaseCard key=\"3\" header={({ headingId }) => <h3 id={headingId}>Carol</h3>}>\n        <p>Designer</p>\n      </BaseCard>,\n    ]}",
+              "space": "\n    "
+            },
+            "\n  </BaseCardGroup>\n);"
+          ],
+          "description": "A named list containing three card items."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

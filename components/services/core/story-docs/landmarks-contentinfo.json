@@ -1,0 +1,99 @@
+{
+  "components": {
+    "landmarks-contentinfo": {
+      "id": "landmarks-contentinfo",
+      "name": "ContentInfo",
+      "path": "./src/landmarks/ContentInfo/stories/ContentInfo.stories.tsx",
+      "import": "import { ContentInfo, LandmarkExample, Link } from 'ui-components';",
+      "stories": {
+        "landmarks-contentinfo--showcase": {
+          "id": "landmarks-contentinfo--showcase",
+          "name": "Footer navigation",
+          "snippet": "const Showcase = () => (\n  <LandmarkExample title=\"Workspace footer\">\n    <ContentInfo label=\"Shipping desk\">\n      <strong>Shipping desk</strong>\n      <nav aria-label=\"Help and policies\">\n        <ul style={{ margin: 0, paddingInlineStart: '1.1rem' }}>\n          <li>\n            <Link href=\"#footer-help\">Help center</Link>\n          </li>\n          <li>\n            <Link href=\"#footer-policies\">Shipping policies</Link>\n          </li>\n        </ul>\n      </nav>\n      <small>Warehouse operations</small>\n    </ContentInfo>\n    <p id=\"footer-help\">Desk support is available on business days.</p>\n    <p id=\"footer-policies\">Orders placed by noon ship the same day.</p>\n  </LandmarkExample>\n);",
+          "template": [
+            "const Showcase = () => (\n  <LandmarkExample title=\"Workspace footer\">\n    <ContentInfo label=\"Shipping desk\">\n      <strong>Shipping desk</strong>\n      <nav aria-label=\"Help and policies\">\n        <ul style={{ margin: 0, paddingInlineStart: '1.1rem' }}>\n          <li>\n            <Link href=\"#footer-help\">Help center</Link>\n          </li>\n          <li>\n            <Link href=\"#footer-policies\">Shipping policies</Link>\n          </li>\n        </ul>\n      </nav>\n      <small>Warehouse operations</small>\n    </ContentInfo>\n    <p id=\"footer-help\">Desk support is available on business days.</p>\n    <p id=\"footer-policies\">Orders placed by noon ship the same day.</p>\n  </LandmarkExample>\n);"
+          ]
+        },
+        "landmarks-contentinfo--default": {
+          "id": "landmarks-contentinfo--default",
+          "name": "Default",
+          "snippet": "const Default = () => <ContentInfo>\n  <p style={{ margin: 0 }}>© 2026 Acme Corp. All rights reserved.</p>\n  <nav style={{ display: 'flex', flexWrap: 'wrap', gap: '16px' }}>\n    <Link href=\"/privacy\">Privacy</Link>\n    <Link href=\"/terms\">Terms</Link>\n    <Link href=\"/contact\">Contact</Link>\n  </nav>\n</ContentInfo>;",
+          "template": [
+            "const Default = () => <ContentInfo",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">\n  <p style={{ margin: 0 }}>© 2026 Acme Corp. All rights reserved.</p>\n  <nav style={{ display: 'flex', flexWrap: 'wrap', gap: '16px' }}>\n    <Link href=\"/privacy\">Privacy</Link>\n    <Link href=\"/terms\">Terms</Link>\n    <Link href=\"/contact\">Contact</Link>\n  </nav>\n</ContentInfo>;"
+          ]
+        },
+        "landmarks-contentinfo--with-social-links": {
+          "id": "landmarks-contentinfo--with-social-links",
+          "name": "With Social Links",
+          "snippet": "const WithSocialLinks = () => <ContentInfo>\n  <div>\n    <p style={{ margin: 0 }}>© 2026 Example Inc.</p>\n    <p style={{ margin: '4px 0 0' }}>Made with ♥ in NYC</p>\n  </div>\n  <nav aria-label=\"Social\" style={{ display: 'flex', flexWrap: 'wrap', gap: '12px' }}>\n    <Link href=\"https://twitter.com\">Twitter</Link>\n    <Link href=\"https://github.com\">GitHub</Link>\n    <Link href=\"https://linkedin.com\">LinkedIn</Link>\n  </nav>\n  <nav aria-label=\"Legal\" style={{ display: 'flex', flexWrap: 'wrap', gap: '16px' }}>\n    <Link href=\"/privacy-policy\">Privacy Policy</Link>\n    <Link href=\"/terms-of-service\">Terms of Service</Link>\n    <Link href=\"/cookies\">Cookies</Link>\n  </nav>\n</ContentInfo>;",
+          "template": [
+            "const WithSocialLinks = () => <ContentInfo",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">\n  <div>\n    <p style={{ margin: 0 }}>© 2026 Example Inc.</p>\n    <p style={{ margin: '4px 0 0' }}>Made with ♥ in NYC</p>\n  </div>\n  <nav aria-label=\"Social\" style={{ display: 'flex', flexWrap: 'wrap', gap: '12px' }}>\n    <Link href=\"https://twitter.com\">Twitter</Link>\n    <Link href=\"https://github.com\">GitHub</Link>\n    <Link href=\"https://linkedin.com\">LinkedIn</Link>\n  </nav>\n  <nav aria-label=\"Legal\" style={{ display: 'flex', flexWrap: 'wrap', gap: '16px' }}>\n    <Link href=\"/privacy-policy\">Privacy Policy</Link>\n    <Link href=\"/terms-of-service\">Terms of Service</Link>\n    <Link href=\"/cookies\">Cookies</Link>\n  </nav>\n</ContentInfo>;"
+          ]
+        },
+        "landmarks-contentinfo--minimal": {
+          "id": "landmarks-contentinfo--minimal",
+          "name": "Minimal",
+          "snippet": "const Minimal = () => <ContentInfo>\n  <p style={{ margin: 0, width: '100%', textAlign: 'center' }}>© 2026 Company Name</p>\n</ContentInfo>;",
+          "template": [
+            "const Minimal = () => <ContentInfo",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">\n  <p style={{ margin: 0, width: '100%', textAlign: 'center' }}>© 2026 Company Name</p>\n</ContentInfo>;"
+          ]
+        },
+        "landmarks-contentinfo--custom-styled": {
+          "id": "landmarks-contentinfo--custom-styled",
+          "name": "Custom Styled",
+          "snippet": "const CustomStyled = () => <ContentInfo\n  data-theme=\"dark\"\n  style={{\n    '--landmark-contentinfo-bg': '#1a1a2e',\n    '--landmark-contentinfo-color': '#fff',\n    '--landmark-contentinfo-border': 'none',\n  }}\n>\n  <p style={{ margin: 0 }}>© 2026 Dark Mode Corp</p>\n  <nav style={{ display: 'flex', flexWrap: 'wrap', gap: '16px' }}>\n    <Link href=\"/privacy\" variant=\"secondary\">\n      Privacy\n    </Link>\n    <Link href=\"/terms\" variant=\"secondary\">\n      Terms\n    </Link>\n  </nav>\n</ContentInfo>;",
+          "template": [
+            "const CustomStyled = () => <ContentInfo",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data-theme",
+                "style",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n  data-theme=\"dark\"\n  style={{\n    '--landmark-contentinfo-bg': '#1a1a2e',\n    '--landmark-contentinfo-color': '#fff',\n    '--landmark-contentinfo-border': 'none',\n  }}\n>\n  <p style={{ margin: 0 }}>© 2026 Dark Mode Corp</p>\n  <nav style={{ display: 'flex', flexWrap: 'wrap', gap: '16px' }}>\n    <Link href=\"/privacy\" variant=\"secondary\">\n      Privacy\n    </Link>\n    <Link href=\"/terms\" variant=\"secondary\">\n      Terms\n    </Link>\n  </nav>\n</ContentInfo>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,1349 @@
+{
+  "components": {
+    "base-basecombobox": {
+      "id": "base-basecombobox",
+      "path": "./src/components/BaseCombobox/stories/BaseCombobox.stories.tsx",
+      "name": "BaseCombobox",
+      "description": "Unstyled combobox primitive implementing the W3C APG Combobox pattern.\n\nHandles:\n- Editable text input by default, with an explicit select-only mode\n- Opt-in multi-select membership with removable selected tags\n- `aria-activedescendant` focus management (DOM focus stays on combobox)\n- Popup listbox via BasePopup\n- Keyboard navigation (arrows, Home/End, Enter, Escape, type-ahead)\n- Controlled and uncontrolled value, input text, and open state\n- Autocomplete modes (none, list, both)\n- Pluggable interaction strategies",
+      "jsDocTags": {
+        "example": [
+          "```tsx\n<BaseCombobox items={options} aria-label=\"Fruit\" />\n<BaseCombobox items={options} editable={false} aria-label=\"Choose a fruit\" />\n```"
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "BaseCombobox",
+        "exportName": "BaseCombobox",
+        "filePath": "src/components/BaseCombobox/BaseCombobox.tsx",
+        "props": {
+          "loading": {
+            "name": "loading",
+            "required": false,
+            "type": {
+              "name": "CollectionLoadingOptions | undefined"
+            },
+            "description": "Application-owned initial, refresh, or append loading operation.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseComboboxProps",
+              "fileName": "src/components/BaseCombobox/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseComboboxProps",
+                "fileName": "src/components/BaseCombobox/types.ts"
+              }
+            ]
+          },
+          "skeleton": {
+            "name": "skeleton",
+            "required": false,
+            "type": {
+              "name": "CollectionSkeleton"
+            },
+            "description": "Decorative content only; the owner supplies a noninteractive placeholder host.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseComboboxProps",
+              "fileName": "src/components/BaseCombobox/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseComboboxProps",
+                "fileName": "src/components/BaseCombobox/types.ts"
+              }
+            ]
+          },
+          "virtualization": {
+            "name": "virtualization",
+            "required": false,
+            "type": {
+              "name": "VirtualCollectionOptions"
+            },
+            "description": "Measured vertical row windowing of supplied records.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseComboboxProps",
+              "fileName": "src/components/BaseCombobox/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseComboboxProps",
+                "fileName": "src/components/BaseCombobox/types.ts"
+              }
+            ]
+          },
+          "listboxStyle": {
+            "name": "listboxStyle",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "Override strategy styles on the popup. Both modes expand literal overflow shorthands\ninto physical axes. A virtual viewport owns vertical scrolling and\nscroll anchoring, retaining explicit overflowX or a literal horizontal overflow value.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseComboboxProps",
+              "fileName": "src/components/BaseCombobox/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseComboboxProps",
+                "fileName": "src/components/BaseCombobox/types.ts"
+              }
+            ]
+          },
+          "items": {
+            "name": "items",
+            "required": true,
+            "type": {
+              "name": "ComboboxItemConfig[]",
+              "element": {
+                "name": "ComboboxItemConfig"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseComboboxProps",
+              "fileName": "src/components/BaseCombobox/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseComboboxProps",
+                "fileName": "src/components/BaseCombobox/types.ts"
+              }
+            ]
+          },
+          "portalTarget": {
+            "name": "portalTarget",
+            "required": false,
+            "type": {
+              "name": "HTMLElement"
+            },
+            "description": "Popup portal host in the trigger's tree scope; defaults to that scope (`document.body` in light DOM).",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseComboboxProps",
+              "fileName": "src/components/BaseCombobox/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseComboboxProps",
+                "fileName": "src/components/BaseCombobox/types.ts"
+              }
+            ]
+          },
+          "orientation": {
+            "name": "orientation",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"horizontal\" | \"vertical\"",
+              "value": [
+                {
+                  "value": "\"horizontal\""
+                },
+                {
+                  "value": "\"vertical\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'vertical'"
+            },
+            "parent": {
+              "name": "BaseComboboxProps",
+              "fileName": "src/components/BaseCombobox/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseComboboxProps",
+                "fileName": "src/components/BaseCombobox/types.ts"
+              }
+            ]
+          },
+          "aria-label": {
+            "name": "aria-label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseComboboxProps",
+              "fileName": "src/components/BaseCombobox/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseComboboxProps",
+                "fileName": "src/components/BaseCombobox/types.ts"
+              }
+            ]
+          },
+          "aria-labelledby": {
+            "name": "aria-labelledby",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseComboboxProps",
+              "fileName": "src/components/BaseCombobox/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseComboboxProps",
+                "fileName": "src/components/BaseCombobox/types.ts"
+              }
+            ]
+          },
+          "aria-describedby": {
+            "name": "aria-describedby",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseComboboxProps",
+              "fileName": "src/components/BaseCombobox/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseComboboxProps",
+                "fileName": "src/components/BaseCombobox/types.ts"
+              }
+            ]
+          },
+          "aria-invalid": {
+            "name": "aria-invalid",
+            "required": false,
+            "type": {
+              "name": "boolean | \"true\" | \"false\" | \"grammar\" | \"spelling\" | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseComboboxProps",
+              "fileName": "src/components/BaseCombobox/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseComboboxProps",
+                "fileName": "src/components/BaseCombobox/types.ts"
+              }
+            ]
+          },
+          "disabled": {
+            "name": "disabled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Removes the trigger from user interaction.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "BaseComboboxProps",
+              "fileName": "src/components/BaseCombobox/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseComboboxProps",
+                "fileName": "src/components/BaseCombobox/types.ts"
+              }
+            ]
+          },
+          "readOnly": {
+            "name": "readOnly",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Preserves focus and the current value without allowing editing or opening the chooser.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "BaseComboboxProps",
+              "fileName": "src/components/BaseCombobox/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseComboboxProps",
+                "fileName": "src/components/BaseCombobox/types.ts"
+              }
+            ]
+          },
+          "editable": {
+            "name": "editable",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Renders an editable text input. Set to false for a select-only button.",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "BaseComboboxProps",
+              "fileName": "src/components/BaseCombobox/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseComboboxProps",
+                "fileName": "src/components/BaseCombobox/types.ts"
+              }
+            ]
+          },
+          "multiSelect": {
+            "name": "multiSelect",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Toggles multiple option keys while the popup stays open.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "BaseComboboxProps",
+              "fileName": "src/components/BaseCombobox/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseComboboxProps",
+                "fileName": "src/components/BaseCombobox/types.ts"
+              }
+            ]
+          },
+          "autocomplete": {
+            "name": "autocomplete",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"none\" | \"list\" | \"both\"",
+              "value": [
+                {
+                  "value": "\"none\""
+                },
+                {
+                  "value": "\"list\""
+                },
+                {
+                  "value": "\"both\""
+                }
+              ]
+            },
+            "description": "Autocomplete mode. `both` suggests and selects a matching suffix while typing;\n`list` leaves filtering to the caller. Multi-select uses list autocomplete when set to `both`.",
+            "defaultValue": {
+              "value": "'none'"
+            },
+            "parent": {
+              "name": "BaseComboboxProps",
+              "fileName": "src/components/BaseCombobox/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseComboboxProps",
+                "fileName": "src/components/BaseCombobox/types.ts"
+              }
+            ]
+          },
+          "value": {
+            "name": "value",
+            "required": false,
+            "type": {
+              "name": "string | null | undefined"
+            },
+            "description": "Committed option key in single-select mode. In editable mode, changing it replaces uncontrolled\ninput text, including an active draft. A controlled inputValue is independent.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseComboboxProps",
+              "fileName": "src/components/BaseCombobox/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseComboboxProps",
+                "fileName": "src/components/BaseCombobox/types.ts"
+              }
+            ]
+          },
+          "defaultValue": {
+            "name": "defaultValue",
+            "required": false,
+            "type": {
+              "name": "string | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseComboboxProps",
+              "fileName": "src/components/BaseCombobox/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseComboboxProps",
+                "fileName": "src/components/BaseCombobox/types.ts"
+              }
+            ]
+          },
+          "onValueChange": {
+            "name": "onValueChange",
+            "required": false,
+            "type": {
+              "name": "(key: string | null) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseComboboxProps",
+              "fileName": "src/components/BaseCombobox/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseComboboxProps",
+                "fileName": "src/components/BaseCombobox/types.ts"
+              }
+            ]
+          },
+          "selectedKeys": {
+            "name": "selectedKeys",
+            "required": false,
+            "type": {
+              "name": "ReadonlySet<string>"
+            },
+            "description": "Controlled membership in multi-select mode. Keys remain selected when absent from items.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseComboboxProps",
+              "fileName": "src/components/BaseCombobox/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseComboboxProps",
+                "fileName": "src/components/BaseCombobox/types.ts"
+              }
+            ]
+          },
+          "defaultSelectedKeys": {
+            "name": "defaultSelectedKeys",
+            "required": false,
+            "type": {
+              "name": "ReadonlySet<string>"
+            },
+            "description": "Initial uncontrolled membership in multi-select mode.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseComboboxProps",
+              "fileName": "src/components/BaseCombobox/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseComboboxProps",
+                "fileName": "src/components/BaseCombobox/types.ts"
+              }
+            ]
+          },
+          "onSelectionChange": {
+            "name": "onSelectionChange",
+            "required": false,
+            "type": {
+              "name": "(keys: Set<string>) => void"
+            },
+            "description": "Proposes the full set of selected keys in multi-select mode.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseComboboxProps",
+              "fileName": "src/components/BaseCombobox/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseComboboxProps",
+                "fileName": "src/components/BaseCombobox/types.ts"
+              }
+            ]
+          },
+          "onActivate": {
+            "name": "onActivate",
+            "required": false,
+            "type": {
+              "name": "(key: string) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseComboboxProps",
+              "fileName": "src/components/BaseCombobox/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseComboboxProps",
+                "fileName": "src/components/BaseCombobox/types.ts"
+              }
+            ]
+          },
+          "inputValue": {
+            "name": "inputValue",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Independent controlled input text. Selection/label updates never replace it.\nWithout this prop, selected-label refreshes update pristine text and preserve\nuser edits; a changed committed key always replaces the uncontrolled draft.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseComboboxProps",
+              "fileName": "src/components/BaseCombobox/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseComboboxProps",
+                "fileName": "src/components/BaseCombobox/types.ts"
+              }
+            ]
+          },
+          "defaultInputValue": {
+            "name": "defaultInputValue",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseComboboxProps",
+              "fileName": "src/components/BaseCombobox/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseComboboxProps",
+                "fileName": "src/components/BaseCombobox/types.ts"
+              }
+            ]
+          },
+          "onInputChange": {
+            "name": "onInputChange",
+            "required": false,
+            "type": {
+              "name": "(change: ComboboxInputChange) => void"
+            },
+            "description": "Display/query proposal. Filter with query; accept controlled text with value.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseComboboxProps",
+              "fileName": "src/components/BaseCombobox/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseComboboxProps",
+                "fileName": "src/components/BaseCombobox/types.ts"
+              }
+            ]
+          },
+          "open": {
+            "name": "open",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseComboboxProps",
+              "fileName": "src/components/BaseCombobox/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseComboboxProps",
+                "fileName": "src/components/BaseCombobox/types.ts"
+              }
+            ]
+          },
+          "defaultOpen": {
+            "name": "defaultOpen",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "BaseComboboxProps",
+              "fileName": "src/components/BaseCombobox/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseComboboxProps",
+                "fileName": "src/components/BaseCombobox/types.ts"
+              }
+            ]
+          },
+          "onOpenChange": {
+            "name": "onOpenChange",
+            "required": false,
+            "type": {
+              "name": "(open: boolean) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseComboboxProps",
+              "fileName": "src/components/BaseCombobox/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseComboboxProps",
+                "fileName": "src/components/BaseCombobox/types.ts"
+              }
+            ]
+          },
+          "strategy": {
+            "name": "strategy",
+            "required": false,
+            "type": {
+              "name": "ComboboxInteractionStrategy"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseComboboxProps",
+              "fileName": "src/components/BaseCombobox/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseComboboxProps",
+                "fileName": "src/components/BaseCombobox/types.ts"
+              }
+            ]
+          },
+          "comboboxComponents": {
+            "name": "comboboxComponents",
+            "required": false,
+            "type": {
+              "name": "ComboboxComponentsConfig"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseComboboxProps",
+              "fileName": "src/components/BaseCombobox/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseComboboxProps",
+                "fileName": "src/components/BaseCombobox/types.ts"
+              }
+            ]
+          },
+          "components": {
+            "name": "components",
+            "required": false,
+            "type": {
+              "name": "Partial<ComboboxRenderComponents>"
+            },
+            "description": "Each omitted or undefined renderer uses its Base default. Register custom selectable options separately.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseComboboxProps",
+              "fileName": "src/components/BaseCombobox/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseComboboxProps",
+                "fileName": "src/components/BaseCombobox/types.ts"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseComboboxProps",
+              "fileName": "src/components/BaseCombobox/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseComboboxProps",
+                "fileName": "src/components/BaseCombobox/types.ts"
+              }
+            ]
+          },
+          "id": {
+            "name": "id",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "ID of the focusable combobox trigger.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseComboboxProps",
+              "fileName": "src/components/BaseCombobox/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseComboboxProps",
+                "fileName": "src/components/BaseCombobox/types.ts"
+              }
+            ]
+          },
+          "optionClassName": {
+            "name": "optionClassName",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Class applied to each option, including options in the portal.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseComboboxProps",
+              "fileName": "src/components/BaseCombobox/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseComboboxProps",
+                "fileName": "src/components/BaseCombobox/types.ts"
+              }
+            ]
+          },
+          "listboxClassName": {
+            "name": "listboxClassName",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Class applied to the portaled listbox surface.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseComboboxProps",
+              "fileName": "src/components/BaseCombobox/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseComboboxProps",
+                "fileName": "src/components/BaseCombobox/types.ts"
+              }
+            ]
+          },
+          "placeholder": {
+            "name": "placeholder",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Placeholder for empty editable text or a select-only trigger without a selected option.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseComboboxProps",
+              "fileName": "src/components/BaseCombobox/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseComboboxProps",
+                "fileName": "src/components/BaseCombobox/types.ts"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLDivElement> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/utilities/forwardRef/index.ts"
+              }
+            ]
+          },
+          "key": {
+            "name": "key",
+            "required": false,
+            "type": {
+              "name": "Key | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Attributes",
+              "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Attributes",
+                "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "loading": {
+          "name": "loading",
+          "description": "Application-owned initial, refresh, or append loading operation.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CollectionLoadingOptions | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "CollectionLoadingOptions | undefined"
+            }
+          }
+        },
+        "skeleton": {
+          "name": "skeleton",
+          "description": "Decorative content only; the owner supplies a noninteractive placeholder host.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CollectionSkeleton"
+          },
+          "table": {
+            "type": {
+              "summary": "CollectionSkeleton"
+            }
+          }
+        },
+        "virtualization": {
+          "name": "virtualization",
+          "description": "Measured vertical row windowing of supplied records.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "VirtualCollectionOptions"
+          },
+          "table": {
+            "type": {
+              "summary": "VirtualCollectionOptions"
+            }
+          }
+        },
+        "listboxStyle": {
+          "name": "listboxStyle",
+          "description": "Override strategy styles on the popup. Both modes expand literal overflow shorthands\ninto physical axes. A virtual viewport owns vertical scrolling and\nscroll anchoring, retaining explicit overflowX or a literal horizontal overflow value.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "items": {
+          "name": "items",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "ComboboxItemConfig[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "ComboboxItemConfig"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "ComboboxItemConfig[]"
+            }
+          }
+        },
+        "portalTarget": {
+          "name": "portalTarget",
+          "description": "Popup portal host in the trigger's tree scope; defaults to that scope (`document.body` in light DOM).",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "HTMLElement"
+          },
+          "table": {
+            "type": {
+              "summary": "HTMLElement"
+            }
+          }
+        },
+        "orientation": {
+          "name": "orientation",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"horizontal\" | \"vertical\"",
+            "name": "enum",
+            "value": [
+              "horizontal",
+              "vertical"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"horizontal\" | \"vertical\""
+            },
+            "defaultValue": {
+              "summary": "'vertical'"
+            }
+          }
+        },
+        "aria-label": {
+          "name": "aria-label",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-labelledby": {
+          "name": "aria-labelledby",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-describedby": {
+          "name": "aria-describedby",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-invalid": {
+          "name": "aria-invalid",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "boolean | \"true\" | \"false\" | \"grammar\" | \"spelling\" | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean | \"true\" | \"false\" | \"grammar\" | \"spelling\" | undefined"
+            }
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "description": "Removes the trigger from user interaction.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "readOnly": {
+          "name": "readOnly",
+          "description": "Preserves focus and the current value without allowing editing or opening the chooser.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "editable": {
+          "name": "editable",
+          "description": "Renders an editable text input. Set to false for a select-only button.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "multiSelect": {
+          "name": "multiSelect",
+          "description": "Toggles multiple option keys while the popup stays open.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "autocomplete": {
+          "name": "autocomplete",
+          "description": "Autocomplete mode. `both` suggests and selects a matching suffix while typing;\n`list` leaves filtering to the caller. Multi-select uses list autocomplete when set to `both`.",
+          "type": {
+            "required": false,
+            "raw": "\"none\" | \"list\" | \"both\"",
+            "name": "enum",
+            "value": [
+              "none",
+              "list",
+              "both"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"none\" | \"list\" | \"both\""
+            },
+            "defaultValue": {
+              "summary": "'none'"
+            }
+          }
+        },
+        "value": {
+          "name": "value",
+          "description": "Committed option key in single-select mode. In editable mode, changing it replaces uncontrolled\ninput text, including an active draft. A controlled inputValue is independent.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "string | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "string | null | undefined"
+            }
+          }
+        },
+        "defaultValue": {
+          "name": "defaultValue",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "string | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "string | null | undefined"
+            }
+          }
+        },
+        "onValueChange": {
+          "name": "onValueChange",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(key: string | null) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(key: string | null) => void"
+            }
+          }
+        },
+        "selectedKeys": {
+          "name": "selectedKeys",
+          "description": "Controlled membership in multi-select mode. Keys remain selected when absent from items.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReadonlySet<string>"
+          },
+          "table": {
+            "type": {
+              "summary": "ReadonlySet<string>"
+            }
+          }
+        },
+        "defaultSelectedKeys": {
+          "name": "defaultSelectedKeys",
+          "description": "Initial uncontrolled membership in multi-select mode.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReadonlySet<string>"
+          },
+          "table": {
+            "type": {
+              "summary": "ReadonlySet<string>"
+            }
+          }
+        },
+        "onSelectionChange": {
+          "name": "onSelectionChange",
+          "description": "Proposes the full set of selected keys in multi-select mode.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(keys: Set<string>) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(keys: Set<string>) => void"
+            }
+          }
+        },
+        "onActivate": {
+          "name": "onActivate",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(key: string) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(key: string) => void"
+            }
+          }
+        },
+        "inputValue": {
+          "name": "inputValue",
+          "description": "Independent controlled input text. Selection/label updates never replace it.\nWithout this prop, selected-label refreshes update pristine text and preserve\nuser edits; a changed committed key always replaces the uncontrolled draft.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "defaultInputValue": {
+          "name": "defaultInputValue",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "onInputChange": {
+          "name": "onInputChange",
+          "description": "Display/query proposal. Filter with query; accept controlled text with value.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(change: ComboboxInputChange) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(change: ComboboxInputChange) => void"
+            }
+          }
+        },
+        "open": {
+          "name": "open",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "defaultOpen": {
+          "name": "defaultOpen",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "onOpenChange": {
+          "name": "onOpenChange",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(open: boolean) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(open: boolean) => void"
+            }
+          }
+        },
+        "strategy": {
+          "name": "strategy",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ComboboxInteractionStrategy"
+          },
+          "table": {
+            "type": {
+              "summary": "ComboboxInteractionStrategy"
+            }
+          }
+        },
+        "comboboxComponents": {
+          "name": "comboboxComponents",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ComboboxComponentsConfig"
+          },
+          "table": {
+            "type": {
+              "summary": "ComboboxComponentsConfig"
+            }
+          }
+        },
+        "components": {
+          "name": "components",
+          "description": "Each omitted or undefined renderer uses its Base default. Register custom selectable options separately.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Partial<ComboboxRenderComponents>"
+          },
+          "table": {
+            "type": {
+              "summary": "Partial<ComboboxRenderComponents>"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "id": {
+          "name": "id",
+          "description": "ID of the focusable combobox trigger.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "optionClassName": {
+          "name": "optionClassName",
+          "description": "Class applied to each option, including options in the portal.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "listboxClassName": {
+          "name": "listboxClassName",
+          "description": "Class applied to the portaled listbox surface.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "placeholder": {
+          "name": "placeholder",
+          "description": "Placeholder for empty editable text or a select-only trigger without a selected option.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "ref": {
+          "name": "ref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLDivElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLDivElement> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

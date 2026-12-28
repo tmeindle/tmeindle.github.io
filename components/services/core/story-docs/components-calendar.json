@@ -1,0 +1,403 @@
+{
+  "components": {
+    "components-calendar": {
+      "id": "components-calendar",
+      "name": "Calendar",
+      "path": "./src/components/Calendar/stories/Calendar.stories.tsx",
+      "import": "import { Calendar, Example, ExampleGrid } from 'ui-components';",
+      "stories": {
+        "components-calendar--showcase": {
+          "id": "components-calendar--showcase",
+          "name": "Calendar sizes",
+          "snippet": "const Showcase = () => (\n  <ExampleGrid minColumnWidth=\"25rem\">\n    {sizes.map((size) => (\n      <Example key={size} title={exampleLabel(size)}>\n        <Calendar size={size} defaultSelectedDate=\"2026-03-15\" />\n      </Example>\n    ))}\n  </ExampleGrid>\n);",
+          "template": [
+            "const Showcase = () => (\n  <ExampleGrid minColumnWidth=\"25rem\">\n    {sizes.map((size) => (\n      <Example key={size} title={exampleLabel(size)}>\n        <Calendar size={size} defaultSelectedDate=\"2026-03-15\" />\n      </Example>\n    ))}\n  </ExampleGrid>\n);"
+          ]
+        },
+        "components-calendar--default": {
+          "id": "components-calendar--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <Calendar\n    size=\"md\"\n    locale=\"en-US\"\n    weekStartsOn={0}\n    defaultSelectedDate=\"2026-03-15\"\n  />\n);",
+          "template": [
+            "const Default = () => (\n  <Calendar",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"md\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "locale",
+              "text": "\n    locale=\"en-US\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "weekStartsOn",
+              "text": "\n    weekStartsOn={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultSelectedDate",
+              "text": "\n    defaultSelectedDate=\"2026-03-15\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "size",
+                "locale",
+                "weekStartsOn",
+                "defaultSelectedDate"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-calendar--persian-gregorian": {
+          "id": "components-calendar--persian-gregorian",
+          "name": "Persian Gregorian",
+          "snippet": "const PersianGregorian = () => (\n  <Calendar\n    size=\"md\"\n    locale=\"fa-IR\"\n    weekStartsOn={6}\n    defaultSelectedDate=\"2026-03-15\"\n  />\n);",
+          "template": [
+            "const PersianGregorian = () => (\n  <Calendar",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"md\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "locale",
+              "text": "\n    locale=\"fa-IR\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "weekStartsOn",
+              "text": "\n    weekStartsOn={6}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultSelectedDate",
+              "text": "\n    defaultSelectedDate=\"2026-03-15\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "size",
+                "locale",
+                "weekStartsOn",
+                "defaultSelectedDate"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-calendar--small": {
+          "id": "components-calendar--small",
+          "name": "Small",
+          "snippet": "const Small = () => (\n  <Calendar\n    size=\"sm\"\n    locale=\"en-US\"\n    weekStartsOn={0}\n    defaultSelectedDate=\"2026-03-15\"\n  />\n);",
+          "template": [
+            "const Small = () => (\n  <Calendar",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"sm\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "locale",
+              "text": "\n    locale=\"en-US\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "weekStartsOn",
+              "text": "\n    weekStartsOn={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultSelectedDate",
+              "text": "\n    defaultSelectedDate=\"2026-03-15\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "size",
+                "locale",
+                "weekStartsOn",
+                "defaultSelectedDate"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-calendar--large": {
+          "id": "components-calendar--large",
+          "name": "Large",
+          "snippet": "const Large = () => (\n  <Calendar\n    size=\"lg\"\n    locale=\"en-US\"\n    weekStartsOn={0}\n    defaultSelectedDate=\"2026-03-15\"\n  />\n);",
+          "template": [
+            "const Large = () => (\n  <Calendar",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"lg\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "locale",
+              "text": "\n    locale=\"en-US\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "weekStartsOn",
+              "text": "\n    weekStartsOn={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultSelectedDate",
+              "text": "\n    defaultSelectedDate=\"2026-03-15\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "size",
+                "locale",
+                "weekStartsOn",
+                "defaultSelectedDate"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-calendar--with-min-max": {
+          "id": "components-calendar--with-min-max",
+          "name": "With Min Max",
+          "snippet": "const WithMinMax = () => (\n  <Calendar\n    size=\"md\"\n    locale=\"en-US\"\n    weekStartsOn={0}\n    minDate=\"2026-03-05\"\n    maxDate=\"2026-03-25\"\n    defaultSelectedDate=\"2026-03-15\"\n  />\n);",
+          "template": [
+            "const WithMinMax = () => (\n  <Calendar",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"md\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "locale",
+              "text": "\n    locale=\"en-US\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "weekStartsOn",
+              "text": "\n    weekStartsOn={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "minDate",
+              "text": "\n    minDate=\"2026-03-05\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "maxDate",
+              "text": "\n    maxDate=\"2026-03-25\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultSelectedDate",
+              "text": "\n    defaultSelectedDate=\"2026-03-15\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "size",
+                "locale",
+                "weekStartsOn",
+                "minDate",
+                "maxDate",
+                "defaultSelectedDate"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-calendar--monday-start": {
+          "id": "components-calendar--monday-start",
+          "name": "Monday Start",
+          "snippet": "const MondayStart = () => (\n  <Calendar\n    size=\"md\"\n    locale=\"en-US\"\n    weekStartsOn={1}\n    defaultSelectedDate=\"2026-03-15\"\n  />\n);",
+          "template": [
+            "const MondayStart = () => (\n  <Calendar",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"md\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "locale",
+              "text": "\n    locale=\"en-US\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "weekStartsOn",
+              "text": "\n    weekStartsOn={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultSelectedDate",
+              "text": "\n    defaultSelectedDate=\"2026-03-15\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "size",
+                "locale",
+                "weekStartsOn",
+                "defaultSelectedDate"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-calendar--light-mode": {
+          "id": "components-calendar--light-mode",
+          "name": "Light Mode",
+          "snippet": "const LightMode = () => (\n  <Calendar\n    size=\"md\"\n    locale=\"en-US\"\n    weekStartsOn={0}\n    defaultSelectedDate=\"2026-03-15\"\n  />\n);",
+          "template": [
+            "const LightMode = () => (\n  <Calendar",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"md\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "locale",
+              "text": "\n    locale=\"en-US\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "weekStartsOn",
+              "text": "\n    weekStartsOn={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultSelectedDate",
+              "text": "\n    defaultSelectedDate=\"2026-03-15\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "size",
+                "locale",
+                "weekStartsOn",
+                "defaultSelectedDate"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-calendar--dark-mode": {
+          "id": "components-calendar--dark-mode",
+          "name": "Dark Mode",
+          "snippet": "const DarkMode = () => (\n  <Calendar\n    size=\"md\"\n    locale=\"en-US\"\n    weekStartsOn={0}\n    defaultSelectedDate=\"2026-03-15\"\n  />\n);",
+          "template": [
+            "const DarkMode = () => (\n  <Calendar",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"md\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "locale",
+              "text": "\n    locale=\"en-US\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "weekStartsOn",
+              "text": "\n    weekStartsOn={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultSelectedDate",
+              "text": "\n    defaultSelectedDate=\"2026-03-15\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "size",
+                "locale",
+                "weekStartsOn",
+                "defaultSelectedDate"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

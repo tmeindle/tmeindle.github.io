@@ -1,0 +1,834 @@
+{
+  "components": {
+    "components-dialog": {
+      "id": "components-dialog",
+      "path": "./src/components/Dialog/stories/Dialog.stories.tsx",
+      "name": "Dialog",
+      "description": "Pre-styled modal dialog component built on `BaseDialog`.\n\nProvides a centred dialog card with backdrop, theme-aware styling, size\npresets, entrance animation, and header/footer slots.",
+      "jsDocTags": {
+        "example": [
+          "```tsx\nconst [open, setOpen] = useState(false);\n\n<button onClick={() => setOpen(true)}>Open</button>\n<Dialog\n  open={open}\n  onOpenChange={setOpen}\n  aria-labelledby=\"dlg-title\"\n  header={() => <h2 id=\"dlg-title\">Settings</h2>}\n  footer={() => <button onClick={() => setOpen(false)}>Close</button>}\n>\n  <p>Dialog body content</p>\n</Dialog>\n```"
+        ],
+        "see": [
+          "ADR-001 BaseDialog Component"
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "Dialog",
+        "exportName": "Dialog",
+        "filePath": "src/components/Dialog/Dialog.tsx",
+        "props": {
+          "variant": {
+            "name": "variant",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"default\" | \"dark\" | \"light\"",
+              "value": [
+                {
+                  "value": "\"default\""
+                },
+                {
+                  "value": "\"dark\""
+                },
+                {
+                  "value": "\"light\""
+                }
+              ]
+            },
+            "description": "Visual style of the dialog card.\n- `'default'` — uses semantic design tokens (adapts to light/dark theme)\n- `'dark'`    — dark semantic theme for the card and its descendants\n- `'light'`   — light semantic theme for the card and its descendants",
+            "defaultValue": {
+              "value": "'default'"
+            },
+            "parent": {
+              "name": "DialogProps",
+              "fileName": "src/components/Dialog/Dialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DialogProps",
+                "fileName": "src/components/Dialog/Dialog.tsx"
+              }
+            ]
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"small\" | \"medium\" | \"large\"",
+              "value": [
+                {
+                  "value": "\"small\""
+                },
+                {
+                  "value": "\"medium\""
+                },
+                {
+                  "value": "\"large\""
+                }
+              ]
+            },
+            "description": "Size preset for the dialog.\n- `'small'`  — compact width and padding tokens (25rem maximum by default)\n- `'medium'` — standard width and padding tokens (35rem maximum by default)\n- `'large'`  — spacious width and padding tokens (45rem maximum by default)",
+            "defaultValue": {
+              "value": "'medium'"
+            },
+            "parent": {
+              "name": "DialogProps",
+              "fileName": "src/components/Dialog/Dialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DialogProps",
+                "fileName": "src/components/Dialog/Dialog.tsx"
+              }
+            ]
+          },
+          "animated": {
+            "name": "animated",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Animate in with a fade + scale + slide transition on open.",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "DialogProps",
+              "fileName": "src/components/Dialog/Dialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DialogProps",
+                "fileName": "src/components/Dialog/Dialog.tsx"
+              }
+            ]
+          },
+          "animationDuration": {
+            "name": "animationDuration",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Override the open animation duration in milliseconds when `animated={true}`.\nWhen omitted, uses `--ui-dialog-animation-duration`, mapped to the theme's\nentrance duration token (250ms by default).",
+            "defaultValue": null,
+            "parent": {
+              "name": "DialogProps",
+              "fileName": "src/components/Dialog/Dialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DialogProps",
+                "fileName": "src/components/Dialog/Dialog.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "Inline styles applied to the inner dialog card. `className` and the forwarded ref target the outer dialog element;\ncompose `BaseDialog` when the outer element needs direct inline styles.",
+            "defaultValue": null,
+            "parent": {
+              "name": "DialogProps",
+              "fileName": "src/components/Dialog/Dialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DialogProps",
+                "fileName": "src/components/Dialog/Dialog.tsx"
+              }
+            ]
+          },
+          "header": {
+            "name": "header",
+            "required": false,
+            "type": {
+              "name": "() => ReactNode"
+            },
+            "description": "Render function for content shown as a header above the main content.",
+            "defaultValue": null,
+            "parent": {
+              "name": "DialogProps",
+              "fileName": "src/components/Dialog/Dialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DialogProps",
+                "fileName": "src/components/Dialog/Dialog.tsx"
+              }
+            ]
+          },
+          "footer": {
+            "name": "footer",
+            "required": false,
+            "type": {
+              "name": "() => ReactNode"
+            },
+            "description": "Render function for content shown as a footer below the main content.",
+            "defaultValue": null,
+            "parent": {
+              "name": "DialogProps",
+              "fileName": "src/components/Dialog/Dialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DialogProps",
+                "fileName": "src/components/Dialog/Dialog.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Content rendered inside the dialog.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDialogProps",
+              "fileName": "../ui-base/src/components/BaseDialog/BaseDialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDialogProps",
+                "fileName": "../ui-base/src/components/BaseDialog/BaseDialog.tsx"
+              }
+            ]
+          },
+          "open": {
+            "name": "open",
+            "required": true,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Whether the dialog is visible.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDialogProps",
+              "fileName": "../ui-base/src/components/BaseDialog/BaseDialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDialogProps",
+                "fileName": "../ui-base/src/components/BaseDialog/BaseDialog.tsx"
+              }
+            ]
+          },
+          "onOpenChange": {
+            "name": "onOpenChange",
+            "required": true,
+            "type": {
+              "name": "(open: boolean) => void"
+            },
+            "description": "Called when the dialog requests a visibility change (Escape key or backdrop click).",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDialogProps",
+              "fileName": "../ui-base/src/components/BaseDialog/BaseDialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDialogProps",
+                "fileName": "../ui-base/src/components/BaseDialog/BaseDialog.tsx"
+              }
+            ]
+          },
+          "closeOnBackdropClick": {
+            "name": "closeOnBackdropClick",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Close the dialog when the backdrop area is clicked.",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "BaseDialogProps",
+              "fileName": "../ui-base/src/components/BaseDialog/BaseDialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDialogProps",
+                "fileName": "../ui-base/src/components/BaseDialog/BaseDialog.tsx"
+              }
+            ]
+          },
+          "closeOnEscape": {
+            "name": "closeOnEscape",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Close the dialog when the Escape key is pressed.",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "BaseDialogProps",
+              "fileName": "../ui-base/src/components/BaseDialog/BaseDialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDialogProps",
+                "fileName": "../ui-base/src/components/BaseDialog/BaseDialog.tsx"
+              }
+            ]
+          },
+          "initialFocusRef": {
+            "name": "initialFocusRef",
+            "required": false,
+            "type": {
+              "name": "RefObject<HTMLElement | null>"
+            },
+            "description": "Ref to an element that should receive initial focus when the dialog opens.\nDefaults to the first tabbable element inside the dialog.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDialogProps",
+              "fileName": "../ui-base/src/components/BaseDialog/BaseDialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDialogProps",
+                "fileName": "../ui-base/src/components/BaseDialog/BaseDialog.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS class applied to the dialog element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDialogProps",
+              "fileName": "../ui-base/src/components/BaseDialog/BaseDialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDialogProps",
+                "fileName": "../ui-base/src/components/BaseDialog/BaseDialog.tsx"
+              }
+            ]
+          },
+          "id": {
+            "name": "id",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "HTML `id` for the dialog element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDialogProps",
+              "fileName": "../ui-base/src/components/BaseDialog/BaseDialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDialogProps",
+                "fileName": "../ui-base/src/components/BaseDialog/BaseDialog.tsx"
+              }
+            ]
+          },
+          "portalTarget": {
+            "name": "portalTarget",
+            "required": false,
+            "type": {
+              "name": "HTMLElement"
+            },
+            "description": "Target element for the portal container. The generated portal inherits\ncustom properties, direction and native color scheme from this component's\nsource position. An explicit target supplies its own inheritance and wins\nover `portalScope`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDialogProps",
+              "fileName": "../ui-base/src/components/BaseDialog/BaseDialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDialogProps",
+                "fileName": "../ui-base/src/components/BaseDialog/BaseDialog.tsx"
+              }
+            ]
+          },
+          "portalScope": {
+            "name": "portalScope",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"modal\" | \"document\"",
+              "value": [
+                {
+                  "value": "\"modal\""
+                },
+                {
+                  "value": "\"document\""
+                }
+              ]
+            },
+            "description": "Scope for the generated portal host. `modal` keeps nested dialogs inside\ntheir parent modal; `document` supports independently modal viewport surfaces.\nAn explicit `portalTarget` takes precedence.",
+            "defaultValue": {
+              "value": "'modal'"
+            },
+            "parent": {
+              "name": "BaseDialogProps",
+              "fileName": "../ui-base/src/components/BaseDialog/BaseDialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDialogProps",
+                "fileName": "../ui-base/src/components/BaseDialog/BaseDialog.tsx"
+              }
+            ]
+          },
+          "aria-labelledby": {
+            "name": "aria-labelledby",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "ID of the element that labels the dialog (typically a heading inside the dialog).\nProvide either `aria-labelledby` or `aria-label` for accessibility.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDialogProps",
+              "fileName": "../ui-base/src/components/BaseDialog/BaseDialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDialogProps",
+                "fileName": "../ui-base/src/components/BaseDialog/BaseDialog.tsx"
+              }
+            ]
+          },
+          "aria-label": {
+            "name": "aria-label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Accessible label string when there is no visible heading.\nProvide either `aria-label` or `aria-labelledby` for accessibility.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDialogProps",
+              "fileName": "../ui-base/src/components/BaseDialog/BaseDialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDialogProps",
+                "fileName": "../ui-base/src/components/BaseDialog/BaseDialog.tsx"
+              }
+            ]
+          },
+          "aria-describedby": {
+            "name": "aria-describedby",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "ID of the element that describes the dialog content.\nRecommended for `role=\"alertdialog\"` when the body has a concise message to associate with the alert.\nRole and description markup do not guarantee spoken content or announcement timing.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDialogProps",
+              "fileName": "../ui-base/src/components/BaseDialog/BaseDialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDialogProps",
+                "fileName": "../ui-base/src/components/BaseDialog/BaseDialog.tsx"
+              }
+            ]
+          },
+          "data-placement": {
+            "name": "data-placement",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDialogProps",
+              "fileName": "../ui-base/src/components/BaseDialog/BaseDialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDialogProps",
+                "fileName": "../ui-base/src/components/BaseDialog/BaseDialog.tsx"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLDivElement> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../ui-base/src/utilities/forwardRef/index.ts"
+              }
+            ]
+          },
+          "key": {
+            "name": "key",
+            "required": false,
+            "type": {
+              "name": "Key | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Attributes",
+              "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Attributes",
+                "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "variant": {
+          "name": "variant",
+          "description": "Visual style of the dialog card.\n- `'default'` — uses semantic design tokens (adapts to light/dark theme)\n- `'dark'`    — dark semantic theme for the card and its descendants\n- `'light'`   — light semantic theme for the card and its descendants",
+          "type": {
+            "required": false,
+            "raw": "\"default\" | \"dark\" | \"light\"",
+            "name": "enum",
+            "value": [
+              "default",
+              "dark",
+              "light"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"default\" | \"dark\" | \"light\""
+            },
+            "defaultValue": {
+              "summary": "'default'"
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "Size preset for the dialog.\n- `'small'`  — compact width and padding tokens (25rem maximum by default)\n- `'medium'` — standard width and padding tokens (35rem maximum by default)\n- `'large'`  — spacious width and padding tokens (45rem maximum by default)",
+          "type": {
+            "required": false,
+            "raw": "\"small\" | \"medium\" | \"large\"",
+            "name": "enum",
+            "value": [
+              "small",
+              "medium",
+              "large"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"small\" | \"medium\" | \"large\""
+            },
+            "defaultValue": {
+              "summary": "'medium'"
+            }
+          }
+        },
+        "animated": {
+          "name": "animated",
+          "description": "Animate in with a fade + scale + slide transition on open.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "animationDuration": {
+          "name": "animationDuration",
+          "description": "Override the open animation duration in milliseconds when `animated={true}`.\nWhen omitted, uses `--ui-dialog-animation-duration`, mapped to the theme's\nentrance duration token (250ms by default).",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "Inline styles applied to the inner dialog card. `className` and the forwarded ref target the outer dialog element;\ncompose `BaseDialog` when the outer element needs direct inline styles.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "header": {
+          "name": "header",
+          "description": "Render function for content shown as a header above the main content.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "() => ReactNode"
+            }
+          }
+        },
+        "footer": {
+          "name": "footer",
+          "description": "Render function for content shown as a footer below the main content.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "() => ReactNode"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "Content rendered inside the dialog.",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "open": {
+          "name": "open",
+          "description": "Whether the dialog is visible.",
+          "type": {
+            "required": true,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "onOpenChange": {
+          "name": "onOpenChange",
+          "description": "Called when the dialog requests a visibility change (Escape key or backdrop click).",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(open: boolean) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(open: boolean) => void"
+            }
+          }
+        },
+        "closeOnBackdropClick": {
+          "name": "closeOnBackdropClick",
+          "description": "Close the dialog when the backdrop area is clicked.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "closeOnEscape": {
+          "name": "closeOnEscape",
+          "description": "Close the dialog when the Escape key is pressed.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "initialFocusRef": {
+          "name": "initialFocusRef",
+          "description": "Ref to an element that should receive initial focus when the dialog opens.\nDefaults to the first tabbable element inside the dialog.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "RefObject<HTMLElement | null>"
+          },
+          "table": {
+            "type": {
+              "summary": "RefObject<HTMLElement | null>"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "CSS class applied to the dialog element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "id": {
+          "name": "id",
+          "description": "HTML `id` for the dialog element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "portalTarget": {
+          "name": "portalTarget",
+          "description": "Target element for the portal container. The generated portal inherits\ncustom properties, direction and native color scheme from this component's\nsource position. An explicit target supplies its own inheritance and wins\nover `portalScope`.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "HTMLElement"
+          },
+          "table": {
+            "type": {
+              "summary": "HTMLElement"
+            }
+          }
+        },
+        "portalScope": {
+          "name": "portalScope",
+          "description": "Scope for the generated portal host. `modal` keeps nested dialogs inside\ntheir parent modal; `document` supports independently modal viewport surfaces.\nAn explicit `portalTarget` takes precedence.",
+          "type": {
+            "required": false,
+            "raw": "\"modal\" | \"document\"",
+            "name": "enum",
+            "value": [
+              "modal",
+              "document"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"modal\" | \"document\""
+            },
+            "defaultValue": {
+              "summary": "'modal'"
+            }
+          }
+        },
+        "aria-labelledby": {
+          "name": "aria-labelledby",
+          "description": "ID of the element that labels the dialog (typically a heading inside the dialog).\nProvide either `aria-labelledby` or `aria-label` for accessibility.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-label": {
+          "name": "aria-label",
+          "description": "Accessible label string when there is no visible heading.\nProvide either `aria-label` or `aria-labelledby` for accessibility.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-describedby": {
+          "name": "aria-describedby",
+          "description": "ID of the element that describes the dialog content.\nRecommended for `role=\"alertdialog\"` when the body has a concise message to associate with the alert.\nRole and description markup do not guarantee spoken content or announcement timing.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "data-placement": {
+          "name": "data-placement",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "ref": {
+          "name": "ref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLDivElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLDivElement> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

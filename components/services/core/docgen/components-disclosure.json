@@ -1,0 +1,511 @@
+{
+  "components": {
+    "components-disclosure": {
+      "id": "components-disclosure",
+      "path": "./src/components/Disclosure/stories/Disclosure.stories.tsx",
+      "name": "Disclosure",
+      "description": "Styled disclosure (show/hide) component.\n\nWraps `BaseDisclosure` with variant and size styles. Pass the toggle label\nvia the `trigger` prop — the chevron indicator is added automatically.",
+      "jsDocTags": {
+        "example": [
+          "```tsx\n<Disclosure trigger={() => 'What is a disclosure?'} variant=\"bordered\">\n  A disclosure is a widget that shows or hides a section of content.\n</Disclosure>\n```"
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "Disclosure",
+        "exportName": "Disclosure",
+        "filePath": "src/components/Disclosure/Disclosure.tsx",
+        "props": {
+          "trigger": {
+            "name": "trigger",
+            "required": true,
+            "type": {
+              "name": "() => ReactNode"
+            },
+            "description": "Label content rendered inside the toggle button.\nThe chevron indicator is added automatically.",
+            "defaultValue": null,
+            "parent": {
+              "name": "DisclosureProps",
+              "fileName": "src/components/Disclosure/Disclosure.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DisclosureProps",
+                "fileName": "src/components/Disclosure/Disclosure.tsx"
+              }
+            ]
+          },
+          "variant": {
+            "name": "variant",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"default\" | \"bordered\"",
+              "value": [
+                {
+                  "value": "\"default\""
+                },
+                {
+                  "value": "\"bordered\""
+                }
+              ]
+            },
+            "description": "Visual variant.\n- `'default'` — no border/background.\n- `'bordered'` — boxed with border and border-radius.",
+            "defaultValue": {
+              "value": "'default'"
+            },
+            "parent": {
+              "name": "DisclosureProps",
+              "fileName": "src/components/Disclosure/Disclosure.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DisclosureProps",
+                "fileName": "src/components/Disclosure/Disclosure.tsx"
+              }
+            ]
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"sm\" | \"md\" | \"lg\"",
+              "value": [
+                {
+                  "value": "\"sm\""
+                },
+                {
+                  "value": "\"md\""
+                },
+                {
+                  "value": "\"lg\""
+                }
+              ]
+            },
+            "description": "Size — controls button padding and font-size.",
+            "defaultValue": {
+              "value": "'md'"
+            },
+            "parent": {
+              "name": "DisclosureProps",
+              "fileName": "src/components/Disclosure/Disclosure.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DisclosureProps",
+                "fileName": "src/components/Disclosure/Disclosure.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS class applied to the outer wrapper `<div>`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "DisclosureProps",
+              "fileName": "src/components/Disclosure/Disclosure.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DisclosureProps",
+                "fileName": "src/components/Disclosure/Disclosure.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "The expandable content region.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDisclosureProps",
+              "fileName": "../ui-base/src/components/BaseDisclosure/BaseDisclosure.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDisclosureProps",
+                "fileName": "../ui-base/src/components/BaseDisclosure/BaseDisclosure.tsx"
+              }
+            ]
+          },
+          "open": {
+            "name": "open",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Controlled open state. Pair with `onChange` to propagate updates.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDisclosureProps",
+              "fileName": "../ui-base/src/components/BaseDisclosure/BaseDisclosure.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDisclosureProps",
+                "fileName": "../ui-base/src/components/BaseDisclosure/BaseDisclosure.tsx"
+              }
+            ]
+          },
+          "defaultOpen": {
+            "name": "defaultOpen",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Initial open state for uncontrolled usage.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "BaseDisclosureProps",
+              "fileName": "../ui-base/src/components/BaseDisclosure/BaseDisclosure.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDisclosureProps",
+                "fileName": "../ui-base/src/components/BaseDisclosure/BaseDisclosure.tsx"
+              }
+            ]
+          },
+          "onChange": {
+            "name": "onChange",
+            "required": false,
+            "type": {
+              "name": "(open: boolean) => void"
+            },
+            "description": "Called when the open state changes.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDisclosureProps",
+              "fileName": "../ui-base/src/components/BaseDisclosure/BaseDisclosure.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDisclosureProps",
+                "fileName": "../ui-base/src/components/BaseDisclosure/BaseDisclosure.tsx"
+              }
+            ]
+          },
+          "id": {
+            "name": "id",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Base `id` used to derive stable IDs:\n- Button: `${id}-btn`\n- Panel:  `${id}-panel`\n\nAuto-generated via `useId` when omitted.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDisclosureProps",
+              "fileName": "../ui-base/src/components/BaseDisclosure/BaseDisclosure.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDisclosureProps",
+                "fileName": "../ui-base/src/components/BaseDisclosure/BaseDisclosure.tsx"
+              }
+            ]
+          },
+          "disabled": {
+            "name": "disabled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Disables the toggle button.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "BaseDisclosureProps",
+              "fileName": "../ui-base/src/components/BaseDisclosure/BaseDisclosure.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDisclosureProps",
+                "fileName": "../ui-base/src/components/BaseDisclosure/BaseDisclosure.tsx"
+              }
+            ]
+          },
+          "aria-label": {
+            "name": "aria-label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Accessible label when the button has no visible text.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDisclosureProps",
+              "fileName": "../ui-base/src/components/BaseDisclosure/BaseDisclosure.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDisclosureProps",
+                "fileName": "../ui-base/src/components/BaseDisclosure/BaseDisclosure.tsx"
+              }
+            ]
+          },
+          "aria-describedby": {
+            "name": "aria-describedby",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "References an element that provides additional description of the button.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDisclosureProps",
+              "fileName": "../ui-base/src/components/BaseDisclosure/BaseDisclosure.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDisclosureProps",
+                "fileName": "../ui-base/src/components/BaseDisclosure/BaseDisclosure.tsx"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLDivElement> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../ui-base/src/utilities/forwardRef/index.ts"
+              }
+            ]
+          },
+          "key": {
+            "name": "key",
+            "required": false,
+            "type": {
+              "name": "Key | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Attributes",
+              "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Attributes",
+                "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "trigger": {
+          "name": "trigger",
+          "description": "Label content rendered inside the toggle button.\nThe chevron indicator is added automatically.",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "() => ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "() => ReactNode"
+            }
+          }
+        },
+        "variant": {
+          "name": "variant",
+          "description": "Visual variant.\n- `'default'` — no border/background.\n- `'bordered'` — boxed with border and border-radius.",
+          "type": {
+            "required": false,
+            "raw": "\"default\" | \"bordered\"",
+            "name": "enum",
+            "value": [
+              "default",
+              "bordered"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"default\" | \"bordered\""
+            },
+            "defaultValue": {
+              "summary": "'default'"
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "Size — controls button padding and font-size.",
+          "type": {
+            "required": false,
+            "raw": "\"sm\" | \"md\" | \"lg\"",
+            "name": "enum",
+            "value": [
+              "sm",
+              "md",
+              "lg"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"sm\" | \"md\" | \"lg\""
+            },
+            "defaultValue": {
+              "summary": "'md'"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "CSS class applied to the outer wrapper `<div>`.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "The expandable content region.",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "open": {
+          "name": "open",
+          "description": "Controlled open state. Pair with `onChange` to propagate updates.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "defaultOpen": {
+          "name": "defaultOpen",
+          "description": "Initial open state for uncontrolled usage.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "onChange": {
+          "name": "onChange",
+          "description": "Called when the open state changes.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(open: boolean) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(open: boolean) => void"
+            }
+          }
+        },
+        "id": {
+          "name": "id",
+          "description": "Base `id` used to derive stable IDs:\n- Button: `${id}-btn`\n- Panel:  `${id}-panel`\n\nAuto-generated via `useId` when omitted.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "description": "Disables the toggle button.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "aria-label": {
+          "name": "aria-label",
+          "description": "Accessible label when the button has no visible text.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-describedby": {
+          "name": "aria-describedby",
+          "description": "References an element that provides additional description of the button.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "ref": {
+          "name": "ref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLDivElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLDivElement> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,596 @@
+{
+  "components": {
+    "components-grid": {
+      "id": "components-grid",
+      "name": "Grid",
+      "path": "./src/components/Grid/stories/Grid.stories.tsx",
+      "import": "import {\n  Button,\n  Example,\n  Grid,\n  HeaderAction,\n  LoadingExample,\n  RowPinningExample,\n  SavedViewExample,\n  SelectionMode,\n  SparseRowsExample,\n  ToggleButton,\n  VirtualGridExample,\n} from 'ui-components';",
+      "stories": {
+        "components-grid--showcase": {
+          "id": "components-grid--showcase",
+          "name": "Selecting rows in a pinned grid",
+          "snippet": "const Showcase = () => <Example title=\"Team roster\">\n  <div style={{ width: '100%', maxWidth: 600 }}>\n    <SelectionTemplate\n      aria-label=\"Team roster\"\n      columnPinning={{ name: 'left' }}\n      scrollable={{ x: true, y: true, maxBodyHeight: 350 }}\n    />\n  </div>\n</Example>;",
+          "template": [
+            "const Showcase = () => <Example title=\"Team roster\">\n  <div style={{ width: '100%', maxWidth: 600 }}>\n    <SelectionTemplate",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "columnPinning",
+                "scrollable"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n      aria-label=\"Team roster\"\n      columnPinning={{ name: 'left' }}\n      scrollable={{ x: true, y: true, maxBodyHeight: 350 }}\n    />\n  </div>\n</Example>;"
+          ]
+        },
+        "components-grid--default": {
+          "id": "components-grid--default",
+          "name": "Default",
+          "snippet": "const Default = () => <Grid\n  scrollable={{ x: true }}\n  aria-label=\"Employees\"\n  columns={sampleColumns}\n  rows={makeSampleRows()}\n/>;",
+          "template": [
+            "const Default = () => <Grid",
+            {
+              "kind": "attr",
+              "arg": "scrollable",
+              "text": "\n  scrollable={{ x: true }}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Employees\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "columns",
+                "rows",
+                "scrollable",
+                "aria-label"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n  columns={sampleColumns}\n  rows={makeSampleRows()}\n/>;"
+          ],
+          "description": "Styled grid with design tokens applied (colors, spacing, borders, focus ring)."
+        },
+        "components-grid--vertical-scroll": {
+          "id": "components-grid--vertical-scroll",
+          "name": "Y-axis scroll",
+          "snippet": "const VerticalScroll = () => <Grid\n  aria-label=\"Employees\"\n  columns={[\n    gridColumn({ key: 'name', header: () => 'Name', width: '65%' }),\n    gridColumn({ key: 'status', header: () => 'Status', width: '35%' }),\n  ]}\n  rows={makeSampleRows(20)}\n  scrollable={{ y: true, maxBodyHeight: 200 }}\n/>;",
+          "template": [
+            "const VerticalScroll = () => <Grid",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Employees\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "columns",
+                "rows",
+                "scrollable",
+                "aria-label"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n  columns={[\n    gridColumn({ key: 'name', header: () => 'Name', width: '65%' }),\n    gridColumn({ key: 'status', header: () => 'Status', width: '35%' }),\n  ]}\n  rows={makeSampleRows(20)}\n  scrollable={{ y: true, maxBodyHeight: 200 }}\n/>;"
+          ],
+          "description": "Vertical scrolling with styled scrollbar and row hover effects."
+        },
+        "components-grid--horizontal-sync": {
+          "id": "components-grid--horizontal-sync",
+          "name": "XY scroll + horizontal sync",
+          "snippet": "const HorizontalSync = () => {\n  const wideColumns: GridLeafColumn[] = Array.from({ length: 12 }, (_, i) =>\n    gridColumn({ key: `col-${i}`, header: () => `Column ${i + 1}`, width: 180 }),\n  );\n\n  const rows: GridRowModel[] = Array.from({ length: 30 }, (_, ri) =>\n    gridRow({\n      key: `row-${ri}`,\n      cells: wideColumns.map((col) =>\n        gridCell({ columnKey: col.key, content: () => `R${ri + 1}C${col.key.split('-')[1]}` }),\n      ),\n    }),\n  );\n\n  return (\n    <div style={{ maxWidth: 600 }}>\n      <Grid\n        aria-label=\"Employees\"\n        columns={wideColumns}\n        rows={rows}\n        scrollable={{ x: true, y: true, maxBodyHeight: 300 }}\n      />\n    </div>\n  );\n};",
+          "template": [
+            "const HorizontalSync = () => {\n  const wideColumns: GridLeafColumn[] = Array.from({ length: 12 }, (_, i) =>\n    gridColumn({ key: `col-${i}`, header: () => `Column ${i + 1}`, width: 180 }),\n  );\n\n  const rows: GridRowModel[] = Array.from({ length: 30 }, (_, ri) =>\n    gridRow({\n      key: `row-${ri}`,\n      cells: wideColumns.map((col) =>\n        gridCell({ columnKey: col.key, content: () => `R${ri + 1}C${col.key.split('-')[1]}` }),\n      ),\n    }),\n  );\n\n  return (\n    <div style={{ maxWidth: 600 }}>\n      <Grid",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n        aria-label=\"Employees\"",
+              "space": "\n        "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "columns",
+                "rows",
+                "scrollable",
+                "aria-label"
+              ],
+              "separator": "\n        ",
+              "text": "",
+              "space": "\n        "
+            },
+            "\n        columns={wideColumns}\n        rows={rows}\n        scrollable={{ x: true, y: true, maxBodyHeight: 300 }}\n      />\n    </div>\n  );\n};"
+          ],
+          "description": "Both axes scrollable with wide columns and synchronized header/body scroll."
+        },
+        "components-grid--overlay-scrollbars": {
+          "id": "components-grid--overlay-scrollbars",
+          "name": "Overlay scrollbars",
+          "snippet": "const OverlayScrollbars = () => <Grid\n  aria-label=\"Employees\"\n  columns={sampleColumns}\n  rows={makeSampleRows(30)}\n  scrollable={{ x: true, y: true, maxBodyHeight: 250 }}\n/>;",
+          "template": [
+            "const OverlayScrollbars = () => <Grid",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Employees\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "columns",
+                "rows",
+                "scrollable",
+                "aria-label"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n  columns={sampleColumns}\n  rows={makeSampleRows(30)}\n  scrollable={{ x: true, y: true, maxBodyHeight: 250 }}\n/>;"
+          ],
+          "description": "Overlay scrollbar styling with thin scrollbar and styled thumb."
+        },
+        "components-grid--large-row-count": {
+          "id": "components-grid--large-row-count",
+          "name": "Large row count (1000)",
+          "snippet": "const LargeRowCount = () => <LargeRowCountTemplate\n  scrollable={{ x: true }}\n  aria-label=\"Employees\"\n/>;",
+          "template": [
+            "const LargeRowCount = () => <LargeRowCountTemplate",
+            {
+              "kind": "attr",
+              "arg": "scrollable",
+              "text": "\n  scrollable={{ x: true }}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Employees\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "scrollable",
+                "aria-label"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ],
+          "description": "Large row count demonstrating viability with design styling at scale."
+        },
+        "components-grid--expandable-rows": {
+          "id": "components-grid--expandable-rows",
+          "name": "Expandable rows",
+          "snippet": "const ExpandableRows = () => <ExpandableRowsTemplate\n  scrollable={{ x: true }}\n  aria-label=\"Employees\"\n/>;",
+          "template": [
+            "const ExpandableRows = () => <ExpandableRowsTemplate",
+            {
+              "kind": "attr",
+              "arg": "scrollable",
+              "text": "\n  scrollable={{ x: true }}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Employees\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "scrollable",
+                "aria-label"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ],
+          "description": "Expandable rows. Press Enter from a parent row to toggle its children."
+        },
+        "components-grid--custom-renderers": {
+          "id": "components-grid--custom-renderers",
+          "name": "Custom cell renderers",
+          "snippet": "const CustomRenderers = () => {\n  const columns: GridLeafColumn[] = [\n    gridColumn({ key: 'name', header: () => 'Name', width: 150 }),\n    gridColumn({\n      key: 'salary',\n      header: () => 'Salary',\n      width: 120,\n      alignment: 'right',\n      cellRenderer: (content) => `$${Number(content()).toLocaleString()}`,\n    }),\n    gridColumn({ key: 'status', header: () => 'Status', width: 100 }),\n  ];\n\n  const rows: GridRowModel[] = [\n    gridRow({\n      key: 'row-1',\n      cells: [\n        gridCell({ columnKey: 'name', content: () => 'Alice' }),\n        gridCell({ columnKey: 'salary', content: () => 95000 }),\n        gridCell({ columnKey: 'status', content: () => 'Active' }),\n      ],\n    }),\n    gridRow({\n      key: 'row-2',\n      cells: [\n        gridCell({ columnKey: 'name', content: () => 'Bob' }),\n        gridCell({ columnKey: 'salary', content: () => 72000 }),\n        gridCell({ columnKey: 'status', content: () => 'Inactive' }),\n      ],\n    }),\n  ];\n\n  return <Grid\n    scrollable={{ x: true }}\n    aria-label=\"Employees\"\n    columns={columns}\n    rows={rows}\n  />;\n};",
+          "template": [
+            "const CustomRenderers = () => {\n  const columns: GridLeafColumn[] = [\n    gridColumn({ key: 'name', header: () => 'Name', width: 150 }),\n    gridColumn({\n      key: 'salary',\n      header: () => 'Salary',\n      width: 120,\n      alignment: 'right',\n      cellRenderer: (content) => `$${Number(content()).toLocaleString()}`,\n    }),\n    gridColumn({ key: 'status', header: () => 'Status', width: 100 }),\n  ];\n\n  const rows: GridRowModel[] = [\n    gridRow({\n      key: 'row-1',\n      cells: [\n        gridCell({ columnKey: 'name', content: () => 'Alice' }),\n        gridCell({ columnKey: 'salary', content: () => 95000 }),\n        gridCell({ columnKey: 'status', content: () => 'Active' }),\n      ],\n    }),\n    gridRow({\n      key: 'row-2',\n      cells: [\n        gridCell({ columnKey: 'name', content: () => 'Bob' }),\n        gridCell({ columnKey: 'salary', content: () => 72000 }),\n        gridCell({ columnKey: 'status', content: () => 'Inactive' }),\n      ],\n    }),\n  ];\n\n  return <Grid",
+            {
+              "kind": "attr",
+              "arg": "scrollable",
+              "text": "\n    scrollable={{ x: true }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Employees\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "columns",
+                "rows",
+                "scrollable",
+                "aria-label"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n    columns={columns}\n    rows={rows}\n  />;\n};"
+          ],
+          "description": "Custom cell renderer showing styled numeric formatting."
+        },
+        "components-grid--column-pinning-story": {
+          "id": "components-grid--column-pinning-story",
+          "name": "Column pinning",
+          "snippet": "const ColumnPinningStory = () => <ColumnPinningTemplate\n  scrollable={{ x: true }}\n  aria-label=\"Employees\"\n/>;",
+          "template": [
+            "const ColumnPinningStory = () => <ColumnPinningTemplate",
+            {
+              "kind": "attr",
+              "arg": "scrollable",
+              "text": "\n  scrollable={{ x: true }}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Employees\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "scrollable",
+                "aria-label"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ],
+          "description": "Column pinning with interactive header controls.\nClick ·/◀/▶ in any column header to cycle: unpin → pin left → pin right → unpin.\nID starts on the left and Actions on the right when both fit.\nPins take effect in request order. Waiting pins return when the viewport has room."
+        },
+        "components-grid--row-pinning-story": {
+          "id": "components-grid--row-pinning-story",
+          "name": "Row pinning",
+          "snippet": "const RowPinningStory = () => {\n  const columns: GridLeafColumn[] = [\n    gridColumn({ key: 'name', header: () => 'Name', width: 180 }),\n    gridColumn({ key: 'region', header: () => 'Region', width: 130 }),\n    gridColumn({ key: 'sales', header: () => 'Sales', width: 110, alignment: 'right' }),\n    gridColumn({ key: 'status', header: () => 'Status', width: 100 }),\n  ];\n\n  const regions = ['North', 'South', 'East', 'West'];\n  const statuses = ['Active', 'Inactive', 'Active', 'Active', 'Inactive'];\n\n  const records = Array.from({ length: 18 }, (_, i) => ({\n    name: `Sales Rep ${i + 1}`,\n    region: regions[i % regions.length],\n    sales: (i + 1) * 4250,\n    status: statuses[i % statuses.length],\n  }));\n  const topRep = records.reduce((best, rep) => (rep.sales > best.sales ? rep : best));\n  const totalSales = records.reduce((total, rep) => total + rep.sales, 0);\n\n  const dataRows: GridRowModel[] = records.map((rep, i) =>\n    gridRow({\n      key: `row-${i}`,\n      cells: [\n        gridCell({ columnKey: 'name', content: () => rep.name }),\n        gridCell({ columnKey: 'region', content: () => rep.region }),\n        gridCell({ columnKey: 'sales', content: () => `$${rep.sales.toLocaleString()}` }),\n        gridCell({ columnKey: 'status', content: () => rep.status }),\n      ],\n    }),\n  );\n\n  const pinnedTopRow = gridRow({\n    key: 'row-pinned-top',\n    pinned: 'top',\n    cells: [\n      gridCell({ columnKey: 'name', content: () => <strong>⭐ Top Rep: {topRep.name}</strong> }),\n      gridCell({ columnKey: 'region', content: () => topRep.region }),\n      gridCell({ columnKey: 'sales', content: () => <strong>{`$${topRep.sales.toLocaleString()}`}</strong> }),\n      gridCell({ columnKey: 'status', content: () => topRep.status }),\n    ],\n  });\n\n  const pinnedBottomRow = gridRow({\n    key: 'row-totals',\n    pinned: 'bottom',\n    cells: [\n      gridCell({ columnKey: 'name', content: () => <strong>Total</strong> }),\n      gridCell({ columnKey: 'region', content: () => '' }),\n      gridCell({ columnKey: 'sales', content: () => <strong>{`$${totalSales.toLocaleString()}`}</strong> }),\n      gridCell({ columnKey: 'status', content: () => '' }),\n    ],\n  });\n\n  const rows = [pinnedTopRow, ...dataRows, pinnedBottomRow];\n\n  return <Grid\n    aria-label=\"Employees\"\n    columns={columns}\n    rows={rows}\n    scrollable={{ x: true, y: true, maxBodyHeight: 280 }}\n  />;\n};",
+          "template": [
+            "const RowPinningStory = () => {\n  const columns: GridLeafColumn[] = [\n    gridColumn({ key: 'name', header: () => 'Name', width: 180 }),\n    gridColumn({ key: 'region', header: () => 'Region', width: 130 }),\n    gridColumn({ key: 'sales', header: () => 'Sales', width: 110, alignment: 'right' }),\n    gridColumn({ key: 'status', header: () => 'Status', width: 100 }),\n  ];\n\n  const regions = ['North', 'South', 'East', 'West'];\n  const statuses = ['Active', 'Inactive', 'Active', 'Active', 'Inactive'];\n\n  const records = Array.from({ length: 18 }, (_, i) => ({\n    name: `Sales Rep ${i + 1}`,\n    region: regions[i % regions.length],\n    sales: (i + 1) * 4250,\n    status: statuses[i % statuses.length],\n  }));\n  const topRep = records.reduce((best, rep) => (rep.sales > best.sales ? rep : best));\n  const totalSales = records.reduce((total, rep) => total + rep.sales, 0);\n\n  const dataRows: GridRowModel[] = records.map((rep, i) =>\n    gridRow({\n      key: `row-${i}`,\n      cells: [\n        gridCell({ columnKey: 'name', content: () => rep.name }),\n        gridCell({ columnKey: 'region', content: () => rep.region }),\n        gridCell({ columnKey: 'sales', content: () => `$${rep.sales.toLocaleString()}` }),\n        gridCell({ columnKey: 'status', content: () => rep.status }),\n      ],\n    }),\n  );\n\n  const pinnedTopRow = gridRow({\n    key: 'row-pinned-top',\n    pinned: 'top',\n    cells: [\n      gridCell({ columnKey: 'name', content: () => <strong>⭐ Top Rep: {topRep.name}</strong> }),\n      gridCell({ columnKey: 'region', content: () => topRep.region }),\n      gridCell({ columnKey: 'sales', content: () => <strong>{`$${topRep.sales.toLocaleString()}`}</strong> }),\n      gridCell({ columnKey: 'status', content: () => topRep.status }),\n    ],\n  });\n\n  const pinnedBottomRow = gridRow({\n    key: 'row-totals',\n    pinned: 'bottom',\n    cells: [\n      gridCell({ columnKey: 'name', content: () => <strong>Total</strong> }),\n      gridCell({ columnKey: 'region', content: () => '' }),\n      gridCell({ columnKey: 'sales', content: () => <strong>{`$${totalSales.toLocaleString()}`}</strong> }),\n      gridCell({ columnKey: 'status', content: () => '' }),\n    ],\n  });\n\n  const rows = [pinnedTopRow, ...dataRows, pinnedBottomRow];\n\n  return <Grid",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Employees\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "columns",
+                "rows",
+                "scrollable",
+                "aria-label"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n    columns={columns}\n    rows={rows}\n    scrollable={{ x: true, y: true, maxBodyHeight: 280 }}\n  />;\n};"
+          ],
+          "description": "Row pinning — top summary row and bottom totals row stay fixed while the\nbody scrolls. Pinning is set directly on the row model via `row.pinned`."
+        },
+        "components-grid--column-sizing-story": {
+          "id": "components-grid--column-sizing-story",
+          "name": "Column sizing",
+          "snippet": "const ColumnSizingStory = () => <ColumnSizingTemplate\n  scrollable={{ x: true }}\n  aria-label=\"Employees\"\n/>;",
+          "template": [
+            "const ColumnSizingStory = () => <ColumnSizingTemplate",
+            {
+              "kind": "attr",
+              "arg": "scrollable",
+              "text": "\n  scrollable={{ x: true }}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Employees\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "scrollable",
+                "aria-label"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ],
+          "description": "Drag a header edge or click or tap a width slider below the grid to resize a column or group.\nLeft and Right move the focused edge by 10 pixels. Plain Home and End apply the 40–600 pixel\nlimits per column. Keyboard resizing keeps the focused edge visible."
+        },
+        "components-grid--column-order-story": {
+          "id": "components-grid--column-order-story",
+          "name": "Column order",
+          "snippet": "const ColumnOrderStory = () => <ColumnOrderTemplate\n  scrollable={{ x: true }}\n  aria-label=\"Employees\"\n/>;",
+          "template": [
+            "const ColumnOrderStory = () => <ColumnOrderTemplate",
+            {
+              "kind": "attr",
+              "arg": "scrollable",
+              "text": "\n  scrollable={{ x: true }}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Employees\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "scrollable",
+                "aria-label"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ],
+          "description": "Column order — click ← / → in any column header to move it left or right.\nKeyboard moves keep the focused button visible. The preset button swaps between arrangements."
+        },
+        "components-grid--sorting-state": {
+          "id": "components-grid--sorting-state",
+          "name": "Sorting state",
+          "snippet": "const SortingState = () => <SortingStateTemplate\n  scrollable={{ x: true }}\n  aria-label=\"Employees\"\n/>;",
+          "template": [
+            "const SortingState = () => <SortingStateTemplate",
+            {
+              "kind": "attr",
+              "arg": "scrollable",
+              "text": "\n  scrollable={{ x: true }}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Employees\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "scrollable",
+                "aria-label"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ],
+          "description": "The example sorts employees by the ordered keys. Only the primary header has aria-sort.\nSecondary headers describe priority and direction. Clearing the sort restores source order."
+        },
+        "components-grid--grouping-story": {
+          "id": "components-grid--grouping-story",
+          "name": "Grouping",
+          "snippet": "const GroupingStory = () => <GroupedTemplate\n  scrollable={{ x: true }}\n  aria-label=\"Employees\"\n/>;",
+          "template": [
+            "const GroupingStory = () => <GroupedTemplate",
+            {
+              "kind": "attr",
+              "arg": "scrollable",
+              "text": "\n  scrollable={{ x: true }}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Employees\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "scrollable",
+                "aria-label"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ],
+          "description": "Grouping with per-group aggregation — shows how to build grouped rows externally\nand pass them to Grid. Column headers show a group-by control (⊞); an active\ngroup shows a clear button. The grid holds active grouping as passthrough state."
+        },
+        "components-grid--selection": {
+          "id": "components-grid--selection",
+          "name": "Selection",
+          "snippet": "const Selection = () => <SelectionTemplate\n  scrollable={{ x: true, y: true, maxBodyHeight: 350 }}\n  aria-label=\"Employees\"\n/>;",
+          "template": [
+            "const Selection = () => <SelectionTemplate",
+            {
+              "kind": "attr",
+              "arg": "scrollable",
+              "text": "\n  scrollable={{ x: true, y: true, maxBodyHeight: 350 }}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Employees\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "scrollable",
+                "aria-label"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ],
+          "description": "Row selection — click a row to select it, Ctrl/Cmd+Click to toggle, Shift+Up or Shift+Down\nto extend selection, Ctrl/Cmd+A to select all enabled rows. The grid tracks `selectedRows`\nand fires `onSelectionChange` on user interactions."
+        },
+        "components-grid--light-mode": {
+          "id": "components-grid--light-mode",
+          "name": "Light Mode",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected render to be an arrow function or function expression\nsrc/components/Grid/stories/Grid.stories.tsx: (985:10)\n> 985 |   render: Default.render,\n      |           ^"
+          }
+        },
+        "components-grid--dark-mode": {
+          "id": "components-grid--dark-mode",
+          "name": "Dark Mode",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected render to be an arrow function or function expression\nsrc/components/Grid/stories/Grid.stories.tsx: (1000:10)\n> 1000 |   render: Default.render,\n       |           ^"
+          }
+        },
+        "components-grid--grouped-headers": {
+          "id": "components-grid--grouped-headers",
+          "name": "Grouped Headers",
+          "snippet": "const GroupedHeaders = () => <GroupedHeadersTemplate\n  scrollable={{ x: true }}\n  aria-label=\"Employees\"\n/>;",
+          "template": [
+            "const GroupedHeaders = () => <GroupedHeadersTemplate",
+            {
+              "kind": "attr",
+              "arg": "scrollable",
+              "text": "\n  scrollable={{ x: true }}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Employees\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "scrollable",
+                "aria-label"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "components-grid--saved-view": {
+          "id": "components-grid--saved-view",
+          "name": "Controlled filters, visibility and saved views",
+          "snippet": "const SavedView = () => <SavedViewExample controls={styledGridControls} grid={Grid} />;",
+          "template": [
+            "const SavedView = () => <SavedViewExample controls={styledGridControls} grid={Grid} />;"
+          ]
+        },
+        "components-grid--uncontrolled-state": {
+          "id": "components-grid--uncontrolled-state",
+          "name": "Uncontrolled sorting, filters and visibility",
+          "snippet": "const UncontrolledState = () => <SavedViewExample controls={styledGridControls} controlled={false} grid={Grid} />;",
+          "template": [
+            "const UncontrolledState = () => <SavedViewExample controls={styledGridControls} controlled={false} grid={Grid} />;"
+          ]
+        },
+        "components-grid--virtualized-rows": {
+          "id": "components-grid--virtualized-rows",
+          "name": "Row virtualization",
+          "snippet": "const VirtualizedRows = () => <VirtualGridExample controls={styledGridControls} axis=\"rows\" grid={Grid} />;",
+          "template": [
+            "const VirtualizedRows = () => <VirtualGridExample controls={styledGridControls} axis=\"rows\" grid={Grid} />;"
+          ]
+        },
+        "components-grid--virtualized-columns": {
+          "id": "components-grid--virtualized-columns",
+          "name": "Column virtualization",
+          "snippet": "const VirtualizedColumns = () => <VirtualGridExample controls={styledGridControls} axis=\"columns\" grid={Grid} />;",
+          "template": [
+            "const VirtualizedColumns = () => <VirtualGridExample controls={styledGridControls} axis=\"columns\" grid={Grid} />;"
+          ]
+        },
+        "components-grid--virtualized-rows-and-columns": {
+          "id": "components-grid--virtualized-rows-and-columns",
+          "name": "Row and column virtualization",
+          "snippet": "const VirtualizedRowsAndColumns = () => <VirtualGridExample controls={styledGridControls} axis=\"both\" grid={Grid} />;",
+          "template": [
+            "const VirtualizedRowsAndColumns = () => <VirtualGridExample controls={styledGridControls} axis=\"both\" grid={Grid} />;"
+          ]
+        },
+        "components-grid--interactive-row-pinning": {
+          "id": "components-grid--interactive-row-pinning",
+          "name": "Row pinning controls and copies",
+          "snippet": "const InteractiveRowPinning = () => <RowPinningExample controls={styledGridControls} grid={Grid} />;",
+          "template": [
+            "const InteractiveRowPinning = () => <RowPinningExample controls={styledGridControls} grid={Grid} />;"
+          ]
+        },
+        "components-grid--loading": {
+          "id": "components-grid--loading",
+          "name": "Loading, refresh and append",
+          "snippet": "const Loading = () => <LoadingExample controls={styledGridControls} grid={Grid} />;",
+          "template": [
+            "const Loading = () => <LoadingExample controls={styledGridControls} grid={Grid} />;"
+          ]
+        },
+        "components-grid--sparse-rows": {
+          "id": "components-grid--sparse-rows",
+          "name": "Sparse cells, disabled rows and focus",
+          "snippet": "const SparseRows = () => <SparseRowsExample controls={styledGridControls} grid={Grid} />;",
+          "template": [
+            "const SparseRows = () => <SparseRowsExample controls={styledGridControls} grid={Grid} />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

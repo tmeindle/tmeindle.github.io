@@ -1,0 +1,126 @@
+{
+  "components": {
+    "base-basetree": {
+      "id": "base-basetree",
+      "name": "BaseTree",
+      "path": "./src/components/BaseTree/stories/BaseTree.stories.tsx",
+      "import": "import { BaseTree } from 'ui-base';",
+      "stories": {
+        "base-basetree--default": {
+          "id": "base-basetree--default",
+          "name": "Default",
+          "snippet": "const Default = () => <BaseTree\n  aria-label=\"File tree\"\n  items={sampleItems}\n  defaultExpandedSections={{ src: true }}\n/>;",
+          "template": [
+            "const Default = () => <BaseTree",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"File tree\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items",
+                "defaultExpandedSections",
+                "aria-label"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n  items={sampleItems}\n  defaultExpandedSections={{ src: true }}\n/>;"
+          ]
+        },
+        "base-basetree--with-links": {
+          "id": "base-basetree--with-links",
+          "name": "With BaseTreeLink",
+          "snippet": "const WithLinks = () => {\n  const items: TreeItemConfig[] = [\n    treeItem({\n      name: 'docs',\n      content: 'Docs',\n      items: [\n        treeItem({\n          name: 'installation',\n          content: 'Installation',\n          itemComponent: BaseTreeLink,\n          data: { href: '#installation' },\n        }),\n        treeItem({\n          name: 'usage',\n          content: 'Usage',\n          itemComponent: BaseTreeLink,\n          data: { href: '#usage' },\n        }),\n      ],\n    }),\n  ];\n\n  return <BaseTree\n    aria-label=\"File tree\"\n    items={items}\n    defaultExpandedSections={{ docs: true }}\n  />;\n};",
+          "template": [
+            "const WithLinks = () => {\n  const items: TreeItemConfig[] = [\n    treeItem({\n      name: 'docs',\n      content: 'Docs',\n      items: [\n        treeItem({\n          name: 'installation',\n          content: 'Installation',\n          itemComponent: BaseTreeLink,\n          data: { href: '#installation' },\n        }),\n        treeItem({\n          name: 'usage',\n          content: 'Usage',\n          itemComponent: BaseTreeLink,\n          data: { href: '#usage' },\n        }),\n      ],\n    }),\n  ];\n\n  return <BaseTree",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"File tree\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items",
+                "defaultExpandedSections",
+                "aria-label"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n    items={items}\n    defaultExpandedSections={{ docs: true }}\n  />;\n};"
+          ]
+        },
+        "base-basetree--controlled-expansion": {
+          "id": "base-basetree--controlled-expansion",
+          "name": "Controlled expansion",
+          "snippet": "const ControlledExpansion = () => <ControlledExpansionTemplate aria-label=\"File tree\" />;",
+          "template": [
+            "const ControlledExpansion = () => <ControlledExpansionTemplate",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"File tree\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "base-basetree--shared-strategy": {
+          "id": "base-basetree--shared-strategy",
+          "name": "Shared Strategy",
+          "snippet": "const SharedStrategy = () => <div>\n  <BaseTree\n    aria-label=\"Project files\"\n    items={sampleItems}\n    strategy={sharedKeyboardStrategy}\n  />\n  <BaseTree\n    aria-label=\"Example files\"\n    items={sampleItems}\n    strategy={sharedKeyboardStrategy}\n  />\n</div>;",
+          "template": [
+            "const SharedStrategy = () => <div>\n  <BaseTree",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "items",
+                "strategy"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n    aria-label=\"Project files\"\n    items={sampleItems}\n    strategy={sharedKeyboardStrategy}\n  />\n  <BaseTree",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "items",
+                "strategy"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n    aria-label=\"Example files\"\n    items={sampleItems}\n    strategy={sharedKeyboardStrategy}\n  />\n</div>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

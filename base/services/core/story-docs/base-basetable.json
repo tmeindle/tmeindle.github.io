@@ -1,0 +1,78 @@
+{
+  "components": {
+    "base-basetable": {
+      "id": "base-basetable",
+      "name": "BaseTable",
+      "path": "./src/components/BaseTable/stories/BaseTable.stories.tsx",
+      "import": "import {\n  BaseTable,\n  BaseTableBody,\n  BaseTableCaption,\n  BaseTableCell,\n  BaseTableFoot,\n  BaseTableHead,\n  BaseTableHeaderCell,\n  BaseTableRow,\n} from 'ui-base';",
+      "stories": {
+        "base-basetable--default": {
+          "id": "base-basetable--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <BaseTable aria-label=\"Team members\">\n    <BaseTableHead>\n      <BaseTableRow>\n        <BaseTableHeaderCell scope=\"col\">Name</BaseTableHeaderCell>\n        <BaseTableHeaderCell scope=\"col\">Email</BaseTableHeaderCell>\n        <BaseTableHeaderCell scope=\"col\">Role</BaseTableHeaderCell>\n      </BaseTableRow>\n    </BaseTableHead>\n    <BaseTableBody>\n      {sampleData.map((row) => (\n        <BaseTableRow key={row.id}>\n          <BaseTableCell>{row.name}</BaseTableCell>\n          <BaseTableCell>{row.email}</BaseTableCell>\n          <BaseTableCell>{row.role}</BaseTableCell>\n        </BaseTableRow>\n      ))}\n    </BaseTableBody>\n  </BaseTable>\n);",
+          "template": [
+            "const Default = () => (\n  <BaseTable aria-label=\"Team members\">\n    <BaseTableHead>\n      <BaseTableRow>\n        <BaseTableHeaderCell scope=\"col\">Name</BaseTableHeaderCell>\n        <BaseTableHeaderCell scope=\"col\">Email</BaseTableHeaderCell>\n        <BaseTableHeaderCell scope=\"col\">Role</BaseTableHeaderCell>\n      </BaseTableRow>\n    </BaseTableHead>\n    <BaseTableBody>\n      {sampleData.map((row) => (\n        <BaseTableRow key={row.id}>\n          <BaseTableCell>{row.name}</BaseTableCell>\n          <BaseTableCell>{row.email}</BaseTableCell>\n          <BaseTableCell>{row.role}</BaseTableCell>\n        </BaseTableRow>\n      ))}\n    </BaseTableBody>\n  </BaseTable>\n);"
+          ]
+        },
+        "base-basetable--with-caption": {
+          "id": "base-basetable--with-caption",
+          "name": "With caption",
+          "snippet": "const WithCaption = () => (\n  <BaseTable aria-label=\"Team members\">\n    <BaseTableCaption>Team directory — 3 members</BaseTableCaption>\n    <BaseTableHead>\n      <BaseTableRow>\n        <BaseTableHeaderCell scope=\"col\">Name</BaseTableHeaderCell>\n        <BaseTableHeaderCell scope=\"col\">Email</BaseTableHeaderCell>\n      </BaseTableRow>\n    </BaseTableHead>\n    <BaseTableBody>\n      {sampleData.map((row) => (\n        <BaseTableRow key={row.id}>\n          <BaseTableCell>{row.name}</BaseTableCell>\n          <BaseTableCell>{row.email}</BaseTableCell>\n        </BaseTableRow>\n      ))}\n    </BaseTableBody>\n  </BaseTable>\n);",
+          "template": [
+            "const WithCaption = () => (\n  <BaseTable aria-label=\"Team members\">\n    <BaseTableCaption>Team directory — 3 members</BaseTableCaption>\n    <BaseTableHead>\n      <BaseTableRow>\n        <BaseTableHeaderCell scope=\"col\">Name</BaseTableHeaderCell>\n        <BaseTableHeaderCell scope=\"col\">Email</BaseTableHeaderCell>\n      </BaseTableRow>\n    </BaseTableHead>\n    <BaseTableBody>\n      {sampleData.map((row) => (\n        <BaseTableRow key={row.id}>\n          <BaseTableCell>{row.name}</BaseTableCell>\n          <BaseTableCell>{row.email}</BaseTableCell>\n        </BaseTableRow>\n      ))}\n    </BaseTableBody>\n  </BaseTable>\n);"
+          ]
+        },
+        "base-basetable--with-footer": {
+          "id": "base-basetable--with-footer",
+          "name": "With tfoot",
+          "snippet": "const WithFooter = () => (\n  <BaseTable aria-label=\"Expenses\">\n    <BaseTableHead>\n      <BaseTableRow>\n        <BaseTableHeaderCell scope=\"col\">Category</BaseTableHeaderCell>\n        <BaseTableHeaderCell scope=\"col\">Amount</BaseTableHeaderCell>\n      </BaseTableRow>\n    </BaseTableHead>\n    <BaseTableBody>\n      <BaseTableRow>\n        <BaseTableCell>Travel</BaseTableCell>\n        <BaseTableCell>$1,200</BaseTableCell>\n      </BaseTableRow>\n      <BaseTableRow>\n        <BaseTableCell>Equipment</BaseTableCell>\n        <BaseTableCell>$3,500</BaseTableCell>\n      </BaseTableRow>\n    </BaseTableBody>\n    <BaseTableFoot>\n      <BaseTableRow>\n        <BaseTableHeaderCell scope=\"row\">Total</BaseTableHeaderCell>\n        <BaseTableCell>$4,700</BaseTableCell>\n      </BaseTableRow>\n    </BaseTableFoot>\n  </BaseTable>\n);",
+          "template": [
+            "const WithFooter = () => (\n  <BaseTable aria-label=\"Expenses\">\n    <BaseTableHead>\n      <BaseTableRow>\n        <BaseTableHeaderCell scope=\"col\">Category</BaseTableHeaderCell>\n        <BaseTableHeaderCell scope=\"col\">Amount</BaseTableHeaderCell>\n      </BaseTableRow>\n    </BaseTableHead>\n    <BaseTableBody>\n      <BaseTableRow>\n        <BaseTableCell>Travel</BaseTableCell>\n        <BaseTableCell>$1,200</BaseTableCell>\n      </BaseTableRow>\n      <BaseTableRow>\n        <BaseTableCell>Equipment</BaseTableCell>\n        <BaseTableCell>$3,500</BaseTableCell>\n      </BaseTableRow>\n    </BaseTableBody>\n    <BaseTableFoot>\n      <BaseTableRow>\n        <BaseTableHeaderCell scope=\"row\">Total</BaseTableHeaderCell>\n        <BaseTableCell>$4,700</BaseTableCell>\n      </BaseTableRow>\n    </BaseTableFoot>\n  </BaseTable>\n);"
+          ]
+        },
+        "base-basetable--sortable-headers": {
+          "id": "base-basetable--sortable-headers",
+          "name": "Sortable headers",
+          "snippet": "const SortableHeaders = () => <SortableHeadersExample />;",
+          "template": [
+            "const SortableHeaders = () => <SortableHeadersExample />;"
+          ]
+        },
+        "base-basetable--row-headers": {
+          "id": "base-basetable--row-headers",
+          "name": "Row headers",
+          "snippet": "const RowHeaders = () => (\n  <BaseTable aria-label=\"Quarterly revenue\">\n    <BaseTableHead>\n      <BaseTableRow>\n        <BaseTableHeaderCell scope=\"col\">Quarter</BaseTableHeaderCell>\n        <BaseTableHeaderCell scope=\"col\">Revenue</BaseTableHeaderCell>\n        <BaseTableHeaderCell scope=\"col\">Growth</BaseTableHeaderCell>\n      </BaseTableRow>\n    </BaseTableHead>\n    <BaseTableBody>\n      <BaseTableRow>\n        <BaseTableHeaderCell scope=\"row\">Q1 2025</BaseTableHeaderCell>\n        <BaseTableCell>$2.4M</BaseTableCell>\n        <BaseTableCell>+12%</BaseTableCell>\n      </BaseTableRow>\n      <BaseTableRow>\n        <BaseTableHeaderCell scope=\"row\">Q2 2025</BaseTableHeaderCell>\n        <BaseTableCell>$2.8M</BaseTableCell>\n        <BaseTableCell>+17%</BaseTableCell>\n      </BaseTableRow>\n    </BaseTableBody>\n  </BaseTable>\n);",
+          "template": [
+            "const RowHeaders = () => (\n  <BaseTable aria-label=\"Quarterly revenue\">\n    <BaseTableHead>\n      <BaseTableRow>\n        <BaseTableHeaderCell scope=\"col\">Quarter</BaseTableHeaderCell>\n        <BaseTableHeaderCell scope=\"col\">Revenue</BaseTableHeaderCell>\n        <BaseTableHeaderCell scope=\"col\">Growth</BaseTableHeaderCell>\n      </BaseTableRow>\n    </BaseTableHead>\n    <BaseTableBody>\n      <BaseTableRow>\n        <BaseTableHeaderCell scope=\"row\">Q1 2025</BaseTableHeaderCell>\n        <BaseTableCell>$2.4M</BaseTableCell>\n        <BaseTableCell>+12%</BaseTableCell>\n      </BaseTableRow>\n      <BaseTableRow>\n        <BaseTableHeaderCell scope=\"row\">Q2 2025</BaseTableHeaderCell>\n        <BaseTableCell>$2.8M</BaseTableCell>\n        <BaseTableCell>+17%</BaseTableCell>\n      </BaseTableRow>\n    </BaseTableBody>\n  </BaseTable>\n);"
+          ]
+        },
+        "base-basetable--complex-headers": {
+          "id": "base-basetable--complex-headers",
+          "name": "Complex Headers",
+          "snippet": "const ComplexHeaders = () => <ComplexHeadersExample aria-label={undefined} />;",
+          "template": [
+            "const ComplexHeaders = () => <ComplexHeadersExample",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label={undefined}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

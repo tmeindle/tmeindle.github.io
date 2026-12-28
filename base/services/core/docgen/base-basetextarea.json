@@ -1,0 +1,462 @@
+{
+  "components": {
+    "base-basetextarea": {
+      "id": "base-basetextarea",
+      "path": "./src/components/BaseTextarea/stories/BaseTextarea.stories.tsx",
+      "name": "BaseTextarea",
+      "description": "Unstyled accessible textarea primitive for multi-line text input.\n\n- Native `<textarea>` element — keyboard, focus, resize, and autofill work\n  automatically.\n- Supports controlled and uncontrolled usage via `value` / `defaultValue`.\n- Forwards explicit ARIA states only when the corresponding native state is inactive.\n- Ships with a CSS reset so styled layers start from a blank slate.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "BaseTextarea",
+        "exportName": "BaseTextarea",
+        "filePath": "src/components/BaseTextarea/BaseTextarea.tsx",
+        "props": {
+          "disabled": {
+            "name": "disabled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Disables the native textarea and suppresses any explicit `aria-disabled`.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "BaseTextareaProps",
+              "fileName": "src/components/BaseTextarea/BaseTextarea.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTextareaProps",
+                "fileName": "src/components/BaseTextarea/BaseTextarea.tsx"
+              }
+            ]
+          },
+          "required": {
+            "name": "required",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Applies the native required constraint and suppresses any explicit `aria-required`.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "BaseTextareaProps",
+              "fileName": "src/components/BaseTextarea/BaseTextarea.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTextareaProps",
+                "fileName": "src/components/BaseTextarea/BaseTextarea.tsx"
+              }
+            ]
+          },
+          "readOnly": {
+            "name": "readOnly",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Prevents editing while retaining focusability and suppresses any explicit `aria-readonly`.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "BaseTextareaProps",
+              "fileName": "src/components/BaseTextarea/BaseTextarea.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTextareaProps",
+                "fileName": "src/components/BaseTextarea/BaseTextarea.tsx"
+              }
+            ]
+          },
+          "rows": {
+            "name": "rows",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Initial visible line count.",
+            "defaultValue": {
+              "value": "3"
+            },
+            "parent": {
+              "name": "BaseTextareaProps",
+              "fileName": "src/components/BaseTextarea/BaseTextarea.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTextareaProps",
+                "fileName": "src/components/BaseTextarea/BaseTextarea.tsx"
+              }
+            ]
+          },
+          "cols": {
+            "name": "cols",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Visible character width.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTextareaProps",
+              "fileName": "src/components/BaseTextarea/BaseTextarea.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTextareaProps",
+                "fileName": "src/components/BaseTextarea/BaseTextarea.tsx"
+              }
+            ]
+          },
+          "wrap": {
+            "name": "wrap",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"hard\" | \"soft\" | \"off\"",
+              "value": [
+                {
+                  "value": "\"hard\""
+                },
+                {
+                  "value": "\"soft\""
+                },
+                {
+                  "value": "\"off\""
+                }
+              ]
+            },
+            "description": "Line wrapping behaviour.",
+            "defaultValue": {
+              "value": "'soft'"
+            },
+            "parent": {
+              "name": "BaseTextareaProps",
+              "fileName": "src/components/BaseTextarea/BaseTextarea.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTextareaProps",
+                "fileName": "src/components/BaseTextarea/BaseTextarea.tsx"
+              }
+            ]
+          },
+          "onHoverStart": {
+            "name": "onHoverStart",
+            "required": false,
+            "type": {
+              "name": "(e: HoverEvent) => void"
+            },
+            "description": "Called when a hover interaction starts.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTextareaProps",
+              "fileName": "src/components/BaseTextarea/BaseTextarea.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTextareaProps",
+                "fileName": "src/components/BaseTextarea/BaseTextarea.tsx"
+              }
+            ]
+          },
+          "onHoverEnd": {
+            "name": "onHoverEnd",
+            "required": false,
+            "type": {
+              "name": "(e: HoverEvent) => void"
+            },
+            "description": "Called when a hover interaction ends.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTextareaProps",
+              "fileName": "src/components/BaseTextarea/BaseTextarea.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTextareaProps",
+                "fileName": "src/components/BaseTextarea/BaseTextarea.tsx"
+              }
+            ]
+          },
+          "onHoverChange": {
+            "name": "onHoverChange",
+            "required": false,
+            "type": {
+              "name": "(isHovering: boolean) => void"
+            },
+            "description": "Called when the hover state changes.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTextareaProps",
+              "fileName": "src/components/BaseTextarea/BaseTextarea.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTextareaProps",
+                "fileName": "src/components/BaseTextarea/BaseTextarea.tsx"
+              }
+            ]
+          },
+          "onFocusChange": {
+            "name": "onFocusChange",
+            "required": false,
+            "type": {
+              "name": "(isFocused: boolean) => void"
+            },
+            "description": "Called when the focus state changes.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTextareaProps",
+              "fileName": "src/components/BaseTextarea/BaseTextarea.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTextareaProps",
+                "fileName": "src/components/BaseTextarea/BaseTextarea.tsx"
+              }
+            ]
+          },
+          "onFocusVisibleChange": {
+            "name": "onFocusVisibleChange",
+            "required": false,
+            "type": {
+              "name": "(isFocusVisible: boolean) => void"
+            },
+            "description": "Called when the owning document's keyboard/pointer focus-visible state changes.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTextareaProps",
+              "fileName": "src/components/BaseTextarea/BaseTextarea.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTextareaProps",
+                "fileName": "src/components/BaseTextarea/BaseTextarea.tsx"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLTextAreaElement> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/utilities/forwardRef/index.ts"
+              }
+            ]
+          }
+        },
+        "hiddenProps": [
+          {
+            "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts",
+            "types": [
+              "DOMAttributes",
+              "AriaAttributes",
+              "HTMLAttributes",
+              "TextareaHTMLAttributes",
+              "Attributes"
+            ],
+            "count": 271
+          }
+        ]
+      },
+      "argTypes": {
+        "disabled": {
+          "name": "disabled",
+          "description": "Disables the native textarea and suppresses any explicit `aria-disabled`.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "required": {
+          "name": "required",
+          "description": "Applies the native required constraint and suppresses any explicit `aria-required`.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "readOnly": {
+          "name": "readOnly",
+          "description": "Prevents editing while retaining focusability and suppresses any explicit `aria-readonly`.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "rows": {
+          "name": "rows",
+          "description": "Initial visible line count.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "3"
+            }
+          }
+        },
+        "cols": {
+          "name": "cols",
+          "description": "Visible character width.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "wrap": {
+          "name": "wrap",
+          "description": "Line wrapping behaviour.",
+          "type": {
+            "required": false,
+            "raw": "\"hard\" | \"soft\" | \"off\"",
+            "name": "enum",
+            "value": [
+              "hard",
+              "soft",
+              "off"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"hard\" | \"soft\" | \"off\""
+            },
+            "defaultValue": {
+              "summary": "'soft'"
+            }
+          }
+        },
+        "onHoverStart": {
+          "name": "onHoverStart",
+          "description": "Called when a hover interaction starts.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(e: HoverEvent) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(e: HoverEvent) => void"
+            }
+          }
+        },
+        "onHoverEnd": {
+          "name": "onHoverEnd",
+          "description": "Called when a hover interaction ends.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(e: HoverEvent) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(e: HoverEvent) => void"
+            }
+          }
+        },
+        "onHoverChange": {
+          "name": "onHoverChange",
+          "description": "Called when the hover state changes.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(isHovering: boolean) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(isHovering: boolean) => void"
+            }
+          }
+        },
+        "onFocusChange": {
+          "name": "onFocusChange",
+          "description": "Called when the focus state changes.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(isFocused: boolean) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(isFocused: boolean) => void"
+            }
+          }
+        },
+        "onFocusVisibleChange": {
+          "name": "onFocusVisibleChange",
+          "description": "Called when the owning document's keyboard/pointer focus-visible state changes.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(isFocusVisible: boolean) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(isFocusVisible: boolean) => void"
+            }
+          }
+        },
+        "ref": {
+          "name": "ref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLTextAreaElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLTextAreaElement> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

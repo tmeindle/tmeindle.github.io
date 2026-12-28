@@ -1,0 +1,273 @@
+{
+  "components": {
+    "components-checkboxgroup": {
+      "id": "components-checkboxgroup",
+      "name": "CheckboxGroup",
+      "path": "./src/components/CheckboxGroup/stories/CheckboxGroup.stories.tsx",
+      "import": "import { Button, CheckboxGroup, ExampleMatrix, FlexLayout, Form, FormField } from 'ui-components';",
+      "stories": {
+        "components-checkboxgroup--showcase": {
+          "id": "components-checkboxgroup--showcase",
+          "name": "Layouts and sizes",
+          "snippet": "const Showcase = () => (\n  <ExampleMatrix\n    label=\"Checkbox group comparison\"\n    rowHeading=\"Layout\"\n    rows={['vertical', 'horizontal'] as const}\n    columns={sizes}\n    cell={(layout, size) => (\n      <CheckboxGroup\n        layout={layout}\n        size={size}\n        legend={() => 'Notify me by'}\n        options={[\n          { value: 'email', label: () => 'Email' },\n          { value: 'sms', label: () => 'Text' },\n        ]}\n        defaultValue={['email']}\n      />\n    )}\n  />\n);",
+          "template": [
+            "const Showcase = () => (\n  <ExampleMatrix\n    label=\"Checkbox group comparison\"\n    rowHeading=\"Layout\"\n    rows={['vertical', 'horizontal'] as const}\n    columns={sizes}\n    cell={(layout, size) => (\n      <CheckboxGroup\n        layout={layout}\n        size={size}\n        legend={() => 'Notify me by'}\n        options={[\n          { value: 'email', label: () => 'Email' },\n          { value: 'sms', label: () => 'Text' },\n        ]}\n        defaultValue={['email']}\n      />\n    )}\n  />\n);"
+          ]
+        },
+        "components-checkboxgroup--default": {
+          "id": "components-checkboxgroup--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <CheckboxGroup\n    legend={() => 'Delivery channels'}\n    name=\"channel\"\n    options={[\n      { value: 'email', label: () => 'Email' },\n      { value: 'sms', label: () => 'Text message' },\n      { value: 'push', label: () => 'Push notification', disabled: true },\n    ]}\n    defaultValue={['email']}\n  />\n);",
+          "template": [
+            "const Default = () => (\n  <CheckboxGroup",
+            {
+              "kind": "attr",
+              "arg": "legend",
+              "text": "\n    legend={() => 'Delivery channels'}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"channel\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "options",
+              "text": "\n    options={[\n      { value: 'email', label: () => 'Email' },\n      { value: 'sms', label: () => 'Text message' },\n      { value: 'push', label: () => 'Push notification', disabled: true },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue={['email']}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "legend",
+                "name",
+                "options",
+                "defaultValue"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-checkboxgroup--horizontal": {
+          "id": "components-checkboxgroup--horizontal",
+          "name": "Horizontal",
+          "snippet": "const Horizontal = () => (\n  <CheckboxGroup\n    legend={() => 'Delivery channels'}\n    name=\"channel\"\n    options={[\n      { value: 'email', label: () => 'Email' },\n      { value: 'sms', label: () => 'Text message' },\n      { value: 'push', label: () => 'Push notification', disabled: true },\n    ]}\n    layout=\"horizontal\"\n    size=\"lg\"\n  />\n);",
+          "template": [
+            "const Horizontal = () => (\n  <CheckboxGroup",
+            {
+              "kind": "attr",
+              "arg": "legend",
+              "text": "\n    legend={() => 'Delivery channels'}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"channel\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "options",
+              "text": "\n    options={[\n      { value: 'email', label: () => 'Email' },\n      { value: 'sms', label: () => 'Text message' },\n      { value: 'push', label: () => 'Push notification', disabled: true },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "layout",
+              "text": "\n    layout=\"horizontal\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"lg\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "legend",
+                "name",
+                "options",
+                "layout",
+                "size"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-checkboxgroup--disabled": {
+          "id": "components-checkboxgroup--disabled",
+          "name": "Disabled",
+          "snippet": "const Disabled = () => (\n  <CheckboxGroup\n    legend={() => 'Delivery channels'}\n    name=\"channel\"\n    options={[\n      { value: 'email', label: () => 'Email' },\n      { value: 'sms', label: () => 'Text message' },\n      { value: 'push', label: () => 'Push notification', disabled: true },\n    ]}\n    disabled\n    defaultValue={['email']}\n  />\n);",
+          "template": [
+            "const Disabled = () => (\n  <CheckboxGroup",
+            {
+              "kind": "attr",
+              "arg": "legend",
+              "text": "\n    legend={() => 'Delivery channels'}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"channel\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "options",
+              "text": "\n    options={[\n      { value: 'email', label: () => 'Email' },\n      { value: 'sms', label: () => 'Text message' },\n      { value: 'push', label: () => 'Push notification', disabled: true },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue={['email']}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "legend",
+                "name",
+                "options",
+                "disabled",
+                "defaultValue"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-checkboxgroup--read-only-field": {
+          "id": "components-checkboxgroup--read-only-field",
+          "name": "Read Only Field",
+          "snippet": "const ReadOnlyField = ({ readOnly, disabled, ...args }) => (\n  <FormField\n    title={() => 'Contact preferences'}\n    labelMode=\"aria\"\n    readOnly={readOnly}\n    disabled={disabled}\n    helper={() => 'Your administrator manages these channels.'}\n    control={({ controlProps }) => <CheckboxGroup {...args} {...controlProps} />}\n  />\n);",
+          "template": [
+            "const ReadOnlyField = ({ readOnly, disabled, ...args }) => (\n  <FormField\n    title={() => 'Contact preferences'}\n    labelMode=\"aria\"\n    readOnly={readOnly}\n    disabled={disabled}\n    helper={() => 'Your administrator manages these channels.'}\n    control={({ controlProps }) => <CheckboxGroup {...args} {...controlProps} />}\n  />\n);"
+          ]
+        },
+        "components-checkboxgroup--controlled": {
+          "id": "components-checkboxgroup--controlled",
+          "name": "Controlled",
+          "snippet": "const Controlled = () => <ControlledGroup\n  legend={() => 'Delivery channels'}\n  name=\"channel\"\n  options={[\n    { value: 'email', label: () => 'Email' },\n    { value: 'sms', label: () => 'Text message' },\n    { value: 'push', label: () => 'Push notification', disabled: true },\n  ]}\n/>;",
+          "template": [
+            "const Controlled = () => <ControlledGroup",
+            {
+              "kind": "attr",
+              "arg": "legend",
+              "text": "\n  legend={() => 'Delivery channels'}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n  name=\"channel\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "options",
+              "text": "\n  options={[\n    { value: 'email', label: () => 'Email' },\n    { value: 'sms', label: () => 'Text message' },\n    { value: 'push', label: () => 'Push notification', disabled: true },\n  ]}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "legend",
+                "name",
+                "options"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "components-checkboxgroup--required-form": {
+          "id": "components-checkboxgroup--required-form",
+          "name": "Required Form",
+          "snippet": "const RequiredForm = () => <DeliveryForm\n  legend={() => 'Delivery channels'}\n  name=\"channel\"\n  options={[\n    { value: 'email', label: () => 'Email' },\n    { value: 'sms', label: () => 'Text message' },\n    { value: 'push', label: () => 'Push notification', disabled: true },\n  ]}\n  required\n  description={() => 'Choose at least one delivery channel.'}\n/>;",
+          "template": [
+            "const RequiredForm = () => <DeliveryForm",
+            {
+              "kind": "attr",
+              "arg": "legend",
+              "text": "\n  legend={() => 'Delivery channels'}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n  name=\"channel\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "options",
+              "text": "\n  options={[\n    { value: 'email', label: () => 'Email' },\n    { value: 'sms', label: () => 'Text message' },\n    { value: 'push', label: () => 'Push notification', disabled: true },\n  ]}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "required",
+              "text": "\n  required",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n  description={() => 'Choose at least one delivery channel.'}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "legend",
+                "name",
+                "options",
+                "required",
+                "description"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,720 @@
+{
+  "components": {
+    "components-textarea": {
+      "id": "components-textarea",
+      "name": "Textarea",
+      "path": "./src/components/Textarea/stories/Textarea.stories.tsx",
+      "import": "import { Button, Example, ExampleGrid, FlexLayout, Form, FormField, Label, Textarea } from 'ui-components';",
+      "stories": {
+        "components-textarea--showcase": {
+          "id": "components-textarea--showcase",
+          "name": "Writing and reviewing notes",
+          "snippet": "const Showcase = () => (\n  <ExampleGrid>\n    <Example title=\"Short note\">\n      <Textarea size=\"sm\" rows={2} aria-label=\"Packing note\" placeholder=\"Leave with the concierge\" fullWidth />\n    </Example>\n    <Example title=\"Comment with a limit\">\n      <Textarea size=\"md\" rows={4} aria-label=\"Order comment\" maxLength={80} showCount fullWidth />\n    </Example>\n    <Example title=\"Read-only message\">\n      <Textarea\n        size=\"lg\"\n        rows={4}\n        aria-label=\"Carrier note\"\n        readOnly\n        defaultValue=\"Delivery scheduled for Thursday.\"\n        fullWidth\n      />\n    </Example>\n  </ExampleGrid>\n);",
+          "template": [
+            "const Showcase = () => (\n  <ExampleGrid>\n    <Example title=\"Short note\">\n      <Textarea size=\"sm\" rows={2} aria-label=\"Packing note\" placeholder=\"Leave with the concierge\" fullWidth />\n    </Example>\n    <Example title=\"Comment with a limit\">\n      <Textarea size=\"md\" rows={4} aria-label=\"Order comment\" maxLength={80} showCount fullWidth />\n    </Example>\n    <Example title=\"Read-only message\">\n      <Textarea\n        size=\"lg\"\n        rows={4}\n        aria-label=\"Carrier note\"\n        readOnly\n        defaultValue=\"Delivery scheduled for Thursday.\"\n        fullWidth\n      />\n    </Example>\n  </ExampleGrid>\n);"
+          ]
+        },
+        "components-textarea--default": {
+          "id": "components-textarea--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <Textarea\n    aria-label=\"Bio\"\n    id=\"textarea-demo\"\n    maxLength={280}\n    placeholder=\"Tell us about yourself...\"\n  />\n);",
+          "template": [
+            "const Default = () => (\n  <Textarea",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Bio\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": "\n    id=\"textarea-demo\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "maxLength",
+              "text": "\n    maxLength={280}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Tell us about yourself...\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "id",
+                "maxLength",
+                "placeholder"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-textarea--with-helper-text": {
+          "id": "components-textarea--with-helper-text",
+          "name": "With helper text",
+          "snippet": "const WithHelperText = (args) => (\n  <FormField\n    disabled={args.disabled}\n    readOnly={args.readOnly}\n    required={args.required}\n    aria-invalid={args['aria-invalid']}\n    title={() => 'Description'}\n    helper={() => 'Be as detailed as possible.'}\n    control={({ controlProps }) => <Textarea {...args} {...controlProps} />}\n  />\n);",
+          "template": [
+            "const WithHelperText = (args) => (\n  <FormField",
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled={args.disabled}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "readOnly",
+              "text": "\n    readOnly={args.readOnly}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "required",
+              "text": "\n    required={args.required}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-invalid",
+              "text": "\n    aria-invalid={args['aria-invalid']}",
+              "space": "\n    "
+            },
+            "\n    title={() => 'Description'}\n    helper={() => 'Be as detailed as possible.'}\n    control={({ controlProps }) => <Textarea {...args} {...controlProps} />}\n  />\n);"
+          ]
+        },
+        "components-textarea--with-error": {
+          "id": "components-textarea--with-error",
+          "name": "With error message",
+          "snippet": "const WithError = (args) => <FormField\n  disabled={args.disabled}\n  readOnly={args.readOnly}\n  required\n  aria-invalid\n  title={() => 'Comments'}\n  status={() => 'This field is required.'}\n  statusTone=\"error\"\n  control={({ controlProps }) => <Textarea {...args} {...controlProps} />}\n/>;",
+          "template": [
+            "const WithError = (args) => <FormField",
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n  disabled={args.disabled}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "readOnly",
+              "text": "\n  readOnly={args.readOnly}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "required",
+              "text": "\n  required",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-invalid",
+              "text": "\n  aria-invalid",
+              "space": "\n  "
+            },
+            "\n  title={() => 'Comments'}\n  status={() => 'This field is required.'}\n  statusTone=\"error\"\n  control={({ controlProps }) => <Textarea {...args} {...controlProps} />}\n/>;"
+          ]
+        },
+        "components-textarea--error-styling-only": {
+          "id": "components-textarea--error-styling-only",
+          "name": "Error (styling only)",
+          "snippet": "const ErrorStylingOnly = (args) => <FormField\n  disabled={args.disabled}\n  readOnly={args.readOnly}\n  required={args.required}\n  aria-invalid\n  title={() => 'Notes'}\n  control={({ controlProps }) => <Textarea {...args} {...controlProps} />}\n/>;",
+          "template": [
+            "const ErrorStylingOnly = (args) => <FormField",
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n  disabled={args.disabled}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "readOnly",
+              "text": "\n  readOnly={args.readOnly}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "required",
+              "text": "\n  required={args.required}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-invalid",
+              "text": "\n  aria-invalid",
+              "space": "\n  "
+            },
+            "\n  title={() => 'Notes'}\n  control={({ controlProps }) => <Textarea {...args} {...controlProps} />}\n/>;"
+          ]
+        },
+        "components-textarea--disabled": {
+          "id": "components-textarea--disabled",
+          "name": "Disabled",
+          "snippet": "const Disabled = () => (\n  <Textarea\n    aria-label=\"Locked field\"\n    id=\"textarea-demo\"\n    maxLength={280}\n    placeholder=\"Placeholder\"\n    disabled\n    defaultValue=\"Cannot change this\"\n  />\n);",
+          "template": [
+            "const Disabled = () => (\n  <Textarea",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Locked field\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": "\n    id=\"textarea-demo\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "maxLength",
+              "text": "\n    maxLength={280}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Placeholder\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue=\"Cannot change this\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "id",
+                "maxLength",
+                "placeholder",
+                "disabled",
+                "defaultValue"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-textarea--read-only": {
+          "id": "components-textarea--read-only",
+          "name": "Read Only",
+          "snippet": "const ReadOnly = () => (\n  <Textarea\n    aria-label=\"Terms\"\n    id=\"textarea-demo\"\n    maxLength={280}\n    placeholder=\"Placeholder\"\n    readOnly\n    defaultValue=\"These terms cannot be edited.\"\n  />\n);",
+          "template": [
+            "const ReadOnly = () => (\n  <Textarea",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Terms\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": "\n    id=\"textarea-demo\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "maxLength",
+              "text": "\n    maxLength={280}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Placeholder\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "readOnly",
+              "text": "\n    readOnly",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue=\"These terms cannot be edited.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "id",
+                "maxLength",
+                "placeholder",
+                "readOnly",
+                "defaultValue"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-textarea--required": {
+          "id": "components-textarea--required",
+          "name": "Required",
+          "snippet": "const Required = () => (\n  <Textarea\n    aria-label=\"Feedback\"\n    id=\"textarea-demo\"\n    maxLength={280}\n    placeholder=\"Your feedback...\"\n    required\n  />\n);",
+          "template": [
+            "const Required = () => (\n  <Textarea",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Feedback\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": "\n    id=\"textarea-demo\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "maxLength",
+              "text": "\n    maxLength={280}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Your feedback...\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "required",
+              "text": "\n    required",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "id",
+                "maxLength",
+                "placeholder",
+                "required"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-textarea--with-character-count": {
+          "id": "components-textarea--with-character-count",
+          "name": "With character count",
+          "snippet": "const WithCharacterCount = () => (\n  <Textarea\n    aria-label=\"Tweet\"\n    id=\"textarea-demo\"\n    maxLength={280}\n    placeholder=\"What's happening?\"\n    showCount\n  />\n);",
+          "template": [
+            "const WithCharacterCount = () => (\n  <Textarea",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Tweet\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": "\n    id=\"textarea-demo\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "maxLength",
+              "text": "\n    maxLength={280}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"What's happening?\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showCount",
+              "text": "\n    showCount",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "id",
+                "maxLength",
+                "placeholder",
+                "showCount"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-textarea--native-ref-edit": {
+          "id": "components-textarea--native-ref-edit",
+          "name": "Native Ref Edit",
+          "snippet": "const NativeRefEdit = () => <NativeTextareaEditExample />;",
+          "template": [
+            "const NativeRefEdit = () => <NativeTextareaEditExample />;"
+          ]
+        },
+        "components-textarea--small": {
+          "id": "components-textarea--small",
+          "name": "Small",
+          "snippet": "const Small = () => (\n  <Textarea\n    aria-label=\"Small\"\n    id=\"textarea-demo\"\n    maxLength={280}\n    placeholder=\"Small textarea\"\n    size=\"sm\"\n  />\n);",
+          "template": [
+            "const Small = () => (\n  <Textarea",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Small\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": "\n    id=\"textarea-demo\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "maxLength",
+              "text": "\n    maxLength={280}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Small textarea\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"sm\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "id",
+                "maxLength",
+                "placeholder",
+                "size"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-textarea--medium": {
+          "id": "components-textarea--medium",
+          "name": "Medium",
+          "snippet": "const Medium = () => (\n  <Textarea\n    aria-label=\"Medium\"\n    id=\"textarea-demo\"\n    maxLength={280}\n    placeholder=\"Medium textarea\"\n    size=\"md\"\n  />\n);",
+          "template": [
+            "const Medium = () => (\n  <Textarea",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Medium\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": "\n    id=\"textarea-demo\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "maxLength",
+              "text": "\n    maxLength={280}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Medium textarea\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"md\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "id",
+                "maxLength",
+                "placeholder",
+                "size"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-textarea--large": {
+          "id": "components-textarea--large",
+          "name": "Large",
+          "snippet": "const Large = () => (\n  <Textarea\n    aria-label=\"Large\"\n    id=\"textarea-demo\"\n    maxLength={280}\n    placeholder=\"Large textarea\"\n    size=\"lg\"\n  />\n);",
+          "template": [
+            "const Large = () => (\n  <Textarea",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Large\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": "\n    id=\"textarea-demo\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "maxLength",
+              "text": "\n    maxLength={280}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Large textarea\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"lg\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "id",
+                "maxLength",
+                "placeholder",
+                "size"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-textarea--all-sizes": {
+          "id": "components-textarea--all-sizes",
+          "name": "All sizes",
+          "snippet": "const AllSizes = function SizeExamples() {\n  const id = useId();\n  return (\n    <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem', width: '320px' }}>\n      {(['sm', 'md', 'lg'] as const).map((size) => (\n        <div key={size}>\n          <Label htmlFor={`${id}-${size}`}>{size} / 3 rows</Label>\n          <Textarea size={size} rows={3} placeholder=\"Notes\" id={`${id}-${size}`} />\n        </div>\n      ))}\n    </div>\n  );\n};",
+          "template": [
+            "const AllSizes = function SizeExamples() {\n  const id = useId();\n  return (\n    <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem', width: '320px' }}>\n      {(['sm', 'md', 'lg'] as const).map((size) => (\n        <div key={size}>\n          <Label htmlFor={`${id}-${size}`}>{size} / 3 rows</Label>\n          <Textarea size={size} rows={3} placeholder=\"Notes\" id={`${id}-${size}`} />\n        </div>\n      ))}\n    </div>\n  );\n};"
+          ]
+        },
+        "components-textarea--full-width": {
+          "id": "components-textarea--full-width",
+          "name": "Full width",
+          "snippet": "const FullWidth = () => (\n  <Textarea\n    aria-label=\"Full-width textarea\"\n    id=\"textarea-demo\"\n    maxLength={280}\n    placeholder=\"Fills its container\"\n    fullWidth\n  />\n);",
+          "template": [
+            "const FullWidth = () => (\n  <Textarea",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Full-width textarea\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": "\n    id=\"textarea-demo\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "maxLength",
+              "text": "\n    maxLength={280}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Fills its container\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fullWidth",
+              "text": "\n    fullWidth",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "id",
+                "maxLength",
+                "placeholder",
+                "fullWidth"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-textarea--light-and-dark": {
+          "id": "components-textarea--light-and-dark",
+          "name": "Light & Dark",
+          "snippet": "const LightAndDark = () => (\n  <FlexLayout gap=\"2xl\" wrap>\n    <div\n      data-theme=\"light\"\n      style={{\n        padding: '2rem',\n        background: '#ffffff',\n        color: '#111827',\n        borderRadius: '8px',\n        display: 'flex',\n        flexDirection: 'column',\n        gap: '1rem',\n        minWidth: '280px',\n      }}\n    >\n      <span style={{ fontWeight: 600, marginBottom: '0.5rem' }}>Light</span>\n      <Textarea aria-label=\"Default\" placeholder=\"Placeholder\" id=\"ld-light-1\" />\n      <FlexLayout direction=\"column\" gap=\"3xs\">\n        <Textarea aria-label=\"With helper\" id=\"ld-light-2\" aria-describedby=\"ld-light-2-helper\" />\n        <span id=\"ld-light-2-helper\" style={{ fontSize: '0.875rem', color: colorTextSecondary }}>\n          Helper text\n        </span>\n      </FlexLayout>\n      <FlexLayout direction=\"column\" gap=\"3xs\">\n        <Textarea aria-label=\"Error\" aria-invalid id=\"ld-light-3\" aria-describedby=\"ld-light-3-error\" />\n        <span id=\"ld-light-3-error\" role=\"alert\" style={{ fontSize: '0.875rem', color: 'var(--ui-color-error-text)' }}>\n          Something went wrong.\n        </span>\n      </FlexLayout>\n      <Textarea aria-label=\"Disabled\" disabled defaultValue=\"Cannot edit\" id=\"ld-light-4\" />\n    </div>\n    <div\n      data-theme=\"dark\"\n      style={{\n        padding: '2rem',\n        background: '#111827',\n        color: '#f9fafb',\n        borderRadius: '8px',\n        display: 'flex',\n        flexDirection: 'column',\n        gap: '1rem',\n        minWidth: '280px',\n      }}\n    >\n      <span style={{ fontWeight: 600, marginBottom: '0.5rem' }}>Dark</span>\n      <Textarea aria-label=\"Default\" placeholder=\"Placeholder\" id=\"ld-dark-1\" />\n      <FlexLayout direction=\"column\" gap=\"3xs\">\n        <Textarea aria-label=\"With helper\" id=\"ld-dark-2\" aria-describedby=\"ld-dark-2-helper\" />\n        <span id=\"ld-dark-2-helper\" style={{ fontSize: '0.875rem', color: colorTextSecondary }}>\n          Helper text\n        </span>\n      </FlexLayout>\n      <FlexLayout direction=\"column\" gap=\"3xs\">\n        <Textarea aria-label=\"Error\" aria-invalid id=\"ld-dark-3\" aria-describedby=\"ld-dark-3-error\" />\n        <span id=\"ld-dark-3-error\" role=\"alert\" style={{ fontSize: '0.875rem', color: 'var(--ui-color-error-text)' }}>\n          Something went wrong.\n        </span>\n      </FlexLayout>\n      <Textarea aria-label=\"Disabled\" disabled defaultValue=\"Cannot edit\" id=\"ld-dark-4\" />\n    </div>\n  </FlexLayout>\n);",
+          "template": [
+            "const LightAndDark = () => (\n  <FlexLayout gap=\"2xl\" wrap>\n    <div\n      data-theme=\"light\"\n      style={{\n        padding: '2rem',\n        background: '#ffffff',\n        color: '#111827',\n        borderRadius: '8px',\n        display: 'flex',\n        flexDirection: 'column',\n        gap: '1rem',\n        minWidth: '280px',\n      }}\n    >\n      <span style={{ fontWeight: 600, marginBottom: '0.5rem' }}>Light</span>\n      <Textarea aria-label=\"Default\" placeholder=\"Placeholder\" id=\"ld-light-1\" />\n      <FlexLayout direction=\"column\" gap=\"3xs\">\n        <Textarea aria-label=\"With helper\" id=\"ld-light-2\" aria-describedby=\"ld-light-2-helper\" />\n        <span id=\"ld-light-2-helper\" style={{ fontSize: '0.875rem', color: colorTextSecondary }}>\n          Helper text\n        </span>\n      </FlexLayout>\n      <FlexLayout direction=\"column\" gap=\"3xs\">\n        <Textarea aria-label=\"Error\" aria-invalid id=\"ld-light-3\" aria-describedby=\"ld-light-3-error\" />\n        <span id=\"ld-light-3-error\" role=\"alert\" style={{ fontSize: '0.875rem', color: 'var(--ui-color-error-text)' }}>\n          Something went wrong.\n        </span>\n      </FlexLayout>\n      <Textarea aria-label=\"Disabled\" disabled defaultValue=\"Cannot edit\" id=\"ld-light-4\" />\n    </div>\n    <div\n      data-theme=\"dark\"\n      style={{\n        padding: '2rem',\n        background: '#111827',\n        color: '#f9fafb',\n        borderRadius: '8px',\n        display: 'flex',\n        flexDirection: 'column',\n        gap: '1rem',\n        minWidth: '280px',\n      }}\n    >\n      <span style={{ fontWeight: 600, marginBottom: '0.5rem' }}>Dark</span>\n      <Textarea aria-label=\"Default\" placeholder=\"Placeholder\" id=\"ld-dark-1\" />\n      <FlexLayout direction=\"column\" gap=\"3xs\">\n        <Textarea aria-label=\"With helper\" id=\"ld-dark-2\" aria-describedby=\"ld-dark-2-helper\" />\n        <span id=\"ld-dark-2-helper\" style={{ fontSize: '0.875rem', color: colorTextSecondary }}>\n          Helper text\n        </span>\n      </FlexLayout>\n      <FlexLayout direction=\"column\" gap=\"3xs\">\n        <Textarea aria-label=\"Error\" aria-invalid id=\"ld-dark-3\" aria-describedby=\"ld-dark-3-error\" />\n        <span id=\"ld-dark-3-error\" role=\"alert\" style={{ fontSize: '0.875rem', color: 'var(--ui-color-error-text)' }}>\n          Something went wrong.\n        </span>\n      </FlexLayout>\n      <Textarea aria-label=\"Disabled\" disabled defaultValue=\"Cannot edit\" id=\"ld-dark-4\" />\n    </div>\n  </FlexLayout>\n);"
+          ]
+        },
+        "components-textarea--light-mode": {
+          "id": "components-textarea--light-mode",
+          "name": "Light Mode",
+          "snippet": "const LightMode = () => (\n  <Textarea\n    aria-label=\"Bio\"\n    id=\"textarea-demo\"\n    maxLength={280}\n    placeholder=\"Tell us about yourself...\"\n  />\n);",
+          "template": [
+            "const LightMode = () => (\n  <Textarea",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Bio\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": "\n    id=\"textarea-demo\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "maxLength",
+              "text": "\n    maxLength={280}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Tell us about yourself...\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "id",
+                "maxLength",
+                "placeholder"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-textarea--dark-mode": {
+          "id": "components-textarea--dark-mode",
+          "name": "Dark Mode",
+          "snippet": "const DarkMode = () => (\n  <Textarea\n    aria-label=\"Bio\"\n    id=\"textarea-demo\"\n    maxLength={280}\n    placeholder=\"Tell us about yourself...\"\n  />\n);",
+          "template": [
+            "const DarkMode = () => (\n  <Textarea",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Bio\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": "\n    id=\"textarea-demo\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "maxLength",
+              "text": "\n    maxLength={280}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Tell us about yourself...\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "id",
+                "maxLength",
+                "placeholder"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

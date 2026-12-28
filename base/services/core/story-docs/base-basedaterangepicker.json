@@ -1,0 +1,236 @@
+{
+  "components": {
+    "base-basedaterangepicker": {
+      "id": "base-basedaterangepicker",
+      "name": "BaseDateRangePicker",
+      "path": "./src/components/BaseDateRangePicker/stories/BaseDateRangePicker.stories.tsx",
+      "import": "import { BaseDateRangePicker } from 'ui-base';",
+      "stories": {
+        "base-basedaterangepicker--default": {
+          "id": "base-basedaterangepicker--default",
+          "name": "Default",
+          "snippet": "const Default = () => <div>\n  <BaseDateRangePicker aria-label=\"Date range\" endAriaLabel=\"End date\" />\n  <p>\n    Press ↓ in either field to open. Use the arrows to browse dates. From the first week, press ↑ for the month\n    buttons and ← or → to switch buttons. From the last week, press ↓ for Cancel. Enter selects each endpoint. Tab\n    exits.\n  </p>\n</div>;",
+          "template": [
+            "const Default = () => <div>\n  <BaseDateRangePicker",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Date range\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "endAriaLabel",
+              "text": " endAriaLabel=\"End date\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "endAriaLabel"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n  <p>\n    Press ↓ in either field to open. Use the arrows to browse dates. From the first week, press ↑ for the month\n    buttons and ← or → to switch buttons. From the last week, press ↓ for Cancel. Enter selects each endpoint. Tab\n    exits.\n  </p>\n</div>;"
+          ]
+        },
+        "base-basedaterangepicker--with-default-range": {
+          "id": "base-basedaterangepicker--with-default-range",
+          "name": "With Default Range",
+          "snippet": "const WithDefaultRange = () => (\n  <BaseDateRangePicker\n    aria-label=\"Date range\"\n    endAriaLabel=\"End date\"\n    defaultStartDate=\"2026-03-10\"\n    defaultEndDate=\"2026-03-20\"\n  />\n);",
+          "template": [
+            "const WithDefaultRange = () => (\n  <BaseDateRangePicker",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Date range\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "endAriaLabel",
+              "text": "\n    endAriaLabel=\"End date\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultStartDate",
+              "text": "\n    defaultStartDate=\"2026-03-10\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultEndDate",
+              "text": "\n    defaultEndDate=\"2026-03-20\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "endAriaLabel",
+                "defaultStartDate",
+                "defaultEndDate"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "base-basedaterangepicker--controlled": {
+          "id": "base-basedaterangepicker--controlled",
+          "name": "Controlled",
+          "snippet": "const Controlled = () => <ControlledRangeExample\n  aria-label=\"Date range\"\n  endAriaLabel=\"End date\"\n/>;",
+          "template": [
+            "const Controlled = () => <ControlledRangeExample",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Date range\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "endAriaLabel",
+              "text": "\n  endAriaLabel=\"End date\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "endAriaLabel"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "base-basedaterangepicker--with-min-max": {
+          "id": "base-basedaterangepicker--with-min-max",
+          "name": "With Min Max",
+          "snippet": "const WithMinMax = () => (\n  <BaseDateRangePicker\n    aria-label=\"Date range\"\n    endAriaLabel=\"End date\"\n    defaultStartDate=\"2026-03-10\"\n    defaultEndDate=\"2026-03-20\"\n    minDate=\"2026-03-01\"\n    maxDate=\"2026-03-31\"\n  />\n);",
+          "template": [
+            "const WithMinMax = () => (\n  <BaseDateRangePicker",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Date range\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "endAriaLabel",
+              "text": "\n    endAriaLabel=\"End date\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultStartDate",
+              "text": "\n    defaultStartDate=\"2026-03-10\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultEndDate",
+              "text": "\n    defaultEndDate=\"2026-03-20\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "minDate",
+              "text": "\n    minDate=\"2026-03-01\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "maxDate",
+              "text": "\n    maxDate=\"2026-03-31\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "endAriaLabel",
+                "defaultStartDate",
+                "defaultEndDate",
+                "minDate",
+                "maxDate"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "base-basedaterangepicker--disabled": {
+          "id": "base-basedaterangepicker--disabled",
+          "name": "Disabled",
+          "snippet": "const Disabled = () => (\n  <BaseDateRangePicker\n    aria-label=\"Date range\"\n    endAriaLabel=\"End date\"\n    defaultStartDate=\"2026-03-10\"\n    defaultEndDate=\"2026-03-20\"\n    disabled\n  />\n);",
+          "template": [
+            "const Disabled = () => (\n  <BaseDateRangePicker",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Date range\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "endAriaLabel",
+              "text": "\n    endAriaLabel=\"End date\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultStartDate",
+              "text": "\n    defaultStartDate=\"2026-03-10\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultEndDate",
+              "text": "\n    defaultEndDate=\"2026-03-20\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "endAriaLabel",
+                "defaultStartDate",
+                "defaultEndDate",
+                "disabled"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

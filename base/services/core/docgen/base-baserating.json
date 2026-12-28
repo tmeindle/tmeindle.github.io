@@ -1,0 +1,708 @@
+{
+  "components": {
+    "base-baserating": {
+      "id": "base-baserating",
+      "path": "./src/components/BaseRating/stories/BaseRating.stories.tsx",
+      "name": "BaseRating",
+      "description": "Unstyled rating input primitive.\n\nImplements the **W3C APG Slider pattern** as recommended for rating inputs:\nhttps://www.w3.org/WAI/ARIA/apg/patterns/slider/examples/slider-rating/\n\nRenders as a `<div>` with `role=\"slider\"` and provides:\n- `aria-valuenow`, `aria-valuemin`, `aria-valuemax`, `aria-valuetext`\n- Arrow Left/Down to decrease, Arrow Right/Up to increase\n- Page Up/Down to move by two rating steps\n- Home to jump to min, End to jump to max\n- Click/tap step segments within stars to set value\n\nVisual stars are `aria-hidden=\"true\"` — the slider's value attributes\ncommunicate the rating to screen readers.",
+      "jsDocTags": {
+        "example": [
+          "```tsx\n<BaseRating\n  aria-label=\"Product rating\"\n  value={rating}\n  onChange={setRating}\n  max={5}\n/>\n```"
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "BaseRating",
+        "exportName": "BaseRating",
+        "filePath": "src/components/BaseRating/BaseRating.tsx",
+        "props": {
+          "value": {
+            "name": "value",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Controlled rating value. Omit for uncontrolled usage.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseRatingProps",
+              "fileName": "src/components/BaseRating/BaseRating.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseRatingProps",
+                "fileName": "src/components/BaseRating/BaseRating.tsx"
+              }
+            ]
+          },
+          "defaultValue": {
+            "name": "defaultValue",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Initial value for uncontrolled usage.",
+            "defaultValue": {
+              "value": "0"
+            },
+            "parent": {
+              "name": "BaseRatingProps",
+              "fileName": "src/components/BaseRating/BaseRating.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseRatingProps",
+                "fileName": "src/components/BaseRating/BaseRating.tsx"
+              }
+            ]
+          },
+          "max": {
+            "name": "max",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Maximum rating value from 0 through 100. Other values resolve to 5.",
+            "defaultValue": {
+              "value": "5"
+            },
+            "parent": {
+              "name": "BaseRatingProps",
+              "fileName": "src/components/BaseRating/BaseRating.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseRatingProps",
+                "fileName": "src/components/BaseRating/BaseRating.tsx"
+              }
+            ]
+          },
+          "step": {
+            "name": "step",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Step granularity (1 for whole stars, 0.5 for half stars).\nNonfinite/nonpositive values fall back to 1.\nPointer/touch positions select the step segment within each star, starting\nfrom the inline start (left in LTR, right in RTL). Keyboard arrows retain\nthe slider convention: Right/Up increase and Left/Down decrease.",
+            "defaultValue": {
+              "value": "1"
+            },
+            "parent": {
+              "name": "BaseRatingProps",
+              "fileName": "src/components/BaseRating/BaseRating.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseRatingProps",
+                "fileName": "src/components/BaseRating/BaseRating.tsx"
+              }
+            ]
+          },
+          "onChange": {
+            "name": "onChange",
+            "required": false,
+            "type": {
+              "name": "(value: number) => void"
+            },
+            "description": "Called when the value changes.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseRatingProps",
+              "fileName": "src/components/BaseRating/BaseRating.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseRatingProps",
+                "fileName": "src/components/BaseRating/BaseRating.tsx"
+              }
+            ]
+          },
+          "readOnly": {
+            "name": "readOnly",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Display-only mode.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "BaseRatingProps",
+              "fileName": "src/components/BaseRating/BaseRating.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseRatingProps",
+                "fileName": "src/components/BaseRating/BaseRating.tsx"
+              }
+            ]
+          },
+          "disabled": {
+            "name": "disabled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Disables interaction.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "BaseRatingProps",
+              "fileName": "src/components/BaseRating/BaseRating.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseRatingProps",
+                "fileName": "src/components/BaseRating/BaseRating.tsx"
+              }
+            ]
+          },
+          "aria-label": {
+            "name": "aria-label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Accessible label.\nRequired unless `aria-labelledby` is provided.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseRatingProps",
+              "fileName": "src/components/BaseRating/BaseRating.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseRatingProps",
+                "fileName": "src/components/BaseRating/BaseRating.tsx"
+              }
+            ]
+          },
+          "aria-labelledby": {
+            "name": "aria-labelledby",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseRatingProps",
+              "fileName": "src/components/BaseRating/BaseRating.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseRatingProps",
+                "fileName": "src/components/BaseRating/BaseRating.tsx"
+              }
+            ]
+          },
+          "aria-describedby": {
+            "name": "aria-describedby",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "IDs of instructions or validation text that describe the slider.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseRatingProps",
+              "fileName": "src/components/BaseRating/BaseRating.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseRatingProps",
+                "fileName": "src/components/BaseRating/BaseRating.tsx"
+              }
+            ]
+          },
+          "aria-invalid": {
+            "name": "aria-invalid",
+            "required": false,
+            "type": {
+              "name": "boolean | \"true\" | \"false\" | \"grammar\" | \"spelling\" | undefined"
+            },
+            "description": "Application-owned invalid state for the rating.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseRatingProps",
+              "fileName": "src/components/BaseRating/BaseRating.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseRatingProps",
+                "fileName": "src/components/BaseRating/BaseRating.tsx"
+              }
+            ]
+          },
+          "aria-valuetext": {
+            "name": "aria-valuetext",
+            "required": false,
+            "type": {
+              "name": "string | ((value: number, max: number) => string) | undefined"
+            },
+            "description": "Human-readable text for the current value, or a function that produces it.",
+            "defaultValue": {
+              "value": "`\"${value} out of ${max} stars\"`"
+            },
+            "parent": {
+              "name": "BaseRatingProps",
+              "fileName": "src/components/BaseRating/BaseRating.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseRatingProps",
+                "fileName": "src/components/BaseRating/BaseRating.tsx"
+              }
+            ]
+          },
+          "id": {
+            "name": "id",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "HTML id attribute.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseRatingProps",
+              "fileName": "src/components/BaseRating/BaseRating.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseRatingProps",
+                "fileName": "src/components/BaseRating/BaseRating.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS class on the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseRatingProps",
+              "fileName": "src/components/BaseRating/BaseRating.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseRatingProps",
+                "fileName": "src/components/BaseRating/BaseRating.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "Inline styles on the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseRatingProps",
+              "fileName": "src/components/BaseRating/BaseRating.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseRatingProps",
+                "fileName": "src/components/BaseRating/BaseRating.tsx"
+              }
+            ]
+          },
+          "dir": {
+            "name": "dir",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"ltr\" | \"rtl\" | \"auto\"",
+              "value": [
+                {
+                  "value": "\"ltr\""
+                },
+                {
+                  "value": "\"rtl\""
+                },
+                {
+                  "value": "\"auto\""
+                }
+              ]
+            },
+            "description": "Text direction; defaults to the inherited direction.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseRatingProps",
+              "fileName": "src/components/BaseRating/BaseRating.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseRatingProps",
+                "fileName": "src/components/BaseRating/BaseRating.tsx"
+              }
+            ]
+          },
+          "tabIndex": {
+            "name": "tabIndex",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Tab index override.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseRatingProps",
+              "fileName": "src/components/BaseRating/BaseRating.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseRatingProps",
+                "fileName": "src/components/BaseRating/BaseRating.tsx"
+              }
+            ]
+          },
+          "interactionContainers": {
+            "name": "interactionContainers",
+            "required": false,
+            "type": {
+              "name": "readonly (HTMLElement | ShadowRoot)[]",
+              "element": {
+                "name": "HTMLElement | ShadowRoot"
+              }
+            },
+            "description": "Observable composed containers for post-focus pointer/virtual availability.\nA closed-shadow slot owner supplies its retained ShadowRoot so inert and\nhidden slot ancestors participate in the continuation check.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseRatingProps",
+              "fileName": "src/components/BaseRating/BaseRating.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseRatingProps",
+                "fileName": "src/components/BaseRating/BaseRating.tsx"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLDivElement> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/utilities/forwardRef/index.ts"
+              }
+            ]
+          },
+          "key": {
+            "name": "key",
+            "required": false,
+            "type": {
+              "name": "Key | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Attributes",
+              "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Attributes",
+                "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "value": {
+          "name": "value",
+          "description": "Controlled rating value. Omit for uncontrolled usage.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "defaultValue": {
+          "name": "defaultValue",
+          "description": "Initial value for uncontrolled usage.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "0"
+            }
+          }
+        },
+        "max": {
+          "name": "max",
+          "description": "Maximum rating value from 0 through 100. Other values resolve to 5.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "5"
+            }
+          }
+        },
+        "step": {
+          "name": "step",
+          "description": "Step granularity (1 for whole stars, 0.5 for half stars).\nNonfinite/nonpositive values fall back to 1.\nPointer/touch positions select the step segment within each star, starting\nfrom the inline start (left in LTR, right in RTL). Keyboard arrows retain\nthe slider convention: Right/Up increase and Left/Down decrease.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "1"
+            }
+          }
+        },
+        "onChange": {
+          "name": "onChange",
+          "description": "Called when the value changes.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(value: number) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(value: number) => void"
+            }
+          }
+        },
+        "readOnly": {
+          "name": "readOnly",
+          "description": "Display-only mode.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "description": "Disables interaction.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "aria-label": {
+          "name": "aria-label",
+          "description": "Accessible label.\nRequired unless `aria-labelledby` is provided.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-labelledby": {
+          "name": "aria-labelledby",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-describedby": {
+          "name": "aria-describedby",
+          "description": "IDs of instructions or validation text that describe the slider.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-invalid": {
+          "name": "aria-invalid",
+          "description": "Application-owned invalid state for the rating.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "boolean | \"true\" | \"false\" | \"grammar\" | \"spelling\" | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean | \"true\" | \"false\" | \"grammar\" | \"spelling\" | undefined"
+            }
+          }
+        },
+        "aria-valuetext": {
+          "name": "aria-valuetext",
+          "description": "Human-readable text for the current value, or a function that produces it.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "string | ((value: number, max: number) => string) | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "string | ((value: number, max: number) => string) | undefined"
+            },
+            "defaultValue": {
+              "summary": "`\"${value} out of ${max} stars\"`"
+            }
+          }
+        },
+        "id": {
+          "name": "id",
+          "description": "HTML id attribute.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "CSS class on the root element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "Inline styles on the root element.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "dir": {
+          "name": "dir",
+          "description": "Text direction; defaults to the inherited direction.",
+          "type": {
+            "required": false,
+            "raw": "\"ltr\" | \"rtl\" | \"auto\"",
+            "name": "enum",
+            "value": [
+              "ltr",
+              "rtl",
+              "auto"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"ltr\" | \"rtl\" | \"auto\""
+            }
+          }
+        },
+        "tabIndex": {
+          "name": "tabIndex",
+          "description": "Tab index override.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "interactionContainers": {
+          "name": "interactionContainers",
+          "description": "Observable composed containers for post-focus pointer/virtual availability.\nA closed-shadow slot owner supplies its retained ShadowRoot so inert and\nhidden slot ancestors participate in the continuation check.",
+          "type": {
+            "required": false,
+            "raw": "readonly (HTMLElement | ShadowRoot)[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "HTMLElement | ShadowRoot"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "readonly (HTMLElement | ShadowRoot)[]"
+            }
+          }
+        },
+        "ref": {
+          "name": "ref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLDivElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLDivElement> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

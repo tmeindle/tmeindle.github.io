@@ -1,0 +1,412 @@
+{
+  "components": {
+    "components-label": {
+      "id": "components-label",
+      "name": "Label",
+      "path": "./src/components/Label/stories/Label.stories.tsx",
+      "import": "import { ExampleMatrix, GridLayout, Label, TextInput } from 'ui-components';",
+      "stories": {
+        "components-label--showcase": {
+          "id": "components-label--showcase",
+          "name": "Label states and sizes",
+          "snippet": "const Showcase = () => (\n  <ExampleMatrix\n    label=\"Labels attached to native inputs\"\n    rowHeading=\"State\"\n    rows={['optional', 'required', 'disabled'] as const}\n    columns={sizes}\n    cell={(state, size) => <LabelFieldPreview state={state} size={size} />}\n  />\n);",
+          "template": [
+            "const Showcase = () => (\n  <ExampleMatrix\n    label=\"Labels attached to native inputs\"\n    rowHeading=\"State\"\n    rows={['optional', 'required', 'disabled'] as const}\n    columns={sizes}\n    cell={(state, size) => <LabelFieldPreview state={state} size={size} />}\n  />\n);"
+          ]
+        },
+        "components-label--default": {
+          "id": "components-label--default",
+          "name": "Default",
+          "snippet": "const Default = () => <LabelField htmlFor=\"label-default-input\" size=\"md\">Email address</LabelField>;",
+          "template": [
+            "const Default = () => <LabelField",
+            {
+              "kind": "attr",
+              "arg": "htmlFor",
+              "text": " htmlFor=\"label-default-input\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"md\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "htmlFor",
+                "size",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Email address"
+            },
+            "</LabelField>;"
+          ]
+        },
+        "components-label--small": {
+          "id": "components-label--small",
+          "name": "Small",
+          "snippet": "const Small = () => <LabelField htmlFor=\"label-small-input\" size=\"sm\">Email address</LabelField>;",
+          "template": [
+            "const Small = () => <LabelField",
+            {
+              "kind": "attr",
+              "arg": "htmlFor",
+              "text": " htmlFor=\"label-small-input\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"sm\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "htmlFor",
+                "size",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Email address"
+            },
+            "</LabelField>;"
+          ]
+        },
+        "components-label--large": {
+          "id": "components-label--large",
+          "name": "Large",
+          "snippet": "const Large = () => <LabelField htmlFor=\"label-large-input\" size=\"lg\">Email address</LabelField>;",
+          "template": [
+            "const Large = () => <LabelField",
+            {
+              "kind": "attr",
+              "arg": "htmlFor",
+              "text": " htmlFor=\"label-large-input\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"lg\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "htmlFor",
+                "size",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Email address"
+            },
+            "</LabelField>;"
+          ]
+        },
+        "components-label--required": {
+          "id": "components-label--required",
+          "name": "Required",
+          "snippet": "const Required = () => <LabelField\n  htmlFor=\"label-required-input\"\n  size=\"md\"\n  required\n>\n  Full name\n</LabelField>;",
+          "template": [
+            "const Required = () => <LabelField",
+            {
+              "kind": "attr",
+              "arg": "htmlFor",
+              "text": "\n  htmlFor=\"label-required-input\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n  size=\"md\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "required",
+              "text": "\n  required",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "htmlFor",
+                "size",
+                "required",
+                "children"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n>",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n  Full name",
+              "space": "\n  "
+            },
+            "\n</LabelField>;"
+          ]
+        },
+        "components-label--disabled": {
+          "id": "components-label--disabled",
+          "name": "Disabled",
+          "snippet": "const Disabled = () => <LabelField\n  htmlFor=\"label-disabled-input\"\n  size=\"md\"\n  disabled\n>\n  Disabled field\n</LabelField>;",
+          "template": [
+            "const Disabled = () => <LabelField",
+            {
+              "kind": "attr",
+              "arg": "htmlFor",
+              "text": "\n  htmlFor=\"label-disabled-input\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n  size=\"md\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n  disabled",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "htmlFor",
+                "size",
+                "disabled",
+                "children"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n>",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n  Disabled field",
+              "space": "\n  "
+            },
+            "\n</LabelField>;"
+          ]
+        },
+        "components-label--error": {
+          "id": "components-label--error",
+          "name": "Error",
+          "snippet": "const Error = () => <LabelField htmlFor=\"label-error-input\" size=\"md\" error>Invalid field</LabelField>;",
+          "template": [
+            "const Error = () => <LabelField",
+            {
+              "kind": "attr",
+              "arg": "htmlFor",
+              "text": " htmlFor=\"label-error-input\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"md\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "error",
+              "text": " error",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "htmlFor",
+                "size",
+                "error",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Invalid field"
+            },
+            "</LabelField>;"
+          ]
+        },
+        "components-label--with-description": {
+          "id": "components-label--with-description",
+          "name": "With Description",
+          "snippet": "const WithDescription = () => <LabelField\n  htmlFor=\"label-description-input\"\n  size=\"md\"\n  description={() => 'Must be at least 8 characters'}\n  descriptionId=\"pwd-desc\"\n  password\n>\n  Password\n</LabelField>;",
+          "template": [
+            "const WithDescription = () => <LabelField",
+            {
+              "kind": "attr",
+              "arg": "htmlFor",
+              "text": "\n  htmlFor=\"label-description-input\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n  size=\"md\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n  description={() => 'Must be at least 8 characters'}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "descriptionId",
+              "text": "\n  descriptionId=\"pwd-desc\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "password",
+                "htmlFor",
+                "size",
+                "description",
+                "descriptionId",
+                "children"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n  password\n>",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n  Password",
+              "space": "\n  "
+            },
+            "\n</LabelField>;"
+          ]
+        },
+        "components-label--light-mode": {
+          "id": "components-label--light-mode",
+          "name": "Light Mode",
+          "snippet": "const LightMode = () => <LabelField\n  htmlFor=\"label-light-mode-input\"\n  size=\"md\"\n>\n  Email address\n</LabelField>;",
+          "template": [
+            "const LightMode = () => <LabelField",
+            {
+              "kind": "attr",
+              "arg": "htmlFor",
+              "text": "\n  htmlFor=\"label-light-mode-input\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n  size=\"md\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "htmlFor",
+                "size",
+                "children"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n>",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n  Email address",
+              "space": "\n  "
+            },
+            "\n</LabelField>;"
+          ]
+        },
+        "components-label--dark-mode": {
+          "id": "components-label--dark-mode",
+          "name": "Dark Mode",
+          "snippet": "const DarkMode = () => <LabelField htmlFor=\"label-dark-mode-input\" size=\"md\">Email address</LabelField>;",
+          "template": [
+            "const DarkMode = () => <LabelField",
+            {
+              "kind": "attr",
+              "arg": "htmlFor",
+              "text": " htmlFor=\"label-dark-mode-input\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"md\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "htmlFor",
+                "size",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Email address"
+            },
+            "</LabelField>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

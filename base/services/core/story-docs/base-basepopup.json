@@ -1,0 +1,69 @@
+{
+  "components": {
+    "base-basepopup": {
+      "id": "base-basepopup",
+      "name": "BasePopup",
+      "path": "./src/components/BasePopup/stories/BasePopup.stories.tsx",
+      "import": "import { BasePopup, BaseTooltip } from 'ui-base';",
+      "stories": {
+        "base-basepopup--default": {
+          "id": "base-basepopup--default",
+          "name": "Default",
+          "snippet": "const Default = () => <PopupDemo />;",
+          "template": [
+            "const Default = () => <PopupDemo />;"
+          ]
+        },
+        "base-basepopup--with-arrow": {
+          "id": "base-basepopup--with-arrow",
+          "name": "With Arrow",
+          "snippet": "const WithArrow = () => <PopupDemo showArrow />;",
+          "template": [
+            "const WithArrow = () => <PopupDemo showArrow />;"
+          ]
+        },
+        "base-basepopup--placement-top": {
+          "id": "base-basepopup--placement-top",
+          "name": "Placement: Top",
+          "snippet": "const PlacementTop = () => <PopupDemo placement=\"top\" label=\"Open (top)\" />;",
+          "template": [
+            "const PlacementTop = () => <PopupDemo placement=\"top\" label=\"Open (top)\" />;"
+          ]
+        },
+        "base-basepopup--placement-right": {
+          "id": "base-basepopup--placement-right",
+          "name": "Placement: Right",
+          "snippet": "const PlacementRight = () => <PopupDemo placement=\"right\" label=\"Open (right)\" />;",
+          "template": [
+            "const PlacementRight = () => <PopupDemo placement=\"right\" label=\"Open (right)\" />;"
+          ]
+        },
+        "base-basepopup--placement-left": {
+          "id": "base-basepopup--placement-left",
+          "name": "Placement: Left",
+          "snippet": "const PlacementLeft = () => <PopupDemo placement=\"left\" label=\"Open (left)\" />;",
+          "template": [
+            "const PlacementLeft = () => <PopupDemo placement=\"left\" label=\"Open (left)\" />;"
+          ]
+        },
+        "base-basepopup--tooltip-role": {
+          "id": "base-basepopup--tooltip-role",
+          "name": "Role: Tooltip",
+          "snippet": "const TooltipRole = () => <PopupTooltipDemo />;",
+          "template": [
+            "const TooltipRole = () => <PopupTooltipDemo />;"
+          ]
+        },
+        "base-basepopup--retained-shadow-popup": {
+          "id": "base-basepopup--retained-shadow-popup",
+          "name": "Retained Shadow Popup",
+          "snippet": "const RetainedShadowPopup = () => <RetainedShadowPopupExample />;",
+          "template": [
+            "const RetainedShadowPopup = () => <RetainedShadowPopupExample />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,438 @@
+{
+  "components": {
+    "components-card": {
+      "id": "components-card",
+      "name": "Card",
+      "path": "./src/components/Card/stories/Card.stories.tsx",
+      "import": "import { Button, Card, Disclosure, ExampleMatrix, FlexLayout, GridLayout } from 'ui-components';",
+      "stories": {
+        "components-card--showcase": {
+          "id": "components-card--showcase",
+          "name": "Variants and sizes",
+          "snippet": "const Showcase = () => (\n  <ExampleMatrix\n    label=\"Card comparison\"\n    rowHeading=\"Variant\"\n    rows={['outlined', 'elevated', 'filled'] as const}\n    columns={sizes}\n    cell={(variant, size) => (\n      <Card\n        variant={variant}\n        size={size}\n        header={({ headingId }) => (\n          <h3 id={headingId} style={{ margin: 0 }}>\n            Shipping report\n          </h3>\n        )}\n      >\n        <p style={{ margin: 0 }}>Three orders are ready to send.</p>\n      </Card>\n    )}\n  />\n);",
+          "template": [
+            "const Showcase = () => (\n  <ExampleMatrix\n    label=\"Card comparison\"\n    rowHeading=\"Variant\"\n    rows={['outlined', 'elevated', 'filled'] as const}\n    columns={sizes}\n    cell={(variant, size) => (\n      <Card\n        variant={variant}\n        size={size}\n        header={({ headingId }) => (\n          <h3 id={headingId} style={{ margin: 0 }}>\n            Shipping report\n          </h3>\n        )}\n      >\n        <p style={{ margin: 0 }}>Three orders are ready to send.</p>\n      </Card>\n    )}\n  />\n);"
+          ]
+        },
+        "components-card--outlined": {
+          "id": "components-card--outlined",
+          "name": "Outlined",
+          "snippet": "const Outlined = () => (\n  <Card\n    header={({ headingId }) => <h3 id={headingId}>Outlined Card</h3>}\n    variant=\"outlined\"\n  >\n    <p>A card with a visible border and no shadow.</p>\n  </Card>\n);",
+          "template": [
+            "const Outlined = () => (\n  <Card",
+            {
+              "kind": "attr",
+              "arg": "header",
+              "text": "\n    header={({ headingId }) => <h3 id={headingId}>Outlined Card</h3>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"outlined\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "header",
+                "variant",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <p>A card with a visible border and no shadow.</p>",
+              "space": "\n    "
+            },
+            "\n  </Card>\n);"
+          ]
+        },
+        "components-card--elevated": {
+          "id": "components-card--elevated",
+          "name": "Elevated",
+          "snippet": "const Elevated = () => (\n  <Card\n    header={({ headingId }) => <h3 id={headingId}>Elevated Card</h3>}\n    variant=\"elevated\"\n  >\n    <p>A card with a box shadow for depth.</p>\n  </Card>\n);",
+          "template": [
+            "const Elevated = () => (\n  <Card",
+            {
+              "kind": "attr",
+              "arg": "header",
+              "text": "\n    header={({ headingId }) => <h3 id={headingId}>Elevated Card</h3>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"elevated\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "header",
+                "variant",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <p>A card with a box shadow for depth.</p>",
+              "space": "\n    "
+            },
+            "\n  </Card>\n);"
+          ]
+        },
+        "components-card--filled": {
+          "id": "components-card--filled",
+          "name": "Filled",
+          "snippet": "const Filled = () => (\n  <Card\n    header={({ headingId }) => <h3 id={headingId}>Filled Card</h3>}\n    variant=\"filled\"\n  >\n    <p>A card with a filled background color.</p>\n  </Card>\n);",
+          "template": [
+            "const Filled = () => (\n  <Card",
+            {
+              "kind": "attr",
+              "arg": "header",
+              "text": "\n    header={({ headingId }) => <h3 id={headingId}>Filled Card</h3>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"filled\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "header",
+                "variant",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <p>A card with a filled background color.</p>",
+              "space": "\n    "
+            },
+            "\n  </Card>\n);"
+          ]
+        },
+        "components-card--small": {
+          "id": "components-card--small",
+          "name": "Small",
+          "snippet": "const Small = () => (\n  <Card\n    header={({ headingId }) => <h3 id={headingId}>Small Card</h3>}\n    size=\"sm\"\n  >\n    <p>Compact card for dense layouts.</p>\n  </Card>\n);",
+          "template": [
+            "const Small = () => (\n  <Card",
+            {
+              "kind": "attr",
+              "arg": "header",
+              "text": "\n    header={({ headingId }) => <h3 id={headingId}>Small Card</h3>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"sm\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "header",
+                "size",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <p>Compact card for dense layouts.</p>",
+              "space": "\n    "
+            },
+            "\n  </Card>\n);"
+          ]
+        },
+        "components-card--medium": {
+          "id": "components-card--medium",
+          "name": "Medium",
+          "snippet": "const Medium = () => (\n  <Card\n    header={({ headingId }) => <h3 id={headingId}>Medium Card</h3>}\n    size=\"md\"\n  >\n    <p>Default card size.</p>\n  </Card>\n);",
+          "template": [
+            "const Medium = () => (\n  <Card",
+            {
+              "kind": "attr",
+              "arg": "header",
+              "text": "\n    header={({ headingId }) => <h3 id={headingId}>Medium Card</h3>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"md\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "header",
+                "size",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <p>Default card size.</p>",
+              "space": "\n    "
+            },
+            "\n  </Card>\n);"
+          ]
+        },
+        "components-card--large": {
+          "id": "components-card--large",
+          "name": "Large",
+          "snippet": "const Large = () => (\n  <Card\n    header={({ headingId }) => <h3 id={headingId}>Large Card</h3>}\n    size=\"lg\"\n  >\n    <p>Spacious card for feature highlights.</p>\n  </Card>\n);",
+          "template": [
+            "const Large = () => (\n  <Card",
+            {
+              "kind": "attr",
+              "arg": "header",
+              "text": "\n    header={({ headingId }) => <h3 id={headingId}>Large Card</h3>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"lg\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "header",
+                "size",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <p>Spacious card for feature highlights.</p>",
+              "space": "\n    "
+            },
+            "\n  </Card>\n);"
+          ]
+        },
+        "components-card--full-card": {
+          "id": "components-card--full-card",
+          "name": "Full Card",
+          "snippet": "const FullCard = () => (\n  <Card\n    header={({ headingId }) => (\n      <FlexLayout align=\"center\" justify=\"space-between\">\n        <h3 id={headingId} style={{ margin: 0 }}>\n          Product Name\n        </h3>\n        <span style={{ fontWeight: 600 }}>$29.99</span>\n      </FlexLayout>\n    )}\n    variant=\"outlined\"\n    size=\"md\"\n    footer={() => <ProductActions />}\n  >\n    <p style={{ margin: 0 }}>A detailed product description explaining features and benefits.</p>\n  </Card>\n);",
+          "template": [
+            "const FullCard = () => (\n  <Card",
+            {
+              "kind": "attr",
+              "arg": "header",
+              "text": "\n    header={({ headingId }) => (\n      <FlexLayout align=\"center\" justify=\"space-between\">\n        <h3 id={headingId} style={{ margin: 0 }}>\n          Product Name\n        </h3>\n        <span style={{ fontWeight: 600 }}>$29.99</span>\n      </FlexLayout>\n    )}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"outlined\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"md\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "footer",
+              "text": "\n    footer={() => <ProductActions />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "header",
+                "variant",
+                "size",
+                "footer",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <p style={{ margin: 0 }}>A detailed product description explaining features and benefits.</p>",
+              "space": "\n    "
+            },
+            "\n  </Card>\n);"
+          ],
+          "warning": "Incomplete snippet: `ProductActions` could not be resolved statically."
+        },
+        "components-card--header-and-footer-only": {
+          "id": "components-card--header-and-footer-only",
+          "name": "Header And Footer Only",
+          "snippet": "const HeaderAndFooterOnly = () => (\n  <Card\n    header={({ headingId }) => <h3 id={headingId}>Account summary</h3>}\n    size=\"md\"\n    footer={() => <Disclosure trigger={() => 'View account'}>Standard plan · 3 active projects</Disclosure>}\n  >\n    {undefined}\n  </Card>\n);",
+          "template": [
+            "const HeaderAndFooterOnly = () => (\n  <Card",
+            {
+              "kind": "attr",
+              "arg": "header",
+              "text": "\n    header={({ headingId }) => <h3 id={headingId}>Account summary</h3>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"md\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "footer",
+              "text": "\n    footer={() => <Disclosure trigger={() => 'View account'}>Standard plan · 3 active projects</Disclosure>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "header",
+                "size",
+                "footer",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    {undefined}",
+              "space": "\n    "
+            },
+            "\n  </Card>\n);"
+          ],
+          "description": "A compact card keeps its size-specific gap when the optional body is absent."
+        },
+        "components-card--light-and-dark-side-by-side": {
+          "id": "components-card--light-and-dark-side-by-side",
+          "name": "Light & Dark (side by side)",
+          "snippet": "const LightAndDarkSideBySide = () => (\n  <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', minHeight: '100vh' }}>\n    <div\n      data-theme=\"light\"\n      style={{\n        display: 'flex',\n        flexDirection: 'column',\n        gap: '1rem',\n        padding: '2rem',\n        background: 'var(--ui-color-background)',\n      }}\n    >\n      <p\n        style={{\n          color: 'var(--ui-color-text-secondary)',\n          fontSize: '0.75rem',\n          fontWeight: 600,\n          textTransform: 'uppercase',\n          letterSpacing: '0.05em',\n          margin: 0,\n        }}\n      >\n        Light Mode\n      </p>\n      <Card variant=\"outlined\" header={({ headingId }) => <h3 id={headingId}>Outlined</h3>}>\n        <p>Light mode outlined card.</p>\n      </Card>\n      <Card variant=\"elevated\" header={({ headingId }) => <h3 id={headingId}>Elevated</h3>}>\n        <p>Light mode elevated card.</p>\n      </Card>\n      <Card variant=\"filled\" header={({ headingId }) => <h3 id={headingId}>Filled</h3>}>\n        <p>Light mode filled card.</p>\n      </Card>\n    </div>\n    <div\n      data-theme=\"dark\"\n      style={{\n        display: 'flex',\n        flexDirection: 'column',\n        gap: '1rem',\n        padding: '2rem',\n        background: 'var(--ui-color-background)',\n      }}\n    >\n      <p\n        style={{\n          color: 'var(--ui-color-text-secondary)',\n          fontSize: '0.75rem',\n          fontWeight: 600,\n          textTransform: 'uppercase',\n          letterSpacing: '0.05em',\n          margin: 0,\n        }}\n      >\n        Dark Mode\n      </p>\n      <Card variant=\"outlined\" header={({ headingId }) => <h3 id={headingId}>Outlined</h3>}>\n        <p>Dark mode outlined card.</p>\n      </Card>\n      <Card variant=\"elevated\" header={({ headingId }) => <h3 id={headingId}>Elevated</h3>}>\n        <p>Dark mode elevated card.</p>\n      </Card>\n      <Card variant=\"filled\" header={({ headingId }) => <h3 id={headingId}>Filled</h3>}>\n        <p>Dark mode filled card.</p>\n      </Card>\n    </div>\n  </div>\n);",
+          "template": [
+            "const LightAndDarkSideBySide = () => (\n  <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', minHeight: '100vh' }}>\n    <div\n      data-theme=\"light\"\n      style={{\n        display: 'flex',\n        flexDirection: 'column',\n        gap: '1rem',\n        padding: '2rem',\n        background: 'var(--ui-color-background)',\n      }}\n    >\n      <p\n        style={{\n          color: 'var(--ui-color-text-secondary)',\n          fontSize: '0.75rem',\n          fontWeight: 600,\n          textTransform: 'uppercase',\n          letterSpacing: '0.05em',\n          margin: 0,\n        }}\n      >\n        Light Mode\n      </p>\n      <Card variant=\"outlined\" header={({ headingId }) => <h3 id={headingId}>Outlined</h3>}>\n        <p>Light mode outlined card.</p>\n      </Card>\n      <Card variant=\"elevated\" header={({ headingId }) => <h3 id={headingId}>Elevated</h3>}>\n        <p>Light mode elevated card.</p>\n      </Card>\n      <Card variant=\"filled\" header={({ headingId }) => <h3 id={headingId}>Filled</h3>}>\n        <p>Light mode filled card.</p>\n      </Card>\n    </div>\n    <div\n      data-theme=\"dark\"\n      style={{\n        display: 'flex',\n        flexDirection: 'column',\n        gap: '1rem',\n        padding: '2rem',\n        background: 'var(--ui-color-background)',\n      }}\n    >\n      <p\n        style={{\n          color: 'var(--ui-color-text-secondary)',\n          fontSize: '0.75rem',\n          fontWeight: 600,\n          textTransform: 'uppercase',\n          letterSpacing: '0.05em',\n          margin: 0,\n        }}\n      >\n        Dark Mode\n      </p>\n      <Card variant=\"outlined\" header={({ headingId }) => <h3 id={headingId}>Outlined</h3>}>\n        <p>Dark mode outlined card.</p>\n      </Card>\n      <Card variant=\"elevated\" header={({ headingId }) => <h3 id={headingId}>Elevated</h3>}>\n        <p>Dark mode elevated card.</p>\n      </Card>\n      <Card variant=\"filled\" header={({ headingId }) => <h3 id={headingId}>Filled</h3>}>\n        <p>Dark mode filled card.</p>\n      </Card>\n    </div>\n  </div>\n);"
+          ]
+        },
+        "components-card--light-mode": {
+          "id": "components-card--light-mode",
+          "name": "Light Mode",
+          "snippet": "const LightMode = () => (\n  <Card header={({ headingId }) => <h3 id={headingId}>Card Title</h3>}>\n    <p>Card body content goes here.</p>\n  </Card>\n);",
+          "template": [
+            "const LightMode = () => (\n  <Card",
+            {
+              "kind": "attr",
+              "arg": "header",
+              "text": " header={({ headingId }) => <h3 id={headingId}>Card Title</h3>}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "header",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <p>Card body content goes here.</p>",
+              "space": "\n    "
+            },
+            "\n  </Card>\n);"
+          ]
+        },
+        "components-card--dark-mode": {
+          "id": "components-card--dark-mode",
+          "name": "Dark Mode",
+          "snippet": "const DarkMode = () => (\n  <Card header={({ headingId }) => <h3 id={headingId}>Card Title</h3>}>\n    <p>Card body content goes here.</p>\n  </Card>\n);",
+          "template": [
+            "const DarkMode = () => (\n  <Card",
+            {
+              "kind": "attr",
+              "arg": "header",
+              "text": " header={({ headingId }) => <h3 id={headingId}>Card Title</h3>}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "header",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <p>Card body content goes here.</p>",
+              "space": "\n    "
+            },
+            "\n  </Card>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

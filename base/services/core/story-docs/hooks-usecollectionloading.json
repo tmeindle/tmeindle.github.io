@@ -1,0 +1,30 @@
+{
+  "components": {
+    "hooks-usecollectionloading": {
+      "id": "hooks-usecollectionloading",
+      "name": "NativeCollectionExample",
+      "path": "./src/hooks/useCollectionLoading/stories/CollectionLoading.stories.tsx",
+      "import": "import { BaseButton } from 'ui-base';",
+      "stories": {
+        "hooks-usecollectionloading--native-list": {
+          "id": "hooks-usecollectionloading--native-list",
+          "name": "Native List",
+          "snippet": "const NativeList = () => <NativeCollectionExample />;",
+          "template": [
+            "const NativeList = () => <NativeCollectionExample",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

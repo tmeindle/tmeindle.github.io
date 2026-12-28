@@ -1,0 +1,53 @@
+{
+  "components": {
+    "base-baseformerrorsummary": {
+      "id": "base-baseformerrorsummary",
+      "name": "BaseFormErrorSummary",
+      "path": "./src/components/BaseFormErrorSummary/stories/BaseFormErrorSummary.stories.tsx",
+      "import": "import { BaseFormErrorSummary, BaseFormField, BaseInput } from 'ui-base';",
+      "stories": {
+        "base-baseformerrorsummary--default": {
+          "id": "base-baseformerrorsummary--default",
+          "name": "Default",
+          "snippet": "const Default = () => <FieldAndFormErrors />;",
+          "template": [
+            "const Default = () => <FieldAndFormErrors />;"
+          ]
+        },
+        "base-baseformerrorsummary--form-wide-error": {
+          "id": "base-baseformerrorsummary--form-wide-error",
+          "name": "Form Wide Error",
+          "snippet": "const FormWideError = () => (\n  <BaseFormErrorSummary\n    title=\"Changes could not be saved\"\n    errors={[{ key: 'conflict', message: 'Another editor saved a newer version. Reload before trying again.' }]}\n  />\n);",
+          "template": [
+            "const FormWideError = () => (\n  <BaseFormErrorSummary",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Changes could not be saved\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "errors",
+              "text": "\n    errors={[{ key: 'conflict', message: 'Another editor saved a newer version. Reload before trying again.' }]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "errors"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

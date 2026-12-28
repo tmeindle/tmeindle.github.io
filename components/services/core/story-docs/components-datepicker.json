@@ -1,0 +1,564 @@
+{
+  "components": {
+    "components-datepicker": {
+      "id": "components-datepicker",
+      "name": "DatePicker",
+      "path": "./src/components/DatePicker/stories/DatePicker.stories.tsx",
+      "import": "import { Button, DatePicker, Dialog, Example, ExampleGrid, FormField, Label, Text } from 'ui-components';",
+      "stories": {
+        "components-datepicker--showcase": {
+          "id": "components-datepicker--showcase",
+          "name": "Date picker sizes",
+          "snippet": "const Showcase = () => (\n  <ExampleGrid>\n    {sizes.map((size) => (\n      <Example key={size} title={exampleLabel(size)}>\n        <DatePicker size={size} aria-label=\"Appointment date\" defaultValue=\"2026-03-15\" />\n      </Example>\n    ))}\n  </ExampleGrid>\n);",
+          "template": [
+            "const Showcase = () => (\n  <ExampleGrid>\n    {sizes.map((size) => (\n      <Example key={size} title={exampleLabel(size)}>\n        <DatePicker size={size} aria-label=\"Appointment date\" defaultValue=\"2026-03-15\" />\n      </Example>\n    ))}\n  </ExampleGrid>\n);"
+          ]
+        },
+        "components-datepicker--default": {
+          "id": "components-datepicker--default",
+          "name": "Default",
+          "snippet": "const Default = () => <div>\n  <DatePicker size=\"md\" aria-label=\"Select date\" defaultValue=\"2026-03-15\" />\n  <Text as=\"p\" size=\"sm\">\n    Press ↓ in the field to open. Use the arrows to browse dates. From the first week, press ↑ for the month buttons\n    and ← or → to switch buttons. From the last week, press ↓ for Cancel. Enter selects a date. Tab exits.\n  </Text>\n</div>;",
+          "template": [
+            "const Default = () => <div>\n  <DatePicker",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"md\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Select date\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": " defaultValue=\"2026-03-15\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "size",
+                "aria-label",
+                "defaultValue"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n  <Text as=\"p\" size=\"sm\">\n    Press ↓ in the field to open. Use the arrows to browse dates. From the first week, press ↑ for the month buttons\n    and ← or → to switch buttons. From the last week, press ↓ for Cancel. Enter selects a date. Tab exits.\n  </Text>\n</div>;"
+          ]
+        },
+        "components-datepicker--french": {
+          "id": "components-datepicker--french",
+          "name": "French",
+          "snippet": "const French = () => <section lang=\"fr-FR\">\n  <DatePicker\n    size=\"md\"\n    aria-label=\"Date de naissance\"\n    defaultValue=\"2026-03-15\"\n    locale=\"fr-FR\"\n    popupLabel=\"Choisir une date\"\n    calendarButtonLabel=\"Ouvrir le calendrier\"\n    cancelButtonContent={() => 'Annuler'}\n    calendarProps={{ previousMonthLabel: 'Mois précédent', nextMonthLabel: 'Mois suivant' }}\n  />\n</section>;",
+          "template": [
+            "const French = () => <section lang=\"fr-FR\">\n  <DatePicker",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"md\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Date de naissance\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue=\"2026-03-15\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "locale",
+              "text": "\n    locale=\"fr-FR\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "popupLabel",
+              "text": "\n    popupLabel=\"Choisir une date\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "calendarButtonLabel",
+              "text": "\n    calendarButtonLabel=\"Ouvrir le calendrier\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "cancelButtonContent",
+              "text": "\n    cancelButtonContent={() => 'Annuler'}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "calendarProps",
+              "text": "\n    calendarProps={{ previousMonthLabel: 'Mois précédent', nextMonthLabel: 'Mois suivant' }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "size",
+                "aria-label",
+                "defaultValue",
+                "locale",
+                "popupLabel",
+                "calendarButtonLabel",
+                "cancelButtonContent",
+                "calendarProps"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</section>;"
+          ]
+        },
+        "components-datepicker--unavailable-calendar": {
+          "id": "components-datepicker--unavailable-calendar",
+          "name": "Unavailable Calendar",
+          "snippet": "const UnavailableCalendar = () => (\n  <DatePicker\n    size=\"md\"\n    aria-label=\"Select date\"\n    defaultValue=\"2026-03-15\"\n    minDate=\"2026-03-01\"\n    maxDate=\"2026-03-31\"\n    isDateDisabled={() => true}\n    cancelButtonContent={() => 'Keep current date'}\n    calendarProps={{\n      previousMonthLabel: 'Earlier month',\n      nextMonthLabel: 'Following month',\n    }}\n  />\n);",
+          "template": [
+            "const UnavailableCalendar = () => (\n  <DatePicker",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"md\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Select date\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue=\"2026-03-15\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "minDate",
+              "text": "\n    minDate=\"2026-03-01\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "maxDate",
+              "text": "\n    maxDate=\"2026-03-31\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isDateDisabled",
+              "text": "\n    isDateDisabled={() => true}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "cancelButtonContent",
+              "text": "\n    cancelButtonContent={() => 'Keep current date'}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "calendarProps",
+              "text": "\n    calendarProps={{\n      previousMonthLabel: 'Earlier month',\n      nextMonthLabel: 'Following month',\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "size",
+                "aria-label",
+                "defaultValue",
+                "minDate",
+                "maxDate",
+                "isDateDisabled",
+                "cancelButtonContent",
+                "calendarProps"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-datepicker--inside-dialog": {
+          "id": "components-datepicker--inside-dialog",
+          "name": "Inside Dialog",
+          "snippet": "const InsideDialog = () => <DatePickerDialogExample\n  size=\"md\"\n  aria-label=\"Select date\"\n  defaultValue=\"2026-03-15\"\n/>;",
+          "template": [
+            "const InsideDialog = () => <DatePickerDialogExample",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n  size=\"md\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Select date\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n  defaultValue=\"2026-03-15\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "size",
+                "aria-label",
+                "defaultValue"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "components-datepicker--small": {
+          "id": "components-datepicker--small",
+          "name": "Small",
+          "snippet": "const Small = () => (\n  <DatePicker size=\"sm\" aria-label=\"Select date\" defaultValue=\"2026-03-15\" />\n);",
+          "template": [
+            "const Small = () => (\n  <DatePicker",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"sm\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Select date\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": " defaultValue=\"2026-03-15\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "size",
+                "aria-label",
+                "defaultValue"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "components-datepicker--large": {
+          "id": "components-datepicker--large",
+          "name": "Large",
+          "snippet": "const Large = () => (\n  <DatePicker size=\"lg\" aria-label=\"Select date\" defaultValue=\"2026-03-15\" />\n);",
+          "template": [
+            "const Large = () => (\n  <DatePicker",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"lg\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Select date\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": " defaultValue=\"2026-03-15\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "size",
+                "aria-label",
+                "defaultValue"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "components-datepicker--with-helper-text": {
+          "id": "components-datepicker--with-helper-text",
+          "name": "With Helper Text",
+          "snippet": "const WithHelperText = () => (\n  <FormField\n    title={() => 'Date'}\n    helper={() => 'Select your preferred date.'}\n    control={({ controlProps }) => <DatePicker {...controlProps} defaultValue=\"2026-03-15\" />}\n  />\n);",
+          "template": [
+            "const WithHelperText = () => (\n  <FormField\n    title={() => 'Date'}\n    helper={() => 'Select your preferred date.'}\n    control={({ controlProps }) => <DatePicker {...controlProps} defaultValue=\"2026-03-15\" />}\n  />\n);"
+          ]
+        },
+        "components-datepicker--with-error": {
+          "id": "components-datepicker--with-error",
+          "name": "With Error",
+          "snippet": "const WithError = () => (\n  <FormField\n    title={() => 'Date'}\n    aria-invalid\n    statusTone=\"error\"\n    status={() => 'Date is required.'}\n    control={({ controlProps }) => <DatePicker {...controlProps} required />}\n  />\n);",
+          "template": [
+            "const WithError = () => (\n  <FormField\n    title={() => 'Date'}\n    aria-invalid\n    statusTone=\"error\"\n    status={() => 'Date is required.'}\n    control={({ controlProps }) => <DatePicker {...controlProps} required />}\n  />\n);"
+          ]
+        },
+        "components-datepicker--disabled": {
+          "id": "components-datepicker--disabled",
+          "name": "Disabled",
+          "snippet": "const Disabled = () => (\n  <DatePicker\n    size=\"md\"\n    aria-label=\"Select date\"\n    defaultValue=\"2026-03-15\"\n    disabled\n  />\n);",
+          "template": [
+            "const Disabled = () => (\n  <DatePicker",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"md\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Select date\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue=\"2026-03-15\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "size",
+                "aria-label",
+                "defaultValue",
+                "disabled"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-datepicker--full-width": {
+          "id": "components-datepicker--full-width",
+          "name": "Full Width",
+          "snippet": "const FullWidth = () => (\n  <DatePicker\n    size=\"md\"\n    aria-label=\"Select date\"\n    defaultValue=\"2026-03-15\"\n    fullWidth\n  />\n);",
+          "template": [
+            "const FullWidth = () => (\n  <DatePicker",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"md\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Select date\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue=\"2026-03-15\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fullWidth",
+              "text": "\n    fullWidth",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "size",
+                "aria-label",
+                "defaultValue",
+                "fullWidth"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-datepicker--with-min-max": {
+          "id": "components-datepicker--with-min-max",
+          "name": "With Min Max",
+          "snippet": "const WithMinMax = () => (\n  <DatePicker\n    size=\"md\"\n    aria-label=\"Select date\"\n    defaultValue=\"2026-03-15\"\n    minDate=\"2026-03-01\"\n    maxDate=\"2026-03-31\"\n  />\n);",
+          "template": [
+            "const WithMinMax = () => (\n  <DatePicker",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"md\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Select date\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue=\"2026-03-15\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "minDate",
+              "text": "\n    minDate=\"2026-03-01\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "maxDate",
+              "text": "\n    maxDate=\"2026-03-31\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "size",
+                "aria-label",
+                "defaultValue",
+                "minDate",
+                "maxDate"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-datepicker--light-mode": {
+          "id": "components-datepicker--light-mode",
+          "name": "Light Mode",
+          "snippet": "const LightMode = () => (\n  <DatePicker size=\"md\" aria-label=\"Select date\" defaultValue=\"2026-03-15\" />\n);",
+          "template": [
+            "const LightMode = () => (\n  <DatePicker",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"md\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Select date\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": " defaultValue=\"2026-03-15\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "size",
+                "aria-label",
+                "defaultValue"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "components-datepicker--dark-mode": {
+          "id": "components-datepicker--dark-mode",
+          "name": "Dark Mode",
+          "snippet": "const DarkMode = () => (\n  <DatePicker size=\"md\" aria-label=\"Select date\" defaultValue=\"2026-03-15\" />\n);",
+          "template": [
+            "const DarkMode = () => (\n  <DatePicker",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"md\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Select date\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": " defaultValue=\"2026-03-15\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "size",
+                "aria-label",
+                "defaultValue"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

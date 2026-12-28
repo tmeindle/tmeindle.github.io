@@ -1,0 +1,202 @@
+{
+  "components": {
+    "base-basemenu": {
+      "id": "base-basemenu",
+      "name": "BaseMenu",
+      "path": "./src/components/BaseMenu/stories/BaseMenu.stories.tsx",
+      "import": "import { BaseMenu } from 'ui-base';\nimport { menuItem } from '../menuUtils';",
+      "stories": {
+        "base-basemenu--default": {
+          "id": "base-basemenu--default",
+          "name": "Default",
+          "snippet": "const Default = () => <BaseMenu\n  aria-label=\"Application menu\"\n  items={createItems()}\n/>;",
+          "template": [
+            "const Default = () => <BaseMenu",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Application menu\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items",
+                "aria-label"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n  items={createItems()}\n/>;"
+          ]
+        },
+        "base-basemenu--vertical": {
+          "id": "base-basemenu--vertical",
+          "name": "Vertical",
+          "snippet": "const Vertical = () => <BaseMenu\n  aria-label=\"Application menu\"\n  orientation=\"vertical\"\n  items={createItems()}\n/>;",
+          "template": [
+            "const Vertical = () => <BaseMenu",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Application menu\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "orientation",
+              "text": "\n  orientation=\"vertical\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items",
+                "aria-label",
+                "orientation"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n  items={createItems()}\n/>;"
+          ]
+        },
+        "base-basemenu--submenu-typeahead": {
+          "id": "base-basemenu--submenu-typeahead",
+          "name": "Submenu Typeahead",
+          "snippet": "const SubmenuTypeahead = () => (\n  <BaseMenu\n    aria-label=\"Application menu\"\n    items={[\n      menuItem({\n        name: 'file',\n        content: 'File',\n        items: [\n          menuItem({ name: 'new', content: 'New' }),\n          menuItem({ name: 'open', content: 'Open' }),\n          menuItem({ name: 'overwrite', content: 'Overwrite' }),\n        ],\n      }),\n      menuItem({\n        name: 'view',\n        content: 'View',\n        items: [menuItem({ name: 'outline', content: 'Outline' }), menuItem({ name: 'overview', content: 'Overview' })],\n      }),\n    ]}\n  />\n);",
+          "template": [
+            "const SubmenuTypeahead = () => (\n  <BaseMenu",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Application menu\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[\n      menuItem({\n        name: 'file',\n        content: 'File',\n        items: [\n          menuItem({ name: 'new', content: 'New' }),\n          menuItem({ name: 'open', content: 'Open' }),\n          menuItem({ name: 'overwrite', content: 'Overwrite' }),\n        ],\n      }),\n      menuItem({\n        name: 'view',\n        content: 'View',\n        items: [menuItem({ name: 'outline', content: 'Outline' }), menuItem({ name: 'overview', content: 'Overview' })],\n      }),\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "items"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "base-basemenu--empty": {
+          "id": "base-basemenu--empty",
+          "name": "Empty",
+          "snippet": "const Empty = () => (\n  <BaseMenu\n    aria-label=\"Application menu\"\n    orientation=\"vertical\"\n    items={[]}\n    emptyContent={() => <span lang=\"fr\">Aucune commande disponible</span>}\n  />\n);",
+          "template": [
+            "const Empty = () => (\n  <BaseMenu",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Application menu\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "orientation",
+              "text": "\n    orientation=\"vertical\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "emptyContent",
+              "text": "\n    emptyContent={() => <span lang=\"fr\">Aucune commande disponible</span>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "orientation",
+                "items",
+                "emptyContent"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "base-basemenu--explicit-separator-renderer": {
+          "id": "base-basemenu--explicit-separator-renderer",
+          "name": "Explicit Separator Renderer",
+          "snippet": "const ExplicitSeparatorRenderer = () => <BaseMenu\n  aria-label=\"Application menu\"\n  orientation=\"vertical\"\n  items={[\n    menuItem({ name: 'copy', content: 'Copy' }),\n    menuItem({ name: 'command-groups', content: '', itemComponent: CommandSeparator }),\n    menuItem({ name: 'paste', content: 'Paste' }),\n  ]}\n/>;",
+          "template": [
+            "const ExplicitSeparatorRenderer = () => <BaseMenu",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Application menu\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "orientation",
+                "items",
+                "aria-label"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n  orientation=\"vertical\"\n  items={[\n    menuItem({ name: 'copy', content: 'Copy' }),\n    menuItem({ name: 'command-groups', content: '', itemComponent: CommandSeparator }),\n    menuItem({ name: 'paste', content: 'Paste' }),\n  ]}\n/>;"
+          ]
+        },
+        "base-basemenu--controlled-checked-items": {
+          "id": "base-basemenu--controlled-checked-items",
+          "name": "Controlled checked items",
+          "snippet": "const ControlledCheckedItems = () => <ControlledCheckedItemsTemplate aria-label=\"Application menu\" />;",
+          "template": [
+            "const ControlledCheckedItems = () => <ControlledCheckedItemsTemplate",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Application menu\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

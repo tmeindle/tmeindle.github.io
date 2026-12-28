@@ -1,0 +1,980 @@
+{
+  "components": {
+    "components-timerangepicker": {
+      "id": "components-timerangepicker",
+      "path": "./src/components/TimeRangePicker/stories/TimeRangePicker.stories.tsx",
+      "name": "TimeRangePicker",
+      "description": "Styled wrapper for the base picker.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "TimeRangePicker",
+        "exportName": "TimeRangePicker",
+        "filePath": "src/components/TimeRangePicker/TimeRangePicker.tsx",
+        "props": {
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "Inline styles on the presentation wrapper; custom properties also reach the chooser.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TimeRangePickerProps",
+              "fileName": "src/components/TimeRangePicker/TimeRangePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TimeRangePickerProps",
+                "fileName": "src/components/TimeRangePicker/TimeRangePicker.tsx"
+              }
+            ]
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"sm\" | \"md\" | \"lg\"",
+              "value": [
+                {
+                  "value": "\"sm\""
+                },
+                {
+                  "value": "\"md\""
+                },
+                {
+                  "value": "\"lg\""
+                }
+              ]
+            },
+            "description": "Size of the time range picker.",
+            "defaultValue": {
+              "value": "'md'"
+            },
+            "parent": {
+              "name": "TimeRangePickerProps",
+              "fileName": "src/components/TimeRangePicker/TimeRangePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TimeRangePickerProps",
+                "fileName": "src/components/TimeRangePicker/TimeRangePicker.tsx"
+              }
+            ]
+          },
+          "fullWidth": {
+            "name": "fullWidth",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Stretches the picker to fill its container.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "TimeRangePickerProps",
+              "fileName": "src/components/TimeRangePicker/TimeRangePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TimeRangePickerProps",
+                "fileName": "src/components/TimeRangePicker/TimeRangePicker.tsx"
+              }
+            ]
+          },
+          "startTime": {
+            "name": "startTime",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Start time as HH:mm or HH:mm:ss string. Controlled mode.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTimeRangePickerProps",
+              "fileName": "../ui-base/src/components/BaseTimeRangePicker/BaseTimeRangePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTimeRangePickerProps",
+                "fileName": "../ui-base/src/components/BaseTimeRangePicker/BaseTimeRangePicker.tsx"
+              }
+            ]
+          },
+          "endTime": {
+            "name": "endTime",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "End time as HH:mm or HH:mm:ss string. Controlled mode.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTimeRangePickerProps",
+              "fileName": "../ui-base/src/components/BaseTimeRangePicker/BaseTimeRangePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTimeRangePickerProps",
+                "fileName": "../ui-base/src/components/BaseTimeRangePicker/BaseTimeRangePicker.tsx"
+              }
+            ]
+          },
+          "defaultStartTime": {
+            "name": "defaultStartTime",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Initial uncontrolled start time and current native reset default.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTimeRangePickerProps",
+              "fileName": "../ui-base/src/components/BaseTimeRangePicker/BaseTimeRangePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTimeRangePickerProps",
+                "fileName": "../ui-base/src/components/BaseTimeRangePicker/BaseTimeRangePicker.tsx"
+              }
+            ]
+          },
+          "defaultEndTime": {
+            "name": "defaultEndTime",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Initial uncontrolled end time and current native reset default.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTimeRangePickerProps",
+              "fileName": "../ui-base/src/components/BaseTimeRangePicker/BaseTimeRangePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTimeRangePickerProps",
+                "fileName": "../ui-base/src/components/BaseTimeRangePicker/BaseTimeRangePicker.tsx"
+              }
+            ]
+          },
+          "onChange": {
+            "name": "onChange",
+            "required": false,
+            "type": {
+              "name": "(range: TimeRange) => void"
+            },
+            "description": "Called when either time changes.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTimeRangePickerProps",
+              "fileName": "../ui-base/src/components/BaseTimeRangePicker/BaseTimeRangePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTimeRangePickerProps",
+                "fileName": "../ui-base/src/components/BaseTimeRangePicker/BaseTimeRangePicker.tsx"
+              }
+            ]
+          },
+          "min": {
+            "name": "min",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Minimum selectable time.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTimeRangePickerProps",
+              "fileName": "../ui-base/src/components/BaseTimeRangePicker/BaseTimeRangePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTimeRangePickerProps",
+                "fileName": "../ui-base/src/components/BaseTimeRangePicker/BaseTimeRangePicker.tsx"
+              }
+            ]
+          },
+          "max": {
+            "name": "max",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Maximum selectable time.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTimeRangePickerProps",
+              "fileName": "../ui-base/src/components/BaseTimeRangePicker/BaseTimeRangePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTimeRangePickerProps",
+                "fileName": "../ui-base/src/components/BaseTimeRangePicker/BaseTimeRangePicker.tsx"
+              }
+            ]
+          },
+          "step": {
+            "name": "step",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Step in seconds for the time input.",
+            "defaultValue": {
+              "value": "60"
+            },
+            "parent": {
+              "name": "BaseTimeRangePickerProps",
+              "fileName": "../ui-base/src/components/BaseTimeRangePicker/BaseTimeRangePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTimeRangePickerProps",
+                "fileName": "../ui-base/src/components/BaseTimeRangePicker/BaseTimeRangePicker.tsx"
+              }
+            ]
+          },
+          "disabled": {
+            "name": "disabled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Whether the picker is disabled.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTimeRangePickerProps",
+              "fileName": "../ui-base/src/components/BaseTimeRangePicker/BaseTimeRangePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTimeRangePickerProps",
+                "fileName": "../ui-base/src/components/BaseTimeRangePicker/BaseTimeRangePicker.tsx"
+              }
+            ]
+          },
+          "readOnly": {
+            "name": "readOnly",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Whether the picker is read-only.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTimeRangePickerProps",
+              "fileName": "../ui-base/src/components/BaseTimeRangePicker/BaseTimeRangePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTimeRangePickerProps",
+                "fileName": "../ui-base/src/components/BaseTimeRangePicker/BaseTimeRangePicker.tsx"
+              }
+            ]
+          },
+          "required": {
+            "name": "required",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Whether the picker is required.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTimeRangePickerProps",
+              "fileName": "../ui-base/src/components/BaseTimeRangePicker/BaseTimeRangePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTimeRangePickerProps",
+                "fileName": "../ui-base/src/components/BaseTimeRangePicker/BaseTimeRangePicker.tsx"
+              }
+            ]
+          },
+          "startName": {
+            "name": "startName",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Start input name attribute.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTimeRangePickerProps",
+              "fileName": "../ui-base/src/components/BaseTimeRangePicker/BaseTimeRangePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTimeRangePickerProps",
+                "fileName": "../ui-base/src/components/BaseTimeRangePicker/BaseTimeRangePicker.tsx"
+              }
+            ]
+          },
+          "endName": {
+            "name": "endName",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "End input name attribute.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTimeRangePickerProps",
+              "fileName": "../ui-base/src/components/BaseTimeRangePicker/BaseTimeRangePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTimeRangePickerProps",
+                "fileName": "../ui-base/src/components/BaseTimeRangePicker/BaseTimeRangePicker.tsx"
+              }
+            ]
+          },
+          "id": {
+            "name": "id",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "HTML `id` attribute.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTimeRangePickerProps",
+              "fileName": "../ui-base/src/components/BaseTimeRangePicker/BaseTimeRangePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTimeRangePickerProps",
+                "fileName": "../ui-base/src/components/BaseTimeRangePicker/BaseTimeRangePicker.tsx"
+              }
+            ]
+          },
+          "formResetRoot": {
+            "name": "formResetRoot",
+            "required": false,
+            "type": {
+              "name": "ShadowRoot | Document | undefined"
+            },
+            "description": "Native tree containing the endpoints before their first refs in a hidden subtree. Defaults to document.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTimeRangePickerProps",
+              "fileName": "../ui-base/src/components/BaseTimeRangePicker/BaseTimeRangePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTimeRangePickerProps",
+                "fileName": "../ui-base/src/components/BaseTimeRangePicker/BaseTimeRangePicker.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS class applied to the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTimeRangePickerProps",
+              "fileName": "../ui-base/src/components/BaseTimeRangePicker/BaseTimeRangePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTimeRangePickerProps",
+                "fileName": "../ui-base/src/components/BaseTimeRangePicker/BaseTimeRangePicker.tsx"
+              }
+            ]
+          },
+          "inputClassName": {
+            "name": "inputClassName",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS class applied to input elements.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTimeRangePickerProps",
+              "fileName": "../ui-base/src/components/BaseTimeRangePicker/BaseTimeRangePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTimeRangePickerProps",
+                "fileName": "../ui-base/src/components/BaseTimeRangePicker/BaseTimeRangePicker.tsx"
+              }
+            ]
+          },
+          "popupDescription": {
+            "name": "popupDescription",
+            "required": false,
+            "type": {
+              "name": "() => ReactNode"
+            },
+            "description": "Help or validation feedback rendered inside the chooser and describing its dialog.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTimeRangePickerProps",
+              "fileName": "../ui-base/src/components/BaseTimeRangePicker/BaseTimeRangePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTimeRangePickerProps",
+                "fileName": "../ui-base/src/components/BaseTimeRangePicker/BaseTimeRangePicker.tsx"
+              }
+            ]
+          },
+          "aria-label": {
+            "name": "aria-label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Accessible label for the range group.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTimeRangePickerProps",
+              "fileName": "../ui-base/src/components/BaseTimeRangePicker/BaseTimeRangePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTimeRangePickerProps",
+                "fileName": "../ui-base/src/components/BaseTimeRangePicker/BaseTimeRangePicker.tsx"
+              }
+            ]
+          },
+          "aria-labelledby": {
+            "name": "aria-labelledby",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "ID of element labelling the range group.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTimeRangePickerProps",
+              "fileName": "../ui-base/src/components/BaseTimeRangePicker/BaseTimeRangePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTimeRangePickerProps",
+                "fileName": "../ui-base/src/components/BaseTimeRangePicker/BaseTimeRangePicker.tsx"
+              }
+            ]
+          },
+          "aria-describedby": {
+            "name": "aria-describedby",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "IDs of elements describing the range group and both endpoints.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTimeRangePickerProps",
+              "fileName": "../ui-base/src/components/BaseTimeRangePicker/BaseTimeRangePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTimeRangePickerProps",
+                "fileName": "../ui-base/src/components/BaseTimeRangePicker/BaseTimeRangePicker.tsx"
+              }
+            ]
+          },
+          "aria-invalid": {
+            "name": "aria-invalid",
+            "required": false,
+            "type": {
+              "name": "boolean | \"true\" | \"false\" | \"grammar\" | \"spelling\" | undefined"
+            },
+            "description": "Error state.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTimeRangePickerProps",
+              "fileName": "../ui-base/src/components/BaseTimeRangePicker/BaseTimeRangePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTimeRangePickerProps",
+                "fileName": "../ui-base/src/components/BaseTimeRangePicker/BaseTimeRangePicker.tsx"
+              }
+            ]
+          },
+          "startLabel": {
+            "name": "startLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Accessible label for the start time input.",
+            "defaultValue": {
+              "value": "'Start time'"
+            },
+            "parent": {
+              "name": "BaseTimeRangePickerProps",
+              "fileName": "../ui-base/src/components/BaseTimeRangePicker/BaseTimeRangePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTimeRangePickerProps",
+                "fileName": "../ui-base/src/components/BaseTimeRangePicker/BaseTimeRangePicker.tsx"
+              }
+            ]
+          },
+          "endLabel": {
+            "name": "endLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Accessible label for the end time input.",
+            "defaultValue": {
+              "value": "'End time'"
+            },
+            "parent": {
+              "name": "BaseTimeRangePickerProps",
+              "fileName": "../ui-base/src/components/BaseTimeRangePicker/BaseTimeRangePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTimeRangePickerProps",
+                "fileName": "../ui-base/src/components/BaseTimeRangePicker/BaseTimeRangePicker.tsx"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLFieldSetElement> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../ui-base/src/utilities/forwardRef/index.ts"
+              }
+            ]
+          },
+          "key": {
+            "name": "key",
+            "required": false,
+            "type": {
+              "name": "Key | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Attributes",
+              "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Attributes",
+                "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "style": {
+          "name": "style",
+          "description": "Inline styles on the presentation wrapper; custom properties also reach the chooser.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "Size of the time range picker.",
+          "type": {
+            "required": false,
+            "raw": "\"sm\" | \"md\" | \"lg\"",
+            "name": "enum",
+            "value": [
+              "sm",
+              "md",
+              "lg"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"sm\" | \"md\" | \"lg\""
+            },
+            "defaultValue": {
+              "summary": "'md'"
+            }
+          }
+        },
+        "fullWidth": {
+          "name": "fullWidth",
+          "description": "Stretches the picker to fill its container.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "startTime": {
+          "name": "startTime",
+          "description": "Start time as HH:mm or HH:mm:ss string. Controlled mode.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "endTime": {
+          "name": "endTime",
+          "description": "End time as HH:mm or HH:mm:ss string. Controlled mode.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "defaultStartTime": {
+          "name": "defaultStartTime",
+          "description": "Initial uncontrolled start time and current native reset default.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "defaultEndTime": {
+          "name": "defaultEndTime",
+          "description": "Initial uncontrolled end time and current native reset default.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "onChange": {
+          "name": "onChange",
+          "description": "Called when either time changes.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(range: TimeRange) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(range: TimeRange) => void"
+            }
+          }
+        },
+        "min": {
+          "name": "min",
+          "description": "Minimum selectable time.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "max": {
+          "name": "max",
+          "description": "Maximum selectable time.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "step": {
+          "name": "step",
+          "description": "Step in seconds for the time input.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "60"
+            }
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "description": "Whether the picker is disabled.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "readOnly": {
+          "name": "readOnly",
+          "description": "Whether the picker is read-only.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "required": {
+          "name": "required",
+          "description": "Whether the picker is required.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "startName": {
+          "name": "startName",
+          "description": "Start input name attribute.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "endName": {
+          "name": "endName",
+          "description": "End input name attribute.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "id": {
+          "name": "id",
+          "description": "HTML `id` attribute.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "formResetRoot": {
+          "name": "formResetRoot",
+          "description": "Native tree containing the endpoints before their first refs in a hidden subtree. Defaults to document.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ShadowRoot | Document | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "ShadowRoot | Document | undefined"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "CSS class applied to the root element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "inputClassName": {
+          "name": "inputClassName",
+          "description": "CSS class applied to input elements.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "popupDescription": {
+          "name": "popupDescription",
+          "description": "Help or validation feedback rendered inside the chooser and describing its dialog.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "() => ReactNode"
+            }
+          }
+        },
+        "aria-label": {
+          "name": "aria-label",
+          "description": "Accessible label for the range group.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-labelledby": {
+          "name": "aria-labelledby",
+          "description": "ID of element labelling the range group.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-describedby": {
+          "name": "aria-describedby",
+          "description": "IDs of elements describing the range group and both endpoints.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-invalid": {
+          "name": "aria-invalid",
+          "description": "Error state.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "boolean | \"true\" | \"false\" | \"grammar\" | \"spelling\" | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean | \"true\" | \"false\" | \"grammar\" | \"spelling\" | undefined"
+            }
+          }
+        },
+        "startLabel": {
+          "name": "startLabel",
+          "description": "Accessible label for the start time input.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'Start time'"
+            }
+          }
+        },
+        "endLabel": {
+          "name": "endLabel",
+          "description": "Accessible label for the end time input.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'End time'"
+            }
+          }
+        },
+        "ref": {
+          "name": "ref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLFieldSetElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLFieldSetElement> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

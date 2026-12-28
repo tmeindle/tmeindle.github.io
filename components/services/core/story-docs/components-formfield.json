@@ -1,0 +1,435 @@
+{
+  "components": {
+    "components-formfield": {
+      "id": "components-formfield",
+      "name": "FormField",
+      "path": "./src/components/FormField/stories/FormField.stories.tsx",
+      "import": "import { BaseForm } from 'ui-base/landmarks';\nimport {\n  Button,\n  Checkbox,\n  Example,\n  ExampleGrid,\n  FileUpload,\n  FlexLayout,\n  Form,\n  FormField,\n  Label,\n  MixedFormExample,\n  TextInput,\n  TopicsField,\n} from 'ui-components';",
+      "stories": {
+        "components-formfield--showcase": {
+          "id": "components-formfield--showcase",
+          "name": "Field anatomy and feedback",
+          "snippet": "const Showcase = () => (\n  <ExampleGrid>\n    <Example title=\"Description and helper\">\n      <FormField\n        title={() => 'Billing email'}\n        description={() => 'Receives invoices and payment reminders.'}\n        helper={() => 'A shared inbox works well for a finance team.'}\n        control={({ controlProps }) => (\n          <TextInput {...controlProps} type=\"email\" defaultValue=\"billing@example.com\" />\n        )}\n      />\n    </Example>\n    <Example title=\"Invalid entry\">\n      <FormField\n        title={() => 'Billing email'}\n        required\n        aria-invalid\n        status={() => 'Include the domain, such as example.com.'}\n        statusTone=\"error\"\n        control={({ controlProps }) => <TextInput {...controlProps} type=\"email\" required defaultValue=\"billing@\" />}\n      />\n    </Example>\n    <Example title=\"Read only\">\n      <FormField\n        title={() => 'Workspace ID'}\n        readOnly\n        control={({ controlProps }) => <TextInput {...controlProps} defaultValue=\"workspace-72\" />}\n      />\n    </Example>\n  </ExampleGrid>\n);",
+          "template": [
+            "const Showcase = () => (\n  <ExampleGrid>\n    <Example title=\"Description and helper\">\n      <FormField\n        title={() => 'Billing email'}\n        description={() => 'Receives invoices and payment reminders.'}\n        helper={() => 'A shared inbox works well for a finance team.'}\n        control={({ controlProps }) => (\n          <TextInput {...controlProps} type=\"email\" defaultValue=\"billing@example.com\" />\n        )}\n      />\n    </Example>\n    <Example title=\"Invalid entry\">\n      <FormField\n        title={() => 'Billing email'}\n        required\n        aria-invalid\n        status={() => 'Include the domain, such as example.com.'}\n        statusTone=\"error\"\n        control={({ controlProps }) => <TextInput {...controlProps} type=\"email\" required defaultValue=\"billing@\" />}\n      />\n    </Example>\n    <Example title=\"Read only\">\n      <FormField\n        title={() => 'Workspace ID'}\n        readOnly\n        control={({ controlProps }) => <TextInput {...controlProps} defaultValue=\"workspace-72\" />}\n      />\n    </Example>\n  </ExampleGrid>\n);"
+          ]
+        },
+        "components-formfield--default": {
+          "id": "components-formfield--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <FormField\n    title={() => 'Email address'}\n    control={({ controlProps }) => <TextInput {...controlProps} type=\"email\" fullWidth />}\n  />\n);",
+          "template": [
+            "const Default = () => (\n  <FormField",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title={() => 'Email address'}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "control",
+              "text": "\n    control={({ controlProps }) => <TextInput {...controlProps} type=\"email\" fullWidth />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "control"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-formfield--with-helper-text": {
+          "id": "components-formfield--with-helper-text",
+          "name": "With helper text",
+          "snippet": "const WithHelperText = () => (\n  <FormField\n    title={() => 'Email address'}\n    control={({ controlProps }) => <TextInput {...controlProps} type=\"email\" fullWidth />}\n    helper={() => 'Enter an address such as name@example.com.'}\n  />\n);",
+          "template": [
+            "const WithHelperText = () => (\n  <FormField",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title={() => 'Email address'}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "control",
+              "text": "\n    control={({ controlProps }) => <TextInput {...controlProps} type=\"email\" fullWidth />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "helper",
+              "text": "\n    helper={() => 'Enter an address such as name@example.com.'}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "control",
+                "helper"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-formfield--with-error": {
+          "id": "components-formfield--with-error",
+          "name": "With error",
+          "snippet": "const WithError = () => (\n  <FormField\n    title={() => 'Email address'}\n    control={({ controlProps }) => <TextInput {...controlProps} type=\"email\" fullWidth />}\n    helper={() => 'Enter an address such as name@example.com.'}\n    aria-invalid\n    status={() => 'Please enter a valid email address.'}\n    statusTone=\"error\"\n  />\n);",
+          "template": [
+            "const WithError = () => (\n  <FormField",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title={() => 'Email address'}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "control",
+              "text": "\n    control={({ controlProps }) => <TextInput {...controlProps} type=\"email\" fullWidth />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "helper",
+              "text": "\n    helper={() => 'Enter an address such as name@example.com.'}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-invalid",
+              "text": "\n    aria-invalid",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": "\n    status={() => 'Please enter a valid email address.'}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "statusTone",
+              "text": "\n    statusTone=\"error\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "control",
+                "helper",
+                "aria-invalid",
+                "status",
+                "statusTone"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-formfield--reordered-slots": {
+          "id": "components-formfield--reordered-slots",
+          "name": "Reordered Slots",
+          "snippet": "const ReorderedSlots = () => (\n  <FormField\n    title={() => 'Billing email'}\n    description={() => 'Invoices and payment reminders are sent here.'}\n    status={() => 'Everyone with access to a shared mailbox can read its billing messages.'}\n    statusTone=\"warning\"\n    aria-invalid={false}\n    control={({ controlProps }) => (\n      <TextInput {...controlProps} type=\"email\" defaultValue=\"billing@example.com\" fullWidth />\n    )}\n    helper={() => 'Use an address your finance team can access.'}\n    order={['title', 'description', 'status', 'control', 'helper']}\n  />\n);",
+          "template": [
+            "const ReorderedSlots = () => (\n  <FormField",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title={() => 'Billing email'}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n    description={() => 'Invoices and payment reminders are sent here.'}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": "\n    status={() => 'Everyone with access to a shared mailbox can read its billing messages.'}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "statusTone",
+              "text": "\n    statusTone=\"warning\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-invalid",
+              "text": "\n    aria-invalid={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "control",
+              "text": "\n    control={({ controlProps }) => (\n      <TextInput {...controlProps} type=\"email\" defaultValue=\"billing@example.com\" fullWidth />\n    )}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "helper",
+              "text": "\n    helper={() => 'Use an address your finance team can access.'}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "order",
+              "text": "\n    order={['title', 'description', 'status', 'control', 'helper']}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "description",
+                "status",
+                "statusTone",
+                "aria-invalid",
+                "control",
+                "helper",
+                "order"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-formfield--required": {
+          "id": "components-formfield--required",
+          "name": "Required",
+          "snippet": "const Required = () => (\n  <FormField\n    required\n    title={() => 'Full name'}\n    control={({ controlProps }) => <TextInput {...controlProps} name=\"fullName\" required fullWidth />}\n  />\n);",
+          "template": [
+            "const Required = () => (\n  <FormField",
+            {
+              "kind": "attr",
+              "arg": "required",
+              "text": "\n    required",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title={() => 'Full name'}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "control",
+              "text": "\n    control={({ controlProps }) => <TextInput {...controlProps} name=\"fullName\" required fullWidth />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "required",
+                "title",
+                "control"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-formfield--native-required-submission": {
+          "id": "components-formfield--native-required-submission",
+          "name": "Native Required Submission",
+          "snippet": "const NativeRequiredSubmission = () => <RequiredFormExample />;",
+          "template": [
+            "const NativeRequiredSubmission = () => <RequiredFormExample />;"
+          ]
+        },
+        "components-formfield--upload-with-external-label": {
+          "id": "components-formfield--upload-with-external-label",
+          "name": "Upload With External Label",
+          "snippet": "const UploadWithExternalLabel = () => (\n  <FormField\n    required\n    title={() => 'Resume'}\n    control={({ controlProps }) => <FileUpload {...controlProps} name=\"resume\" required accept=\".pdf\" fullWidth />}\n    helper={() => 'Choose a PDF document.'}\n  />\n);",
+          "template": [
+            "const UploadWithExternalLabel = () => (\n  <FormField",
+            {
+              "kind": "attr",
+              "arg": "required",
+              "text": "\n    required",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title={() => 'Resume'}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "control",
+              "text": "\n    control={({ controlProps }) => <FileUpload {...controlProps} name=\"resume\" required accept=\".pdf\" fullWidth />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "helper",
+              "text": "\n    helper={() => 'Choose a PDF document.'}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "required",
+                "title",
+                "control",
+                "helper"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-formfield--disabled": {
+          "id": "components-formfield--disabled",
+          "name": "Disabled",
+          "snippet": "const Disabled = () => (\n  <FormField\n    disabled\n    title={() => 'Username'}\n    control={({ controlProps }) => <TextInput {...controlProps} fullWidth />}\n    helper={() => 'Letters and numbers only.'}\n  />\n);",
+          "template": [
+            "const Disabled = () => (\n  <FormField",
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title={() => 'Username'}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "control",
+              "text": "\n    control={({ controlProps }) => <TextInput {...controlProps} fullWidth />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "helper",
+              "text": "\n    helper={() => 'Letters and numbers only.'}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "disabled",
+                "title",
+                "control",
+                "helper"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-formfield--read-only": {
+          "id": "components-formfield--read-only",
+          "name": "Read Only",
+          "snippet": "const ReadOnly = () => (\n  <FormField\n    readOnly\n    title={() => 'Customer ID'}\n    helper={() => 'Include this ID when contacting support.'}\n    control={({ controlProps }) => <TextInput {...controlProps} defaultValue=\"CU-10482\" fullWidth />}\n  />\n);",
+          "template": [
+            "const ReadOnly = () => (\n  <FormField",
+            {
+              "kind": "attr",
+              "arg": "readOnly",
+              "text": "\n    readOnly",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title={() => 'Customer ID'}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "helper",
+              "text": "\n    helper={() => 'Include this ID when contacting support.'}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "control",
+              "text": "\n    control={({ controlProps }) => <TextInput {...controlProps} defaultValue=\"CU-10482\" fullWidth />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "readOnly",
+                "title",
+                "helper",
+                "control"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-formfield--controlled-multi-select": {
+          "id": "components-formfield--controlled-multi-select",
+          "name": "Controlled Multi Select",
+          "snippet": "const ControlledMultiSelect = () => <ControlledMultiSelectExample />;",
+          "template": [
+            "const ControlledMultiSelect = () => <ControlledMultiSelectExample />;"
+          ]
+        },
+        "components-formfield--mixed-form-submission": {
+          "id": "components-formfield--mixed-form-submission",
+          "name": "Mixed Form Submission",
+          "snippet": "const MixedFormSubmission = () => <MixedFormExample renderForm={(props) => <Form {...props} />} />;",
+          "template": [
+            "const MixedFormSubmission = () => <MixedFormExample renderForm={(props) => <Form {...props} />} />;"
+          ]
+        },
+        "components-formfield--mixed-native-form-submission": {
+          "id": "components-formfield--mixed-native-form-submission",
+          "name": "Mixed Native Form Submission",
+          "snippet": "const MixedNativeFormSubmission = () => <MixedFormExample renderForm={(props) => <BaseForm {...props} />} />;",
+          "template": [
+            "const MixedNativeFormSubmission = () => <MixedFormExample renderForm={(props) => <BaseForm {...props} />} />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

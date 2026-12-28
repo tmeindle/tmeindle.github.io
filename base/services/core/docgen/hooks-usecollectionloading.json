@@ -1,0 +1,14 @@
+{
+  "components": {
+    "hooks-usecollectionloading": {
+      "id": "hooks-usecollectionloading",
+      "path": "./src/hooks/useCollectionLoading/stories/CollectionLoading.stories.tsx",
+      "name": "NativeCollectionExample",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component import found",
+        "message": "No component file found for the \"NativeCollectionExample\" component.\nsrc/hooks/useCollectionLoading/stories/CollectionLoading.stories.tsx: (37:0)\n> 37 | const meta = { title: 'Hooks/useCollectionLoading', component: NativeCollectionExample } satisfies Meta<\n     | ^\n\n./src/hooks/useCollectionLoading/stories/CollectionLoading.stories.tsx:\nimport type { Meta, StoryObj } from '@stack/storybook-config/react';\nimport { useState } from 'react';\n\nimport { BaseButton } from '../../../components/BaseButton';\nimport { inertProps } from '../../../utilities/inertProps';\nimport { useCollectionLoading } from '..';\n\nconst records = ['Aster', 'Fern', 'Iris'];\n\nfunction NativeCollectionExample() {\n  const [loading, setLoading] = useState(false);\n  const { busyProps, placeholders, statusProps, statusContent } = useCollectionLoading({\n    count: records.length,\n    loading: loading ? { mode: 'append', label: 'Loading more records', placeholderCount: 2 } : undefined,\n  });\n\n  return (\n    <>\n      <BaseButton onPress={() => setLoading((active) => !active)}>\n        {loading ? 'Finish loading' : 'Load more records'}\n      </BaseButton>\n      <ul aria-label=\"Records\" {...busyProps}>\n        {records.map((record) => (\n          <li key={record}>{record}</li>\n        ))}\n        {placeholders.map(({ key }) => (\n          <li key={key} role=\"presentation\" aria-hidden {...inertProps(true)}>\n            <span style={{ display: 'inline-block', width: '8em', height: '0.75em', background: 'currentColor' }} />\n          </li>\n        ))}\n      </ul>\n      <span {...statusProps}>{statusContent}</span>\n    </>\n  );\n}\n\nconst meta = { title: 'Hooks/useCollectionLoading', component: NativeCollectionExample } satisfies Meta<\n  typeof NativeCollectionExample\n>;\nexport default meta;\n\nexport const NativeList: StoryObj<typeof meta> = {};\n"
+      }
+    }
+  }
+}

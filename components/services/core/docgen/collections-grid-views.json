@@ -1,0 +1,14 @@
+{
+  "components": {
+    "collections-grid-views": {
+      "id": "collections-grid-views",
+      "path": "./stories/collections/GridViews.stories.tsx",
+      "name": "Gridviews",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nstories/collections/GridViews.stories.tsx: (9:0)\n> 9 | const meta = { title: 'Collections/Grid views' } satisfies Meta;\n    | ^\n\n./stories/collections/GridViews.stories.tsx:\nimport type { Meta, StoryObj } from '@stack/storybook-config/react';\n\nimport { SavedViewExample } from '../../../ui-base/stories/support/GridViews';\nimport { VirtualGridExample } from '../../../ui-base/stories/support/VirtualGridExample';\nimport { styledGridControls } from '../support/GridStoryControls';\nimport { Grid } from '../../src/components/Grid';\nimport { TreeGrid } from '../../src/components/TreeGrid';\n\nconst meta = { title: 'Collections/Grid views' } satisfies Meta;\nexport default meta;\ntype Story = StoryObj<typeof meta>;\n\nexport const SavedView: Story = { render: () => <SavedViewExample controls={styledGridControls} grid={Grid} /> };\nexport const WeeklyHours: Story = {\n  render: () => <VirtualGridExample controls={styledGridControls} grid={Grid} axis=\"both\" />,\n};\nexport const TeamHierarchy: Story = {\n  render: () => <VirtualGridExample controls={styledGridControls} treeGrid={TreeGrid} axis=\"both\" />,\n};\n"
+      }
+    }
+  }
+}

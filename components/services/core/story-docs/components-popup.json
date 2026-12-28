@@ -1,0 +1,293 @@
+{
+  "components": {
+    "components-popup": {
+      "id": "components-popup",
+      "name": "Popup",
+      "path": "./src/components/Popup/stories/Popup.stories.tsx",
+      "import": "import { Button, Example, ExampleGrid, Popup, Tooltip as TooltipComponent } from 'ui-components';",
+      "stories": {
+        "components-popup--showcase": {
+          "id": "components-popup--showcase",
+          "name": "Variants and placements",
+          "snippet": "const Showcase = () => (\n  <ExampleGrid>\n    {(['default', 'dark', 'light'] as const).map((variant) => (\n      <Example key={variant} title={exampleLabel(variant)}>\n        <PopupDemo variant={variant} placement=\"bottom\" showArrow label=\"Shipping details\">\n          Orders placed before noon ship the same business day.\n        </PopupDemo>\n      </Example>\n    ))}\n    <Example title=\"Above the trigger\">\n      <PopupDemo placement=\"top\" showArrow={false} label=\"Shipping details\">\n        Tracking becomes available after the carrier collects the package.\n      </PopupDemo>\n    </Example>\n  </ExampleGrid>\n);",
+          "template": [
+            "const Showcase = () => (\n  <ExampleGrid>\n    {(['default', 'dark', 'light'] as const).map((variant) => (\n      <Example key={variant} title={exampleLabel(variant)}>\n        <PopupDemo variant={variant} placement=\"bottom\" showArrow label=\"Shipping details\">\n          Orders placed before noon ship the same business day.\n        </PopupDemo>\n      </Example>\n    ))}\n    <Example title=\"Above the trigger\">\n      <PopupDemo placement=\"top\" showArrow={false} label=\"Shipping details\">\n        Tracking becomes available after the carrier collects the package.\n      </PopupDemo>\n    </Example>\n  </ExampleGrid>\n);"
+          ]
+        },
+        "components-popup--default": {
+          "id": "components-popup--default",
+          "name": "Default",
+          "snippet": "const Default = () => <PopupDemo>This is a popup card with some content inside.</PopupDemo>;",
+          "template": [
+            "const Default = () => <PopupDemo",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "This is a popup card with some content inside."
+            },
+            "</PopupDemo>;"
+          ]
+        },
+        "components-popup--dark": {
+          "id": "components-popup--dark",
+          "name": "Dark",
+          "snippet": "const Dark = () => <PopupDemo variant=\"dark\" label=\"Dark popup\">This is a popup card with some content inside.</PopupDemo>;",
+          "template": [
+            "const Dark = () => <PopupDemo",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"dark\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "variant",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " label=\"Dark popup\">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "This is a popup card with some content inside."
+            },
+            "</PopupDemo>;"
+          ]
+        },
+        "components-popup--light": {
+          "id": "components-popup--light",
+          "name": "Light",
+          "snippet": "const Light = () => <PopupDemo variant=\"light\" label=\"Light popup\">This is a popup card with some content inside.</PopupDemo>;",
+          "template": [
+            "const Light = () => <PopupDemo",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"light\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "variant",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " label=\"Light popup\">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "This is a popup card with some content inside."
+            },
+            "</PopupDemo>;"
+          ]
+        },
+        "components-popup--no-arrow": {
+          "id": "components-popup--no-arrow",
+          "name": "No Arrow",
+          "snippet": "const NoArrow = () => <PopupDemo showArrow={false} label=\"No arrow\">This is a popup card with some content inside.</PopupDemo>;",
+          "template": [
+            "const NoArrow = () => <PopupDemo",
+            {
+              "kind": "attr",
+              "arg": "showArrow",
+              "text": " showArrow={false}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "showArrow",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " label=\"No arrow\">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "This is a popup card with some content inside."
+            },
+            "</PopupDemo>;"
+          ]
+        },
+        "components-popup--placement-top": {
+          "id": "components-popup--placement-top",
+          "name": "Placement: Top",
+          "snippet": "const PlacementTop = () => <PopupDemo placement=\"top\" label=\"Open (top)\">This is a popup card with some content inside.</PopupDemo>;",
+          "template": [
+            "const PlacementTop = () => <PopupDemo",
+            {
+              "kind": "attr",
+              "arg": "placement",
+              "text": " placement=\"top\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "placement",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " label=\"Open (top)\">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "This is a popup card with some content inside."
+            },
+            "</PopupDemo>;"
+          ]
+        },
+        "components-popup--placement-right": {
+          "id": "components-popup--placement-right",
+          "name": "Placement: Right",
+          "snippet": "const PlacementRight = () => <PopupDemo\n  placement=\"right\"\n  label=\"Open (right)\"\n>\n  This is a popup card with some content inside.\n</PopupDemo>;",
+          "template": [
+            "const PlacementRight = () => <PopupDemo",
+            {
+              "kind": "attr",
+              "arg": "placement",
+              "text": "\n  placement=\"right\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "placement",
+                "children"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n  label=\"Open (right)\"\n>",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n  This is a popup card with some content inside.",
+              "space": "\n  "
+            },
+            "\n</PopupDemo>;"
+          ]
+        },
+        "components-popup--with-header-footer": {
+          "id": "components-popup--with-header-footer",
+          "name": "With Header & Footer",
+          "snippet": "const WithHeaderFooter = () => <PopupDemo\n  label=\"Open (header + footer)\"\n  aria-label=\"Popup Title\"\n  header={() => <strong style={{ fontSize: 13, display: 'block', marginBottom: 4 }}>Popup Title</strong>}\n  footer={() => <div style={{ marginTop: 8, fontSize: 12 }}>Helpful footer note</div>}\n>\n  Main content area goes here.\n</PopupDemo>;",
+          "template": [
+            "const WithHeaderFooter = () => <PopupDemo",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "aria-label",
+                "header",
+                "footer",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n  label=\"Open (header + footer)\"\n  aria-label=\"Popup Title\"\n  header={() => <strong style={{ fontSize: 13, display: 'block', marginBottom: 4 }}>Popup Title</strong>}\n  footer={() => <div style={{ marginTop: 8, fontSize: 12 }}>Helpful footer note</div>}\n>\n  Main content area goes here.\n</PopupDemo>;"
+          ]
+        },
+        "components-popup--tooltip": {
+          "id": "components-popup--tooltip",
+          "name": "As Tooltip",
+          "snippet": "const Tooltip = () => <PopupTooltipDemo />;",
+          "template": [
+            "const Tooltip = () => <PopupTooltipDemo />;"
+          ]
+        },
+        "components-popup--light-mode": {
+          "id": "components-popup--light-mode",
+          "name": "Light Mode",
+          "snippet": "const LightMode = () => <PopupDemo>This is a popup card with some content inside.</PopupDemo>;",
+          "template": [
+            "const LightMode = () => <PopupDemo",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "This is a popup card with some content inside."
+            },
+            "</PopupDemo>;"
+          ]
+        },
+        "components-popup--dark-mode": {
+          "id": "components-popup--dark-mode",
+          "name": "Dark Mode",
+          "snippet": "const DarkMode = () => <PopupDemo>This is a popup card with some content inside.</PopupDemo>;",
+          "template": [
+            "const DarkMode = () => <PopupDemo",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "This is a popup card with some content inside."
+            },
+            "</PopupDemo>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

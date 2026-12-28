@@ -1,0 +1,545 @@
+{
+  "components": {
+    "components-togglegroup": {
+      "id": "components-togglegroup",
+      "path": "./src/components/ToggleGroup/stories/ToggleGroup.stories.tsx",
+      "name": "ToggleGroup",
+      "description": "Styled toggle button group. ARIA logic lives in BaseToggleGroup.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "ToggleGroup",
+        "exportName": "ToggleGroup",
+        "filePath": "src/components/ToggleGroup/ToggleGroup.tsx",
+        "props": {
+          "children": {
+            "name": "children",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Child toggle buttons.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseToggleGroupCommonProps",
+              "fileName": "../ui-base/src/components/BaseToggleGroup/BaseToggleGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseToggleGroupCommonProps",
+                "fileName": "../ui-base/src/components/BaseToggleGroup/BaseToggleGroup.tsx"
+              }
+            ]
+          },
+          "orientation": {
+            "name": "orientation",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"horizontal\" | \"vertical\"",
+              "value": [
+                {
+                  "value": "\"horizontal\""
+                },
+                {
+                  "value": "\"vertical\""
+                }
+              ]
+            },
+            "description": "Arrow key navigation axis.",
+            "defaultValue": {
+              "value": "'horizontal'"
+            },
+            "parent": {
+              "name": "BaseToggleGroupCommonProps",
+              "fileName": "../ui-base/src/components/BaseToggleGroup/BaseToggleGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseToggleGroupCommonProps",
+                "fileName": "../ui-base/src/components/BaseToggleGroup/BaseToggleGroup.tsx"
+              }
+            ]
+          },
+          "disabled": {
+            "name": "disabled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Disables all buttons in the group.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseToggleGroupCommonProps",
+              "fileName": "../ui-base/src/components/BaseToggleGroup/BaseToggleGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseToggleGroupCommonProps",
+                "fileName": "../ui-base/src/components/BaseToggleGroup/BaseToggleGroup.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS class on the container.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseToggleGroupCommonProps",
+              "fileName": "../ui-base/src/components/BaseToggleGroup/BaseToggleGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseToggleGroupCommonProps",
+                "fileName": "../ui-base/src/components/BaseToggleGroup/BaseToggleGroup.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "Inline styles.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseToggleGroupCommonProps",
+              "fileName": "../ui-base/src/components/BaseToggleGroup/BaseToggleGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseToggleGroupCommonProps",
+                "fileName": "../ui-base/src/components/BaseToggleGroup/BaseToggleGroup.tsx"
+              }
+            ]
+          },
+          "id": {
+            "name": "id",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "HTML `id`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseToggleGroupCommonProps",
+              "fileName": "../ui-base/src/components/BaseToggleGroup/BaseToggleGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseToggleGroupCommonProps",
+                "fileName": "../ui-base/src/components/BaseToggleGroup/BaseToggleGroup.tsx"
+              }
+            ]
+          },
+          "aria-label": {
+            "name": "aria-label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Accessible label.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseToggleGroupCommonProps",
+              "fileName": "../ui-base/src/components/BaseToggleGroup/BaseToggleGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseToggleGroupCommonProps",
+                "fileName": "../ui-base/src/components/BaseToggleGroup/BaseToggleGroup.tsx"
+              }
+            ]
+          },
+          "aria-labelledby": {
+            "name": "aria-labelledby",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "ID of the element labelling the group.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseToggleGroupCommonProps",
+              "fileName": "../ui-base/src/components/BaseToggleGroup/BaseToggleGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseToggleGroupCommonProps",
+                "fileName": "../ui-base/src/components/BaseToggleGroup/BaseToggleGroup.tsx"
+              }
+            ]
+          },
+          "type": {
+            "name": "type",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"single\" | \"multiple\"",
+              "value": [
+                {
+                  "value": "\"single\""
+                },
+                {
+                  "value": "\"multiple\""
+                }
+              ]
+            },
+            "description": "Single selection (the default). `''` means no selection; an empty-valued child clears selection.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseToggleGroupProps",
+              "fileName": "../ui-base/src/components/BaseToggleGroup/BaseToggleGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../ui-base/src/components/BaseToggleGroup/BaseToggleGroup.tsx"
+              }
+            ]
+          },
+          "value": {
+            "name": "value",
+            "required": false,
+            "type": {
+              "name": "string | string[] | undefined"
+            },
+            "description": "Selected nonempty identity, or `''` for no selection.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseToggleGroupProps",
+              "fileName": "../ui-base/src/components/BaseToggleGroup/BaseToggleGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../ui-base/src/components/BaseToggleGroup/BaseToggleGroup.tsx"
+              }
+            ]
+          },
+          "defaultValue": {
+            "name": "defaultValue",
+            "required": false,
+            "type": {
+              "name": "string | string[] | undefined"
+            },
+            "description": "Initial selected nonempty identity, or `''` for no selection.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseToggleGroupProps",
+              "fileName": "../ui-base/src/components/BaseToggleGroup/BaseToggleGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../ui-base/src/components/BaseToggleGroup/BaseToggleGroup.tsx"
+              }
+            ]
+          },
+          "onValueChange": {
+            "name": "onValueChange",
+            "required": false,
+            "type": {
+              "name": "((value: string) => void) | ((value: string[]) => void) | undefined"
+            },
+            "description": "Selection request; `''` clears selection. An empty-valued child is never pressed.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseToggleGroupProps",
+              "fileName": "../ui-base/src/components/BaseToggleGroup/BaseToggleGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../ui-base/src/components/BaseToggleGroup/BaseToggleGroup.tsx"
+              }
+            ]
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"sm\" | \"md\" | \"lg\"",
+              "value": [
+                {
+                  "value": "\"sm\""
+                },
+                {
+                  "value": "\"md\""
+                },
+                {
+                  "value": "\"lg\""
+                }
+              ]
+            },
+            "description": "Size applied to the group container.",
+            "defaultValue": {
+              "value": "'md'"
+            },
+            "parent": {
+              "name": "ToggleGroupProps",
+              "fileName": "src/components/ToggleGroup/ToggleGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ToggleGroup/ToggleGroup.tsx"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLDivElement> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../ui-base/src/utilities/forwardRef/index.ts"
+              }
+            ]
+          },
+          "key": {
+            "name": "key",
+            "required": false,
+            "type": {
+              "name": "Key | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Attributes",
+              "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Attributes",
+                "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "children": {
+          "name": "children",
+          "description": "Child toggle buttons.",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "orientation": {
+          "name": "orientation",
+          "description": "Arrow key navigation axis.",
+          "type": {
+            "required": false,
+            "raw": "\"horizontal\" | \"vertical\"",
+            "name": "enum",
+            "value": [
+              "horizontal",
+              "vertical"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"horizontal\" | \"vertical\""
+            },
+            "defaultValue": {
+              "summary": "'horizontal'"
+            }
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "description": "Disables all buttons in the group.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "CSS class on the container.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "Inline styles.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "id": {
+          "name": "id",
+          "description": "HTML `id`.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-label": {
+          "name": "aria-label",
+          "description": "Accessible label.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-labelledby": {
+          "name": "aria-labelledby",
+          "description": "ID of the element labelling the group.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "type": {
+          "name": "type",
+          "description": "Single selection (the default). `''` means no selection; an empty-valued child clears selection.",
+          "type": {
+            "required": false,
+            "raw": "\"single\" | \"multiple\"",
+            "name": "enum",
+            "value": [
+              "single",
+              "multiple"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"single\" | \"multiple\""
+            }
+          }
+        },
+        "value": {
+          "name": "value",
+          "description": "Selected nonempty identity, or `''` for no selection.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "string | string[] | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "string | string[] | undefined"
+            }
+          }
+        },
+        "defaultValue": {
+          "name": "defaultValue",
+          "description": "Initial selected nonempty identity, or `''` for no selection.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "string | string[] | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "string | string[] | undefined"
+            }
+          }
+        },
+        "onValueChange": {
+          "name": "onValueChange",
+          "description": "Selection request; `''` clears selection. An empty-valued child is never pressed.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "((value: string) => void) | ((value: string[]) => void) | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "((value: string) => void) | ((value: string[]) => void) | undefined"
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "Size applied to the group container.",
+          "type": {
+            "required": false,
+            "raw": "\"sm\" | \"md\" | \"lg\"",
+            "name": "enum",
+            "value": [
+              "sm",
+              "md",
+              "lg"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"sm\" | \"md\" | \"lg\""
+            },
+            "defaultValue": {
+              "summary": "'md'"
+            }
+          }
+        },
+        "ref": {
+          "name": "ref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLDivElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLDivElement> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

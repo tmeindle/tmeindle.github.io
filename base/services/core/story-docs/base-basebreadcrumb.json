@@ -1,0 +1,177 @@
+{
+  "components": {
+    "base-basebreadcrumb": {
+      "id": "base-basebreadcrumb",
+      "name": "BaseBreadcrumb",
+      "path": "./src/components/BaseBreadcrumb/stories/BaseBreadcrumb.stories.tsx",
+      "import": "import { BaseBreadcrumb } from 'ui-base';",
+      "stories": {
+        "base-basebreadcrumb--default": {
+          "id": "base-basebreadcrumb--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <BaseBreadcrumb\n    items={[\n      { name: 'home', label: () => 'Home', href: '/' },\n      { name: 'products', label: () => 'Products', href: '/products' },\n      { name: 'widgets', label: () => 'Widgets', href: '/products/widgets' },\n    ]}\n  />\n);",
+          "template": [
+            "const Default = () => (\n  <BaseBreadcrumb",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[\n      { name: 'home', label: () => 'Home', href: '/' },\n      { name: 'products', label: () => 'Products', href: '/products' },\n      { name: 'widgets', label: () => 'Widgets', href: '/products/widgets' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "base-basebreadcrumb--custom-separator": {
+          "id": "base-basebreadcrumb--custom-separator",
+          "name": "Custom Separator",
+          "snippet": "const CustomSeparator = () => (\n  <BaseBreadcrumb\n    items={[\n      { name: 'home', label: () => 'Home', href: '/' },\n      { name: 'products', label: () => 'Products', href: '/products' },\n      { name: 'widgets', label: () => 'Widgets', href: '/products/widgets' },\n    ]}\n    separator={() => '›'}\n  />\n);",
+          "template": [
+            "const CustomSeparator = () => (\n  <BaseBreadcrumb",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[\n      { name: 'home', label: () => 'Home', href: '/' },\n      { name: 'products', label: () => 'Products', href: '/products' },\n      { name: 'widgets', label: () => 'Widgets', href: '/products/widgets' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "separator",
+              "text": "\n    separator={() => '›'}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items",
+                "separator"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "base-basebreadcrumb--chevron-separator": {
+          "id": "base-basebreadcrumb--chevron-separator",
+          "name": "Chevron Separator",
+          "snippet": "const ChevronSeparator = () => (\n  <BaseBreadcrumb\n    items={[\n      { name: 'home', label: () => 'Home', href: '/' },\n      { name: 'products', label: () => 'Products', href: '/products' },\n      { name: 'widgets', label: () => 'Widgets', href: '/products/widgets' },\n    ]}\n    separator={() => (\n      <svg viewBox=\"0 0 16 16\" width=\"12\" height=\"12\" fill=\"none\" style={{ margin: '0 4px' }}>\n        <path d=\"M6 4l4 4-4 4\" stroke=\"currentColor\" strokeWidth=\"1.5\" strokeLinecap=\"round\" strokeLinejoin=\"round\" />\n      </svg>\n    )}\n  />\n);",
+          "template": [
+            "const ChevronSeparator = () => (\n  <BaseBreadcrumb",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[\n      { name: 'home', label: () => 'Home', href: '/' },\n      { name: 'products', label: () => 'Products', href: '/products' },\n      { name: 'widgets', label: () => 'Widgets', href: '/products/widgets' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "separator",
+              "text": "\n    separator={() => (\n      <svg viewBox=\"0 0 16 16\" width=\"12\" height=\"12\" fill=\"none\" style={{ margin: '0 4px' }}>\n        <path d=\"M6 4l4 4-4 4\" stroke=\"currentColor\" strokeWidth=\"1.5\" strokeLinecap=\"round\" strokeLinejoin=\"round\" />\n      </svg>\n    )}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items",
+                "separator"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "base-basebreadcrumb--single-item": {
+          "id": "base-basebreadcrumb--single-item",
+          "name": "Single Item",
+          "snippet": "const SingleItem = () => (\n  <BaseBreadcrumb items={[{ name: 'home', label: () => 'Home', href: '/' }]} />\n);",
+          "template": [
+            "const SingleItem = () => (\n  <BaseBreadcrumb",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": " items={[{ name: 'home', label: () => 'Home', href: '/' }]}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "base-basebreadcrumb--long-trail": {
+          "id": "base-basebreadcrumb--long-trail",
+          "name": "Long Trail",
+          "snippet": "const LongTrail = () => (\n  <BaseBreadcrumb\n    items={[\n      { name: 'home', label: () => 'Home', href: '/' },\n      { name: 'cat', label: () => 'Category', href: '/category' },\n      { name: 'sub', label: () => 'Subcategory', href: '/category/sub' },\n      { name: 'product', label: () => 'Product', href: '/category/sub/product' },\n      { name: 'detail', label: () => 'Detail', href: '/category/sub/product/detail' },\n    ]}\n  />\n);",
+          "template": [
+            "const LongTrail = () => (\n  <BaseBreadcrumb",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[\n      { name: 'home', label: () => 'Home', href: '/' },\n      { name: 'cat', label: () => 'Category', href: '/category' },\n      { name: 'sub', label: () => 'Subcategory', href: '/category/sub' },\n      { name: 'product', label: () => 'Product', href: '/category/sub/product' },\n      { name: 'detail', label: () => 'Detail', href: '/category/sub/product/detail' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "base-basebreadcrumb--explicit-current": {
+          "id": "base-basebreadcrumb--explicit-current",
+          "name": "Explicit Current",
+          "snippet": "const ExplicitCurrent = () => (\n  <BaseBreadcrumb\n    items={[\n      { name: 'home', label: () => 'Home', href: '/' },\n      { name: 'products', label: () => 'Products', href: '/products', current: true },\n      { name: 'widgets', label: () => 'Widgets', href: '/products/widgets' },\n    ]}\n  />\n);",
+          "template": [
+            "const ExplicitCurrent = () => (\n  <BaseBreadcrumb",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[\n      { name: 'home', label: () => 'Home', href: '/' },\n      { name: 'products', label: () => 'Products', href: '/products', current: true },\n      { name: 'widgets', label: () => 'Widgets', href: '/products/widgets' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

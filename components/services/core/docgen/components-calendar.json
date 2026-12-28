@@ -1,0 +1,1046 @@
+{
+  "components": {
+    "components-calendar": {
+      "id": "components-calendar",
+      "path": "./src/components/Calendar/stories/Calendar.stories.tsx",
+      "name": "Calendar",
+      "description": "Styled calendar grid — wraps BaseCalendar and adds size variants and themed styles.\nARIA logic lives in BaseCalendar.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Calendar",
+        "exportName": "Calendar",
+        "filePath": "src/components/Calendar/Calendar.tsx",
+        "props": {
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"sm\" | \"md\" | \"lg\"",
+              "value": [
+                {
+                  "value": "\"sm\""
+                },
+                {
+                  "value": "\"md\""
+                },
+                {
+                  "value": "\"lg\""
+                }
+              ]
+            },
+            "description": "Size of the calendar.",
+            "defaultValue": {
+              "value": "'md'"
+            },
+            "parent": {
+              "name": "CalendarProps",
+              "fileName": "src/components/Calendar/Calendar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CalendarProps",
+                "fileName": "src/components/Calendar/Calendar.tsx"
+              }
+            ]
+          },
+          "selectedDate": {
+            "name": "selectedDate",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Selected Gregorian date as an ASCII ISO string (YYYY-MM-DD). Controlled mode.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseCalendarProps",
+              "fileName": "../ui-base/src/components/BaseCalendar/BaseCalendar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseCalendarProps",
+                "fileName": "../ui-base/src/components/BaseCalendar/BaseCalendar.tsx"
+              }
+            ]
+          },
+          "defaultSelectedDate": {
+            "name": "defaultSelectedDate",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Initial selected date for uncontrolled mode.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseCalendarProps",
+              "fileName": "../ui-base/src/components/BaseCalendar/BaseCalendar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseCalendarProps",
+                "fileName": "../ui-base/src/components/BaseCalendar/BaseCalendar.tsx"
+              }
+            ]
+          },
+          "onDateSelect": {
+            "name": "onDateSelect",
+            "required": false,
+            "type": {
+              "name": "(date: string) => void"
+            },
+            "description": "Called when a date is selected.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseCalendarProps",
+              "fileName": "../ui-base/src/components/BaseCalendar/BaseCalendar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseCalendarProps",
+                "fileName": "../ui-base/src/components/BaseCalendar/BaseCalendar.tsx"
+              }
+            ]
+          },
+          "minDate": {
+            "name": "minDate",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Minimum selectable date (ISO string).",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseCalendarProps",
+              "fileName": "../ui-base/src/components/BaseCalendar/BaseCalendar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseCalendarProps",
+                "fileName": "../ui-base/src/components/BaseCalendar/BaseCalendar.tsx"
+              }
+            ]
+          },
+          "maxDate": {
+            "name": "maxDate",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Maximum selectable date (ISO string).",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseCalendarProps",
+              "fileName": "../ui-base/src/components/BaseCalendar/BaseCalendar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseCalendarProps",
+                "fileName": "../ui-base/src/components/BaseCalendar/BaseCalendar.tsx"
+              }
+            ]
+          },
+          "isDateDisabled": {
+            "name": "isDateDisabled",
+            "required": false,
+            "type": {
+              "name": "(date: string) => boolean"
+            },
+            "description": "Function to determine if a specific date is disabled.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseCalendarProps",
+              "fileName": "../ui-base/src/components/BaseCalendar/BaseCalendar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseCalendarProps",
+                "fileName": "../ui-base/src/components/BaseCalendar/BaseCalendar.tsx"
+              }
+            ]
+          },
+          "locale": {
+            "name": "locale",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "BCP 47 locale for date-label language and numbering. The calendar remains Gregorian,\nincluding when the locale requests another calendar. Generated text identifies Intl's\nresolved language; caller names and slots retain their authored/inherited language.\nDoes not change weekStartsOn.",
+            "defaultValue": {
+              "value": "'en-US'"
+            },
+            "parent": {
+              "name": "BaseCalendarProps",
+              "fileName": "../ui-base/src/components/BaseCalendar/BaseCalendar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseCalendarProps",
+                "fileName": "../ui-base/src/components/BaseCalendar/BaseCalendar.tsx"
+              }
+            ]
+          },
+          "weekStartsOn": {
+            "name": "weekStartsOn",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Day the week starts on (0 = Sunday, 1 = Monday, etc.).",
+            "defaultValue": {
+              "value": "0"
+            },
+            "parent": {
+              "name": "BaseCalendarProps",
+              "fileName": "../ui-base/src/components/BaseCalendar/BaseCalendar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseCalendarProps",
+                "fileName": "../ui-base/src/components/BaseCalendar/BaseCalendar.tsx"
+              }
+            ]
+          },
+          "onMonthChange": {
+            "name": "onMonthChange",
+            "required": false,
+            "type": {
+              "name": "(year: number, month: number) => void"
+            },
+            "description": "Called when the displayed month changes (via navigation).",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseCalendarProps",
+              "fileName": "../ui-base/src/components/BaseCalendar/BaseCalendar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseCalendarProps",
+                "fileName": "../ui-base/src/components/BaseCalendar/BaseCalendar.tsx"
+              }
+            ]
+          },
+          "previousMonthLabel": {
+            "name": "previousMonthLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Previous-month name in the caller's inherited language. The default 'Previous month' is identified as English.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseCalendarProps",
+              "fileName": "../ui-base/src/components/BaseCalendar/BaseCalendar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseCalendarProps",
+                "fileName": "../ui-base/src/components/BaseCalendar/BaseCalendar.tsx"
+              }
+            ]
+          },
+          "nextMonthLabel": {
+            "name": "nextMonthLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Next-month name in the caller's inherited language. The default 'Next month' is identified as English.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseCalendarProps",
+              "fileName": "../ui-base/src/components/BaseCalendar/BaseCalendar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseCalendarProps",
+                "fileName": "../ui-base/src/components/BaseCalendar/BaseCalendar.tsx"
+              }
+            ]
+          },
+          "previousMonthContent": {
+            "name": "previousMonthContent",
+            "required": false,
+            "type": {
+              "name": "() => ReactNode"
+            },
+            "description": "Content for the previous month button.",
+            "defaultValue": {
+              "value": "'‹'"
+            },
+            "parent": {
+              "name": "BaseCalendarProps",
+              "fileName": "../ui-base/src/components/BaseCalendar/BaseCalendar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseCalendarProps",
+                "fileName": "../ui-base/src/components/BaseCalendar/BaseCalendar.tsx"
+              }
+            ]
+          },
+          "nextMonthContent": {
+            "name": "nextMonthContent",
+            "required": false,
+            "type": {
+              "name": "() => ReactNode"
+            },
+            "description": "Content for the next month button.",
+            "defaultValue": {
+              "value": "'›'"
+            },
+            "parent": {
+              "name": "BaseCalendarProps",
+              "fileName": "../ui-base/src/components/BaseCalendar/BaseCalendar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseCalendarProps",
+                "fileName": "../ui-base/src/components/BaseCalendar/BaseCalendar.tsx"
+              }
+            ]
+          },
+          "aria-label": {
+            "name": "aria-label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Grid name in the caller's inherited language; otherwise the localized month heading supplies the name.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseCalendarProps",
+              "fileName": "../ui-base/src/components/BaseCalendar/BaseCalendar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseCalendarProps",
+                "fileName": "../ui-base/src/components/BaseCalendar/BaseCalendar.tsx"
+              }
+            ]
+          },
+          "aria-labelledby": {
+            "name": "aria-labelledby",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "ID of an authored element labelling the grid. Takes precedence over aria-label and the month heading.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseCalendarProps",
+              "fileName": "../ui-base/src/components/BaseCalendar/BaseCalendar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseCalendarProps",
+                "fileName": "../ui-base/src/components/BaseCalendar/BaseCalendar.tsx"
+              }
+            ]
+          },
+          "id": {
+            "name": "id",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Base id for deriving component IDs.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseCalendarProps",
+              "fileName": "../ui-base/src/components/BaseCalendar/BaseCalendar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseCalendarProps",
+                "fileName": "../ui-base/src/components/BaseCalendar/BaseCalendar.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseCalendarProps",
+              "fileName": "../ui-base/src/components/BaseCalendar/BaseCalendar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseCalendarProps",
+                "fileName": "../ui-base/src/components/BaseCalendar/BaseCalendar.tsx"
+              }
+            ]
+          },
+          "headerClassName": {
+            "name": "headerClassName",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseCalendarProps",
+              "fileName": "../ui-base/src/components/BaseCalendar/BaseCalendar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseCalendarProps",
+                "fileName": "../ui-base/src/components/BaseCalendar/BaseCalendar.tsx"
+              }
+            ]
+          },
+          "navButtonClassName": {
+            "name": "navButtonClassName",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseCalendarProps",
+              "fileName": "../ui-base/src/components/BaseCalendar/BaseCalendar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseCalendarProps",
+                "fileName": "../ui-base/src/components/BaseCalendar/BaseCalendar.tsx"
+              }
+            ]
+          },
+          "dayHeaderClassName": {
+            "name": "dayHeaderClassName",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseCalendarProps",
+              "fileName": "../ui-base/src/components/BaseCalendar/BaseCalendar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseCalendarProps",
+                "fileName": "../ui-base/src/components/BaseCalendar/BaseCalendar.tsx"
+              }
+            ]
+          },
+          "focusedDayRef": {
+            "name": "focusedDayRef",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLButtonElement> | undefined"
+            },
+            "description": "Optional ref to the enabled day used for keyboard entry.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseCalendarProps",
+              "fileName": "../ui-base/src/components/BaseCalendar/BaseCalendar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseCalendarProps",
+                "fileName": "../ui-base/src/components/BaseCalendar/BaseCalendar.tsx"
+              }
+            ]
+          },
+          "gridClassName": {
+            "name": "gridClassName",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseCalendarProps",
+              "fileName": "../ui-base/src/components/BaseCalendar/BaseCalendar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseCalendarProps",
+                "fileName": "../ui-base/src/components/BaseCalendar/BaseCalendar.tsx"
+              }
+            ]
+          },
+          "cellClassName": {
+            "name": "cellClassName",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseCalendarProps",
+              "fileName": "../ui-base/src/components/BaseCalendar/BaseCalendar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseCalendarProps",
+                "fileName": "../ui-base/src/components/BaseCalendar/BaseCalendar.tsx"
+              }
+            ]
+          },
+          "dayButtonClassName": {
+            "name": "dayButtonClassName",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseCalendarProps",
+              "fileName": "../ui-base/src/components/BaseCalendar/BaseCalendar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseCalendarProps",
+                "fileName": "../ui-base/src/components/BaseCalendar/BaseCalendar.tsx"
+              }
+            ]
+          },
+          "rangeStart": {
+            "name": "rangeStart",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Start of selected range (ISO string).",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseCalendarProps",
+              "fileName": "../ui-base/src/components/BaseCalendar/BaseCalendar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseCalendarProps",
+                "fileName": "../ui-base/src/components/BaseCalendar/BaseCalendar.tsx"
+              }
+            ]
+          },
+          "rangeEnd": {
+            "name": "rangeEnd",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "End of selected range (ISO string).",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseCalendarProps",
+              "fileName": "../ui-base/src/components/BaseCalendar/BaseCalendar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseCalendarProps",
+                "fileName": "../ui-base/src/components/BaseCalendar/BaseCalendar.tsx"
+              }
+            ]
+          },
+          "rangeHover": {
+            "name": "rangeHover",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Date currently hovered during range selection (ISO string).",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseCalendarProps",
+              "fileName": "../ui-base/src/components/BaseCalendar/BaseCalendar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseCalendarProps",
+                "fileName": "../ui-base/src/components/BaseCalendar/BaseCalendar.tsx"
+              }
+            ]
+          },
+          "onDayHover": {
+            "name": "onDayHover",
+            "required": false,
+            "type": {
+              "name": "(date: string | null) => void"
+            },
+            "description": "Called when a day is hovered (for range preview).",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseCalendarProps",
+              "fileName": "../ui-base/src/components/BaseCalendar/BaseCalendar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseCalendarProps",
+                "fileName": "../ui-base/src/components/BaseCalendar/BaseCalendar.tsx"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLDivElement> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../ui-base/src/utilities/forwardRef/index.ts"
+              }
+            ]
+          },
+          "key": {
+            "name": "key",
+            "required": false,
+            "type": {
+              "name": "Key | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Attributes",
+              "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Attributes",
+                "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "size": {
+          "name": "size",
+          "description": "Size of the calendar.",
+          "type": {
+            "required": false,
+            "raw": "\"sm\" | \"md\" | \"lg\"",
+            "name": "enum",
+            "value": [
+              "sm",
+              "md",
+              "lg"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"sm\" | \"md\" | \"lg\""
+            },
+            "defaultValue": {
+              "summary": "'md'"
+            }
+          }
+        },
+        "selectedDate": {
+          "name": "selectedDate",
+          "description": "Selected Gregorian date as an ASCII ISO string (YYYY-MM-DD). Controlled mode.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "defaultSelectedDate": {
+          "name": "defaultSelectedDate",
+          "description": "Initial selected date for uncontrolled mode.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "onDateSelect": {
+          "name": "onDateSelect",
+          "description": "Called when a date is selected.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(date: string) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(date: string) => void"
+            }
+          }
+        },
+        "minDate": {
+          "name": "minDate",
+          "description": "Minimum selectable date (ISO string).",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "maxDate": {
+          "name": "maxDate",
+          "description": "Maximum selectable date (ISO string).",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "isDateDisabled": {
+          "name": "isDateDisabled",
+          "description": "Function to determine if a specific date is disabled.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(date: string) => boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "(date: string) => boolean"
+            }
+          }
+        },
+        "locale": {
+          "name": "locale",
+          "description": "BCP 47 locale for date-label language and numbering. The calendar remains Gregorian,\nincluding when the locale requests another calendar. Generated text identifies Intl's\nresolved language; caller names and slots retain their authored/inherited language.\nDoes not change weekStartsOn.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'en-US'"
+            }
+          }
+        },
+        "weekStartsOn": {
+          "name": "weekStartsOn",
+          "description": "Day the week starts on (0 = Sunday, 1 = Monday, etc.).",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "0"
+            }
+          }
+        },
+        "onMonthChange": {
+          "name": "onMonthChange",
+          "description": "Called when the displayed month changes (via navigation).",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(year: number, month: number) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(year: number, month: number) => void"
+            }
+          }
+        },
+        "previousMonthLabel": {
+          "name": "previousMonthLabel",
+          "description": "Previous-month name in the caller's inherited language. The default 'Previous month' is identified as English.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "nextMonthLabel": {
+          "name": "nextMonthLabel",
+          "description": "Next-month name in the caller's inherited language. The default 'Next month' is identified as English.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "previousMonthContent": {
+          "name": "previousMonthContent",
+          "description": "Content for the previous month button.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "() => ReactNode"
+            },
+            "defaultValue": {
+              "summary": "'‹'"
+            }
+          }
+        },
+        "nextMonthContent": {
+          "name": "nextMonthContent",
+          "description": "Content for the next month button.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "() => ReactNode"
+            },
+            "defaultValue": {
+              "summary": "'›'"
+            }
+          }
+        },
+        "aria-label": {
+          "name": "aria-label",
+          "description": "Grid name in the caller's inherited language; otherwise the localized month heading supplies the name.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-labelledby": {
+          "name": "aria-labelledby",
+          "description": "ID of an authored element labelling the grid. Takes precedence over aria-label and the month heading.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "id": {
+          "name": "id",
+          "description": "Base id for deriving component IDs.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "headerClassName": {
+          "name": "headerClassName",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "navButtonClassName": {
+          "name": "navButtonClassName",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "dayHeaderClassName": {
+          "name": "dayHeaderClassName",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "focusedDayRef": {
+          "name": "focusedDayRef",
+          "description": "Optional ref to the enabled day used for keyboard entry.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLButtonElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLButtonElement> | undefined"
+            }
+          }
+        },
+        "gridClassName": {
+          "name": "gridClassName",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "cellClassName": {
+          "name": "cellClassName",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "dayButtonClassName": {
+          "name": "dayButtonClassName",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "rangeStart": {
+          "name": "rangeStart",
+          "description": "Start of selected range (ISO string).",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "rangeEnd": {
+          "name": "rangeEnd",
+          "description": "End of selected range (ISO string).",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "rangeHover": {
+          "name": "rangeHover",
+          "description": "Date currently hovered during range selection (ISO string).",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "onDayHover": {
+          "name": "onDayHover",
+          "description": "Called when a day is hovered (for range preview).",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(date: string | null) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(date: string | null) => void"
+            }
+          }
+        },
+        "ref": {
+          "name": "ref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLDivElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLDivElement> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

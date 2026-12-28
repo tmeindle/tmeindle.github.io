@@ -1,0 +1,250 @@
+{
+  "components": {
+    "base-basepagination": {
+      "id": "base-basepagination",
+      "name": "BasePagination",
+      "path": "./src/components/BasePagination/stories/BasePagination.stories.tsx",
+      "import": "import { BasePagination } from 'ui-base';",
+      "stories": {
+        "base-basepagination--default": {
+          "id": "base-basepagination--default",
+          "name": "Default",
+          "snippet": "const Default = () => <ControlledPagination\n  key={currentPage}\n  currentPage={1}\n  totalPages={10}\n  onPageChange={() => undefined}\n/>;",
+          "template": [
+            "const Default = () => <ControlledPagination",
+            {
+              "kind": "attr",
+              "arg": "key",
+              "text": "\n  key={currentPage}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "currentPage",
+              "text": "\n  currentPage={1}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "totalPages",
+              "text": "\n  totalPages={10}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onPageChange",
+              "text": "\n  onPageChange={() => undefined}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "key",
+                "currentPage",
+                "totalPages",
+                "onPageChange"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "base-basepagination--middle-page": {
+          "id": "base-basepagination--middle-page",
+          "name": "Middle Page",
+          "snippet": "const MiddlePage = () => <ControlledPagination\n  key={currentPage}\n  currentPage={5}\n  totalPages={10}\n  onPageChange={() => undefined}\n/>;",
+          "template": [
+            "const MiddlePage = () => <ControlledPagination",
+            {
+              "kind": "attr",
+              "arg": "key",
+              "text": "\n  key={currentPage}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "currentPage",
+              "text": "\n  currentPage={5}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "totalPages",
+              "text": "\n  totalPages={10}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onPageChange",
+              "text": "\n  onPageChange={() => undefined}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "key",
+                "currentPage",
+                "totalPages",
+                "onPageChange"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "base-basepagination--last-page": {
+          "id": "base-basepagination--last-page",
+          "name": "Last Page",
+          "snippet": "const LastPage = () => <ControlledPagination\n  key={currentPage}\n  currentPage={10}\n  totalPages={10}\n  onPageChange={() => undefined}\n/>;",
+          "template": [
+            "const LastPage = () => <ControlledPagination",
+            {
+              "kind": "attr",
+              "arg": "key",
+              "text": "\n  key={currentPage}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "currentPage",
+              "text": "\n  currentPage={10}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "totalPages",
+              "text": "\n  totalPages={10}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onPageChange",
+              "text": "\n  onPageChange={() => undefined}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "key",
+                "currentPage",
+                "totalPages",
+                "onPageChange"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "base-basepagination--few-pages": {
+          "id": "base-basepagination--few-pages",
+          "name": "Few Pages",
+          "snippet": "const FewPages = () => <ControlledPagination\n  key={currentPage}\n  currentPage={2}\n  totalPages={3}\n  onPageChange={() => undefined}\n/>;",
+          "template": [
+            "const FewPages = () => <ControlledPagination",
+            {
+              "kind": "attr",
+              "arg": "key",
+              "text": "\n  key={currentPage}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "currentPage",
+              "text": "\n  currentPage={2}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "totalPages",
+              "text": "\n  totalPages={3}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onPageChange",
+              "text": "\n  onPageChange={() => undefined}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "key",
+                "currentPage",
+                "totalPages",
+                "onPageChange"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "base-basepagination--many-pages": {
+          "id": "base-basepagination--many-pages",
+          "name": "Many Pages",
+          "snippet": "const ManyPages = () => <ControlledPagination\n  key={currentPage}\n  currentPage={15}\n  totalPages={50}\n  onPageChange={() => undefined}\n  siblingCount={2}\n/>;",
+          "template": [
+            "const ManyPages = () => <ControlledPagination",
+            {
+              "kind": "attr",
+              "arg": "key",
+              "text": "\n  key={currentPage}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "currentPage",
+              "text": "\n  currentPage={15}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "totalPages",
+              "text": "\n  totalPages={50}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onPageChange",
+              "text": "\n  onPageChange={() => undefined}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "siblingCount",
+              "text": "\n  siblingCount={2}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "key",
+                "currentPage",
+                "totalPages",
+                "onPageChange",
+                "siblingCount"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

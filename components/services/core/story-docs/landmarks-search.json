@@ -1,0 +1,137 @@
+{
+  "components": {
+    "landmarks-search": {
+      "id": "landmarks-search",
+      "name": "Search",
+      "path": "./src/landmarks/Search/stories/Search.stories.tsx",
+      "import": "import { Button, Example, ExampleGrid, Label, Link, Search, SearchInput } from 'ui-components';",
+      "stories": {
+        "landmarks-search--showcase": {
+          "id": "landmarks-search--showcase",
+          "name": "Compact and expanded search",
+          "snippet": "const Showcase = () => (\n  <ExampleGrid>\n    <Example title=\"Compact search\">\n      <LandmarkSearchPreview expanded={false} />\n    </Example>\n    <Example title=\"Expanded search\">\n      <LandmarkSearchPreview expanded />\n    </Example>\n  </ExampleGrid>\n);",
+          "template": [
+            "const Showcase = () => (\n  <ExampleGrid>\n    <Example title=\"Compact search\">\n      <LandmarkSearchPreview expanded={false} />\n    </Example>\n    <Example title=\"Expanded search\">\n      <LandmarkSearchPreview expanded />\n    </Example>\n  </ExampleGrid>\n);"
+          ]
+        },
+        "landmarks-search--default": {
+          "id": "landmarks-search--default",
+          "name": "Default",
+          "snippet": "const Default = () => <SearchExample\n  label=\"Site\"\n  fieldLabel=\"Search the site\"\n  placeholder=\"Search...\"\n  submitLabel=\"Search\"\n/>;",
+          "template": [
+            "const Default = () => <SearchExample",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n  label=\"Site\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "fieldLabel",
+                "placeholder",
+                "submitLabel",
+                "label"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n  fieldLabel=\"Search the site\"\n  placeholder=\"Search...\"\n  submitLabel=\"Search\"\n/>;"
+          ]
+        },
+        "landmarks-search--expanded": {
+          "id": "landmarks-search--expanded",
+          "name": "Expanded",
+          "snippet": "const Expanded = () => <div\n  data-theme=\"light\"\n  style={{ display: 'flex', flexWrap: 'wrap', gap: 16, padding: '16px', background: '#f5f5f5', color: '#111827' }}\n>\n  <span>Logo</span>\n  <SearchExample\n    label=\"Site search\"\n    expanded\n    fieldLabel=\"Search everything\"\n    placeholder=\"Search everything...\"\n    submitLabel=\"Go\"\n  />\n</div>;",
+          "template": [
+            "const Expanded = () => <div\n  data-theme=\"light\"\n  style={{ display: 'flex', flexWrap: 'wrap', gap: 16, padding: '16px', background: '#f5f5f5', color: '#111827' }}\n>\n  <span>Logo</span>\n  <SearchExample",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Site search\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "expanded",
+              "text": "\n    expanded",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "fieldLabel",
+                "placeholder",
+                "submitLabel",
+                "label",
+                "expanded"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n    fieldLabel=\"Search everything\"\n    placeholder=\"Search everything...\"\n    submitLabel=\"Go\"\n  />\n</div>;"
+          ]
+        },
+        "landmarks-search--in-header": {
+          "id": "landmarks-search--in-header",
+          "name": "In Header",
+          "snippet": "const InHeader = () => <HeaderSearch label=\"Site\" />;",
+          "template": [
+            "const InHeader = () => <HeaderSearch",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Site\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "landmarks-search--with-icon": {
+          "id": "landmarks-search--with-icon",
+          "name": "With Icon",
+          "snippet": "const WithIcon = () => <SearchExample\n  label=\"Search products\"\n  fieldLabel=\"Product keywords\"\n  placeholder=\"Search products...\"\n  submitLabel=\"Search\"\n/>;",
+          "template": [
+            "const WithIcon = () => <SearchExample",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n  label=\"Search products\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "fieldLabel",
+                "placeholder",
+                "submitLabel",
+                "label"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n  fieldLabel=\"Product keywords\"\n  placeholder=\"Search products...\"\n  submitLabel=\"Search\"\n/>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

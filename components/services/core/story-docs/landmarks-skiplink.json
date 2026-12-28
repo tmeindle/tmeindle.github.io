@@ -1,0 +1,85 @@
+{
+  "components": {
+    "landmarks-skiplink": {
+      "id": "landmarks-skiplink",
+      "name": "SkipLink",
+      "path": "./src/landmarks/SkipLink/stories/SkipLink.stories.tsx",
+      "import": "import {\n  Banner,\n  ContentInfo,\n  Heading,\n  LandmarkExample,\n  Link,\n  Main,\n  Navigation,\n  Region,\n  SkipLink,\n} from 'ui-components';",
+      "stories": {
+        "landmarks-skiplink--showcase": {
+          "id": "landmarks-skiplink--showcase",
+          "name": "Jump to page regions",
+          "snippet": "const Showcase = () => <SkipNavigationPreview />;",
+          "template": [
+            "const Showcase = () => <SkipNavigationPreview />;"
+          ]
+        },
+        "landmarks-skiplink--default": {
+          "id": "landmarks-skiplink--default",
+          "name": "Default",
+          "snippet": "const Default = (args) => <div>\n  <p style={{ marginBottom: '16px' }}>\n    <strong>Tab into this area to see the skip link appear.</strong>\n  </p>\n  <SkipLink href=\"#main-content\">Skip to main content</SkipLink>\n  <Main\n    id={args.href?.replace(/^#/, '')}\n    tabIndex={-1}\n    data-theme=\"light\"\n    style={{ padding: '16px', background: '#f5f5f5', color: '#111827', colorScheme: 'light' }}\n  >\n    <Heading level={1}>Main Content</Heading>\n    <p>The skip link targets this main content area.</p>\n  </Main>\n</div>;",
+          "template": [
+            "const Default = (args) => <div>\n  <p style={{ marginBottom: '16px' }}>\n    <strong>Tab into this area to see the skip link appear.</strong>\n  </p>\n  <SkipLink",
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": " href=\"#main-content\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "href",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Skip to main content"
+            },
+            "</SkipLink>\n  <Main\n    id={args.href?.replace(/^#/, '')}\n    tabIndex={-1}\n    data-theme=\"light\"\n    style={{ padding: '16px', background: '#f5f5f5', color: '#111827', colorScheme: 'light' }}\n  >\n    <Heading level={1}>Main Content</Heading>\n    <p>The skip link targets this main content area.</p>\n  </Main>\n</div>;"
+          ]
+        },
+        "landmarks-skiplink--custom-target": {
+          "id": "landmarks-skiplink--custom-target",
+          "name": "Custom Target",
+          "snippet": "const CustomTarget = () => (\n  <div>\n    <p style={{ marginBottom: '16px' }}>Tab to see skip link targeting custom element.</p>\n    <SkipLink href=\"#custom-target\">Skip to custom section</SkipLink>\n    <Navigation\n      label=\"Sample links\"\n      data-theme=\"light\"\n      style={{ padding: '16px', background: '#e0e0e0', color: '#111827', colorScheme: 'light', marginBottom: '16px' }}\n    >\n      <Link href=\"/link1\">Link 1</Link> | <Link href=\"/link2\">Link 2</Link> | <Link href=\"/link3\">Link 3</Link>\n    </Navigation>\n    <Region\n      variant=\"flush\"\n      label=\"Custom Section\"\n      id=\"custom-target\"\n      tabIndex={-1}\n      data-theme=\"light\"\n      style={{ padding: '16px', background: '#f5f5f5', color: '#111827', colorScheme: 'light' }}\n    >\n      <Heading level={2}>Custom Section</Heading>\n      <p>Skip link jumps here.</p>\n    </Region>\n  </div>\n);",
+          "template": [
+            "const CustomTarget = () => (\n  <div>\n    <p style={{ marginBottom: '16px' }}>Tab to see skip link targeting custom element.</p>\n    <SkipLink href=\"#custom-target\">Skip to custom section</SkipLink>\n    <Navigation\n      label=\"Sample links\"\n      data-theme=\"light\"\n      style={{ padding: '16px', background: '#e0e0e0', color: '#111827', colorScheme: 'light', marginBottom: '16px' }}\n    >\n      <Link href=\"/link1\">Link 1</Link> | <Link href=\"/link2\">Link 2</Link> | <Link href=\"/link3\">Link 3</Link>\n    </Navigation>\n    <Region\n      variant=\"flush\"\n      label=\"Custom Section\"\n      id=\"custom-target\"\n      tabIndex={-1}\n      data-theme=\"light\"\n      style={{ padding: '16px', background: '#f5f5f5', color: '#111827', colorScheme: 'light' }}\n    >\n      <Heading level={2}>Custom Section</Heading>\n      <p>Skip link jumps here.</p>\n    </Region>\n  </div>\n);"
+          ]
+        },
+        "landmarks-skiplink--multiple-skip-links": {
+          "id": "landmarks-skiplink--multiple-skip-links",
+          "name": "Multiple Skip Links",
+          "snippet": "const MultipleSkipLinks = () => (\n  <div>\n    <p style={{ marginBottom: '16px' }}>Tab to cycle through multiple skip links.</p>\n    <SkipLink href=\"#main\">Skip to main content</SkipLink>\n    <SkipLink href=\"#nav\">Skip to navigation</SkipLink>\n    <SkipLink href=\"#search\">Skip to search</SkipLink>\n    <Banner\n      data-theme=\"light\"\n      style={{ padding: '16px', background: '#e0e0e0', color: '#111827', colorScheme: 'light', marginBottom: '8px' }}\n    >\n      Header\n    </Banner>\n    <Navigation\n      label=\"Workspace\"\n      id=\"nav\"\n      tabIndex={-1}\n      data-theme=\"light\"\n      style={{ padding: '16px', background: '#f0f0f0', color: '#111827', colorScheme: 'light', marginBottom: '8px' }}\n    >\n      Navigation\n    </Navigation>\n    <div\n      id=\"search\"\n      tabIndex={-1}\n      data-theme=\"light\"\n      style={{ padding: '16px', background: '#f5f5f5', color: '#111827', colorScheme: 'light', marginBottom: '8px' }}\n    >\n      Search\n    </div>\n    <Main\n      id=\"main\"\n      tabIndex={-1}\n      data-theme=\"light\"\n      style={{ padding: '16px', background: '#fafafa', color: '#111827', colorScheme: 'light' }}\n    >\n      Main Content\n    </Main>\n  </div>\n);",
+          "template": [
+            "const MultipleSkipLinks = () => (\n  <div>\n    <p style={{ marginBottom: '16px' }}>Tab to cycle through multiple skip links.</p>\n    <SkipLink href=\"#main\">Skip to main content</SkipLink>\n    <SkipLink href=\"#nav\">Skip to navigation</SkipLink>\n    <SkipLink href=\"#search\">Skip to search</SkipLink>\n    <Banner\n      data-theme=\"light\"\n      style={{ padding: '16px', background: '#e0e0e0', color: '#111827', colorScheme: 'light', marginBottom: '8px' }}\n    >\n      Header\n    </Banner>\n    <Navigation\n      label=\"Workspace\"\n      id=\"nav\"\n      tabIndex={-1}\n      data-theme=\"light\"\n      style={{ padding: '16px', background: '#f0f0f0', color: '#111827', colorScheme: 'light', marginBottom: '8px' }}\n    >\n      Navigation\n    </Navigation>\n    <div\n      id=\"search\"\n      tabIndex={-1}\n      data-theme=\"light\"\n      style={{ padding: '16px', background: '#f5f5f5', color: '#111827', colorScheme: 'light', marginBottom: '8px' }}\n    >\n      Search\n    </div>\n    <Main\n      id=\"main\"\n      tabIndex={-1}\n      data-theme=\"light\"\n      style={{ padding: '16px', background: '#fafafa', color: '#111827', colorScheme: 'light' }}\n    >\n      Main Content\n    </Main>\n  </div>\n);"
+          ]
+        },
+        "landmarks-skiplink--custom-styled": {
+          "id": "landmarks-skiplink--custom-styled",
+          "name": "Custom Styled",
+          "snippet": "const CustomStyled = () => (\n  <div>\n    <p style={{ marginBottom: '16px' }}>Tab to see custom-styled skip link.</p>\n    <SkipLink\n      style={{\n        '--landmark-skiplink-bg': '#c2185b',\n        '--landmark-skiplink-color': '#fff',\n        '--landmark-skiplink-border-radius': '20px',\n        '--landmark-skiplink-padding': '16px 32px',\n      }}\n    >\n      Jump to content\n    </SkipLink>\n    <Main\n      id=\"main-content\"\n      tabIndex={-1}\n      data-theme=\"light\"\n      style={{ padding: '16px', background: '#f5f5f5', color: '#111827', colorScheme: 'light' }}\n    >\n      <Heading level={1}>Main Content</Heading>\n    </Main>\n  </div>\n);",
+          "template": [
+            "const CustomStyled = () => (\n  <div>\n    <p style={{ marginBottom: '16px' }}>Tab to see custom-styled skip link.</p>\n    <SkipLink\n      style={{\n        '--landmark-skiplink-bg': '#c2185b',\n        '--landmark-skiplink-color': '#fff',\n        '--landmark-skiplink-border-radius': '20px',\n        '--landmark-skiplink-padding': '16px 32px',\n      }}\n    >\n      Jump to content\n    </SkipLink>\n    <Main\n      id=\"main-content\"\n      tabIndex={-1}\n      data-theme=\"light\"\n      style={{ padding: '16px', background: '#f5f5f5', color: '#111827', colorScheme: 'light' }}\n    >\n      <Heading level={1}>Main Content</Heading>\n    </Main>\n  </div>\n);"
+          ]
+        },
+        "landmarks-skiplink--full-page-example": {
+          "id": "landmarks-skiplink--full-page-example",
+          "name": "Full Page Layout",
+          "snippet": "const FullPageExample = () => (\n  <div style={{ minHeight: '400px', display: 'flex', flexDirection: 'column' }}>\n    <SkipLink />\n    <Banner\n      data-theme=\"dark\"\n      style={{\n        padding: '16px',\n        background: '#1a1a2e',\n        color: '#fff',\n        display: 'flex',\n        justifyContent: 'space-between',\n        flexWrap: 'wrap',\n      }}\n    >\n      <span style={{ fontWeight: 700 }}>Logo</span>\n      <Navigation label=\"Site\" style={{ display: 'flex', flexWrap: 'wrap', gap: '16px' }}>\n        <Link href=\"/home\" variant=\"secondary\">\n          Home\n        </Link>\n        <Link href=\"/about\" variant=\"secondary\">\n          About\n        </Link>\n        <Link href=\"/products\" variant=\"secondary\">\n          Products\n        </Link>\n        <Link href=\"/contact\" variant=\"secondary\">\n          Contact\n        </Link>\n      </Navigation>\n    </Banner>\n    <Main id=\"main-content\" tabIndex={-1} style={{ flex: 1, padding: '24px' }}>\n      <Heading level={1}>Welcome to Our Site</Heading>\n      <p>\n        Press Tab at the top of the page to reveal the skip link, then press Enter to jump directly here, bypassing\n        the navigation.\n      </p>\n    </Main>\n    <ContentInfo\n      data-theme=\"light\"\n      style={{\n        padding: '16px',\n        background: '#f5f5f5',\n        color: '#111827',\n        colorScheme: 'light',\n        justifyContent: 'center',\n      }}\n    >\n      © 2026 Company Name\n    </ContentInfo>\n  </div>\n);",
+          "template": [
+            "const FullPageExample = () => (\n  <div style={{ minHeight: '400px', display: 'flex', flexDirection: 'column' }}>\n    <SkipLink />\n    <Banner\n      data-theme=\"dark\"\n      style={{\n        padding: '16px',\n        background: '#1a1a2e',\n        color: '#fff',\n        display: 'flex',\n        justifyContent: 'space-between',\n        flexWrap: 'wrap',\n      }}\n    >\n      <span style={{ fontWeight: 700 }}>Logo</span>\n      <Navigation label=\"Site\" style={{ display: 'flex', flexWrap: 'wrap', gap: '16px' }}>\n        <Link href=\"/home\" variant=\"secondary\">\n          Home\n        </Link>\n        <Link href=\"/about\" variant=\"secondary\">\n          About\n        </Link>\n        <Link href=\"/products\" variant=\"secondary\">\n          Products\n        </Link>\n        <Link href=\"/contact\" variant=\"secondary\">\n          Contact\n        </Link>\n      </Navigation>\n    </Banner>\n    <Main id=\"main-content\" tabIndex={-1} style={{ flex: 1, padding: '24px' }}>\n      <Heading level={1}>Welcome to Our Site</Heading>\n      <p>\n        Press Tab at the top of the page to reveal the skip link, then press Enter to jump directly here, bypassing\n        the navigation.\n      </p>\n    </Main>\n    <ContentInfo\n      data-theme=\"light\"\n      style={{\n        padding: '16px',\n        background: '#f5f5f5',\n        color: '#111827',\n        colorScheme: 'light',\n        justifyContent: 'center',\n      }}\n    >\n      © 2026 Company Name\n    </ContentInfo>\n  </div>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

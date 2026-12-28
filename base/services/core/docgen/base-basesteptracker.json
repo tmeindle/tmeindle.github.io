@@ -1,0 +1,700 @@
+{
+  "components": {
+    "base-basesteptracker": {
+      "id": "base-basesteptracker",
+      "path": "./src/components/BaseStepTracker/stories/BaseStepTracker.stories.tsx",
+      "name": "BaseStepTracker",
+      "description": "Unstyled accessible step tracker primitive.\n\nRenders a `<nav>` landmark containing an ordered list of steps. Each step\nhas one of three statuses — completed, current, or upcoming — conveyed\nthrough `aria-current=\"step\"`, `data-status` attributes, and SR-only text.\n\nBy default all steps are non-interactive display elements. Setting\n`clickable={true}` together with `onStepChange` promotes completed,\nnon-disabled steps to native `<button>` elements so users can navigate back.\n\nARIA pattern (per https://www.w3.org/TR/wai-aria-1.2/#aria-current):\n- Root: `<nav aria-label=\"Steps\">`\n- List: native `<ol>`\n- Current step `<li>`: `aria-current=\"step\"`\n- Status communicated via SR-only text: \"Step N: {label} (completed|current step|not started)\"",
+      "jsDocTags": {
+        "example": [
+          "```tsx\n<BaseStepTracker\n  steps={[\n    { value: 'account', label: () => 'Account' },\n    { value: 'personal', label: () => 'Personal Info' },\n    { value: 'payment', label: () => 'Payment' },\n  ]}\n  currentStep=\"personal\"\n  completedSteps={['account']}\n  clickable\n  onStepChange={(value) => setCurrentStep(value)}\n/>\n```"
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "BaseStepTracker",
+        "exportName": "BaseStepTracker",
+        "filePath": "src/components/BaseStepTracker/BaseStepTracker.tsx",
+        "props": {
+          "steps": {
+            "name": "steps",
+            "required": true,
+            "type": {
+              "name": "BaseStepTrackerStep[]",
+              "element": {
+                "name": "BaseStepTrackerStep"
+              }
+            },
+            "description": "Ordered step definitions.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseStepTrackerProps",
+              "fileName": "src/components/BaseStepTracker/BaseStepTracker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseStepTrackerProps",
+                "fileName": "src/components/BaseStepTracker/BaseStepTracker.tsx"
+              }
+            ]
+          },
+          "currentStep": {
+            "name": "currentStep",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "Value of the currently active step (controlled).\nThe component does not manage which step is current — the caller is responsible for this state.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseStepTrackerProps",
+              "fileName": "src/components/BaseStepTracker/BaseStepTracker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseStepTrackerProps",
+                "fileName": "src/components/BaseStepTracker/BaseStepTracker.tsx"
+              }
+            ]
+          },
+          "completedSteps": {
+            "name": "completedSteps",
+            "required": false,
+            "type": {
+              "name": "string[]",
+              "element": {
+                "name": "string"
+              }
+            },
+            "description": "Set of step values considered completed.\nCompleted steps receive `data-status=\"completed\"`.\nThe current step takes precedence over membership in this set.",
+            "defaultValue": {
+              "value": "[]"
+            },
+            "parent": {
+              "name": "BaseStepTrackerProps",
+              "fileName": "src/components/BaseStepTracker/BaseStepTracker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseStepTrackerProps",
+                "fileName": "src/components/BaseStepTracker/BaseStepTracker.tsx"
+              }
+            ]
+          },
+          "clickable": {
+            "name": "clickable",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "When `true` and `onStepChange` is provided, enabled completed steps render as buttons.\nThe current step is never made interactive — navigating to where you already are is disallowed.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "BaseStepTrackerProps",
+              "fileName": "src/components/BaseStepTracker/BaseStepTracker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseStepTrackerProps",
+                "fileName": "src/components/BaseStepTracker/BaseStepTracker.tsx"
+              }
+            ]
+          },
+          "onStepChange": {
+            "name": "onStepChange",
+            "required": false,
+            "type": {
+              "name": "(value: string) => void"
+            },
+            "description": "Called when the user activates a completed, clickable step.\nReceives the step `value`. Only fires when `clickable` is `true`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseStepTrackerProps",
+              "fileName": "src/components/BaseStepTracker/BaseStepTracker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseStepTrackerProps",
+                "fileName": "src/components/BaseStepTracker/BaseStepTracker.tsx"
+              }
+            ]
+          },
+          "orientation": {
+            "name": "orientation",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"horizontal\" | \"vertical\"",
+              "value": [
+                {
+                  "value": "\"horizontal\""
+                },
+                {
+                  "value": "\"vertical\""
+                }
+              ]
+            },
+            "description": "Layout direction of the step list.\n- `'horizontal'` (default): steps are arranged in a row.\n- `'vertical'`: steps are arranged in a column.\nReflected as `data-orientation` on the root element for CSS-driven layout.",
+            "defaultValue": {
+              "value": "'horizontal'"
+            },
+            "parent": {
+              "name": "BaseStepTrackerProps",
+              "fileName": "src/components/BaseStepTracker/BaseStepTracker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseStepTrackerProps",
+                "fileName": "src/components/BaseStepTracker/BaseStepTracker.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS class appended to the root `<nav>` element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseStepTrackerProps",
+              "fileName": "src/components/BaseStepTracker/BaseStepTracker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseStepTrackerProps",
+                "fileName": "src/components/BaseStepTracker/BaseStepTracker.tsx"
+              }
+            ]
+          },
+          "stepClassName": {
+            "name": "stepClassName",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS class appended to every step `<li>` element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseStepTrackerProps",
+              "fileName": "src/components/BaseStepTracker/BaseStepTracker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseStepTrackerProps",
+                "fileName": "src/components/BaseStepTracker/BaseStepTracker.tsx"
+              }
+            ]
+          },
+          "triggerClassName": {
+            "name": "triggerClassName",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS class appended to the inner trigger element (span or button) of each step.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseStepTrackerProps",
+              "fileName": "src/components/BaseStepTracker/BaseStepTracker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseStepTrackerProps",
+                "fileName": "src/components/BaseStepTracker/BaseStepTracker.tsx"
+              }
+            ]
+          },
+          "indicatorClassName": {
+            "name": "indicatorClassName",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS class appended to the visual indicator element (number / icon bubble).",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseStepTrackerProps",
+              "fileName": "src/components/BaseStepTracker/BaseStepTracker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseStepTrackerProps",
+                "fileName": "src/components/BaseStepTracker/BaseStepTracker.tsx"
+              }
+            ]
+          },
+          "contentClassName": {
+            "name": "contentClassName",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS class appended to the label + description wrapper element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseStepTrackerProps",
+              "fileName": "src/components/BaseStepTracker/BaseStepTracker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseStepTrackerProps",
+                "fileName": "src/components/BaseStepTracker/BaseStepTracker.tsx"
+              }
+            ]
+          },
+          "labelClassName": {
+            "name": "labelClassName",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS class appended to the label element of each step.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseStepTrackerProps",
+              "fileName": "src/components/BaseStepTracker/BaseStepTracker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseStepTrackerProps",
+                "fileName": "src/components/BaseStepTracker/BaseStepTracker.tsx"
+              }
+            ]
+          },
+          "descriptionClassName": {
+            "name": "descriptionClassName",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS class appended to the description element of each step.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseStepTrackerProps",
+              "fileName": "src/components/BaseStepTracker/BaseStepTracker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseStepTrackerProps",
+                "fileName": "src/components/BaseStepTracker/BaseStepTracker.tsx"
+              }
+            ]
+          },
+          "id": {
+            "name": "id",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "HTML `id` for the root `<nav>` element.\nAlso used as the base for step element ids returned by `getStepTrackerStepId(id, value)`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseStepTrackerProps",
+              "fileName": "src/components/BaseStepTracker/BaseStepTracker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseStepTrackerProps",
+                "fileName": "src/components/BaseStepTracker/BaseStepTracker.tsx"
+              }
+            ]
+          },
+          "aria-label": {
+            "name": "aria-label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Accessible label for the navigation landmark.\nSuppressed when `aria-labelledby` is provided.",
+            "defaultValue": {
+              "value": "'Steps'"
+            },
+            "parent": {
+              "name": "BaseStepTrackerProps",
+              "fileName": "src/components/BaseStepTracker/BaseStepTracker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseStepTrackerProps",
+                "fileName": "src/components/BaseStepTracker/BaseStepTracker.tsx"
+              }
+            ]
+          },
+          "aria-labelledby": {
+            "name": "aria-labelledby",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "References a visible heading that labels the step tracker. Suppresses `aria-label`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseStepTrackerProps",
+              "fileName": "src/components/BaseStepTracker/BaseStepTracker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseStepTrackerProps",
+                "fileName": "src/components/BaseStepTracker/BaseStepTracker.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "Inline styles applied to the root `<nav>` element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseStepTrackerProps",
+              "fileName": "src/components/BaseStepTracker/BaseStepTracker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseStepTrackerProps",
+                "fileName": "src/components/BaseStepTracker/BaseStepTracker.tsx"
+              }
+            ]
+          },
+          "renderIndicator": {
+            "name": "renderIndicator",
+            "required": false,
+            "type": {
+              "name": "(stepNumber: number, status: StepStatus, step: BaseStepTrackerStep) => ReactNode"
+            },
+            "description": "Custom renderer for the step indicator bubble.\nReceives the 1-based step number, the computed status, and the step definition.\nWhen omitted the step number is rendered as plain text.\n\nThe indicator container is already `aria-hidden`; the rendered content is\npurely decorative and must not include focusable content. Accessible step identity\nis provided by SR-only text.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseStepTrackerProps",
+              "fileName": "src/components/BaseStepTracker/BaseStepTracker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseStepTrackerProps",
+                "fileName": "src/components/BaseStepTracker/BaseStepTracker.tsx"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLElement> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/utilities/forwardRef/index.ts"
+              }
+            ]
+          },
+          "key": {
+            "name": "key",
+            "required": false,
+            "type": {
+              "name": "Key | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Attributes",
+              "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Attributes",
+                "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "steps": {
+          "name": "steps",
+          "description": "Ordered step definitions.",
+          "type": {
+            "required": true,
+            "raw": "BaseStepTrackerStep[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "BaseStepTrackerStep"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "BaseStepTrackerStep[]"
+            }
+          }
+        },
+        "currentStep": {
+          "name": "currentStep",
+          "description": "Value of the currently active step (controlled).\nThe component does not manage which step is current — the caller is responsible for this state.",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "completedSteps": {
+          "name": "completedSteps",
+          "description": "Set of step values considered completed.\nCompleted steps receive `data-status=\"completed\"`.\nThe current step takes precedence over membership in this set.",
+          "type": {
+            "required": false,
+            "raw": "string[]",
+            "name": "array",
+            "value": {
+              "name": "string"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "string[]"
+            },
+            "defaultValue": {
+              "summary": "[]"
+            }
+          }
+        },
+        "clickable": {
+          "name": "clickable",
+          "description": "When `true` and `onStepChange` is provided, enabled completed steps render as buttons.\nThe current step is never made interactive — navigating to where you already are is disallowed.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "onStepChange": {
+          "name": "onStepChange",
+          "description": "Called when the user activates a completed, clickable step.\nReceives the step `value`. Only fires when `clickable` is `true`.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(value: string) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(value: string) => void"
+            }
+          }
+        },
+        "orientation": {
+          "name": "orientation",
+          "description": "Layout direction of the step list.\n- `'horizontal'` (default): steps are arranged in a row.\n- `'vertical'`: steps are arranged in a column.\nReflected as `data-orientation` on the root element for CSS-driven layout.",
+          "type": {
+            "required": false,
+            "raw": "\"horizontal\" | \"vertical\"",
+            "name": "enum",
+            "value": [
+              "horizontal",
+              "vertical"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"horizontal\" | \"vertical\""
+            },
+            "defaultValue": {
+              "summary": "'horizontal'"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "CSS class appended to the root `<nav>` element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "stepClassName": {
+          "name": "stepClassName",
+          "description": "CSS class appended to every step `<li>` element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "triggerClassName": {
+          "name": "triggerClassName",
+          "description": "CSS class appended to the inner trigger element (span or button) of each step.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "indicatorClassName": {
+          "name": "indicatorClassName",
+          "description": "CSS class appended to the visual indicator element (number / icon bubble).",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "contentClassName": {
+          "name": "contentClassName",
+          "description": "CSS class appended to the label + description wrapper element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "labelClassName": {
+          "name": "labelClassName",
+          "description": "CSS class appended to the label element of each step.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "descriptionClassName": {
+          "name": "descriptionClassName",
+          "description": "CSS class appended to the description element of each step.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "id": {
+          "name": "id",
+          "description": "HTML `id` for the root `<nav>` element.\nAlso used as the base for step element ids returned by `getStepTrackerStepId(id, value)`.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-label": {
+          "name": "aria-label",
+          "description": "Accessible label for the navigation landmark.\nSuppressed when `aria-labelledby` is provided.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'Steps'"
+            }
+          }
+        },
+        "aria-labelledby": {
+          "name": "aria-labelledby",
+          "description": "References a visible heading that labels the step tracker. Suppresses `aria-label`.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "Inline styles applied to the root `<nav>` element.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "renderIndicator": {
+          "name": "renderIndicator",
+          "description": "Custom renderer for the step indicator bubble.\nReceives the 1-based step number, the computed status, and the step definition.\nWhen omitted the step number is rendered as plain text.\n\nThe indicator container is already `aria-hidden`; the rendered content is\npurely decorative and must not include focusable content. Accessible step identity\nis provided by SR-only text.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(stepNumber: number, status: StepStatus, step: BaseStepTrackerStep) => ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "(stepNumber: number, status: StepStatus, step: BaseStepTrackerStep) => ReactNode"
+            }
+          }
+        },
+        "ref": {
+          "name": "ref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLElement> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

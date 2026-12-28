@@ -1,0 +1,616 @@
+{
+  "components": {
+    "components-rating": {
+      "id": "components-rating",
+      "name": "Rating",
+      "path": "./src/components/Rating/stories/Rating.stories.tsx",
+      "import": "import { Example, ExampleGrid, GridLayout, Rating } from 'ui-components';",
+      "stories": {
+        "components-rating--showcase": {
+          "id": "components-rating--showcase",
+          "name": "Rating sizes",
+          "snippet": "const Showcase = () => (\n  <ExampleGrid>\n    {sizes.map((size) => (\n      <Example key={size} title={exampleLabel(size)}>\n        <Rating size={size} aria-label=\"Rate the delivery\" max={5} step={0.5} defaultValue={3.5} />\n      </Example>\n    ))}\n  </ExampleGrid>\n);",
+          "template": [
+            "const Showcase = () => (\n  <ExampleGrid>\n    {sizes.map((size) => (\n      <Example key={size} title={exampleLabel(size)}>\n        <Rating size={size} aria-label=\"Rate the delivery\" max={5} step={0.5} defaultValue={3.5} />\n      </Example>\n    ))}\n  </ExampleGrid>\n);"
+          ]
+        },
+        "components-rating--default": {
+          "id": "components-rating--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <Rating aria-label=\"Product rating\" defaultValue={3} max={5} size=\"md\" />\n);",
+          "template": [
+            "const Default = () => (\n  <Rating",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Product rating\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": " defaultValue={3}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": " max={5}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"md\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "defaultValue",
+                "max",
+                "size"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "components-rating--small": {
+          "id": "components-rating--small",
+          "name": "Small",
+          "snippet": "const Small = () => (\n  <Rating aria-label=\"Small rating\" defaultValue={4} max={5} size=\"sm\" />\n);",
+          "template": [
+            "const Small = () => (\n  <Rating",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Small rating\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": " defaultValue={4}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": " max={5}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"sm\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "defaultValue",
+                "max",
+                "size"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "components-rating--half-stars": {
+          "id": "components-rating--half-stars",
+          "name": "Half Stars",
+          "snippet": "const HalfStars = () => (\n  <Rating\n    aria-label=\"Half-star rating\"\n    defaultValue={3.5}\n    step={0.5}\n    size=\"lg\"\n  />\n);",
+          "template": [
+            "const HalfStars = () => (\n  <Rating",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Half-star rating\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue={3.5}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "step",
+              "text": "\n    step={0.5}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"lg\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "defaultValue",
+                "step",
+                "size"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-rating--fractional-maximum": {
+          "id": "components-rating--fractional-maximum",
+          "name": "Fractional Maximum",
+          "snippet": "const FractionalMaximum = () => (\n  <Rating aria-label=\"Service rating\" defaultValue={3.5} max={4.2} step={0.5} />\n);",
+          "template": [
+            "const FractionalMaximum = () => (\n  <Rating",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Service rating\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": " defaultValue={3.5}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": " max={4.2}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "step",
+              "text": " step={0.5}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "defaultValue",
+                "max",
+                "step"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "components-rating--half-stars-rtl": {
+          "id": "components-rating--half-stars-rtl",
+          "name": "Half Stars RTL",
+          "snippet": "const HalfStarsRTL = () => (\n  <Rating\n    aria-label=\"Half-star rating\"\n    defaultValue={3.5}\n    step={0.5}\n    size=\"lg\"\n    dir=\"rtl\"\n  />\n);",
+          "template": [
+            "const HalfStarsRTL = () => (\n  <Rating",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Half-star rating\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue={3.5}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "step",
+              "text": "\n    step={0.5}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"lg\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "dir",
+              "text": "\n    dir=\"rtl\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "defaultValue",
+                "step",
+                "size",
+                "dir"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-rating--half-stars-css-direction": {
+          "id": "components-rating--half-stars-css-direction",
+          "name": "Half Stars CSS Direction",
+          "snippet": "const HalfStarsCSSDirection = () => (\n  <Rating\n    aria-label=\"Half-star rating\"\n    defaultValue={3.5}\n    step={0.5}\n    size=\"lg\"\n    dir=\"ltr\"\n    style={{ direction: 'rtl' }}\n  />\n);",
+          "template": [
+            "const HalfStarsCSSDirection = () => (\n  <Rating",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Half-star rating\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue={3.5}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "step",
+              "text": "\n    step={0.5}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"lg\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "dir",
+              "text": "\n    dir=\"ltr\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "style",
+              "text": "\n    style={{ direction: 'rtl' }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "defaultValue",
+                "step",
+                "size",
+                "dir",
+                "style"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-rating--large": {
+          "id": "components-rating--large",
+          "name": "Large",
+          "snippet": "const Large = () => (\n  <Rating aria-label=\"Large rating\" defaultValue={2} max={5} size=\"lg\" />\n);",
+          "template": [
+            "const Large = () => (\n  <Rating",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Large rating\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": " defaultValue={2}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": " max={5}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"lg\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "defaultValue",
+                "max",
+                "size"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "components-rating--read-only": {
+          "id": "components-rating--read-only",
+          "name": "Read Only",
+          "snippet": "const ReadOnly = () => (\n  <Rating aria-label=\"Read-only rating\" value={4} max={5} readOnly size=\"md\" />\n);",
+          "template": [
+            "const ReadOnly = () => (\n  <Rating",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Read-only rating\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": " value={4}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": " max={5}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "readOnly",
+              "text": " readOnly",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"md\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "value",
+                "max",
+                "readOnly",
+                "size"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "components-rating--disabled": {
+          "id": "components-rating--disabled",
+          "name": "Disabled",
+          "snippet": "const Disabled = () => (\n  <Rating aria-label=\"Disabled rating\" value={3} max={5} disabled size=\"md\" />\n);",
+          "template": [
+            "const Disabled = () => (\n  <Rating",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Disabled rating\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": " value={3}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": " max={5}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"md\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "value",
+                "max",
+                "disabled",
+                "size"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "components-rating--field-composition": {
+          "id": "components-rating--field-composition",
+          "name": "Field Composition",
+          "snippet": "const FieldComposition = () => <FieldCompositionTemplate />;",
+          "template": [
+            "const FieldComposition = () => <FieldCompositionTemplate />;"
+          ]
+        },
+        "components-rating--controlled": {
+          "id": "components-rating--controlled",
+          "name": "Controlled",
+          "snippet": "const Controlled = () => <ControlledTemplate\n  aria-label=\"Controlled rating\"\n  value={3}\n  max={5}\n  size=\"lg\"\n/>;",
+          "template": [
+            "const Controlled = () => <ControlledTemplate",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Controlled rating\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n  value={3}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": "\n  max={5}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n  size=\"lg\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "value",
+                "max",
+                "size"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "components-rating--light-mode": {
+          "id": "components-rating--light-mode",
+          "name": "Light Mode",
+          "snippet": "const LightMode = () => (\n  <Rating aria-label=\"Product rating\" defaultValue={3} max={5} size=\"md\" />\n);",
+          "template": [
+            "const LightMode = () => (\n  <Rating",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Product rating\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": " defaultValue={3}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": " max={5}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"md\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "defaultValue",
+                "max",
+                "size"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "components-rating--dark-mode": {
+          "id": "components-rating--dark-mode",
+          "name": "Dark Mode",
+          "snippet": "const DarkMode = () => (\n  <Rating aria-label=\"Product rating\" defaultValue={3} max={5} size=\"md\" />\n);",
+          "template": [
+            "const DarkMode = () => (\n  <Rating",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Product rating\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": " defaultValue={3}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": " max={5}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"md\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "defaultValue",
+                "max",
+                "size"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

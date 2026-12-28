@@ -1,0 +1,272 @@
+{
+  "components": {
+    "components-loadingbutton": {
+      "id": "components-loadingbutton",
+      "name": "LoadingButton",
+      "path": "./src/components/LoadingButton/stories/LoadingButton.stories.tsx",
+      "import": "import { Example, ExampleGrid, LoadingButton } from 'ui-components';",
+      "stories": {
+        "components-loadingbutton--showcase": {
+          "id": "components-loadingbutton--showcase",
+          "name": "Loading button sizes",
+          "snippet": "const Showcase = () => (\n  <ExampleGrid>\n    {sizes.map((size) => (\n      <Example key={size} title={exampleLabel(size)}>\n        <LoadingButton size={size} loading loadingLabel=\"Saving…\">\n          Save changes\n        </LoadingButton>\n      </Example>\n    ))}\n  </ExampleGrid>\n);",
+          "template": [
+            "const Showcase = () => (\n  <ExampleGrid>\n    {sizes.map((size) => (\n      <Example key={size} title={exampleLabel(size)}>\n        <LoadingButton size={size} loading loadingLabel=\"Saving…\">\n          Save changes\n        </LoadingButton>\n      </Example>\n    ))}\n  </ExampleGrid>\n);"
+          ]
+        },
+        "components-loadingbutton--default": {
+          "id": "components-loadingbutton--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <LoadingButton loadingLabel=\"Saving…\" loading={false}>\n    Save\n  </LoadingButton>\n);",
+          "template": [
+            "const Default = () => (\n  <LoadingButton",
+            {
+              "kind": "attr",
+              "arg": "loadingLabel",
+              "text": " loadingLabel=\"Saving…\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "loading",
+              "text": " loading={false}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "loadingLabel",
+                "loading",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Save",
+              "space": "\n    "
+            },
+            "\n  </LoadingButton>\n);"
+          ]
+        },
+        "components-loadingbutton--loading": {
+          "id": "components-loadingbutton--loading",
+          "name": "Loading",
+          "snippet": "const Loading = () => (\n  <LoadingButton loadingLabel=\"Saving…\" loading>\n    Save\n  </LoadingButton>\n);",
+          "template": [
+            "const Loading = () => (\n  <LoadingButton",
+            {
+              "kind": "attr",
+              "arg": "loadingLabel",
+              "text": " loadingLabel=\"Saving…\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "loading",
+              "text": " loading",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "loadingLabel",
+                "loading",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Save",
+              "space": "\n    "
+            },
+            "\n  </LoadingButton>\n);"
+          ]
+        },
+        "components-loadingbutton--loading-secondary": {
+          "id": "components-loadingbutton--loading-secondary",
+          "name": "Loading – Secondary",
+          "snippet": "const LoadingSecondary = () => (\n  <LoadingButton\n    loadingLabel=\"Uploading file…\"\n    loading\n    color=\"secondary\"\n    variant=\"outline\"\n  >\n    Uploading\n  </LoadingButton>\n);",
+          "template": [
+            "const LoadingSecondary = () => (\n  <LoadingButton",
+            {
+              "kind": "attr",
+              "arg": "loadingLabel",
+              "text": "\n    loadingLabel=\"Uploading file…\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "loading",
+              "text": "\n    loading",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "color",
+              "text": "\n    color=\"secondary\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"outline\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "loadingLabel",
+                "loading",
+                "color",
+                "variant",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Uploading",
+              "space": "\n    "
+            },
+            "\n  </LoadingButton>\n);"
+          ]
+        },
+        "components-loadingbutton--loading-tertiary": {
+          "id": "components-loadingbutton--loading-tertiary",
+          "name": "Loading – Tertiary",
+          "snippet": "const LoadingTertiary = () => (\n  <LoadingButton\n    loadingLabel=\"Continuing…\"\n    loading\n    color=\"tertiary\"\n    variant=\"ghost\"\n  >\n    Continue\n  </LoadingButton>\n);",
+          "template": [
+            "const LoadingTertiary = () => (\n  <LoadingButton",
+            {
+              "kind": "attr",
+              "arg": "loadingLabel",
+              "text": "\n    loadingLabel=\"Continuing…\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "loading",
+              "text": "\n    loading",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "color",
+              "text": "\n    color=\"tertiary\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"ghost\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "loadingLabel",
+                "loading",
+                "color",
+                "variant",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Continue",
+              "space": "\n    "
+            },
+            "\n  </LoadingButton>\n);"
+          ]
+        },
+        "components-loadingbutton--loading-error": {
+          "id": "components-loadingbutton--loading-error",
+          "name": "Loading – Error",
+          "snippet": "const LoadingError = () => (\n  <LoadingButton loadingLabel=\"Deleting record…\" loading color=\"error\">\n    Deleting\n  </LoadingButton>\n);",
+          "template": [
+            "const LoadingError = () => (\n  <LoadingButton",
+            {
+              "kind": "attr",
+              "arg": "loadingLabel",
+              "text": " loadingLabel=\"Deleting record…\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "loading",
+              "text": " loading",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "color",
+              "text": " color=\"error\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "loadingLabel",
+                "loading",
+                "color",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Deleting",
+              "space": "\n    "
+            },
+            "\n  </LoadingButton>\n);"
+          ]
+        },
+        "components-loadingbutton--light-mode": {
+          "id": "components-loadingbutton--light-mode",
+          "name": "Light Mode",
+          "snippet": "const LightMode = () => (\n  <>\n    <LoadingButton color=\"primary\">Save</LoadingButton>\n    <LoadingButton color=\"primary\" loading>\n      Save\n    </LoadingButton>\n    <LoadingButton color=\"secondary\" variant=\"outline\" loading>\n      Upload\n    </LoadingButton>\n    <LoadingButton color=\"tertiary\" loading>\n      Continue\n    </LoadingButton>\n    <LoadingButton color=\"error\" loading>\n      Delete\n    </LoadingButton>\n  </>\n);",
+          "template": [
+            "const LightMode = () => (\n  <>\n    <LoadingButton color=\"primary\">Save</LoadingButton>\n    <LoadingButton color=\"primary\" loading>\n      Save\n    </LoadingButton>\n    <LoadingButton color=\"secondary\" variant=\"outline\" loading>\n      Upload\n    </LoadingButton>\n    <LoadingButton color=\"tertiary\" loading>\n      Continue\n    </LoadingButton>\n    <LoadingButton color=\"error\" loading>\n      Delete\n    </LoadingButton>\n  </>\n);"
+          ]
+        },
+        "components-loadingbutton--dark-mode": {
+          "id": "components-loadingbutton--dark-mode",
+          "name": "Dark Mode",
+          "snippet": "const DarkMode = () => (\n  <>\n    <LoadingButton color=\"primary\">Save</LoadingButton>\n    <LoadingButton color=\"primary\" loading>\n      Save\n    </LoadingButton>\n    <LoadingButton color=\"secondary\" variant=\"outline\" loading>\n      Upload\n    </LoadingButton>\n    <LoadingButton color=\"tertiary\" loading>\n      Continue\n    </LoadingButton>\n    <LoadingButton color=\"error\" loading>\n      Delete\n    </LoadingButton>\n  </>\n);",
+          "template": [
+            "const DarkMode = () => (\n  <>\n    <LoadingButton color=\"primary\">Save</LoadingButton>\n    <LoadingButton color=\"primary\" loading>\n      Save\n    </LoadingButton>\n    <LoadingButton color=\"secondary\" variant=\"outline\" loading>\n      Upload\n    </LoadingButton>\n    <LoadingButton color=\"tertiary\" loading>\n      Continue\n    </LoadingButton>\n    <LoadingButton color=\"error\" loading>\n      Delete\n    </LoadingButton>\n  </>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

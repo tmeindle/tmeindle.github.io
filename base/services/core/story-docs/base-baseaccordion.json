@@ -1,0 +1,238 @@
+{
+  "components": {
+    "base-baseaccordion": {
+      "id": "base-baseaccordion",
+      "name": "BaseAccordion",
+      "path": "./src/components/BaseAccordion/stories/BaseAccordion.stories.tsx",
+      "import": "import { BaseAccordion } from 'ui-base';",
+      "stories": {
+        "base-baseaccordion--default": {
+          "id": "base-baseaccordion--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <BaseAccordion\n    items={[\n      {\n        name: 'section1',\n        header: () => 'Section 1',\n        children: () => <p>Content for section 1. This is the first panel.</p>,\n      },\n      {\n        name: 'section2',\n        header: () => 'Section 2',\n        children: () => <p>Content for section 2. This is the second panel.</p>,\n      },\n      {\n        name: 'section3',\n        header: () => 'Section 3',\n        children: () => <p>Content for section 3. This is the third panel.</p>,\n      },\n    ]}\n  />\n);",
+          "template": [
+            "const Default = () => (\n  <BaseAccordion",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[\n      {\n        name: 'section1',\n        header: () => 'Section 1',\n        children: () => <p>Content for section 1. This is the first panel.</p>,\n      },\n      {\n        name: 'section2',\n        header: () => 'Section 2',\n        children: () => <p>Content for section 2. This is the second panel.</p>,\n      },\n      {\n        name: 'section3',\n        header: () => 'Section 3',\n        children: () => <p>Content for section 3. This is the third panel.</p>,\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "base-baseaccordion--default-expanded": {
+          "id": "base-baseaccordion--default-expanded",
+          "name": "Default Expanded",
+          "snippet": "const DefaultExpanded = () => (\n  <BaseAccordion\n    items={[\n      {\n        name: 'section1',\n        header: () => 'Section 1',\n        children: () => <p>Content for section 1. This is the first panel.</p>,\n      },\n      {\n        name: 'section2',\n        header: () => 'Section 2',\n        children: () => <p>Content for section 2. This is the second panel.</p>,\n      },\n      {\n        name: 'section3',\n        header: () => 'Section 3',\n        children: () => <p>Content for section 3. This is the third panel.</p>,\n      },\n    ]}\n    defaultExpandedKeys={new Set(['section1'])}\n  />\n);",
+          "template": [
+            "const DefaultExpanded = () => (\n  <BaseAccordion",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[\n      {\n        name: 'section1',\n        header: () => 'Section 1',\n        children: () => <p>Content for section 1. This is the first panel.</p>,\n      },\n      {\n        name: 'section2',\n        header: () => 'Section 2',\n        children: () => <p>Content for section 2. This is the second panel.</p>,\n      },\n      {\n        name: 'section3',\n        header: () => 'Section 3',\n        children: () => <p>Content for section 3. This is the third panel.</p>,\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultExpandedKeys",
+              "text": "\n    defaultExpandedKeys={new Set(['section1'])}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items",
+                "defaultExpandedKeys"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "base-baseaccordion--multiple-expanded": {
+          "id": "base-baseaccordion--multiple-expanded",
+          "name": "Multiple Expanded",
+          "snippet": "const MultipleExpanded = () => (\n  <BaseAccordion\n    items={[\n      {\n        name: 'section1',\n        header: () => 'Section 1',\n        children: () => <p>Content for section 1. This is the first panel.</p>,\n      },\n      {\n        name: 'section2',\n        header: () => 'Section 2',\n        children: () => <p>Content for section 2. This is the second panel.</p>,\n      },\n      {\n        name: 'section3',\n        header: () => 'Section 3',\n        children: () => <p>Content for section 3. This is the third panel.</p>,\n      },\n    ]}\n    defaultExpandedKeys={new Set(['section1', 'section3'])}\n  />\n);",
+          "template": [
+            "const MultipleExpanded = () => (\n  <BaseAccordion",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[\n      {\n        name: 'section1',\n        header: () => 'Section 1',\n        children: () => <p>Content for section 1. This is the first panel.</p>,\n      },\n      {\n        name: 'section2',\n        header: () => 'Section 2',\n        children: () => <p>Content for section 2. This is the second panel.</p>,\n      },\n      {\n        name: 'section3',\n        header: () => 'Section 3',\n        children: () => <p>Content for section 3. This is the third panel.</p>,\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultExpandedKeys",
+              "text": "\n    defaultExpandedKeys={new Set(['section1', 'section3'])}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items",
+                "defaultExpandedKeys"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "base-baseaccordion--single-expand-mode": {
+          "id": "base-baseaccordion--single-expand-mode",
+          "name": "Single Expand Mode",
+          "snippet": "const SingleExpandMode = () => (\n  <BaseAccordion\n    items={[\n      {\n        name: 'section1',\n        header: () => 'Section 1',\n        children: () => <p>Content for section 1. This is the first panel.</p>,\n      },\n      {\n        name: 'section2',\n        header: () => 'Section 2',\n        children: () => <p>Content for section 2. This is the second panel.</p>,\n      },\n      {\n        name: 'section3',\n        header: () => 'Section 3',\n        children: () => <p>Content for section 3. This is the third panel.</p>,\n      },\n    ]}\n    multiple={false}\n    defaultExpandedKeys={new Set(['section1'])}\n  />\n);",
+          "template": [
+            "const SingleExpandMode = () => (\n  <BaseAccordion",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[\n      {\n        name: 'section1',\n        header: () => 'Section 1',\n        children: () => <p>Content for section 1. This is the first panel.</p>,\n      },\n      {\n        name: 'section2',\n        header: () => 'Section 2',\n        children: () => <p>Content for section 2. This is the second panel.</p>,\n      },\n      {\n        name: 'section3',\n        header: () => 'Section 3',\n        children: () => <p>Content for section 3. This is the third panel.</p>,\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "multiple",
+              "text": "\n    multiple={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultExpandedKeys",
+              "text": "\n    defaultExpandedKeys={new Set(['section1'])}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items",
+                "multiple",
+                "defaultExpandedKeys"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "base-baseaccordion--with-disabled-item": {
+          "id": "base-baseaccordion--with-disabled-item",
+          "name": "With Disabled Item",
+          "snippet": "const WithDisabledItem = () => (\n  <BaseAccordion\n    items={[\n      ...sampleItems.slice(0, 2),\n      {\n        name: 'section3',\n        header: () => 'Section 3 (Disabled)',\n        children: () => <p>This should not be reachable.</p>,\n        disabled: true,\n      },\n    ]}\n    defaultExpandedKeys={new Set(['section1'])}\n  />\n);",
+          "template": [
+            "const WithDisabledItem = () => (\n  <BaseAccordion",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[\n      ...sampleItems.slice(0, 2),\n      {\n        name: 'section3',\n        header: () => 'Section 3 (Disabled)',\n        children: () => <p>This should not be reachable.</p>,\n        disabled: true,\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultExpandedKeys",
+              "text": "\n    defaultExpandedKeys={new Set(['section1'])}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items",
+                "defaultExpandedKeys"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `sampleItems` could not be resolved statically."
+        },
+        "base-baseaccordion--controlled": {
+          "id": "base-baseaccordion--controlled",
+          "name": "Controlled",
+          "snippet": "const Controlled = () => <ControlledTemplate\n  items={[\n    {\n      name: 'section1',\n      header: () => 'Section 1',\n      children: () => <p>Content for section 1. This is the first panel.</p>,\n    },\n    {\n      name: 'section2',\n      header: () => 'Section 2',\n      children: () => <p>Content for section 2. This is the second panel.</p>,\n    },\n    {\n      name: 'section3',\n      header: () => 'Section 3',\n      children: () => <p>Content for section 3. This is the third panel.</p>,\n    },\n  ]}\n/>;",
+          "template": [
+            "const Controlled = () => <ControlledTemplate",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n  items={[\n    {\n      name: 'section1',\n      header: () => 'Section 1',\n      children: () => <p>Content for section 1. This is the first panel.</p>,\n    },\n    {\n      name: 'section2',\n      header: () => 'Section 2',\n      children: () => <p>Content for section 2. This is the second panel.</p>,\n    },\n    {\n      name: 'section3',\n      header: () => 'Section 3',\n      children: () => <p>Content for section 3. This is the third panel.</p>,\n    },\n  ]}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "base-baseaccordion--custom-heading-level": {
+          "id": "base-baseaccordion--custom-heading-level",
+          "name": "Custom Heading Level",
+          "snippet": "const CustomHeadingLevel = () => (\n  <BaseAccordion\n    items={[\n      {\n        name: 'section1',\n        header: () => 'Section 1',\n        children: () => <p>Content for section 1. This is the first panel.</p>,\n      },\n      {\n        name: 'section2',\n        header: () => 'Section 2',\n        children: () => <p>Content for section 2. This is the second panel.</p>,\n      },\n      {\n        name: 'section3',\n        header: () => 'Section 3',\n        children: () => <p>Content for section 3. This is the third panel.</p>,\n      },\n    ]}\n    headingLevel={2}\n    defaultExpandedKeys={new Set(['section1'])}\n  />\n);",
+          "template": [
+            "const CustomHeadingLevel = () => (\n  <BaseAccordion",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[\n      {\n        name: 'section1',\n        header: () => 'Section 1',\n        children: () => <p>Content for section 1. This is the first panel.</p>,\n      },\n      {\n        name: 'section2',\n        header: () => 'Section 2',\n        children: () => <p>Content for section 2. This is the second panel.</p>,\n      },\n      {\n        name: 'section3',\n        header: () => 'Section 3',\n        children: () => <p>Content for section 3. This is the third panel.</p>,\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "headingLevel",
+              "text": "\n    headingLevel={2}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultExpandedKeys",
+              "text": "\n    defaultExpandedKeys={new Set(['section1'])}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items",
+                "headingLevel",
+                "defaultExpandedKeys"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

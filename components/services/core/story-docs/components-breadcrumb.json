@@ -1,0 +1,230 @@
+{
+  "components": {
+    "components-breadcrumb": {
+      "id": "components-breadcrumb",
+      "name": "Breadcrumb",
+      "path": "./src/components/Breadcrumb/stories/Breadcrumb.stories.tsx",
+      "import": "import { Breadcrumb, Button, Example, ExampleGrid, FlexLayout, Region } from 'ui-components';",
+      "stories": {
+        "components-breadcrumb--showcase": {
+          "id": "components-breadcrumb--showcase",
+          "name": "Navigation trails",
+          "snippet": "const Showcase = () => <NavigationTrails />;",
+          "template": [
+            "const Showcase = () => <NavigationTrails />;"
+          ]
+        },
+        "components-breadcrumb--default": {
+          "id": "components-breadcrumb--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <Breadcrumb\n    items={[\n      { name: 'home', label: () => 'Home', href: '/' },\n      { name: 'products', label: () => 'Products', href: '/products' },\n      { name: 'widgets', label: () => 'Widgets', href: '/products/widgets' },\n    ]}\n  />\n);",
+          "template": [
+            "const Default = () => (\n  <Breadcrumb",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[\n      { name: 'home', label: () => 'Home', href: '/' },\n      { name: 'products', label: () => 'Products', href: '/products' },\n      { name: 'widgets', label: () => 'Widgets', href: '/products/widgets' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-breadcrumb--sizes": {
+          "id": "components-breadcrumb--sizes",
+          "name": "Sizes",
+          "snippet": "const Sizes = () => (\n  <FlexLayout direction=\"column\" gap=\"md\">\n    {(['sm', 'md', 'lg'] as const).map((size) => (\n      <div key={size}>\n        <strong style={{ fontSize: '0.75rem', marginBottom: 4, display: 'block' }}>Size: {size}</strong>\n        <Breadcrumb items={sampleItems} size={size} />\n      </div>\n    ))}\n  </FlexLayout>\n);",
+          "template": [
+            "const Sizes = () => (\n  <FlexLayout direction=\"column\" gap=\"md\">\n    {(['sm', 'md', 'lg'] as const).map((size) => (\n      <div key={size}>\n        <strong style={{ fontSize: '0.75rem', marginBottom: 4, display: 'block' }}>Size: {size}</strong>\n        <Breadcrumb items={sampleItems} size={size} />\n      </div>\n    ))}\n  </FlexLayout>\n);"
+          ]
+        },
+        "components-breadcrumb--long-trail": {
+          "id": "components-breadcrumb--long-trail",
+          "name": "Long Trail",
+          "snippet": "const LongTrail = () => (\n  <Breadcrumb\n    items={[\n      { name: 'home', label: () => 'Home', href: '/' },\n      { name: 'cat', label: () => 'Electronics', href: '/electronics' },\n      { name: 'sub', label: () => 'Computers', href: '/electronics/computers' },\n      { name: 'type', label: () => 'Laptops', href: '/electronics/computers/laptops' },\n      { name: 'product', label: () => 'MacBook Pro 16\"', href: '/electronics/computers/laptops/macbook-pro-16' },\n    ]}\n  />\n);",
+          "template": [
+            "const LongTrail = () => (\n  <Breadcrumb",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[\n      { name: 'home', label: () => 'Home', href: '/' },\n      { name: 'cat', label: () => 'Electronics', href: '/electronics' },\n      { name: 'sub', label: () => 'Computers', href: '/electronics/computers' },\n      { name: 'type', label: () => 'Laptops', href: '/electronics/computers/laptops' },\n      { name: 'product', label: () => 'MacBook Pro 16\"', href: '/electronics/computers/laptops/macbook-pro-16' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-breadcrumb--single-item": {
+          "id": "components-breadcrumb--single-item",
+          "name": "Single Item",
+          "snippet": "const SingleItem = () => (\n  <Breadcrumb items={[{ name: 'home', label: () => 'Home', href: '/' }]} />\n);",
+          "template": [
+            "const SingleItem = () => (\n  <Breadcrumb",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": " items={[{ name: 'home', label: () => 'Home', href: '/' }]}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "components-breadcrumb--token-overrides": {
+          "id": "components-breadcrumb--token-overrides",
+          "name": "Token Overrides",
+          "snippet": "const TokenOverrides = () => <Region\n  variant=\"flush\"\n  label=\"Breadcrumb with custom theme tokens\"\n  style={{\n    '--ui-breadcrumb-md-font-size': 'var(--ui-font-size-md)',\n    '--ui-breadcrumb-md-separator-size': 'var(--ui-size-sm)',\n    '--ui-breadcrumb-md-separator-margin': '0.625rem',\n    '--ui-breadcrumb-current-font-weight': 'var(--ui-font-weight-action)',\n  }}\n>\n  <Breadcrumb\n    items={[\n      { name: 'home', label: () => 'Home', href: '/' },\n      { name: 'products', label: () => 'Products', href: '/products' },\n      { name: 'widgets', label: () => 'Widgets', href: '/products/widgets' },\n    ]}\n  />\n</Region>;",
+          "template": [
+            "const TokenOverrides = () => <Region\n  variant=\"flush\"\n  label=\"Breadcrumb with custom theme tokens\"\n  style={{\n    '--ui-breadcrumb-md-font-size': 'var(--ui-font-size-md)',\n    '--ui-breadcrumb-md-separator-size': 'var(--ui-size-sm)',\n    '--ui-breadcrumb-md-separator-margin': '0.625rem',\n    '--ui-breadcrumb-current-font-weight': 'var(--ui-font-weight-action)',\n  }}\n>\n  <Breadcrumb",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[\n      { name: 'home', label: () => 'Home', href: '/' },\n      { name: 'products', label: () => 'Products', href: '/products' },\n      { name: 'widgets', label: () => 'Widgets', href: '/products/widgets' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</Region>;"
+          ]
+        },
+        "components-breadcrumb--native-tab-order": {
+          "id": "components-breadcrumb--native-tab-order",
+          "name": "Native Tab Order",
+          "snippet": "const NativeTabOrder = () => <>\n  <Button>Before trail</Button>\n  <Breadcrumb items={sampleItems.map((item) => ({ ...item, current: item.name === 'products' }))} />\n  <Button>After trail</Button>\n</>;",
+          "template": [
+            "const NativeTabOrder = () => <>\n  <Button>Before trail</Button>\n  <Breadcrumb",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": " items={sampleItems.map((item) => ({ ...item, current: item.name === 'products' }))}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n  <Button>After trail</Button>\n</>;"
+          ],
+          "warning": "Incomplete snippet: `sampleItems` could not be resolved statically."
+        },
+        "components-breadcrumb--css-direction": {
+          "id": "components-breadcrumb--css-direction",
+          "name": "Css Direction",
+          "snippet": "const CssDirection = () => <div dir=\"ltr\" style={{ direction: 'rtl' }}>\n  <Breadcrumb\n    items={[\n      { name: 'home', label: () => 'Home', href: '/' },\n      { name: 'products', label: () => 'Products', href: '/products' },\n      { name: 'widgets', label: () => 'Widgets', href: '/products/widgets' },\n    ]}\n  />\n</div>;",
+          "template": [
+            "const CssDirection = () => <div dir=\"ltr\" style={{ direction: 'rtl' }}>\n  <Breadcrumb",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[\n      { name: 'home', label: () => 'Home', href: '/' },\n      { name: 'products', label: () => 'Products', href: '/products' },\n      { name: 'widgets', label: () => 'Widgets', href: '/products/widgets' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</div>;"
+          ]
+        },
+        "components-breadcrumb--light-mode": {
+          "id": "components-breadcrumb--light-mode",
+          "name": "Light Mode",
+          "snippet": "const LightMode = () => (\n  <Breadcrumb\n    items={[\n      { name: 'home', label: () => 'Home', href: '/' },\n      { name: 'products', label: () => 'Products', href: '/products' },\n      { name: 'widgets', label: () => 'Widgets', href: '/products/widgets' },\n    ]}\n  />\n);",
+          "template": [
+            "const LightMode = () => (\n  <Breadcrumb",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[\n      { name: 'home', label: () => 'Home', href: '/' },\n      { name: 'products', label: () => 'Products', href: '/products' },\n      { name: 'widgets', label: () => 'Widgets', href: '/products/widgets' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-breadcrumb--dark-mode": {
+          "id": "components-breadcrumb--dark-mode",
+          "name": "Dark Mode",
+          "snippet": "const DarkMode = () => (\n  <Breadcrumb\n    items={[\n      { name: 'home', label: () => 'Home', href: '/' },\n      { name: 'products', label: () => 'Products', href: '/products' },\n      { name: 'widgets', label: () => 'Widgets', href: '/products/widgets' },\n    ]}\n  />\n);",
+          "template": [
+            "const DarkMode = () => (\n  <Breadcrumb",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[\n      { name: 'home', label: () => 'Home', href: '/' },\n      { name: 'products', label: () => 'Products', href: '/products' },\n      { name: 'widgets', label: () => 'Widgets', href: '/products/widgets' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

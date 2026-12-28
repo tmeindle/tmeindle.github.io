@@ -1,0 +1,554 @@
+{
+  "components": {
+    "components-accordion": {
+      "id": "components-accordion",
+      "path": "./src/components/Accordion/stories/Accordion.stories.tsx",
+      "name": "Accordion",
+      "description": "Styled accordion component.\n\nWraps `BaseAccordion` with variant and size styles. Each header automatically\nincludes a chevron indicator that rotates on expand.",
+      "jsDocTags": {
+        "example": [
+          "```tsx\n<Accordion\n  variant=\"bordered\"\n  items={[\n    { name: 'faq1', header: () => 'What is an accordion?', children: () => <p>A vertically stacked set of expandable sections.</p> },\n    { name: 'faq2', header: () => 'How does it work?', children: () => <p>Click a header to reveal its content.</p> },\n  ]}\n/>\n```"
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "Accordion",
+        "exportName": "Accordion",
+        "filePath": "src/components/Accordion/Accordion.tsx",
+        "props": {
+          "variant": {
+            "name": "variant",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"default\" | \"bordered\"",
+              "value": [
+                {
+                  "value": "\"default\""
+                },
+                {
+                  "value": "\"bordered\""
+                }
+              ]
+            },
+            "description": "Visual variant.\n- `'default'` — no border/background.\n- `'bordered'` — boxed with border and border-radius.",
+            "defaultValue": {
+              "value": "'default'"
+            },
+            "parent": {
+              "name": "AccordionProps",
+              "fileName": "src/components/Accordion/Accordion.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AccordionProps",
+                "fileName": "src/components/Accordion/Accordion.tsx"
+              }
+            ]
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"sm\" | \"md\" | \"lg\"",
+              "value": [
+                {
+                  "value": "\"sm\""
+                },
+                {
+                  "value": "\"md\""
+                },
+                {
+                  "value": "\"lg\""
+                }
+              ]
+            },
+            "description": "Size — controls header and panel spacing and type size through ui-theme tokens.",
+            "defaultValue": {
+              "value": "'md'"
+            },
+            "parent": {
+              "name": "AccordionProps",
+              "fileName": "src/components/Accordion/Accordion.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AccordionProps",
+                "fileName": "src/components/Accordion/Accordion.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS class applied to the outer wrapper.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AccordionProps",
+              "fileName": "src/components/Accordion/Accordion.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AccordionProps",
+                "fileName": "src/components/Accordion/Accordion.tsx"
+              }
+            ]
+          },
+          "items": {
+            "name": "items",
+            "required": true,
+            "type": {
+              "name": "AccordionItemConfig[]",
+              "element": {
+                "name": "AccordionItemConfig"
+              }
+            },
+            "description": "Accordion section configurations.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseAccordionProps",
+              "fileName": "../ui-base/src/components/BaseAccordion/BaseAccordion.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseAccordionProps",
+                "fileName": "../ui-base/src/components/BaseAccordion/BaseAccordion.tsx"
+              }
+            ]
+          },
+          "expandedKeys": {
+            "name": "expandedKeys",
+            "required": false,
+            "type": {
+              "name": "Set<string>"
+            },
+            "description": "Controlled expanded state: set of expanded item keys.\nPair with `onExpandedChange` to propagate updates.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseAccordionProps",
+              "fileName": "../ui-base/src/components/BaseAccordion/BaseAccordion.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseAccordionProps",
+                "fileName": "../ui-base/src/components/BaseAccordion/BaseAccordion.tsx"
+              }
+            ]
+          },
+          "defaultExpandedKeys": {
+            "name": "defaultExpandedKeys",
+            "required": false,
+            "type": {
+              "name": "Set<string>"
+            },
+            "description": "Initial expanded state for uncontrolled usage.",
+            "defaultValue": {
+              "value": "new Set()"
+            },
+            "parent": {
+              "name": "BaseAccordionProps",
+              "fileName": "../ui-base/src/components/BaseAccordion/BaseAccordion.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseAccordionProps",
+                "fileName": "../ui-base/src/components/BaseAccordion/BaseAccordion.tsx"
+              }
+            ]
+          },
+          "onExpandedChange": {
+            "name": "onExpandedChange",
+            "required": false,
+            "type": {
+              "name": "(expandedKeys: Set<string>) => void"
+            },
+            "description": "Called when the expanded state changes.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseAccordionProps",
+              "fileName": "../ui-base/src/components/BaseAccordion/BaseAccordion.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseAccordionProps",
+                "fileName": "../ui-base/src/components/BaseAccordion/BaseAccordion.tsx"
+              }
+            ]
+          },
+          "multiple": {
+            "name": "multiple",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Whether multiple panels can be open simultaneously.\nWhen `false`, opening one panel closes all others.",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "BaseAccordionProps",
+              "fileName": "../ui-base/src/components/BaseAccordion/BaseAccordion.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseAccordionProps",
+                "fileName": "../ui-base/src/components/BaseAccordion/BaseAccordion.tsx"
+              }
+            ]
+          },
+          "headingLevel": {
+            "name": "headingLevel",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "1 | 2 | 3 | 4 | 5 | 6",
+              "value": [
+                {
+                  "value": "1"
+                },
+                {
+                  "value": "2"
+                },
+                {
+                  "value": "3"
+                },
+                {
+                  "value": "4"
+                },
+                {
+                  "value": "5"
+                },
+                {
+                  "value": "6"
+                }
+              ]
+            },
+            "description": "HTML heading level for accordion headers (1–6).",
+            "defaultValue": {
+              "value": "3"
+            },
+            "parent": {
+              "name": "BaseAccordionProps",
+              "fileName": "../ui-base/src/components/BaseAccordion/BaseAccordion.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseAccordionProps",
+                "fileName": "../ui-base/src/components/BaseAccordion/BaseAccordion.tsx"
+              }
+            ]
+          },
+          "id": {
+            "name": "id",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Base `id` used to derive stable IDs:\nItem keys are encoded to keep generated ID references whitespace-free.\n- Header button: `${id}-${encodedName}-accordion-trigger`\n- Panel: `${id}-${encodedName}-accordion-content`\n\nAuto-generated via `useId` when omitted.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseAccordionProps",
+              "fileName": "../ui-base/src/components/BaseAccordion/BaseAccordion.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseAccordionProps",
+                "fileName": "../ui-base/src/components/BaseAccordion/BaseAccordion.tsx"
+              }
+            ]
+          },
+          "aria-label": {
+            "name": "aria-label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Accessible label for the accordion container.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseAccordionProps",
+              "fileName": "../ui-base/src/components/BaseAccordion/BaseAccordion.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseAccordionProps",
+                "fileName": "../ui-base/src/components/BaseAccordion/BaseAccordion.tsx"
+              }
+            ]
+          },
+          "aria-labelledby": {
+            "name": "aria-labelledby",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "ID of element that labels the accordion.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseAccordionProps",
+              "fileName": "../ui-base/src/components/BaseAccordion/BaseAccordion.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseAccordionProps",
+                "fileName": "../ui-base/src/components/BaseAccordion/BaseAccordion.tsx"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLDivElement> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../ui-base/src/utilities/forwardRef/index.ts"
+              }
+            ]
+          },
+          "key": {
+            "name": "key",
+            "required": false,
+            "type": {
+              "name": "Key | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Attributes",
+              "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Attributes",
+                "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "variant": {
+          "name": "variant",
+          "description": "Visual variant.\n- `'default'` — no border/background.\n- `'bordered'` — boxed with border and border-radius.",
+          "type": {
+            "required": false,
+            "raw": "\"default\" | \"bordered\"",
+            "name": "enum",
+            "value": [
+              "default",
+              "bordered"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"default\" | \"bordered\""
+            },
+            "defaultValue": {
+              "summary": "'default'"
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "Size — controls header and panel spacing and type size through ui-theme tokens.",
+          "type": {
+            "required": false,
+            "raw": "\"sm\" | \"md\" | \"lg\"",
+            "name": "enum",
+            "value": [
+              "sm",
+              "md",
+              "lg"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"sm\" | \"md\" | \"lg\""
+            },
+            "defaultValue": {
+              "summary": "'md'"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "CSS class applied to the outer wrapper.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "items": {
+          "name": "items",
+          "description": "Accordion section configurations.",
+          "type": {
+            "required": true,
+            "raw": "AccordionItemConfig[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "AccordionItemConfig"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "AccordionItemConfig[]"
+            }
+          }
+        },
+        "expandedKeys": {
+          "name": "expandedKeys",
+          "description": "Controlled expanded state: set of expanded item keys.\nPair with `onExpandedChange` to propagate updates.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Set<string>"
+          },
+          "table": {
+            "type": {
+              "summary": "Set<string>"
+            }
+          }
+        },
+        "defaultExpandedKeys": {
+          "name": "defaultExpandedKeys",
+          "description": "Initial expanded state for uncontrolled usage.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Set<string>"
+          },
+          "table": {
+            "type": {
+              "summary": "Set<string>"
+            },
+            "defaultValue": {
+              "summary": "new Set()"
+            }
+          }
+        },
+        "onExpandedChange": {
+          "name": "onExpandedChange",
+          "description": "Called when the expanded state changes.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(expandedKeys: Set<string>) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(expandedKeys: Set<string>) => void"
+            }
+          }
+        },
+        "multiple": {
+          "name": "multiple",
+          "description": "Whether multiple panels can be open simultaneously.\nWhen `false`, opening one panel closes all others.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "headingLevel": {
+          "name": "headingLevel",
+          "description": "HTML heading level for accordion headers (1–6).",
+          "type": {
+            "required": false,
+            "raw": "1 | 2 | 3 | 4 | 5 | 6",
+            "name": "enum",
+            "value": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "1 | 2 | 3 | 4 | 5 | 6"
+            },
+            "defaultValue": {
+              "summary": "3"
+            }
+          }
+        },
+        "id": {
+          "name": "id",
+          "description": "Base `id` used to derive stable IDs:\nItem keys are encoded to keep generated ID references whitespace-free.\n- Header button: `${id}-${encodedName}-accordion-trigger`\n- Panel: `${id}-${encodedName}-accordion-content`\n\nAuto-generated via `useId` when omitted.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-label": {
+          "name": "aria-label",
+          "description": "Accessible label for the accordion container.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-labelledby": {
+          "name": "aria-labelledby",
+          "description": "ID of element that labels the accordion.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "ref": {
+          "name": "ref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLDivElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLDivElement> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

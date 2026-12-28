@@ -1,0 +1,1922 @@
+{
+  "components": {
+    "components-treegrid": {
+      "id": "components-treegrid",
+      "path": "./src/components/TreeGrid/stories/TreeGrid.stories.tsx",
+      "name": "TreeGrid",
+      "description": "Pre-styled accessible treegrid built on `BaseTreeGrid`.\n\nAdds design-system tokens for header, row, cell, focus ring, indentation,\nand toggle indicator styling via CSS module classes. Renders the same ARIA\nstructure as `BaseTreeGrid`.\n\nAll `BaseTreeGridProps` (columns, rows, expandedRows, strategy, etc.) are\nforwarded unchanged.\n\nWhen you need full styling control use `BaseTreeGrid` directly.",
+      "jsDocTags": {
+        "example": [
+          "```tsx\nimport { TreeGrid, treeGridCell, treeGridColumn, treeGridRow, rowSelectionStrategy } from 'ui-components/TreeGrid';\n\nconst columns = [\n  treeGridColumn({ key: 'name', header: () => 'Name', width: 250 }),\n  treeGridColumn({ key: 'size', header: () => 'Size', width: 100 }),\n];\n\nconst rows = [\n  treeGridRow({\n    key: 'docs',\n    cells: [\n      treeGridCell({ columnKey: 'name', content: () => 'Documents' }),\n      treeGridCell({ columnKey: 'size', content: () => '—' }),\n    ],\n    children: [\n      treeGridRow({\n        key: 'report',\n        cells: [\n          treeGridCell({ columnKey: 'name', content: () => 'Report.docx' }),\n          treeGridCell({ columnKey: 'size', content: () => '2.4 MB' }),\n        ],\n      }),\n    ],\n  }),\n];\n\nexport function FileBrowser() {\n  return <TreeGrid columns={columns} rows={rows} strategy={rowSelectionStrategy()} aria-label=\"File browser\" />;\n}\n```"
+        ],
+        "see": [
+          "ADR 0001 — TreeGrid"
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "TreeGrid",
+        "exportName": "TreeGrid",
+        "filePath": "src/components/TreeGrid/TreeGrid.tsx",
+        "props": {
+          "loading": {
+            "name": "loading",
+            "required": false,
+            "type": {
+              "name": "CollectionLoadingOptions | undefined"
+            },
+            "description": "Application-owned initial, refresh, or append loading operation.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTreeGridProps",
+              "fileName": "../ui-base/src/components/BaseTreeGrid/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseTreeGridProps",
+                "fileName": "../ui-base/src/components/BaseTreeGrid/types.ts"
+              }
+            ]
+          },
+          "skeleton": {
+            "name": "skeleton",
+            "required": false,
+            "type": {
+              "name": "CollectionSkeleton"
+            },
+            "description": "Decorative content only; the owner supplies a noninteractive placeholder host.",
+            "defaultValue": {
+              "value": "renderDefaultSkeleton"
+            },
+            "parent": {
+              "name": "BaseTreeGridProps",
+              "fileName": "../ui-base/src/components/BaseTreeGrid/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseTreeGridProps",
+                "fileName": "../ui-base/src/components/BaseTreeGrid/types.ts"
+              }
+            ]
+          },
+          "virtualization": {
+            "name": "virtualization",
+            "required": false,
+            "type": {
+              "name": "VirtualCollectionOptions"
+            },
+            "description": "Measured vertical row windowing of supplied records.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTreeGridProps",
+              "fileName": "../ui-base/src/components/BaseTreeGrid/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseTreeGridProps",
+                "fileName": "../ui-base/src/components/BaseTreeGrid/types.ts"
+              }
+            ]
+          },
+          "columnVirtualization": {
+            "name": "columnVirtualization",
+            "required": false,
+            "type": {
+              "name": "ColumnVirtualization"
+            },
+            "description": "Window unpinned leaves independently of row virtualization.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTreeGridProps",
+              "fileName": "../ui-base/src/components/BaseTreeGrid/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseTreeGridProps",
+                "fileName": "../ui-base/src/components/BaseTreeGrid/types.ts"
+              }
+            ]
+          },
+          "initialColumnVisibility": {
+            "name": "initialColumnVisibility",
+            "required": false,
+            "type": {
+              "name": "Readonly<Record<string, boolean>>"
+            },
+            "description": "Initial visibility by leaf key. Only false hides a column.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTreeGridProps",
+              "fileName": "../ui-base/src/components/BaseTreeGrid/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseTreeGridProps",
+                "fileName": "../ui-base/src/components/BaseTreeGrid/types.ts"
+              }
+            ]
+          },
+          "columnVisibility": {
+            "name": "columnVisibility",
+            "required": false,
+            "type": {
+              "name": "Readonly<Record<string, boolean>>"
+            },
+            "description": "Controlled visibility. Hidden leaves retain their sizing, order and pinning.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTreeGridProps",
+              "fileName": "../ui-base/src/components/BaseTreeGrid/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseTreeGridProps",
+                "fileName": "../ui-base/src/components/BaseTreeGrid/types.ts"
+              }
+            ]
+          },
+          "onColumnVisibilityChange": {
+            "name": "onColumnVisibilityChange",
+            "required": false,
+            "type": {
+              "name": "(visibility: Readonly<Record<string, boolean>>) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTreeGridProps",
+              "fileName": "../ui-base/src/components/BaseTreeGrid/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseTreeGridProps",
+                "fileName": "../ui-base/src/components/BaseTreeGrid/types.ts"
+              }
+            ]
+          },
+          "sorting": {
+            "name": "sorting",
+            "required": false,
+            "type": {
+              "name": "ActiveSorting",
+              "element": {
+                "name": "SortingEntry"
+              }
+            },
+            "description": "Consumer-owned metadata. The application supplies the resulting rows.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTreeGridProps",
+              "fileName": "../ui-base/src/components/BaseTreeGrid/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseTreeGridProps",
+                "fileName": "../ui-base/src/components/BaseTreeGrid/types.ts"
+              }
+            ]
+          },
+          "grouping": {
+            "name": "grouping",
+            "required": false,
+            "type": {
+              "name": "ActiveGrouping",
+              "element": {
+                "name": "string"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTreeGridProps",
+              "fileName": "../ui-base/src/components/BaseTreeGrid/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseTreeGridProps",
+                "fileName": "../ui-base/src/components/BaseTreeGrid/types.ts"
+              }
+            ]
+          },
+          "filters": {
+            "name": "filters",
+            "required": false,
+            "type": {
+              "name": "ActiveFilters",
+              "element": {
+                "name": "FilterEntry"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTreeGridProps",
+              "fileName": "../ui-base/src/components/BaseTreeGrid/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseTreeGridProps",
+                "fileName": "../ui-base/src/components/BaseTreeGrid/types.ts"
+              }
+            ]
+          },
+          "selectedRows": {
+            "name": "selectedRows",
+            "required": false,
+            "type": {
+              "name": "Set<string | number>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTreeGridProps",
+              "fileName": "../ui-base/src/components/BaseTreeGrid/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseTreeGridProps",
+                "fileName": "../ui-base/src/components/BaseTreeGrid/types.ts"
+              }
+            ]
+          },
+          "defaultSelectedRows": {
+            "name": "defaultSelectedRows",
+            "required": false,
+            "type": {
+              "name": "Set<string | number>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTreeGridProps",
+              "fileName": "../ui-base/src/components/BaseTreeGrid/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseTreeGridProps",
+                "fileName": "../ui-base/src/components/BaseTreeGrid/types.ts"
+              }
+            ]
+          },
+          "rows": {
+            "name": "rows",
+            "required": true,
+            "type": {
+              "name": "TreeGridRowModel<TData>[]",
+              "element": {
+                "name": "TreeGridRowModel<TData>"
+              }
+            },
+            "description": "Hierarchical row configurations defining the treegrid body.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTreeGridProps",
+              "fileName": "../ui-base/src/components/BaseTreeGrid/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseTreeGridProps",
+                "fileName": "../ui-base/src/components/BaseTreeGrid/types.ts"
+              }
+            ]
+          },
+          "columns": {
+            "name": "columns",
+            "required": true,
+            "type": {
+              "name": "TreeGridColumn<NoInfer<TData>>[]",
+              "element": {
+                "name": "TreeGridColumn<NoInfer<TData>>"
+              }
+            },
+            "description": "Nested column definitions. Only leaves define body cells, widths and pinning.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTreeGridProps",
+              "fileName": "../ui-base/src/components/BaseTreeGrid/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseTreeGridProps",
+                "fileName": "../ui-base/src/components/BaseTreeGrid/types.ts"
+              }
+            ]
+          },
+          "aria-label": {
+            "name": "aria-label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Accessible label for the treegrid.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTreeGridProps",
+              "fileName": "../ui-base/src/components/BaseTreeGrid/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseTreeGridProps",
+                "fileName": "../ui-base/src/components/BaseTreeGrid/types.ts"
+              }
+            ]
+          },
+          "aria-labelledby": {
+            "name": "aria-labelledby",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "ID of element that labels the treegrid.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTreeGridProps",
+              "fileName": "../ui-base/src/components/BaseTreeGrid/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseTreeGridProps",
+                "fileName": "../ui-base/src/components/BaseTreeGrid/types.ts"
+              }
+            ]
+          },
+          "aria-rowcount": {
+            "name": "aria-rowcount",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "ARIA row-count override, including all header rows when the total is known.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTreeGridProps",
+              "fileName": "../ui-base/src/components/BaseTreeGrid/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseTreeGridProps",
+                "fileName": "../ui-base/src/components/BaseTreeGrid/types.ts"
+              }
+            ]
+          },
+          "scrollable": {
+            "name": "scrollable",
+            "required": false,
+            "type": {
+              "name": "TreeGridScrollableConfig | undefined"
+            },
+            "description": "Scrollable behavior configuration.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "BaseTreeGridProps",
+              "fileName": "../ui-base/src/components/BaseTreeGrid/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseTreeGridProps",
+                "fileName": "../ui-base/src/components/BaseTreeGrid/types.ts"
+              }
+            ]
+          },
+          "strategy": {
+            "name": "strategy",
+            "required": false,
+            "type": {
+              "name": "TreeGridInteractionStrategy<TData>"
+            },
+            "description": "Custom interaction strategy. Defaults to `defaultTreeGridStrategy`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTreeGridProps",
+              "fileName": "../ui-base/src/components/BaseTreeGrid/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseTreeGridProps",
+                "fileName": "../ui-base/src/components/BaseTreeGrid/types.ts"
+              }
+            ]
+          },
+          "rovingFocus": {
+            "name": "rovingFocus",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Enable roving focus (single tabindex=\"0\").",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "BaseTreeGridProps",
+              "fileName": "../ui-base/src/components/BaseTreeGrid/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseTreeGridProps",
+                "fileName": "../ui-base/src/components/BaseTreeGrid/types.ts"
+              }
+            ]
+          },
+          "onRowActivate": {
+            "name": "onRowActivate",
+            "required": false,
+            "type": {
+              "name": "(rowKey: string | number) => void"
+            },
+            "description": "Called on row activation. Default Enter activates outside expandable tree cells. The selection presets use Enter for selection.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTreeGridProps",
+              "fileName": "../ui-base/src/components/BaseTreeGrid/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseTreeGridProps",
+                "fileName": "../ui-base/src/components/BaseTreeGrid/types.ts"
+              }
+            ]
+          },
+          "onSelectionChange": {
+            "name": "onSelectionChange",
+            "required": false,
+            "type": {
+              "name": "(selectedRows: Set<string | number>) => void"
+            },
+            "description": "Called when selection changes.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTreeGridProps",
+              "fileName": "../ui-base/src/components/BaseTreeGrid/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseTreeGridProps",
+                "fileName": "../ui-base/src/components/BaseTreeGrid/types.ts"
+              }
+            ]
+          },
+          "expandedRows": {
+            "name": "expandedRows",
+            "required": false,
+            "type": {
+              "name": "ReadonlySet<string | number>"
+            },
+            "description": "Controlled expansion state: key → boolean.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTreeGridProps",
+              "fileName": "../ui-base/src/components/BaseTreeGrid/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseTreeGridProps",
+                "fileName": "../ui-base/src/components/BaseTreeGrid/types.ts"
+              }
+            ]
+          },
+          "defaultExpandedRows": {
+            "name": "defaultExpandedRows",
+            "required": false,
+            "type": {
+              "name": "ReadonlySet<string | number>"
+            },
+            "description": "Initial expansion state for uncontrolled usage.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTreeGridProps",
+              "fileName": "../ui-base/src/components/BaseTreeGrid/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseTreeGridProps",
+                "fileName": "../ui-base/src/components/BaseTreeGrid/types.ts"
+              }
+            ]
+          },
+          "onToggleExpand": {
+            "name": "onToggleExpand",
+            "required": false,
+            "type": {
+              "name": "(key: string | number, isExpanded: boolean) => void"
+            },
+            "description": "Called with each expansion proposal; controlled owners accept it by updating expandedRows.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTreeGridProps",
+              "fileName": "../ui-base/src/components/BaseTreeGrid/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseTreeGridProps",
+                "fileName": "../ui-base/src/components/BaseTreeGrid/types.ts"
+              }
+            ]
+          },
+          "initialColumnPinning": {
+            "name": "initialColumnPinning",
+            "required": false,
+            "type": {
+              "name": "ColumnPinning"
+            },
+            "description": "Initial column pinning state (uncontrolled).",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTreeGridProps",
+              "fileName": "../ui-base/src/components/BaseTreeGrid/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseTreeGridProps",
+                "fileName": "../ui-base/src/components/BaseTreeGrid/types.ts"
+              }
+            ]
+          },
+          "columnPinning": {
+            "name": "columnPinning",
+            "required": false,
+            "type": {
+              "name": "ColumnPinning"
+            },
+            "description": "Controlled column pinning state (overrides internal state when provided).",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTreeGridProps",
+              "fileName": "../ui-base/src/components/BaseTreeGrid/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseTreeGridProps",
+                "fileName": "../ui-base/src/components/BaseTreeGrid/types.ts"
+              }
+            ]
+          },
+          "onColumnPinningChange": {
+            "name": "onColumnPinningChange",
+            "required": false,
+            "type": {
+              "name": "(pinning: ColumnPinning) => void"
+            },
+            "description": "Called when a column pin changes via grid UI.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTreeGridProps",
+              "fileName": "../ui-base/src/components/BaseTreeGrid/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseTreeGridProps",
+                "fileName": "../ui-base/src/components/BaseTreeGrid/types.ts"
+              }
+            ]
+          },
+          "initialColumnSizing": {
+            "name": "initialColumnSizing",
+            "required": false,
+            "type": {
+              "name": "ColumnSizing"
+            },
+            "description": "Initial column sizing state (key → width, uncontrolled).",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTreeGridProps",
+              "fileName": "../ui-base/src/components/BaseTreeGrid/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseTreeGridProps",
+                "fileName": "../ui-base/src/components/BaseTreeGrid/types.ts"
+              }
+            ]
+          },
+          "columnSizing": {
+            "name": "columnSizing",
+            "required": false,
+            "type": {
+              "name": "ColumnSizing"
+            },
+            "description": "Controlled column sizing state (overrides internal state when provided).",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTreeGridProps",
+              "fileName": "../ui-base/src/components/BaseTreeGrid/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseTreeGridProps",
+                "fileName": "../ui-base/src/components/BaseTreeGrid/types.ts"
+              }
+            ]
+          },
+          "onColumnSizingChange": {
+            "name": "onColumnSizingChange",
+            "required": false,
+            "type": {
+              "name": "(sizing: ColumnSizing) => void"
+            },
+            "description": "Called when a column is resized via grid UI.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTreeGridProps",
+              "fileName": "../ui-base/src/components/BaseTreeGrid/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseTreeGridProps",
+                "fileName": "../ui-base/src/components/BaseTreeGrid/types.ts"
+              }
+            ]
+          },
+          "initialColumnOrder": {
+            "name": "initialColumnOrder",
+            "required": false,
+            "type": {
+              "name": "ColumnOrder",
+              "element": {
+                "name": "string"
+              }
+            },
+            "description": "Initial priority order of leaf keys. An empty order follows the column tree.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTreeGridProps",
+              "fileName": "../ui-base/src/components/BaseTreeGrid/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseTreeGridProps",
+                "fileName": "../ui-base/src/components/BaseTreeGrid/types.ts"
+              }
+            ]
+          },
+          "columnOrder": {
+            "name": "columnOrder",
+            "required": false,
+            "type": {
+              "name": "ColumnOrder",
+              "element": {
+                "name": "string"
+              }
+            },
+            "description": "Controlled column display order (overrides internal state when provided).",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTreeGridProps",
+              "fileName": "../ui-base/src/components/BaseTreeGrid/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseTreeGridProps",
+                "fileName": "../ui-base/src/components/BaseTreeGrid/types.ts"
+              }
+            ]
+          },
+          "onColumnOrderChange": {
+            "name": "onColumnOrderChange",
+            "required": false,
+            "type": {
+              "name": "(order: ColumnOrder) => void"
+            },
+            "description": "Called when column order changes via grid UI.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTreeGridProps",
+              "fileName": "../ui-base/src/components/BaseTreeGrid/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseTreeGridProps",
+                "fileName": "../ui-base/src/components/BaseTreeGrid/types.ts"
+              }
+            ]
+          },
+          "initialRowPinning": {
+            "name": "initialRowPinning",
+            "required": false,
+            "type": {
+              "name": "RowPinning"
+            },
+            "description": "Initial row pinning state (uncontrolled).",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTreeGridProps",
+              "fileName": "../ui-base/src/components/BaseTreeGrid/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseTreeGridProps",
+                "fileName": "../ui-base/src/components/BaseTreeGrid/types.ts"
+              }
+            ]
+          },
+          "rowPinning": {
+            "name": "rowPinning",
+            "required": false,
+            "type": {
+              "name": "RowPinning"
+            },
+            "description": "Controlled row pinning state (overrides internal state when provided).",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTreeGridProps",
+              "fileName": "../ui-base/src/components/BaseTreeGrid/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseTreeGridProps",
+                "fileName": "../ui-base/src/components/BaseTreeGrid/types.ts"
+              }
+            ]
+          },
+          "onRowPinningChange": {
+            "name": "onRowPinningChange",
+            "required": false,
+            "type": {
+              "name": "(pinning: RowPinning) => void"
+            },
+            "description": "Called when a row pin changes.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTreeGridProps",
+              "fileName": "../ui-base/src/components/BaseTreeGrid/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseTreeGridProps",
+                "fileName": "../ui-base/src/components/BaseTreeGrid/types.ts"
+              }
+            ]
+          },
+          "keepPinnedRows": {
+            "name": "keepPinnedRows",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "When true (default), rows that are in rowPinning state but currently hidden\nbecause their parent is collapsed are still rendered in the pinned sections,\npulled from the full rows tree. When false, only rows visible in the flattened\nlist are shown pinned.\n\nEquivalent to TanStack Table's `keepPinnedRows` option.",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "BaseTreeGridProps",
+              "fileName": "../ui-base/src/components/BaseTreeGrid/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseTreeGridProps",
+                "fileName": "../ui-base/src/components/BaseTreeGrid/types.ts"
+              }
+            ]
+          },
+          "enableRowPinning": {
+            "name": "enableRowPinning",
+            "required": false,
+            "type": {
+              "name": "boolean | ((row: TreeGridRowModel<TData>) => boolean) | undefined"
+            },
+            "description": "Whether row pinning is enabled globally or per-row.\nWhen false, rowPinning state is ignored and no rows appear pinned.\nAs a function, return false for a given row to keep it in the center section\nregardless of rowPinning state.\n\nEquivalent to TanStack Table's `enableRowPinning` option.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTreeGridProps",
+              "fileName": "../ui-base/src/components/BaseTreeGrid/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseTreeGridProps",
+                "fileName": "../ui-base/src/components/BaseTreeGrid/types.ts"
+              }
+            ]
+          },
+          "copyPinnedRows": {
+            "name": "copyPinnedRows",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "When true, pinned rows also appear in the main (center) section at their\nnatural position among unpinned rows — they are duplicated, not moved.\nCopies are presentation-only: native controls become text, password values\nare masked, IDs and form associations are removed, and custom cell elements\nare not mounted. Native audio/video hosts and their complete source/track\nsubtrees are omitted; canonical media stays unchanged. Renderers can return\nstatic text or a poster image when `isDecorativeCopy` is true.\n\nEquivalent to TanStack Table's `copyPinnedRows` / \"Keep Pinned Rows in main\ntable\" option.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "BaseTreeGridProps",
+              "fileName": "../ui-base/src/components/BaseTreeGrid/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseTreeGridProps",
+                "fileName": "../ui-base/src/components/BaseTreeGrid/types.ts"
+              }
+            ]
+          },
+          "initialSorting": {
+            "name": "initialSorting",
+            "required": false,
+            "type": {
+              "name": "ActiveSorting",
+              "element": {
+                "name": "SortingEntry"
+              }
+            },
+            "description": "Initial sorting state.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTreeGridProps",
+              "fileName": "../ui-base/src/components/BaseTreeGrid/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseTreeGridProps",
+                "fileName": "../ui-base/src/components/BaseTreeGrid/types.ts"
+              }
+            ]
+          },
+          "onSortingChange": {
+            "name": "onSortingChange",
+            "required": false,
+            "type": {
+              "name": "(sorting: ActiveSorting) => void"
+            },
+            "description": "Called when sorting changes via grid UI (e.g. header click).",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTreeGridProps",
+              "fileName": "../ui-base/src/components/BaseTreeGrid/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseTreeGridProps",
+                "fileName": "../ui-base/src/components/BaseTreeGrid/types.ts"
+              }
+            ]
+          },
+          "initialGrouping": {
+            "name": "initialGrouping",
+            "required": false,
+            "type": {
+              "name": "ActiveGrouping",
+              "element": {
+                "name": "string"
+              }
+            },
+            "description": "Initial grouping state (column keys).",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTreeGridProps",
+              "fileName": "../ui-base/src/components/BaseTreeGrid/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseTreeGridProps",
+                "fileName": "../ui-base/src/components/BaseTreeGrid/types.ts"
+              }
+            ]
+          },
+          "onGroupingChange": {
+            "name": "onGroupingChange",
+            "required": false,
+            "type": {
+              "name": "(grouping: ActiveGrouping) => void"
+            },
+            "description": "Called when grouping changes via grid UI.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTreeGridProps",
+              "fileName": "../ui-base/src/components/BaseTreeGrid/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseTreeGridProps",
+                "fileName": "../ui-base/src/components/BaseTreeGrid/types.ts"
+              }
+            ]
+          },
+          "initialFilters": {
+            "name": "initialFilters",
+            "required": false,
+            "type": {
+              "name": "ActiveFilters",
+              "element": {
+                "name": "FilterEntry"
+              }
+            },
+            "description": "Initial filter state.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTreeGridProps",
+              "fileName": "../ui-base/src/components/BaseTreeGrid/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseTreeGridProps",
+                "fileName": "../ui-base/src/components/BaseTreeGrid/types.ts"
+              }
+            ]
+          },
+          "onFiltersChange": {
+            "name": "onFiltersChange",
+            "required": false,
+            "type": {
+              "name": "(filters: ActiveFilters) => void"
+            },
+            "description": "Called when filters change via grid UI.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTreeGridProps",
+              "fileName": "../ui-base/src/components/BaseTreeGrid/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseTreeGridProps",
+                "fileName": "../ui-base/src/components/BaseTreeGrid/types.ts"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS class applied to the root treegrid element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTreeGridProps",
+              "fileName": "../ui-base/src/components/BaseTreeGrid/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseTreeGridProps",
+                "fileName": "../ui-base/src/components/BaseTreeGrid/types.ts"
+              }
+            ]
+          },
+          "id": {
+            "name": "id",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "ID applied to the root treegrid element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTreeGridProps",
+              "fileName": "../ui-base/src/components/BaseTreeGrid/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseTreeGridProps",
+                "fileName": "../ui-base/src/components/BaseTreeGrid/types.ts"
+              }
+            ]
+          },
+          "selectedCellRange": {
+            "name": "selectedCellRange",
+            "required": false,
+            "type": {
+              "name": "GridCellRange | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "GridCellSelectionProps",
+              "fileName": "../ui-base/src/internal/grid/useGridSelection.ts"
+            },
+            "declarations": [
+              {
+                "name": "GridCellSelectionProps",
+                "fileName": "../ui-base/src/internal/grid/useGridSelection.ts"
+              }
+            ]
+          },
+          "defaultSelectedCellRange": {
+            "name": "defaultSelectedCellRange",
+            "required": false,
+            "type": {
+              "name": "GridCellRange | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "GridCellSelectionProps",
+              "fileName": "../ui-base/src/internal/grid/useGridSelection.ts"
+            },
+            "declarations": [
+              {
+                "name": "GridCellSelectionProps",
+                "fileName": "../ui-base/src/internal/grid/useGridSelection.ts"
+              }
+            ]
+          },
+          "onCellRangeSelectionChange": {
+            "name": "onCellRangeSelectionChange",
+            "required": false,
+            "type": {
+              "name": "(range: GridCellRange | null) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "GridCellSelectionProps",
+              "fileName": "../ui-base/src/internal/grid/useGridSelection.ts"
+            },
+            "declarations": [
+              {
+                "name": "GridCellSelectionProps",
+                "fileName": "../ui-base/src/internal/grid/useGridSelection.ts"
+              }
+            ]
+          },
+          "selectedCell": {
+            "name": "selectedCell",
+            "required": false,
+            "type": {
+              "name": "GridCellIdentity | null | undefined"
+            },
+            "description": "Single selected cell in the cell selection strategy. Use null to control an empty selection.",
+            "defaultValue": null,
+            "parent": {
+              "name": "GridCellSelectionProps",
+              "fileName": "../ui-base/src/internal/grid/useGridSelection.ts"
+            },
+            "declarations": [
+              {
+                "name": "GridCellSelectionProps",
+                "fileName": "../ui-base/src/internal/grid/useGridSelection.ts"
+              }
+            ]
+          },
+          "defaultSelectedCell": {
+            "name": "defaultSelectedCell",
+            "required": false,
+            "type": {
+              "name": "GridCellIdentity | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "GridCellSelectionProps",
+              "fileName": "../ui-base/src/internal/grid/useGridSelection.ts"
+            },
+            "declarations": [
+              {
+                "name": "GridCellSelectionProps",
+                "fileName": "../ui-base/src/internal/grid/useGridSelection.ts"
+              }
+            ]
+          },
+          "onCellSelectionChange": {
+            "name": "onCellSelectionChange",
+            "required": false,
+            "type": {
+              "name": "(cell: GridCellIdentity | null) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "GridCellSelectionProps",
+              "fileName": "../ui-base/src/internal/grid/useGridSelection.ts"
+            },
+            "declarations": [
+              {
+                "name": "GridCellSelectionProps",
+                "fileName": "../ui-base/src/internal/grid/useGridSelection.ts"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLDivElement> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/TreeGrid/TreeGrid.tsx"
+              }
+            ]
+          }
+        },
+        "typeParams": "TData = unknown"
+      },
+      "argTypes": {
+        "loading": {
+          "name": "loading",
+          "description": "Application-owned initial, refresh, or append loading operation.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CollectionLoadingOptions | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "CollectionLoadingOptions | undefined"
+            }
+          }
+        },
+        "skeleton": {
+          "name": "skeleton",
+          "description": "Decorative content only; the owner supplies a noninteractive placeholder host.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CollectionSkeleton"
+          },
+          "table": {
+            "type": {
+              "summary": "CollectionSkeleton"
+            },
+            "defaultValue": {
+              "summary": "renderDefaultSkeleton"
+            }
+          }
+        },
+        "virtualization": {
+          "name": "virtualization",
+          "description": "Measured vertical row windowing of supplied records.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "VirtualCollectionOptions"
+          },
+          "table": {
+            "type": {
+              "summary": "VirtualCollectionOptions"
+            }
+          }
+        },
+        "columnVirtualization": {
+          "name": "columnVirtualization",
+          "description": "Window unpinned leaves independently of row virtualization.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ColumnVirtualization"
+          },
+          "table": {
+            "type": {
+              "summary": "ColumnVirtualization"
+            }
+          }
+        },
+        "initialColumnVisibility": {
+          "name": "initialColumnVisibility",
+          "description": "Initial visibility by leaf key. Only false hides a column.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Readonly<Record<string, boolean>>"
+          },
+          "table": {
+            "type": {
+              "summary": "Readonly<Record<string, boolean>>"
+            }
+          }
+        },
+        "columnVisibility": {
+          "name": "columnVisibility",
+          "description": "Controlled visibility. Hidden leaves retain their sizing, order and pinning.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Readonly<Record<string, boolean>>"
+          },
+          "table": {
+            "type": {
+              "summary": "Readonly<Record<string, boolean>>"
+            }
+          }
+        },
+        "onColumnVisibilityChange": {
+          "name": "onColumnVisibilityChange",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(visibility: Readonly<Record<string, boolean>>) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(visibility: Readonly<Record<string, boolean>>) => void"
+            }
+          }
+        },
+        "sorting": {
+          "name": "sorting",
+          "description": "Consumer-owned metadata. The application supplies the resulting rows.",
+          "type": {
+            "required": false,
+            "raw": "ActiveSorting",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "SortingEntry"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "ActiveSorting"
+            }
+          }
+        },
+        "grouping": {
+          "name": "grouping",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "ActiveGrouping",
+            "name": "array",
+            "value": {
+              "name": "string"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "ActiveGrouping"
+            }
+          }
+        },
+        "filters": {
+          "name": "filters",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "ActiveFilters",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "FilterEntry"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "ActiveFilters"
+            }
+          }
+        },
+        "selectedRows": {
+          "name": "selectedRows",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Set<string | number>"
+          },
+          "table": {
+            "type": {
+              "summary": "Set<string | number>"
+            }
+          }
+        },
+        "defaultSelectedRows": {
+          "name": "defaultSelectedRows",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Set<string | number>"
+          },
+          "table": {
+            "type": {
+              "summary": "Set<string | number>"
+            }
+          }
+        },
+        "rows": {
+          "name": "rows",
+          "description": "Hierarchical row configurations defining the treegrid body.",
+          "type": {
+            "required": true,
+            "raw": "TreeGridRowModel<TData>[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "TreeGridRowModel<TData>"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "TreeGridRowModel<TData>[]"
+            }
+          }
+        },
+        "columns": {
+          "name": "columns",
+          "description": "Nested column definitions. Only leaves define body cells, widths and pinning.",
+          "type": {
+            "required": true,
+            "raw": "TreeGridColumn<NoInfer<TData>>[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "TreeGridColumn<NoInfer<TData>>"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "TreeGridColumn<NoInfer<TData>>[]"
+            }
+          }
+        },
+        "aria-label": {
+          "name": "aria-label",
+          "description": "Accessible label for the treegrid.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-labelledby": {
+          "name": "aria-labelledby",
+          "description": "ID of element that labels the treegrid.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-rowcount": {
+          "name": "aria-rowcount",
+          "description": "ARIA row-count override, including all header rows when the total is known.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "scrollable": {
+          "name": "scrollable",
+          "description": "Scrollable behavior configuration.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "TreeGridScrollableConfig | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "TreeGridScrollableConfig | undefined"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "strategy": {
+          "name": "strategy",
+          "description": "Custom interaction strategy. Defaults to `defaultTreeGridStrategy`.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "TreeGridInteractionStrategy<TData>"
+          },
+          "table": {
+            "type": {
+              "summary": "TreeGridInteractionStrategy<TData>"
+            }
+          }
+        },
+        "rovingFocus": {
+          "name": "rovingFocus",
+          "description": "Enable roving focus (single tabindex=\"0\").",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "onRowActivate": {
+          "name": "onRowActivate",
+          "description": "Called on row activation. Default Enter activates outside expandable tree cells. The selection presets use Enter for selection.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(rowKey: string | number) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(rowKey: string | number) => void"
+            }
+          }
+        },
+        "onSelectionChange": {
+          "name": "onSelectionChange",
+          "description": "Called when selection changes.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(selectedRows: Set<string | number>) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(selectedRows: Set<string | number>) => void"
+            }
+          }
+        },
+        "expandedRows": {
+          "name": "expandedRows",
+          "description": "Controlled expansion state: key → boolean.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReadonlySet<string | number>"
+          },
+          "table": {
+            "type": {
+              "summary": "ReadonlySet<string | number>"
+            }
+          }
+        },
+        "defaultExpandedRows": {
+          "name": "defaultExpandedRows",
+          "description": "Initial expansion state for uncontrolled usage.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReadonlySet<string | number>"
+          },
+          "table": {
+            "type": {
+              "summary": "ReadonlySet<string | number>"
+            }
+          }
+        },
+        "onToggleExpand": {
+          "name": "onToggleExpand",
+          "description": "Called with each expansion proposal; controlled owners accept it by updating expandedRows.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(key: string | number, isExpanded: boolean) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(key: string | number, isExpanded: boolean) => void"
+            }
+          }
+        },
+        "initialColumnPinning": {
+          "name": "initialColumnPinning",
+          "description": "Initial column pinning state (uncontrolled).",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ColumnPinning"
+          },
+          "table": {
+            "type": {
+              "summary": "ColumnPinning"
+            }
+          }
+        },
+        "columnPinning": {
+          "name": "columnPinning",
+          "description": "Controlled column pinning state (overrides internal state when provided).",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ColumnPinning"
+          },
+          "table": {
+            "type": {
+              "summary": "ColumnPinning"
+            }
+          }
+        },
+        "onColumnPinningChange": {
+          "name": "onColumnPinningChange",
+          "description": "Called when a column pin changes via grid UI.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(pinning: ColumnPinning) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(pinning: ColumnPinning) => void"
+            }
+          }
+        },
+        "initialColumnSizing": {
+          "name": "initialColumnSizing",
+          "description": "Initial column sizing state (key → width, uncontrolled).",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ColumnSizing"
+          },
+          "table": {
+            "type": {
+              "summary": "ColumnSizing"
+            }
+          }
+        },
+        "columnSizing": {
+          "name": "columnSizing",
+          "description": "Controlled column sizing state (overrides internal state when provided).",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ColumnSizing"
+          },
+          "table": {
+            "type": {
+              "summary": "ColumnSizing"
+            }
+          }
+        },
+        "onColumnSizingChange": {
+          "name": "onColumnSizingChange",
+          "description": "Called when a column is resized via grid UI.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(sizing: ColumnSizing) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(sizing: ColumnSizing) => void"
+            }
+          }
+        },
+        "initialColumnOrder": {
+          "name": "initialColumnOrder",
+          "description": "Initial priority order of leaf keys. An empty order follows the column tree.",
+          "type": {
+            "required": false,
+            "raw": "ColumnOrder",
+            "name": "array",
+            "value": {
+              "name": "string"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "ColumnOrder"
+            }
+          }
+        },
+        "columnOrder": {
+          "name": "columnOrder",
+          "description": "Controlled column display order (overrides internal state when provided).",
+          "type": {
+            "required": false,
+            "raw": "ColumnOrder",
+            "name": "array",
+            "value": {
+              "name": "string"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "ColumnOrder"
+            }
+          }
+        },
+        "onColumnOrderChange": {
+          "name": "onColumnOrderChange",
+          "description": "Called when column order changes via grid UI.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(order: ColumnOrder) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(order: ColumnOrder) => void"
+            }
+          }
+        },
+        "initialRowPinning": {
+          "name": "initialRowPinning",
+          "description": "Initial row pinning state (uncontrolled).",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "RowPinning"
+          },
+          "table": {
+            "type": {
+              "summary": "RowPinning"
+            }
+          }
+        },
+        "rowPinning": {
+          "name": "rowPinning",
+          "description": "Controlled row pinning state (overrides internal state when provided).",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "RowPinning"
+          },
+          "table": {
+            "type": {
+              "summary": "RowPinning"
+            }
+          }
+        },
+        "onRowPinningChange": {
+          "name": "onRowPinningChange",
+          "description": "Called when a row pin changes.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(pinning: RowPinning) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(pinning: RowPinning) => void"
+            }
+          }
+        },
+        "keepPinnedRows": {
+          "name": "keepPinnedRows",
+          "description": "When true (default), rows that are in rowPinning state but currently hidden\nbecause their parent is collapsed are still rendered in the pinned sections,\npulled from the full rows tree. When false, only rows visible in the flattened\nlist are shown pinned.\n\nEquivalent to TanStack Table's `keepPinnedRows` option.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "enableRowPinning": {
+          "name": "enableRowPinning",
+          "description": "Whether row pinning is enabled globally or per-row.\nWhen false, rowPinning state is ignored and no rows appear pinned.\nAs a function, return false for a given row to keep it in the center section\nregardless of rowPinning state.\n\nEquivalent to TanStack Table's `enableRowPinning` option.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "boolean | ((row: TreeGridRowModel<TData>) => boolean) | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean | ((row: TreeGridRowModel<TData>) => boolean) | undefined"
+            }
+          }
+        },
+        "copyPinnedRows": {
+          "name": "copyPinnedRows",
+          "description": "When true, pinned rows also appear in the main (center) section at their\nnatural position among unpinned rows — they are duplicated, not moved.\nCopies are presentation-only: native controls become text, password values\nare masked, IDs and form associations are removed, and custom cell elements\nare not mounted. Native audio/video hosts and their complete source/track\nsubtrees are omitted; canonical media stays unchanged. Renderers can return\nstatic text or a poster image when `isDecorativeCopy` is true.\n\nEquivalent to TanStack Table's `copyPinnedRows` / \"Keep Pinned Rows in main\ntable\" option.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "initialSorting": {
+          "name": "initialSorting",
+          "description": "Initial sorting state.",
+          "type": {
+            "required": false,
+            "raw": "ActiveSorting",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "SortingEntry"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "ActiveSorting"
+            }
+          }
+        },
+        "onSortingChange": {
+          "name": "onSortingChange",
+          "description": "Called when sorting changes via grid UI (e.g. header click).",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(sorting: ActiveSorting) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(sorting: ActiveSorting) => void"
+            }
+          }
+        },
+        "initialGrouping": {
+          "name": "initialGrouping",
+          "description": "Initial grouping state (column keys).",
+          "type": {
+            "required": false,
+            "raw": "ActiveGrouping",
+            "name": "array",
+            "value": {
+              "name": "string"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "ActiveGrouping"
+            }
+          }
+        },
+        "onGroupingChange": {
+          "name": "onGroupingChange",
+          "description": "Called when grouping changes via grid UI.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(grouping: ActiveGrouping) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(grouping: ActiveGrouping) => void"
+            }
+          }
+        },
+        "initialFilters": {
+          "name": "initialFilters",
+          "description": "Initial filter state.",
+          "type": {
+            "required": false,
+            "raw": "ActiveFilters",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "FilterEntry"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "ActiveFilters"
+            }
+          }
+        },
+        "onFiltersChange": {
+          "name": "onFiltersChange",
+          "description": "Called when filters change via grid UI.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(filters: ActiveFilters) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(filters: ActiveFilters) => void"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "CSS class applied to the root treegrid element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "id": {
+          "name": "id",
+          "description": "ID applied to the root treegrid element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "selectedCellRange": {
+          "name": "selectedCellRange",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "GridCellRange | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "GridCellRange | null | undefined"
+            }
+          }
+        },
+        "defaultSelectedCellRange": {
+          "name": "defaultSelectedCellRange",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "GridCellRange | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "GridCellRange | null | undefined"
+            }
+          }
+        },
+        "onCellRangeSelectionChange": {
+          "name": "onCellRangeSelectionChange",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(range: GridCellRange | null) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(range: GridCellRange | null) => void"
+            }
+          }
+        },
+        "selectedCell": {
+          "name": "selectedCell",
+          "description": "Single selected cell in the cell selection strategy. Use null to control an empty selection.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "GridCellIdentity | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "GridCellIdentity | null | undefined"
+            }
+          }
+        },
+        "defaultSelectedCell": {
+          "name": "defaultSelectedCell",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "GridCellIdentity | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "GridCellIdentity | null | undefined"
+            }
+          }
+        },
+        "onCellSelectionChange": {
+          "name": "onCellSelectionChange",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(cell: GridCellIdentity | null) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(cell: GridCellIdentity | null) => void"
+            }
+          }
+        },
+        "ref": {
+          "name": "ref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLDivElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLDivElement> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

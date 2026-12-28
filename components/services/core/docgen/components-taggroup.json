@@ -1,0 +1,442 @@
+{
+  "components": {
+    "components-taggroup": {
+      "id": "components-taggroup",
+      "path": "./src/components/TagGroup/stories/TagGroup.stories.tsx",
+      "name": "TagGroup",
+      "description": "Styled tag group wrapping BaseTagGroup.\nManages focus when tags are added or removed.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "TagGroup",
+        "exportName": "TagGroup",
+        "filePath": "src/components/TagGroup/TagGroup.tsx",
+        "props": {
+          "children": {
+            "name": "children",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Selectable children expose `value` and forward selection props. Removal-only children may own their callbacks.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTagGroupCommonProps",
+              "fileName": "../ui-base/src/components/BaseTagGroup/BaseTagGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTagGroupCommonProps",
+                "fileName": "../ui-base/src/components/BaseTagGroup/BaseTagGroup.tsx"
+              }
+            ]
+          },
+          "aria-label": {
+            "name": "aria-label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Accessible label. Selectable groups require this or aria-labelledby.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTagGroupCommonProps",
+              "fileName": "../ui-base/src/components/BaseTagGroup/BaseTagGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTagGroupCommonProps",
+                "fileName": "../ui-base/src/components/BaseTagGroup/BaseTagGroup.tsx"
+              }
+            ]
+          },
+          "aria-labelledby": {
+            "name": "aria-labelledby",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "ID of the labeling element. Selectable groups require this or aria-label.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTagGroupCommonProps",
+              "fileName": "../ui-base/src/components/BaseTagGroup/BaseTagGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTagGroupCommonProps",
+                "fileName": "../ui-base/src/components/BaseTagGroup/BaseTagGroup.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS class applied to the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTagGroupCommonProps",
+              "fileName": "../ui-base/src/components/BaseTagGroup/BaseTagGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTagGroupCommonProps",
+                "fileName": "../ui-base/src/components/BaseTagGroup/BaseTagGroup.tsx"
+              }
+            ]
+          },
+          "id": {
+            "name": "id",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Optional id for the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTagGroupCommonProps",
+              "fileName": "../ui-base/src/components/BaseTagGroup/BaseTagGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTagGroupCommonProps",
+                "fileName": "../ui-base/src/components/BaseTagGroup/BaseTagGroup.tsx"
+              }
+            ]
+          },
+          "selectionMode": {
+            "name": "selectionMode",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"none\" | \"single\" | \"multiple\"",
+              "value": [
+                {
+                  "value": "\"none\""
+                },
+                {
+                  "value": "\"single\""
+                },
+                {
+                  "value": "\"multiple\""
+                }
+              ]
+            },
+            "description": "Whether tags in the group are selectable, and whether multiple can be\nselected at once.",
+            "defaultValue": {
+              "value": "'none'"
+            },
+            "parent": {
+              "name": "BaseTagGroupCommonProps",
+              "fileName": "../ui-base/src/components/BaseTagGroup/BaseTagGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTagGroupCommonProps",
+                "fileName": "../ui-base/src/components/BaseTagGroup/BaseTagGroup.tsx"
+              },
+              {
+                "name": "TypeLiteral",
+                "fileName": "../ui-base/src/components/BaseTagGroup/BaseTagGroup.tsx"
+              }
+            ]
+          },
+          "selectedKeys": {
+            "name": "selectedKeys",
+            "required": false,
+            "type": {
+              "name": "ReadonlySet<string>"
+            },
+            "description": "The controlled set of tag values, including choices temporarily absent\nfrom the collection. Set to an empty Set to clear\nselection. Single mode renders the first supplied key without changing\nthe controlled set.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTagGroupCommonProps",
+              "fileName": "../ui-base/src/components/BaseTagGroup/BaseTagGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTagGroupCommonProps",
+                "fileName": "../ui-base/src/components/BaseTagGroup/BaseTagGroup.tsx"
+              }
+            ]
+          },
+          "defaultSelectedKeys": {
+            "name": "defaultSelectedKeys",
+            "required": false,
+            "type": {
+              "name": "ReadonlySet<string>"
+            },
+            "description": "The initial selected keys when uncontrolled.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTagGroupCommonProps",
+              "fileName": "../ui-base/src/components/BaseTagGroup/BaseTagGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTagGroupCommonProps",
+                "fileName": "../ui-base/src/components/BaseTagGroup/BaseTagGroup.tsx"
+              }
+            ]
+          },
+          "onSelectionChange": {
+            "name": "onSelectionChange",
+            "required": false,
+            "type": {
+              "name": "(selectedKeys: Set<string>) => void"
+            },
+            "description": "Callback fired whenever the selection changes. Receives the new full\nset of selected keys.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTagGroupCommonProps",
+              "fileName": "../ui-base/src/components/BaseTagGroup/BaseTagGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTagGroupCommonProps",
+                "fileName": "../ui-base/src/components/BaseTagGroup/BaseTagGroup.tsx"
+              }
+            ]
+          },
+          "gap": {
+            "name": "gap",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"sm\" | \"md\" | \"lg\"",
+              "value": [
+                {
+                  "value": "\"sm\""
+                },
+                {
+                  "value": "\"md\""
+                },
+                {
+                  "value": "\"lg\""
+                }
+              ]
+            },
+            "description": "Visual gap between tags.",
+            "defaultValue": {
+              "value": "'md'"
+            },
+            "parent": {
+              "name": "TagGroupProps",
+              "fileName": "src/components/TagGroup/TagGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/TagGroup/TagGroup.tsx"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLDivElement> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../ui-base/src/utilities/forwardRef/index.ts"
+              }
+            ]
+          },
+          "key": {
+            "name": "key",
+            "required": false,
+            "type": {
+              "name": "Key | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Attributes",
+              "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Attributes",
+                "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "children": {
+          "name": "children",
+          "description": "Selectable children expose `value` and forward selection props. Removal-only children may own their callbacks.",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "aria-label": {
+          "name": "aria-label",
+          "description": "Accessible label. Selectable groups require this or aria-labelledby.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-labelledby": {
+          "name": "aria-labelledby",
+          "description": "ID of the labeling element. Selectable groups require this or aria-label.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "CSS class applied to the root element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "id": {
+          "name": "id",
+          "description": "Optional id for the root element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "selectionMode": {
+          "name": "selectionMode",
+          "description": "Whether tags in the group are selectable, and whether multiple can be\nselected at once.",
+          "type": {
+            "required": false,
+            "raw": "\"none\" | \"single\" | \"multiple\"",
+            "name": "enum",
+            "value": [
+              "none",
+              "single",
+              "multiple"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"none\" | \"single\" | \"multiple\""
+            },
+            "defaultValue": {
+              "summary": "'none'"
+            }
+          }
+        },
+        "selectedKeys": {
+          "name": "selectedKeys",
+          "description": "The controlled set of tag values, including choices temporarily absent\nfrom the collection. Set to an empty Set to clear\nselection. Single mode renders the first supplied key without changing\nthe controlled set.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReadonlySet<string>"
+          },
+          "table": {
+            "type": {
+              "summary": "ReadonlySet<string>"
+            }
+          }
+        },
+        "defaultSelectedKeys": {
+          "name": "defaultSelectedKeys",
+          "description": "The initial selected keys when uncontrolled.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReadonlySet<string>"
+          },
+          "table": {
+            "type": {
+              "summary": "ReadonlySet<string>"
+            }
+          }
+        },
+        "onSelectionChange": {
+          "name": "onSelectionChange",
+          "description": "Callback fired whenever the selection changes. Receives the new full\nset of selected keys.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(selectedKeys: Set<string>) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(selectedKeys: Set<string>) => void"
+            }
+          }
+        },
+        "gap": {
+          "name": "gap",
+          "description": "Visual gap between tags.",
+          "type": {
+            "required": false,
+            "raw": "\"sm\" | \"md\" | \"lg\"",
+            "name": "enum",
+            "value": [
+              "sm",
+              "md",
+              "lg"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"sm\" | \"md\" | \"lg\""
+            },
+            "defaultValue": {
+              "summary": "'md'"
+            }
+          }
+        },
+        "ref": {
+          "name": "ref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLDivElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLDivElement> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

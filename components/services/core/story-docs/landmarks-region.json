@@ -1,0 +1,123 @@
+{
+  "components": {
+    "landmarks-region": {
+      "id": "landmarks-region",
+      "name": "Region",
+      "path": "./src/landmarks/Region/stories/Region.stories.tsx",
+      "import": "import { Example, ExampleGrid, FlexLayout, Region } from 'ui-components';",
+      "stories": {
+        "landmarks-region--showcase": {
+          "id": "landmarks-region--showcase",
+          "name": "Card and flush regions",
+          "snippet": "const Showcase = () => (\n  <ExampleGrid>\n    <Example title=\"Card region\">\n      <Region label=\"Delivery status\" variant=\"card\">\n        <h4>Delivery status</h4>\n        <p>Two orders are ready to ship.</p>\n      </Region>\n    </Example>\n    <Example title=\"Flush region\">\n      <Region label=\"Carrier updates\" variant=\"flush\">\n        <h4>Carrier updates</h4>\n        <p>Pickup is confirmed for Thursday.</p>\n      </Region>\n    </Example>\n  </ExampleGrid>\n);",
+          "template": [
+            "const Showcase = () => (\n  <ExampleGrid>\n    <Example title=\"Card region\">\n      <Region label=\"Delivery status\" variant=\"card\">\n        <h4>Delivery status</h4>\n        <p>Two orders are ready to ship.</p>\n      </Region>\n    </Example>\n    <Example title=\"Flush region\">\n      <Region label=\"Carrier updates\" variant=\"flush\">\n        <h4>Carrier updates</h4>\n        <p>Pickup is confirmed for Thursday.</p>\n      </Region>\n    </Example>\n  </ExampleGrid>\n);"
+          ]
+        },
+        "landmarks-region--default": {
+          "id": "landmarks-region--default",
+          "name": "Default",
+          "snippet": "const Default = () => <Region label=\"Quick stats\">\n  <FlexLayout gap=\"md\">\n    <div style={{ textAlign: 'center' }}>\n      <div style={{ fontSize: '2rem', fontWeight: 700 }}>1,234</div>\n      <div style={{ color: 'var(--ui-color-text-secondary)' }}>Users</div>\n    </div>\n    <div style={{ textAlign: 'center' }}>\n      <div style={{ fontSize: '2rem', fontWeight: 700 }}>$56k</div>\n      <div style={{ color: 'var(--ui-color-text-secondary)' }}>Revenue</div>\n    </div>\n    <div style={{ textAlign: 'center' }}>\n      <div style={{ fontSize: '2rem', fontWeight: 700 }}>89%</div>\n      <div style={{ color: 'var(--ui-color-text-secondary)' }}>Satisfaction</div>\n    </div>\n  </FlexLayout>\n</Region>;",
+          "template": [
+            "const Default = () => <Region",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Quick stats\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">\n  <FlexLayout gap=\"md\">\n    <div style={{ textAlign: 'center' }}>\n      <div style={{ fontSize: '2rem', fontWeight: 700 }}>1,234</div>\n      <div style={{ color: 'var(--ui-color-text-secondary)' }}>Users</div>\n    </div>\n    <div style={{ textAlign: 'center' }}>\n      <div style={{ fontSize: '2rem', fontWeight: 700 }}>$56k</div>\n      <div style={{ color: 'var(--ui-color-text-secondary)' }}>Revenue</div>\n    </div>\n    <div style={{ textAlign: 'center' }}>\n      <div style={{ fontSize: '2rem', fontWeight: 700 }}>89%</div>\n      <div style={{ color: 'var(--ui-color-text-secondary)' }}>Satisfaction</div>\n    </div>\n  </FlexLayout>\n</Region>;"
+          ]
+        },
+        "landmarks-region--with-heading": {
+          "id": "landmarks-region--with-heading",
+          "name": "With Heading (labelledBy)",
+          "snippet": "const WithHeading = () => (\n  <Region labelledBy=\"featured-heading\">\n    <h2 id=\"featured-heading\" style={{ margin: '0 0 16px' }}>\n      Featured Products\n    </h2>\n    <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '16px' }}>\n      <div\n        style={{\n          padding: '16px',\n          background: '#f5f5f5',\n          color: '#111827',\n          colorScheme: 'light',\n          borderRadius: '4px',\n        }}\n      >\n        Product 1\n      </div>\n      <div\n        style={{\n          padding: '16px',\n          background: '#f5f5f5',\n          color: '#111827',\n          colorScheme: 'light',\n          borderRadius: '4px',\n        }}\n      >\n        Product 2\n      </div>\n      <div\n        style={{\n          padding: '16px',\n          background: '#f5f5f5',\n          color: '#111827',\n          colorScheme: 'light',\n          borderRadius: '4px',\n        }}\n      >\n        Product 3\n      </div>\n    </div>\n  </Region>\n);",
+          "template": [
+            "const WithHeading = () => (\n  <Region labelledBy=\"featured-heading\">\n    <h2 id=\"featured-heading\" style={{ margin: '0 0 16px' }}>\n      Featured Products\n    </h2>\n    <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '16px' }}>\n      <div\n        style={{\n          padding: '16px',\n          background: '#f5f5f5',\n          color: '#111827',\n          colorScheme: 'light',\n          borderRadius: '4px',\n        }}\n      >\n        Product 1\n      </div>\n      <div\n        style={{\n          padding: '16px',\n          background: '#f5f5f5',\n          color: '#111827',\n          colorScheme: 'light',\n          borderRadius: '4px',\n        }}\n      >\n        Product 2\n      </div>\n      <div\n        style={{\n          padding: '16px',\n          background: '#f5f5f5',\n          color: '#111827',\n          colorScheme: 'light',\n          borderRadius: '4px',\n        }}\n      >\n        Product 3\n      </div>\n    </div>\n  </Region>\n);"
+          ]
+        },
+        "landmarks-region--flush": {
+          "id": "landmarks-region--flush",
+          "name": "Flush",
+          "snippet": "const Flush = () => <div style={{ padding: '24px' }}>\n  <Region label=\"Content section\" variant=\"flush\">\n    <h2 style={{ margin: '0 0 16px' }}>Section Title</h2>\n    <p>\n      This region has no visual styling (flush variant) but still provides semantic landmark navigation for\n      assistive technologies.\n    </p>\n  </Region>\n</div>;",
+          "template": [
+            "const Flush = () => <div style={{ padding: '24px' }}>\n  <Region",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Content section\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"flush\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "variant",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">\n    <h2 style={{ margin: '0 0 16px' }}>Section Title</h2>\n    <p>\n      This region has no visual styling (flush variant) but still provides semantic landmark navigation for\n      assistive technologies.\n    </p>\n  </Region>\n</div>;"
+          ]
+        },
+        "landmarks-region--multiple-regions": {
+          "id": "landmarks-region--multiple-regions",
+          "name": "Multiple Regions",
+          "snippet": "const MultipleRegions = () => (\n  <FlexLayout direction=\"column\" gap=\"xl\">\n    <Region label=\"Statistics\">\n      <h3 style={{ margin: '0 0 12px' }}>Statistics</h3>\n      <p>Key metrics and data visualizations.</p>\n    </Region>\n\n    <Region label=\"Recent activity\">\n      <h3 style={{ margin: '0 0 12px' }}>Recent Activity</h3>\n      <ul style={{ margin: 0, paddingLeft: '20px' }}>\n        <li>User signed up</li>\n        <li>Order completed</li>\n        <li>Review submitted</li>\n      </ul>\n    </Region>\n\n    <Region label=\"Notifications\">\n      <h3 style={{ margin: '0 0 12px' }}>Notifications</h3>\n      <p>You have 3 unread messages.</p>\n    </Region>\n  </FlexLayout>\n);",
+          "template": [
+            "const MultipleRegions = () => (\n  <FlexLayout direction=\"column\" gap=\"xl\">\n    <Region label=\"Statistics\">\n      <h3 style={{ margin: '0 0 12px' }}>Statistics</h3>\n      <p>Key metrics and data visualizations.</p>\n    </Region>\n\n    <Region label=\"Recent activity\">\n      <h3 style={{ margin: '0 0 12px' }}>Recent Activity</h3>\n      <ul style={{ margin: 0, paddingLeft: '20px' }}>\n        <li>User signed up</li>\n        <li>Order completed</li>\n        <li>Review submitted</li>\n      </ul>\n    </Region>\n\n    <Region label=\"Notifications\">\n      <h3 style={{ margin: '0 0 12px' }}>Notifications</h3>\n      <p>You have 3 unread messages.</p>\n    </Region>\n  </FlexLayout>\n);"
+          ]
+        },
+        "landmarks-region--custom-styled": {
+          "id": "landmarks-region--custom-styled",
+          "name": "Custom Styled",
+          "snippet": "const CustomStyled = () => <Region\n  label=\"Highlighted section\"\n  style={{\n    '--landmark-region-bg': '#e3f2fd',\n    color: '#111827',\n    '--landmark-region-border': '2px solid #2196f3',\n    '--landmark-region-border-radius': '16px',\n    '--landmark-region-padding': '24px',\n  }}\n>\n  <h3 style={{ margin: '0 0 12px', color: '#1565c0' }}>Important Notice</h3>\n  <p style={{ margin: 0 }}>This region has custom styling via CSS custom properties.</p>\n</Region>;",
+          "template": [
+            "const CustomStyled = () => <Region",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n  label=\"Highlighted section\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "style",
+                "label",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n  style={{\n    '--landmark-region-bg': '#e3f2fd',\n    color: '#111827',\n    '--landmark-region-border': '2px solid #2196f3',\n    '--landmark-region-border-radius': '16px',\n    '--landmark-region-padding': '24px',\n  }}\n>\n  <h3 style={{ margin: '0 0 12px', color: '#1565c0' }}>Important Notice</h3>\n  <p style={{ margin: 0 }}>This region has custom styling via CSS custom properties.</p>\n</Region>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

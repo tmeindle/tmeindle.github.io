@@ -1,0 +1,378 @@
+{
+  "components": {
+    "components-checkbox": {
+      "id": "components-checkbox",
+      "name": "Checkbox",
+      "path": "./src/components/Checkbox/stories/Checkbox.stories.tsx",
+      "import": "import { Checkbox, ExampleMatrix, FlexLayout, FormField } from 'ui-components';",
+      "stories": {
+        "components-checkbox--showcase": {
+          "id": "components-checkbox--showcase",
+          "name": "States and sizes",
+          "snippet": "const Showcase = () => (\n  <ExampleMatrix\n    label=\"Checkbox comparison\"\n    rowHeading=\"State\"\n    rows={['unchecked', 'checked', 'mixed', 'disabled'] as const}\n    columns={sizes}\n    cell={(state, size) =>\n      state === 'mixed' ? (\n        <InteractiveCheckbox size={size} checked=\"indeterminate\" aria-label=\"Some orders selected\" />\n      ) : (\n        <CheckboxField\n          size={size}\n          defaultChecked={state === 'checked'}\n          disabled={state === 'disabled'}\n          aria-label=\"Select orders\"\n        />\n      )\n    }\n  />\n);",
+          "template": [
+            "const Showcase = () => (\n  <ExampleMatrix\n    label=\"Checkbox comparison\"\n    rowHeading=\"State\"\n    rows={['unchecked', 'checked', 'mixed', 'disabled'] as const}\n    columns={sizes}\n    cell={(state, size) =>\n      state === 'mixed' ? (\n        <InteractiveCheckbox size={size} checked=\"indeterminate\" aria-label=\"Some orders selected\" />\n      ) : (\n        <CheckboxField\n          size={size}\n          defaultChecked={state === 'checked'}\n          disabled={state === 'disabled'}\n          aria-label=\"Select orders\"\n        />\n      )\n    }\n  />\n);"
+          ]
+        },
+        "components-checkbox--default": {
+          "id": "components-checkbox--default",
+          "name": "Default",
+          "snippet": "const Default = () => <CheckboxField aria-label=\"Accept terms and conditions\" />;",
+          "template": [
+            "const Default = () => <CheckboxField",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Accept terms and conditions\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-checkbox--checked": {
+          "id": "components-checkbox--checked",
+          "name": "Checked",
+          "snippet": "const Checked = () => <CheckboxField aria-label=\"Accepted\" defaultChecked />;",
+          "template": [
+            "const Checked = () => <CheckboxField",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Accepted\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultChecked",
+              "text": " defaultChecked",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "defaultChecked"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-checkbox--indeterminate": {
+          "id": "components-checkbox--indeterminate",
+          "name": "Indeterminate",
+          "snippet": "const Indeterminate = () => <InteractiveCheckbox\n  aria-label=\"Select all (partial)\"\n  checked=\"indeterminate\"\n/>;",
+          "template": [
+            "const Indeterminate = () => <InteractiveCheckbox",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Select all (partial)\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "checked",
+              "text": "\n  checked=\"indeterminate\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "checked"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "components-checkbox--disabled": {
+          "id": "components-checkbox--disabled",
+          "name": "Disabled",
+          "snippet": "const Disabled = () => <CheckboxField\n  aria-label=\"Unavailable option\"\n  disabled\n/>;",
+          "template": [
+            "const Disabled = () => <CheckboxField",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Unavailable option\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n  disabled",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "disabled"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "components-checkbox--disabled-checked": {
+          "id": "components-checkbox--disabled-checked",
+          "name": "Disabled (checked)",
+          "snippet": "const DisabledChecked = () => <CheckboxField\n  aria-label=\"Locked selection\"\n  checked\n  disabled\n/>;",
+          "template": [
+            "const DisabledChecked = () => <CheckboxField",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Locked selection\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "checked",
+              "text": "\n  checked",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n  disabled",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "checked",
+                "disabled"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "components-checkbox--small": {
+          "id": "components-checkbox--small",
+          "name": "Small",
+          "snippet": "const Small = () => <CheckboxField aria-label=\"Small checkbox\" size=\"sm\" />;",
+          "template": [
+            "const Small = () => <CheckboxField",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Small checkbox\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"sm\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "size"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-checkbox--medium": {
+          "id": "components-checkbox--medium",
+          "name": "Medium",
+          "snippet": "const Medium = () => <CheckboxField aria-label=\"Medium checkbox\" size=\"md\" />;",
+          "template": [
+            "const Medium = () => <CheckboxField",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Medium checkbox\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"md\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "size"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-checkbox--large": {
+          "id": "components-checkbox--large",
+          "name": "Large",
+          "snippet": "const Large = () => <CheckboxField aria-label=\"Large checkbox\" size=\"lg\" />;",
+          "template": [
+            "const Large = () => <CheckboxField",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Large checkbox\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"lg\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "size"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-checkbox--without-label": {
+          "id": "components-checkbox--without-label",
+          "name": "Without label (aria-label)",
+          "snippet": "const WithoutLabel = () => <Checkbox aria-label=\"Toggle feature\" />;",
+          "template": [
+            "const WithoutLabel = () => <Checkbox",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Toggle feature\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-checkbox--flow-and-tokens": {
+          "id": "components-checkbox--flow-and-tokens",
+          "name": "Flow And Tokens",
+          "snippet": "const FlowAndTokens = () => (\n  <div style={{ display: 'flex', flexWrap: 'wrap', gap: '3rem', padding: '2rem' }}>\n    {(['horizontal-tb', 'vertical-rl', 'vertical-lr'] as const).map((writingMode) => (\n      <section key={writingMode} style={{ writingMode, direction: 'rtl', display: 'flex', gap: '1rem' }}>\n        <CheckboxField defaultChecked aria-label={`${writingMode} checked`} />\n        <InteractiveCheckbox checked=\"indeterminate\" aria-label={`${writingMode} partial`} />\n      </section>\n    ))}\n    <section\n      style={{\n        display: 'grid',\n        gap: '1rem',\n        '--ui-checkbox-md-size': '30px',\n        '--ui-checkbox-border-width': '4px',\n      }}\n    >\n      <CheckboxField defaultChecked aria-label=\"Custom size and border\" />\n      <InteractiveCheckbox checked=\"indeterminate\" aria-label=\"Custom partial selection\" />\n    </section>\n  </div>\n);",
+          "template": [
+            "const FlowAndTokens = () => (\n  <div style={{ display: 'flex', flexWrap: 'wrap', gap: '3rem', padding: '2rem' }}>\n    {(['horizontal-tb', 'vertical-rl', 'vertical-lr'] as const).map((writingMode) => (\n      <section key={writingMode} style={{ writingMode, direction: 'rtl', display: 'flex', gap: '1rem' }}>\n        <CheckboxField defaultChecked aria-label={`${writingMode} checked`} />\n        <InteractiveCheckbox checked=\"indeterminate\" aria-label={`${writingMode} partial`} />\n      </section>\n    ))}\n    <section\n      style={{\n        display: 'grid',\n        gap: '1rem',\n        '--ui-checkbox-md-size': '30px',\n        '--ui-checkbox-border-width': '4px',\n      }}\n    >\n      <CheckboxField defaultChecked aria-label=\"Custom size and border\" />\n      <InteractiveCheckbox checked=\"indeterminate\" aria-label=\"Custom partial selection\" />\n    </section>\n  </div>\n);"
+          ],
+          "description": "Native labels follow the surrounding text flow while state marks stay in their own frame."
+        },
+        "components-checkbox--uncontrolled": {
+          "id": "components-checkbox--uncontrolled",
+          "name": "Uncontrolled",
+          "snippet": "const Uncontrolled = () => (\n  <FlexLayout direction=\"column\" gap=\"xs\">\n    <CheckboxField aria-label=\"Initially unchecked (uncontrolled)\" defaultChecked={false} />\n    <CheckboxField aria-label=\"Initially checked (uncontrolled)\" defaultChecked />\n  </FlexLayout>\n);",
+          "template": [
+            "const Uncontrolled = () => (\n  <FlexLayout direction=\"column\" gap=\"xs\">\n    <CheckboxField aria-label=\"Initially unchecked (uncontrolled)\" defaultChecked={false} />\n    <CheckboxField aria-label=\"Initially checked (uncontrolled)\" defaultChecked />\n  </FlexLayout>\n);"
+          ],
+          "description": "Uncontrolled — no `checked` or `onChange` props.\n`defaultChecked` sets the initial state; interaction works without any handler."
+        },
+        "components-checkbox--light-and-dark-side-by-side": {
+          "id": "components-checkbox--light-and-dark-side-by-side",
+          "name": "Light & Dark (side by side)",
+          "snippet": "const LightAndDarkSideBySide = () => (\n  <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', minHeight: '100vh' }}>\n    <div\n      data-theme=\"light\"\n      style={{\n        display: 'flex',\n        flexDirection: 'column',\n        gap: '0.75rem',\n        padding: '2rem',\n        background: 'var(--ui-color-background)',\n      }}\n    >\n      <p\n        style={{\n          color: 'var(--ui-color-text-secondary)',\n          fontSize: '0.75rem',\n          fontWeight: 600,\n          textTransform: 'uppercase',\n          letterSpacing: '0.05em',\n          margin: 0,\n        }}\n      >\n        Light Mode\n      </p>\n      <CheckboxField aria-label=\"Unchecked\" />\n      <CheckboxField defaultChecked aria-label=\"Checked\" />\n      <InteractiveCheckbox checked=\"indeterminate\" aria-label=\"Indeterminate\" />\n      <CheckboxField disabled aria-label=\"Disabled\" />\n      <CheckboxField checked disabled aria-label=\"Disabled checked\" />\n      <CheckboxField size=\"sm\" aria-label=\"Small\" />\n      <CheckboxField size=\"lg\" aria-label=\"Large\" />\n    </div>\n    <div\n      data-theme=\"dark\"\n      style={{\n        display: 'flex',\n        flexDirection: 'column',\n        gap: '0.75rem',\n        padding: '2rem',\n        background: 'var(--ui-color-background)',\n      }}\n    >\n      <p\n        style={{\n          color: 'var(--ui-color-text-secondary)',\n          fontSize: '0.75rem',\n          fontWeight: 600,\n          textTransform: 'uppercase',\n          letterSpacing: '0.05em',\n          margin: 0,\n        }}\n      >\n        Dark Mode\n      </p>\n      <CheckboxField aria-label=\"Unchecked\" />\n      <CheckboxField defaultChecked aria-label=\"Checked\" />\n      <InteractiveCheckbox checked=\"indeterminate\" aria-label=\"Indeterminate\" />\n      <CheckboxField disabled aria-label=\"Disabled\" />\n      <CheckboxField checked disabled aria-label=\"Disabled checked\" />\n      <CheckboxField size=\"sm\" aria-label=\"Small\" />\n      <CheckboxField size=\"lg\" aria-label=\"Large\" />\n    </div>\n  </div>\n);",
+          "template": [
+            "const LightAndDarkSideBySide = () => (\n  <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', minHeight: '100vh' }}>\n    <div\n      data-theme=\"light\"\n      style={{\n        display: 'flex',\n        flexDirection: 'column',\n        gap: '0.75rem',\n        padding: '2rem',\n        background: 'var(--ui-color-background)',\n      }}\n    >\n      <p\n        style={{\n          color: 'var(--ui-color-text-secondary)',\n          fontSize: '0.75rem',\n          fontWeight: 600,\n          textTransform: 'uppercase',\n          letterSpacing: '0.05em',\n          margin: 0,\n        }}\n      >\n        Light Mode\n      </p>\n      <CheckboxField aria-label=\"Unchecked\" />\n      <CheckboxField defaultChecked aria-label=\"Checked\" />\n      <InteractiveCheckbox checked=\"indeterminate\" aria-label=\"Indeterminate\" />\n      <CheckboxField disabled aria-label=\"Disabled\" />\n      <CheckboxField checked disabled aria-label=\"Disabled checked\" />\n      <CheckboxField size=\"sm\" aria-label=\"Small\" />\n      <CheckboxField size=\"lg\" aria-label=\"Large\" />\n    </div>\n    <div\n      data-theme=\"dark\"\n      style={{\n        display: 'flex',\n        flexDirection: 'column',\n        gap: '0.75rem',\n        padding: '2rem',\n        background: 'var(--ui-color-background)',\n      }}\n    >\n      <p\n        style={{\n          color: 'var(--ui-color-text-secondary)',\n          fontSize: '0.75rem',\n          fontWeight: 600,\n          textTransform: 'uppercase',\n          letterSpacing: '0.05em',\n          margin: 0,\n        }}\n      >\n        Dark Mode\n      </p>\n      <CheckboxField aria-label=\"Unchecked\" />\n      <CheckboxField defaultChecked aria-label=\"Checked\" />\n      <InteractiveCheckbox checked=\"indeterminate\" aria-label=\"Indeterminate\" />\n      <CheckboxField disabled aria-label=\"Disabled\" />\n      <CheckboxField checked disabled aria-label=\"Disabled checked\" />\n      <CheckboxField size=\"sm\" aria-label=\"Small\" />\n      <CheckboxField size=\"lg\" aria-label=\"Large\" />\n    </div>\n  </div>\n);"
+          ]
+        },
+        "components-checkbox--light-mode": {
+          "id": "components-checkbox--light-mode",
+          "name": "Light Mode",
+          "snippet": "const LightMode = () => <CheckboxField aria-label=\"Accept terms and conditions\" />;",
+          "template": [
+            "const LightMode = () => <CheckboxField",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Accept terms and conditions\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-checkbox--dark-mode": {
+          "id": "components-checkbox--dark-mode",
+          "name": "Dark Mode",
+          "snippet": "const DarkMode = () => <CheckboxField aria-label=\"Accept terms and conditions\" />;",
+          "template": [
+            "const DarkMode = () => <CheckboxField",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Accept terms and conditions\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

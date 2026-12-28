@@ -1,0 +1,237 @@
+{
+  "components": {
+    "base-baselink": {
+      "id": "base-baselink",
+      "name": "BaseLink",
+      "path": "./src/components/BaseLink/stories/BaseLink.stories.tsx",
+      "import": "import { BaseLink } from 'ui-base';",
+      "stories": {
+        "base-baselink--default": {
+          "id": "base-baselink--default",
+          "name": "Default",
+          "snippet": "const Default = () => <BaseLink href=\"#example\">Unstyled link</BaseLink>;",
+          "template": [
+            "const Default = () => <BaseLink",
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": " href=\"#example\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "href",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Unstyled link"
+            },
+            "</BaseLink>;"
+          ]
+        },
+        "base-baselink--external": {
+          "id": "base-baselink--external",
+          "name": "External",
+          "snippet": "const External = () => (\n  <BaseLink href=\"https://example.com\" external>\n    External link (opens in new tab)\n  </BaseLink>\n);",
+          "template": [
+            "const External = () => (\n  <BaseLink",
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": " href=\"https://example.com\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "external",
+              "text": " external",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "href",
+                "external",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    External link (opens in new tab)",
+              "space": "\n    "
+            },
+            "\n  </BaseLink>\n);"
+          ]
+        },
+        "base-baselink--disabled": {
+          "id": "base-baselink--disabled",
+          "name": "Disabled",
+          "snippet": "const Disabled = () => (\n  <BaseLink href=\"#disabled\" disabled>\n    Disabled link\n  </BaseLink>\n);",
+          "template": [
+            "const Disabled = () => (\n  <BaseLink",
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": " href=\"#disabled\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "href",
+                "disabled",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Disabled link",
+              "space": "\n    "
+            },
+            "\n  </BaseLink>\n);"
+          ]
+        },
+        "base-baselink--changing-availability": {
+          "id": "base-baselink--changing-availability",
+          "name": "Changing Availability",
+          "snippet": "const ChangingAvailability = () => <ChangingAvailabilityExample href=\"#resource\">Open resource</ChangingAvailabilityExample>;",
+          "template": [
+            "const ChangingAvailability = () => <ChangingAvailabilityExample",
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": " href=\"#resource\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "href",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Open resource"
+            },
+            "</ChangingAvailabilityExample>;"
+          ]
+        },
+        "base-baselink--current-page": {
+          "id": "base-baselink--current-page",
+          "name": "Current page (aria-current)",
+          "snippet": "const CurrentPage = () => (\n  <BaseLink href=\"#current\" aria-current=\"page\">\n    Home\n  </BaseLink>\n);",
+          "template": [
+            "const CurrentPage = () => (\n  <BaseLink",
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": " href=\"#current\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-current",
+              "text": " aria-current=\"page\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "href",
+                "aria-current",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Home",
+              "space": "\n    "
+            },
+            "\n  </BaseLink>\n);"
+          ]
+        },
+        "base-baselink--download": {
+          "id": "base-baselink--download",
+          "name": "Download",
+          "snippet": "const Download = () => (\n  <BaseLink href=\"/report.pdf\" download>\n    Download report\n  </BaseLink>\n);",
+          "template": [
+            "const Download = () => (\n  <BaseLink",
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": " href=\"/report.pdf\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "download",
+              "text": " download",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "href",
+                "download",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Download report",
+              "space": "\n    "
+            },
+            "\n  </BaseLink>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

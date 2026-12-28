@@ -1,0 +1,867 @@
+{
+  "components": {
+    "base-basecolorpicker": {
+      "id": "base-basecolorpicker",
+      "path": "./src/components/BaseColorPicker/stories/BaseColorPicker.stories.tsx",
+      "name": "BaseColorPicker",
+      "description": "Unstyled color-picker primitive.\n\nRenders a custom swatch with a text input for entering hex color values.\nText entry reports raw drafts. Valid blur values and chooser output use `\"#rrggbb\"`.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "BaseColorPicker",
+        "exportName": "BaseColorPicker",
+        "filePath": "src/components/BaseColorPicker/BaseColorPicker.tsx",
+        "props": {
+          "value": {
+            "name": "value",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Controlled text/color value, including incomplete or invalid hex drafts.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseColorPickerProps",
+              "fileName": "src/components/BaseColorPicker/BaseColorPicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseColorPickerProps",
+                "fileName": "src/components/BaseColorPicker/BaseColorPicker.tsx"
+              }
+            ]
+          },
+          "defaultValue": {
+            "name": "defaultValue",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Initial value for uncontrolled mode.",
+            "defaultValue": {
+              "value": "'#000000'"
+            },
+            "parent": {
+              "name": "BaseColorPickerProps",
+              "fileName": "src/components/BaseColorPicker/BaseColorPicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseColorPickerProps",
+                "fileName": "src/components/BaseColorPicker/BaseColorPicker.tsx"
+              }
+            ]
+          },
+          "onChange": {
+            "name": "onChange",
+            "required": false,
+            "type": {
+              "name": "(color: string) => void"
+            },
+            "description": "Receives raw text drafts, normalized valid blur values, and normalized chooser colors.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseColorPickerProps",
+              "fileName": "src/components/BaseColorPicker/BaseColorPicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseColorPickerProps",
+                "fileName": "src/components/BaseColorPicker/BaseColorPicker.tsx"
+              }
+            ]
+          },
+          "disabled": {
+            "name": "disabled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Whether the picker is disabled.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "BaseColorPickerProps",
+              "fileName": "src/components/BaseColorPicker/BaseColorPicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseColorPickerProps",
+                "fileName": "src/components/BaseColorPicker/BaseColorPicker.tsx"
+              }
+            ]
+          },
+          "readOnly": {
+            "name": "readOnly",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Prevents edits while keeping the current color focusable and submittable.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "BaseColorPickerProps",
+              "fileName": "src/components/BaseColorPicker/BaseColorPicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseColorPickerProps",
+                "fileName": "src/components/BaseColorPicker/BaseColorPicker.tsx"
+              }
+            ]
+          },
+          "required": {
+            "name": "required",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Whether the picker is required.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "BaseColorPickerProps",
+              "fileName": "src/components/BaseColorPicker/BaseColorPicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseColorPickerProps",
+                "fileName": "src/components/BaseColorPicker/BaseColorPicker.tsx"
+              }
+            ]
+          },
+          "name": {
+            "name": "name",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Input name attribute.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseColorPickerProps",
+              "fileName": "src/components/BaseColorPicker/BaseColorPicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseColorPickerProps",
+                "fileName": "src/components/BaseColorPicker/BaseColorPicker.tsx"
+              }
+            ]
+          },
+          "form": {
+            "name": "form",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "ID of an external native form that owns the color input.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseColorPickerProps",
+              "fileName": "src/components/BaseColorPicker/BaseColorPicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseColorPickerProps",
+                "fileName": "src/components/BaseColorPicker/BaseColorPicker.tsx"
+              }
+            ]
+          },
+          "formResetRoot": {
+            "name": "formResetRoot",
+            "required": false,
+            "type": {
+              "name": "Document | ShadowRoot | undefined"
+            },
+            "description": "Native tree for resets before first ref attachment in a shadow root or another document.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseColorPickerProps",
+              "fileName": "src/components/BaseColorPicker/BaseColorPicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseColorPickerProps",
+                "fileName": "src/components/BaseColorPicker/BaseColorPicker.tsx"
+              }
+            ]
+          },
+          "id": {
+            "name": "id",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "HTML `id` attribute.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseColorPickerProps",
+              "fileName": "src/components/BaseColorPicker/BaseColorPicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseColorPickerProps",
+                "fileName": "src/components/BaseColorPicker/BaseColorPicker.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS class applied to the root wrapper element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseColorPickerProps",
+              "fileName": "src/components/BaseColorPicker/BaseColorPicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseColorPickerProps",
+                "fileName": "src/components/BaseColorPicker/BaseColorPicker.tsx"
+              }
+            ]
+          },
+          "inputClassName": {
+            "name": "inputClassName",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS class applied to the color swatch element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseColorPickerProps",
+              "fileName": "src/components/BaseColorPicker/BaseColorPicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseColorPickerProps",
+                "fileName": "src/components/BaseColorPicker/BaseColorPicker.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "Inline styles applied to the root wrapper element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseColorPickerProps",
+              "fileName": "src/components/BaseColorPicker/BaseColorPicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseColorPickerProps",
+                "fileName": "src/components/BaseColorPicker/BaseColorPicker.tsx"
+              }
+            ]
+          },
+          "popupPortalTarget": {
+            "name": "popupPortalTarget",
+            "required": false,
+            "type": {
+              "name": "HTMLElement"
+            },
+            "description": "Optional chooser portal target. When omitted, BasePopup uses the anchor's tree scope.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseColorPickerProps",
+              "fileName": "src/components/BaseColorPicker/BaseColorPicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseColorPickerProps",
+                "fileName": "src/components/BaseColorPicker/BaseColorPicker.tsx"
+              }
+            ]
+          },
+          "popupDescription": {
+            "name": "popupDescription",
+            "required": false,
+            "type": {
+              "name": "() => ReactNode"
+            },
+            "description": "Help or validation feedback rendered inside the chooser and describing its dialog.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseColorPickerProps",
+              "fileName": "src/components/BaseColorPicker/BaseColorPicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseColorPickerProps",
+                "fileName": "src/components/BaseColorPicker/BaseColorPicker.tsx"
+              }
+            ]
+          },
+          "aria-label": {
+            "name": "aria-label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Accessible label for the color input.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseColorPickerProps",
+              "fileName": "src/components/BaseColorPicker/BaseColorPicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseColorPickerProps",
+                "fileName": "src/components/BaseColorPicker/BaseColorPicker.tsx"
+              }
+            ]
+          },
+          "aria-labelledby": {
+            "name": "aria-labelledby",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "ID of element labelling the color input.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseColorPickerProps",
+              "fileName": "src/components/BaseColorPicker/BaseColorPicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseColorPickerProps",
+                "fileName": "src/components/BaseColorPicker/BaseColorPicker.tsx"
+              }
+            ]
+          },
+          "aria-describedby": {
+            "name": "aria-describedby",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "ID of element describing the color input.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseColorPickerProps",
+              "fileName": "src/components/BaseColorPicker/BaseColorPicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseColorPickerProps",
+                "fileName": "src/components/BaseColorPicker/BaseColorPicker.tsx"
+              }
+            ]
+          },
+          "aria-invalid": {
+            "name": "aria-invalid",
+            "required": false,
+            "type": {
+              "name": "boolean | \"true\" | \"false\" | \"grammar\" | \"spelling\" | undefined"
+            },
+            "description": "Error state.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseColorPickerProps",
+              "fileName": "src/components/BaseColorPicker/BaseColorPicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseColorPickerProps",
+                "fileName": "src/components/BaseColorPicker/BaseColorPicker.tsx"
+              }
+            ]
+          },
+          "onHoverStart": {
+            "name": "onHoverStart",
+            "required": false,
+            "type": {
+              "name": "(e: HoverEvent) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseColorPickerProps",
+              "fileName": "src/components/BaseColorPicker/BaseColorPicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseColorPickerProps",
+                "fileName": "src/components/BaseColorPicker/BaseColorPicker.tsx"
+              }
+            ]
+          },
+          "onHoverEnd": {
+            "name": "onHoverEnd",
+            "required": false,
+            "type": {
+              "name": "(e: HoverEvent) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseColorPickerProps",
+              "fileName": "src/components/BaseColorPicker/BaseColorPicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseColorPickerProps",
+                "fileName": "src/components/BaseColorPicker/BaseColorPicker.tsx"
+              }
+            ]
+          },
+          "onHoverChange": {
+            "name": "onHoverChange",
+            "required": false,
+            "type": {
+              "name": "(isHovering: boolean) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseColorPickerProps",
+              "fileName": "src/components/BaseColorPicker/BaseColorPicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseColorPickerProps",
+                "fileName": "src/components/BaseColorPicker/BaseColorPicker.tsx"
+              }
+            ]
+          },
+          "onFocusChange": {
+            "name": "onFocusChange",
+            "required": false,
+            "type": {
+              "name": "(isFocused: boolean) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseColorPickerProps",
+              "fileName": "src/components/BaseColorPicker/BaseColorPicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseColorPickerProps",
+                "fileName": "src/components/BaseColorPicker/BaseColorPicker.tsx"
+              }
+            ]
+          },
+          "onFocusVisibleChange": {
+            "name": "onFocusVisibleChange",
+            "required": false,
+            "type": {
+              "name": "(isFocusVisible: boolean) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseColorPickerProps",
+              "fileName": "src/components/BaseColorPicker/BaseColorPicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseColorPickerProps",
+                "fileName": "src/components/BaseColorPicker/BaseColorPicker.tsx"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLDivElement> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/utilities/forwardRef/index.ts"
+              }
+            ]
+          },
+          "key": {
+            "name": "key",
+            "required": false,
+            "type": {
+              "name": "Key | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Attributes",
+              "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Attributes",
+                "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "value": {
+          "name": "value",
+          "description": "Controlled text/color value, including incomplete or invalid hex drafts.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "defaultValue": {
+          "name": "defaultValue",
+          "description": "Initial value for uncontrolled mode.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'#000000'"
+            }
+          }
+        },
+        "onChange": {
+          "name": "onChange",
+          "description": "Receives raw text drafts, normalized valid blur values, and normalized chooser colors.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(color: string) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(color: string) => void"
+            }
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "description": "Whether the picker is disabled.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "readOnly": {
+          "name": "readOnly",
+          "description": "Prevents edits while keeping the current color focusable and submittable.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "required": {
+          "name": "required",
+          "description": "Whether the picker is required.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "name": {
+          "name": "name",
+          "description": "Input name attribute.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "form": {
+          "name": "form",
+          "description": "ID of an external native form that owns the color input.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "formResetRoot": {
+          "name": "formResetRoot",
+          "description": "Native tree for resets before first ref attachment in a shadow root or another document.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Document | ShadowRoot | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Document | ShadowRoot | undefined"
+            }
+          }
+        },
+        "id": {
+          "name": "id",
+          "description": "HTML `id` attribute.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "CSS class applied to the root wrapper element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "inputClassName": {
+          "name": "inputClassName",
+          "description": "CSS class applied to the color swatch element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "Inline styles applied to the root wrapper element.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "popupPortalTarget": {
+          "name": "popupPortalTarget",
+          "description": "Optional chooser portal target. When omitted, BasePopup uses the anchor's tree scope.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "HTMLElement"
+          },
+          "table": {
+            "type": {
+              "summary": "HTMLElement"
+            }
+          }
+        },
+        "popupDescription": {
+          "name": "popupDescription",
+          "description": "Help or validation feedback rendered inside the chooser and describing its dialog.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "() => ReactNode"
+            }
+          }
+        },
+        "aria-label": {
+          "name": "aria-label",
+          "description": "Accessible label for the color input.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-labelledby": {
+          "name": "aria-labelledby",
+          "description": "ID of element labelling the color input.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-describedby": {
+          "name": "aria-describedby",
+          "description": "ID of element describing the color input.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-invalid": {
+          "name": "aria-invalid",
+          "description": "Error state.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "boolean | \"true\" | \"false\" | \"grammar\" | \"spelling\" | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean | \"true\" | \"false\" | \"grammar\" | \"spelling\" | undefined"
+            }
+          }
+        },
+        "onHoverStart": {
+          "name": "onHoverStart",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(e: HoverEvent) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(e: HoverEvent) => void"
+            }
+          }
+        },
+        "onHoverEnd": {
+          "name": "onHoverEnd",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(e: HoverEvent) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(e: HoverEvent) => void"
+            }
+          }
+        },
+        "onHoverChange": {
+          "name": "onHoverChange",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(isHovering: boolean) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(isHovering: boolean) => void"
+            }
+          }
+        },
+        "onFocusChange": {
+          "name": "onFocusChange",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(isFocused: boolean) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(isFocused: boolean) => void"
+            }
+          }
+        },
+        "onFocusVisibleChange": {
+          "name": "onFocusVisibleChange",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(isFocusVisible: boolean) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(isFocusVisible: boolean) => void"
+            }
+          }
+        },
+        "ref": {
+          "name": "ref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLDivElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLDivElement> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

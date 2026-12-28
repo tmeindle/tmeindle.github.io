@@ -1,0 +1,1248 @@
+{
+  "components": {
+    "components-popup": {
+      "id": "components-popup",
+      "path": "./src/components/Popup/stories/Popup.stories.tsx",
+      "name": "Popup",
+      "description": "Pre-styled popup card component built on `BasePopup` and Popper.js.\n\nProvides a card with optional arrow, theme-aware surface/border/foreground\ncolours, entrance animation, and header/footer slots.\n\nUseful for tooltips, context menus, help panels, and similar patterns.\nWhen you need full styling control use `BasePopup` directly.",
+      "jsDocTags": {
+        "example": [
+          "<Popup aria-label=\"Details\" anchorRef={ref} open={open} onOpenChange={setOpen} placement=\"top\" showArrow>\n  <strong>Title</strong>\n  <p>Description goes here.</p>\n</Popup>"
+        ],
+        "see": [
+          "ADR-008 Popup System with Popper.js"
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "Popup",
+        "exportName": "Popup",
+        "filePath": "src/components/Popup/Popup.tsx",
+        "props": {
+          "showArrow": {
+            "name": "showArrow",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Show the card's directional arrow toward the anchor.",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "PopupProps",
+              "fileName": "src/components/Popup/Popup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PopupProps",
+                "fileName": "src/components/Popup/Popup.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "Inline styles for the inner card. Popper positions the outer floating element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "PopupProps",
+              "fileName": "src/components/Popup/Popup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PopupProps",
+                "fileName": "src/components/Popup/Popup.tsx"
+              }
+            ]
+          },
+          "variant": {
+            "name": "variant",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"default\" | \"dark\" | \"light\"",
+              "value": [
+                {
+                  "value": "\"default\""
+                },
+                {
+                  "value": "\"dark\""
+                },
+                {
+                  "value": "\"light\""
+                }
+              ]
+            },
+            "description": "Visual style of the popup card.\n- `'default'` — uses the theme's elevated surface and primary text\n- `'dark'`    — uses the theme's tooltip background and foreground\n- `'light'`   — fixed-light surface and foreground in either theme",
+            "defaultValue": {
+              "value": "'default'"
+            },
+            "parent": {
+              "name": "PopupProps",
+              "fileName": "src/components/Popup/Popup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PopupProps",
+                "fileName": "src/components/Popup/Popup.tsx"
+              }
+            ]
+          },
+          "animated": {
+            "name": "animated",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Animate in with a fade + scale transition on open.",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "PopupProps",
+              "fileName": "src/components/Popup/Popup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PopupProps",
+                "fileName": "src/components/Popup/Popup.tsx"
+              }
+            ]
+          },
+          "animationDuration": {
+            "name": "animationDuration",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Duration of the open animation in milliseconds.\nOnly used when `animated=true`.",
+            "defaultValue": {
+              "value": "140"
+            },
+            "parent": {
+              "name": "PopupProps",
+              "fileName": "src/components/Popup/Popup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PopupProps",
+                "fileName": "src/components/Popup/Popup.tsx"
+              }
+            ]
+          },
+          "header": {
+            "name": "header",
+            "required": false,
+            "type": {
+              "name": "() => ReactNode"
+            },
+            "description": "Render function for content shown as a header above the main content.",
+            "defaultValue": null,
+            "parent": {
+              "name": "PopupProps",
+              "fileName": "src/components/Popup/Popup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PopupProps",
+                "fileName": "src/components/Popup/Popup.tsx"
+              }
+            ]
+          },
+          "footer": {
+            "name": "footer",
+            "required": false,
+            "type": {
+              "name": "() => ReactNode"
+            },
+            "description": "Render function for content shown as a footer below the main content.",
+            "defaultValue": null,
+            "parent": {
+              "name": "PopupProps",
+              "fileName": "src/components/Popup/Popup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PopupProps",
+                "fileName": "src/components/Popup/Popup.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Content rendered inside the popup.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BasePopupProps",
+              "fileName": "../ui-base/src/components/BasePopup/BasePopup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BasePopupProps",
+                "fileName": "../ui-base/src/components/BasePopup/BasePopup.tsx"
+              }
+            ]
+          },
+          "anchorRef": {
+            "name": "anchorRef",
+            "required": true,
+            "type": {
+              "name": "RefObject<HTMLElement | null>"
+            },
+            "description": "Ref pointing to the element that owns portal scope, outside interaction and focus return.\nIts bounds provide the default positioning reference.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BasePopupProps",
+              "fileName": "../ui-base/src/components/BasePopup/BasePopup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BasePopupProps",
+                "fileName": "../ui-base/src/components/BasePopup/BasePopup.tsx"
+              }
+            ]
+          },
+          "anchorPoint": {
+            "name": "anchorPoint",
+            "required": false,
+            "type": {
+              "name": "PopupAnchorPoint"
+            },
+            "description": "Optional positioning point in the anchor document's viewport, in client coordinates.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BasePopupProps",
+              "fileName": "../ui-base/src/components/BasePopup/BasePopup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BasePopupProps",
+                "fileName": "../ui-base/src/components/BasePopup/BasePopup.tsx"
+              }
+            ]
+          },
+          "focusBoundaryRef": {
+            "name": "focusBoundaryRef",
+            "required": false,
+            "type": {
+              "name": "RefObject<HTMLElement | null>"
+            },
+            "description": "Compound field kept inside the popup's interaction boundary. Focus leaving the field and popup dismisses it.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BasePopupProps",
+              "fileName": "../ui-base/src/components/BasePopup/BasePopup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BasePopupProps",
+                "fileName": "../ui-base/src/components/BasePopup/BasePopup.tsx"
+              }
+            ]
+          },
+          "placement": {
+            "name": "placement",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"auto\" | \"auto-start\" | \"auto-end\" | \"top-start\" | \"top-end\" | \"bottom-start\" | \"bottom-end\" | \"right-start\" | \"right-end\" | \"left-start\" | \"left-end\" | \"bottom\" | \"left\" | \"right\" | \"top\"",
+              "value": [
+                {
+                  "value": "\"auto\""
+                },
+                {
+                  "value": "\"auto-start\""
+                },
+                {
+                  "value": "\"auto-end\""
+                },
+                {
+                  "value": "\"top-start\""
+                },
+                {
+                  "value": "\"top-end\""
+                },
+                {
+                  "value": "\"bottom-start\""
+                },
+                {
+                  "value": "\"bottom-end\""
+                },
+                {
+                  "value": "\"right-start\""
+                },
+                {
+                  "value": "\"right-end\""
+                },
+                {
+                  "value": "\"left-start\""
+                },
+                {
+                  "value": "\"left-end\""
+                },
+                {
+                  "value": "\"bottom\""
+                },
+                {
+                  "value": "\"left\""
+                },
+                {
+                  "value": "\"right\""
+                },
+                {
+                  "value": "\"top\""
+                }
+              ]
+            },
+            "description": "Preferred placement of the popup relative to the anchor.\nPopper.js may switch to the opposite side when there is insufficient\nviewport space on the preferred side.",
+            "defaultValue": {
+              "value": "'bottom'"
+            },
+            "parent": {
+              "name": "BasePopupProps",
+              "fileName": "../ui-base/src/components/BasePopup/BasePopup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BasePopupProps",
+                "fileName": "../ui-base/src/components/BasePopup/BasePopup.tsx"
+              }
+            ]
+          },
+          "offset": {
+            "name": "offset",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Distance (in pixels) between the popup and the anchor element.",
+            "defaultValue": {
+              "value": "8"
+            },
+            "parent": {
+              "name": "BasePopupProps",
+              "fileName": "../ui-base/src/components/BasePopup/BasePopup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BasePopupProps",
+                "fileName": "../ui-base/src/components/BasePopup/BasePopup.tsx"
+              }
+            ]
+          },
+          "flip": {
+            "name": "flip",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Automatically flip the popup to the opposite side when it would overflow\nthe viewport.",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "BasePopupProps",
+              "fileName": "../ui-base/src/components/BasePopup/BasePopup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BasePopupProps",
+                "fileName": "../ui-base/src/components/BasePopup/BasePopup.tsx"
+              }
+            ]
+          },
+          "shift": {
+            "name": "shift",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Shift the popup along both viewport axes to reduce overflow while preserving Popper tethering.",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "BasePopupProps",
+              "fileName": "../ui-base/src/components/BasePopup/BasePopup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BasePopupProps",
+                "fileName": "../ui-base/src/components/BasePopup/BasePopup.tsx"
+              }
+            ]
+          },
+          "open": {
+            "name": "open",
+            "required": true,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Whether the popup is visible.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BasePopupProps",
+              "fileName": "../ui-base/src/components/BasePopup/BasePopup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BasePopupProps",
+                "fileName": "../ui-base/src/components/BasePopup/BasePopup.tsx"
+              }
+            ]
+          },
+          "onOpenChange": {
+            "name": "onOpenChange",
+            "required": true,
+            "type": {
+              "name": "(open: boolean, reason: PopupDismissReason) => void"
+            },
+            "description": "Controlled dismissal request. The owner decides when to commit the close.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BasePopupProps",
+              "fileName": "../ui-base/src/components/BasePopup/BasePopup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BasePopupProps",
+                "fileName": "../ui-base/src/components/BasePopup/BasePopup.tsx"
+              }
+            ]
+          },
+          "tabIndex": {
+            "name": "tabIndex",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Allow composite owners to focus the surface and handle its keyboard boundary.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BasePopupProps",
+              "fileName": "../ui-base/src/components/BasePopup/BasePopup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BasePopupProps",
+                "fileName": "../ui-base/src/components/BasePopup/BasePopup.tsx"
+              }
+            ]
+          },
+          "onKeyDown": {
+            "name": "onKeyDown",
+            "required": false,
+            "type": {
+              "name": "KeyboardEventHandler<HTMLDivElement>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BasePopupProps",
+              "fileName": "../ui-base/src/components/BasePopup/BasePopup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BasePopupProps",
+                "fileName": "../ui-base/src/components/BasePopup/BasePopup.tsx"
+              }
+            ]
+          },
+          "onKeyUp": {
+            "name": "onKeyUp",
+            "required": false,
+            "type": {
+              "name": "KeyboardEventHandler<HTMLDivElement>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BasePopupProps",
+              "fileName": "../ui-base/src/components/BasePopup/BasePopup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BasePopupProps",
+                "fileName": "../ui-base/src/components/BasePopup/BasePopup.tsx"
+              }
+            ]
+          },
+          "onPositioned": {
+            "name": "onPositioned",
+            "required": false,
+            "type": {
+              "name": "(surface: HTMLDivElement) => void"
+            },
+            "description": "Called once after this surface's first Popper placement is committed; it does not move focus.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BasePopupProps",
+              "fileName": "../ui-base/src/components/BasePopup/BasePopup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BasePopupProps",
+                "fileName": "../ui-base/src/components/BasePopup/BasePopup.tsx"
+              }
+            ]
+          },
+          "role": {
+            "name": "role",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"tooltip\" | \"dialog\" | \"menu\" | \"listbox\" | \"presentation\"",
+              "value": [
+                {
+                  "value": "\"tooltip\""
+                },
+                {
+                  "value": "\"dialog\""
+                },
+                {
+                  "value": "\"menu\""
+                },
+                {
+                  "value": "\"listbox\""
+                },
+                {
+                  "value": "\"presentation\""
+                }
+              ]
+            },
+            "description": "ARIA role for the popup element.\n- `'tooltip'` â€” brief, non-interactive description\n- `'dialog'`  â€” interactive content requiring user attention\n- `'menu'`    â€” list of actions\n- `'listbox'` â€” list of selectable options",
+            "defaultValue": {
+              "value": "'dialog'"
+            },
+            "parent": {
+              "name": "BasePopupProps",
+              "fileName": "../ui-base/src/components/BasePopup/BasePopup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BasePopupProps",
+                "fileName": "../ui-base/src/components/BasePopup/BasePopup.tsx"
+              }
+            ]
+          },
+          "aria-label": {
+            "name": "aria-label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BasePopupProps",
+              "fileName": "../ui-base/src/components/BasePopup/BasePopup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BasePopupProps",
+                "fileName": "../ui-base/src/components/BasePopup/BasePopup.tsx"
+              }
+            ]
+          },
+          "aria-labelledby": {
+            "name": "aria-labelledby",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BasePopupProps",
+              "fileName": "../ui-base/src/components/BasePopup/BasePopup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BasePopupProps",
+                "fileName": "../ui-base/src/components/BasePopup/BasePopup.tsx"
+              }
+            ]
+          },
+          "aria-describedby": {
+            "name": "aria-describedby",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BasePopupProps",
+              "fileName": "../ui-base/src/components/BasePopup/BasePopup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BasePopupProps",
+                "fileName": "../ui-base/src/components/BasePopup/BasePopup.tsx"
+              }
+            ]
+          },
+          "lang": {
+            "name": "lang",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Surface language, including its name. Generated targets default to the declarative source language; eligible explicit targets inherit their own language. Empty marks an unknown language.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BasePopupProps",
+              "fileName": "../ui-base/src/components/BasePopup/BasePopup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BasePopupProps",
+                "fileName": "../ui-base/src/components/BasePopup/BasePopup.tsx"
+              }
+            ]
+          },
+          "id": {
+            "name": "id",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "HTML `id` for the popup element. Useful for `aria-controls` / `aria-describedby`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BasePopupProps",
+              "fileName": "../ui-base/src/components/BasePopup/BasePopup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BasePopupProps",
+                "fileName": "../ui-base/src/components/BasePopup/BasePopup.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS class applied to the floating popup element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BasePopupProps",
+              "fileName": "../ui-base/src/components/BasePopup/BasePopup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BasePopupProps",
+                "fileName": "../ui-base/src/components/BasePopup/BasePopup.tsx"
+              }
+            ]
+          },
+          "backdropClassName": {
+            "name": "backdropClassName",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS class for an optional viewport backdrop owned by a modal popup.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BasePopupProps",
+              "fileName": "../ui-base/src/components/BasePopup/BasePopup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BasePopupProps",
+                "fileName": "../ui-base/src/components/BasePopup/BasePopup.tsx"
+              }
+            ]
+          },
+          "portalTarget": {
+            "name": "portalTarget",
+            "required": false,
+            "type": {
+              "name": "HTMLElement"
+            },
+            "description": "Target for the portal container. The default is the anchor's tree scope (its native body, or an HTML insertion\ncontext beside the anchor in a bodyless document).\nWhen rendered within a modal, the target remains in that modal's composed subtree. For an assigned light-DOM\nanchor, the shared host stays in the anchor's document ID tree and uses the same slot so native ID references\nresolve while popup controls remain available inside the modal. An explicit target in another tree scope is ignored.\nPopups sharing a target and slot use one overlay div. Manual slots share by physical slot identity.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BasePopupProps",
+              "fileName": "../ui-base/src/components/BasePopup/BasePopup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BasePopupProps",
+                "fileName": "../ui-base/src/components/BasePopup/BasePopup.tsx"
+              }
+            ]
+          },
+          "layer": {
+            "name": "layer",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"popup\" | \"viewport\"",
+              "value": [
+                {
+                  "value": "\"popup\""
+                },
+                {
+                  "value": "\"viewport\""
+                }
+              ]
+            },
+            "description": "A composing modal uses a fixed viewport shell while retaining the anchor's DOM tree.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BasePopupProps",
+              "fileName": "../ui-base/src/components/BasePopup/BasePopup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BasePopupProps",
+                "fileName": "../ui-base/src/components/BasePopup/BasePopup.tsx"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLDivElement> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../ui-base/src/utilities/forwardRef/index.ts"
+              }
+            ]
+          },
+          "key": {
+            "name": "key",
+            "required": false,
+            "type": {
+              "name": "Key | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Attributes",
+              "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Attributes",
+                "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "showArrow": {
+          "name": "showArrow",
+          "description": "Show the card's directional arrow toward the anchor.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "Inline styles for the inner card. Popper positions the outer floating element.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "variant": {
+          "name": "variant",
+          "description": "Visual style of the popup card.\n- `'default'` — uses the theme's elevated surface and primary text\n- `'dark'`    — uses the theme's tooltip background and foreground\n- `'light'`   — fixed-light surface and foreground in either theme",
+          "type": {
+            "required": false,
+            "raw": "\"default\" | \"dark\" | \"light\"",
+            "name": "enum",
+            "value": [
+              "default",
+              "dark",
+              "light"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"default\" | \"dark\" | \"light\""
+            },
+            "defaultValue": {
+              "summary": "'default'"
+            }
+          }
+        },
+        "animated": {
+          "name": "animated",
+          "description": "Animate in with a fade + scale transition on open.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "animationDuration": {
+          "name": "animationDuration",
+          "description": "Duration of the open animation in milliseconds.\nOnly used when `animated=true`.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "140"
+            }
+          }
+        },
+        "header": {
+          "name": "header",
+          "description": "Render function for content shown as a header above the main content.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "() => ReactNode"
+            }
+          }
+        },
+        "footer": {
+          "name": "footer",
+          "description": "Render function for content shown as a footer below the main content.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "() => ReactNode"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "Content rendered inside the popup.",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "anchorRef": {
+          "name": "anchorRef",
+          "description": "Ref pointing to the element that owns portal scope, outside interaction and focus return.\nIts bounds provide the default positioning reference.",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "RefObject<HTMLElement | null>"
+          },
+          "table": {
+            "type": {
+              "summary": "RefObject<HTMLElement | null>"
+            }
+          }
+        },
+        "anchorPoint": {
+          "name": "anchorPoint",
+          "description": "Optional positioning point in the anchor document's viewport, in client coordinates.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "PopupAnchorPoint"
+          },
+          "table": {
+            "type": {
+              "summary": "PopupAnchorPoint"
+            }
+          }
+        },
+        "focusBoundaryRef": {
+          "name": "focusBoundaryRef",
+          "description": "Compound field kept inside the popup's interaction boundary. Focus leaving the field and popup dismisses it.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "RefObject<HTMLElement | null>"
+          },
+          "table": {
+            "type": {
+              "summary": "RefObject<HTMLElement | null>"
+            }
+          }
+        },
+        "placement": {
+          "name": "placement",
+          "description": "Preferred placement of the popup relative to the anchor.\nPopper.js may switch to the opposite side when there is insufficient\nviewport space on the preferred side.",
+          "type": {
+            "required": false,
+            "raw": "\"auto\" | \"auto-start\" | \"auto-end\" | \"top-start\" | \"top-end\" | \"bottom-start\" | \"bottom-end\" | \"right-start\" | \"right-end\" | \"left-start\" | \"left-end\" | \"bottom\" | \"left\" | \"right\" | \"top\"",
+            "name": "enum",
+            "value": [
+              "auto",
+              "auto-start",
+              "auto-end",
+              "top-start",
+              "top-end",
+              "bottom-start",
+              "bottom-end",
+              "right-start",
+              "right-end",
+              "left-start",
+              "left-end",
+              "bottom",
+              "left",
+              "right",
+              "top"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"auto\" | \"auto-start\" | \"auto-end\" | \"top-start\" | \"top-end\" | \"bottom-start\" | \"bottom-end\" | \"right-start\" | \"right-end\" | \"left-start\" | \"left-end\" | \"bottom\" | \"left\" | \"right\" | \"top\""
+            },
+            "defaultValue": {
+              "summary": "'bottom'"
+            }
+          }
+        },
+        "offset": {
+          "name": "offset",
+          "description": "Distance (in pixels) between the popup and the anchor element.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "8"
+            }
+          }
+        },
+        "flip": {
+          "name": "flip",
+          "description": "Automatically flip the popup to the opposite side when it would overflow\nthe viewport.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "shift": {
+          "name": "shift",
+          "description": "Shift the popup along both viewport axes to reduce overflow while preserving Popper tethering.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "open": {
+          "name": "open",
+          "description": "Whether the popup is visible.",
+          "type": {
+            "required": true,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "onOpenChange": {
+          "name": "onOpenChange",
+          "description": "Controlled dismissal request. The owner decides when to commit the close.",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(open: boolean, reason: PopupDismissReason) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(open: boolean, reason: PopupDismissReason) => void"
+            }
+          }
+        },
+        "tabIndex": {
+          "name": "tabIndex",
+          "description": "Allow composite owners to focus the surface and handle its keyboard boundary.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "onKeyDown": {
+          "name": "onKeyDown",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "KeyboardEventHandler<HTMLDivElement>"
+          },
+          "table": {
+            "type": {
+              "summary": "KeyboardEventHandler<HTMLDivElement>"
+            }
+          }
+        },
+        "onKeyUp": {
+          "name": "onKeyUp",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "KeyboardEventHandler<HTMLDivElement>"
+          },
+          "table": {
+            "type": {
+              "summary": "KeyboardEventHandler<HTMLDivElement>"
+            }
+          }
+        },
+        "onPositioned": {
+          "name": "onPositioned",
+          "description": "Called once after this surface's first Popper placement is committed; it does not move focus.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(surface: HTMLDivElement) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(surface: HTMLDivElement) => void"
+            }
+          }
+        },
+        "role": {
+          "name": "role",
+          "description": "ARIA role for the popup element.\n- `'tooltip'` â€” brief, non-interactive description\n- `'dialog'`  â€” interactive content requiring user attention\n- `'menu'`    â€” list of actions\n- `'listbox'` â€” list of selectable options",
+          "type": {
+            "required": false,
+            "raw": "\"tooltip\" | \"dialog\" | \"menu\" | \"listbox\" | \"presentation\"",
+            "name": "enum",
+            "value": [
+              "tooltip",
+              "dialog",
+              "menu",
+              "listbox",
+              "presentation"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"tooltip\" | \"dialog\" | \"menu\" | \"listbox\" | \"presentation\""
+            },
+            "defaultValue": {
+              "summary": "'dialog'"
+            }
+          }
+        },
+        "aria-label": {
+          "name": "aria-label",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-labelledby": {
+          "name": "aria-labelledby",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-describedby": {
+          "name": "aria-describedby",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "lang": {
+          "name": "lang",
+          "description": "Surface language, including its name. Generated targets default to the declarative source language; eligible explicit targets inherit their own language. Empty marks an unknown language.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "id": {
+          "name": "id",
+          "description": "HTML `id` for the popup element. Useful for `aria-controls` / `aria-describedby`.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "CSS class applied to the floating popup element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "backdropClassName": {
+          "name": "backdropClassName",
+          "description": "CSS class for an optional viewport backdrop owned by a modal popup.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "portalTarget": {
+          "name": "portalTarget",
+          "description": "Target for the portal container. The default is the anchor's tree scope (its native body, or an HTML insertion\ncontext beside the anchor in a bodyless document).\nWhen rendered within a modal, the target remains in that modal's composed subtree. For an assigned light-DOM\nanchor, the shared host stays in the anchor's document ID tree and uses the same slot so native ID references\nresolve while popup controls remain available inside the modal. An explicit target in another tree scope is ignored.\nPopups sharing a target and slot use one overlay div. Manual slots share by physical slot identity.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "HTMLElement"
+          },
+          "table": {
+            "type": {
+              "summary": "HTMLElement"
+            }
+          }
+        },
+        "layer": {
+          "name": "layer",
+          "description": "A composing modal uses a fixed viewport shell while retaining the anchor's DOM tree.",
+          "type": {
+            "required": false,
+            "raw": "\"popup\" | \"viewport\"",
+            "name": "enum",
+            "value": [
+              "popup",
+              "viewport"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"popup\" | \"viewport\""
+            }
+          }
+        },
+        "ref": {
+          "name": "ref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLDivElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLDivElement> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

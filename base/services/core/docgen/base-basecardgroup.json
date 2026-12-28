@@ -1,0 +1,264 @@
+{
+  "components": {
+    "base-basecardgroup": {
+      "id": "base-basecardgroup",
+      "path": "./src/components/BaseCardGroup/stories/BaseCardGroup.stories.tsx",
+      "name": "BaseCardGroup",
+      "description": "Unstyled card group primitive.\n\nWraps card children in a named `<ul role=\"list\">` with each child in an `<li>`, so\nscreen readers retain list context when list markers are visually suppressed.\n\nRequires either `aria-label` or `aria-labelledby` for an accessible name.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "BaseCardGroup",
+        "exportName": "BaseCardGroup",
+        "filePath": "src/components/BaseCardGroup/BaseCardGroup.tsx",
+        "props": {
+          "aria-label": {
+            "name": "aria-label",
+            "required": false,
+            "type": {
+              "name": "string | undefined"
+            },
+            "description": "Accessible label describing the card collection.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseCardGroupPropsWithLabel",
+              "fileName": "src/components/BaseCardGroup/BaseCardGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseCardGroupPropsWithLabel",
+                "fileName": "src/components/BaseCardGroup/BaseCardGroup.tsx"
+              }
+            ]
+          },
+          "aria-labelledby": {
+            "name": "aria-labelledby",
+            "required": false,
+            "type": {
+              "name": "string | undefined"
+            },
+            "description": "ID of the element that labels this card collection.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseCardGroupPropsWithLabelledBy",
+              "fileName": "src/components/BaseCardGroup/BaseCardGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseCardGroupPropsWithLabelledBy",
+                "fileName": "src/components/BaseCardGroup/BaseCardGroup.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Card elements to wrap in list items.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseCardGroupPropsBase",
+              "fileName": "src/components/BaseCardGroup/BaseCardGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseCardGroupPropsBase",
+                "fileName": "src/components/BaseCardGroup/BaseCardGroup.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS class applied to the `<ul>` element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseCardGroupPropsBase",
+              "fileName": "src/components/BaseCardGroup/BaseCardGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseCardGroupPropsBase",
+                "fileName": "src/components/BaseCardGroup/BaseCardGroup.tsx"
+              }
+            ]
+          },
+          "id": {
+            "name": "id",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "HTML `id` attribute.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseCardGroupPropsBase",
+              "fileName": "src/components/BaseCardGroup/BaseCardGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseCardGroupPropsBase",
+                "fileName": "src/components/BaseCardGroup/BaseCardGroup.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "Inline styles applied to the `<ul>` element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseCardGroupPropsBase",
+              "fileName": "src/components/BaseCardGroup/BaseCardGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseCardGroupPropsBase",
+                "fileName": "src/components/BaseCardGroup/BaseCardGroup.tsx"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLUListElement> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/utilities/forwardRef/index.ts"
+              }
+            ]
+          },
+          "key": {
+            "name": "key",
+            "required": false,
+            "type": {
+              "name": "Key | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Attributes",
+              "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Attributes",
+                "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "aria-label": {
+          "name": "aria-label",
+          "description": "Accessible label describing the card collection.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "string | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "string | undefined"
+            }
+          }
+        },
+        "aria-labelledby": {
+          "name": "aria-labelledby",
+          "description": "ID of the element that labels this card collection.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "string | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "string | undefined"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "Card elements to wrap in list items.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "CSS class applied to the `<ul>` element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "id": {
+          "name": "id",
+          "description": "HTML `id` attribute.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "Inline styles applied to the `<ul>` element.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "ref": {
+          "name": "ref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLUListElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLUListElement> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,526 @@
+{
+  "components": {
+    "base-basegrid": {
+      "id": "base-basegrid",
+      "name": "BaseGrid",
+      "path": "./src/components/BaseGrid/stories/BaseGrid.stories.tsx",
+      "import": "import {\n  BaseGrid,\n  LoadingExample,\n  RowPinningExample,\n  SavedViewExample,\n  SparseRowsExample,\n  VirtualGridExample,\n} from 'ui-base';",
+      "stories": {
+        "base-basegrid--default": {
+          "id": "base-basegrid--default",
+          "name": "Default",
+          "snippet": "const Default = () => <BaseGrid\n  scrollable={{ x: true }}\n  aria-label=\"Employees\"\n  columns={sampleColumns}\n  rows={makeSampleRows()}\n/>;",
+          "template": [
+            "const Default = () => <BaseGrid",
+            {
+              "kind": "attr",
+              "arg": "scrollable",
+              "text": "\n  scrollable={{ x: true }}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Employees\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "columns",
+                "rows",
+                "scrollable",
+                "aria-label"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n  columns={sampleColumns}\n  rows={makeSampleRows()}\n/>;"
+          ],
+          "description": "Default grid with 5 rows."
+        },
+        "base-basegrid--vertical-scroll": {
+          "id": "base-basegrid--vertical-scroll",
+          "name": "Y-axis scroll",
+          "snippet": "const VerticalScroll = () => <BaseGrid\n  aria-label=\"Employees\"\n  columns={[\n    gridColumn({ key: 'name', header: () => 'Name', width: '65%' }),\n    gridColumn({ key: 'status', header: () => 'Status', width: '35%' }),\n  ]}\n  rows={makeSampleRows(20)}\n  scrollable={{ y: true, maxBodyHeight: 200 }}\n/>;",
+          "template": [
+            "const VerticalScroll = () => <BaseGrid",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Employees\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "columns",
+                "rows",
+                "scrollable",
+                "aria-label"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n  columns={[\n    gridColumn({ key: 'name', header: () => 'Name', width: '65%' }),\n    gridColumn({ key: 'status', header: () => 'Status', width: '35%' }),\n  ]}\n  rows={makeSampleRows(20)}\n  scrollable={{ y: true, maxBodyHeight: 200 }}\n/>;"
+          ],
+          "description": "Vertical scrolling with a max body height of 200px."
+        },
+        "base-basegrid--horizontal-sync": {
+          "id": "base-basegrid--horizontal-sync",
+          "name": "XY scroll + horizontal sync",
+          "snippet": "const HorizontalSync = () => {\n  const wideColumns: GridLeafColumn[] = Array.from({ length: 12 }, (_, i) =>\n    gridColumn({ key: `col-${i}`, header: () => `Column ${i + 1}`, width: 180 }),\n  );\n\n  const rows: GridRowModel[] = Array.from({ length: 30 }, (_, ri) =>\n    gridRow({\n      key: `row-${ri}`,\n      cells: wideColumns.map((col) =>\n        gridCell({ columnKey: col.key, content: () => `R${ri + 1}C${col.key.split('-')[1]}` }),\n      ),\n    }),\n  );\n\n  return (\n    <div style={{ maxWidth: 600 }}>\n      <BaseGrid\n        aria-label=\"Employees\"\n        columns={wideColumns}\n        rows={rows}\n        scrollable={{ x: true, y: true, maxBodyHeight: 300 }}\n      />\n    </div>\n  );\n};",
+          "template": [
+            "const HorizontalSync = () => {\n  const wideColumns: GridLeafColumn[] = Array.from({ length: 12 }, (_, i) =>\n    gridColumn({ key: `col-${i}`, header: () => `Column ${i + 1}`, width: 180 }),\n  );\n\n  const rows: GridRowModel[] = Array.from({ length: 30 }, (_, ri) =>\n    gridRow({\n      key: `row-${ri}`,\n      cells: wideColumns.map((col) =>\n        gridCell({ columnKey: col.key, content: () => `R${ri + 1}C${col.key.split('-')[1]}` }),\n      ),\n    }),\n  );\n\n  return (\n    <div style={{ maxWidth: 600 }}>\n      <BaseGrid",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n        aria-label=\"Employees\"",
+              "space": "\n        "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "columns",
+                "rows",
+                "scrollable",
+                "aria-label"
+              ],
+              "separator": "\n        ",
+              "text": "",
+              "space": "\n        "
+            },
+            "\n        columns={wideColumns}\n        rows={rows}\n        scrollable={{ x: true, y: true, maxBodyHeight: 300 }}\n      />\n    </div>\n  );\n};"
+          ],
+          "description": "Both axes scrollable with wide columns that overflow."
+        },
+        "base-basegrid--overlay-scrollbars": {
+          "id": "base-basegrid--overlay-scrollbars",
+          "name": "Overlay scrollbars",
+          "snippet": "const OverlayScrollbars = () => <BaseGrid\n  aria-label=\"Employees\"\n  columns={sampleColumns}\n  rows={makeSampleRows(30)}\n  scrollable={{ x: true, y: true, maxBodyHeight: 250 }}\n/>;",
+          "template": [
+            "const OverlayScrollbars = () => <BaseGrid",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Employees\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "columns",
+                "rows",
+                "scrollable",
+                "aria-label"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n  columns={sampleColumns}\n  rows={makeSampleRows(30)}\n  scrollable={{ x: true, y: true, maxBodyHeight: 250 }}\n/>;"
+          ],
+          "description": "Overlay scrollbar styling enabled."
+        },
+        "base-basegrid--large-row-count": {
+          "id": "base-basegrid--large-row-count",
+          "name": "Large row count (1000)",
+          "snippet": "const LargeRowCount = () => <LargeRowCountTemplate\n  scrollable={{ x: true }}\n  aria-label=\"Employees\"\n/>;",
+          "template": [
+            "const LargeRowCount = () => <LargeRowCountTemplate",
+            {
+              "kind": "attr",
+              "arg": "scrollable",
+              "text": "\n  scrollable={{ x: true }}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Employees\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "scrollable",
+                "aria-label"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ],
+          "description": "Large row count for performance observation."
+        },
+        "base-basegrid--expandable-rows": {
+          "id": "base-basegrid--expandable-rows",
+          "name": "Expandable rows",
+          "snippet": "const ExpandableRows = () => <ExpandableRowsTemplate\n  scrollable={{ x: true }}\n  aria-label=\"Employees\"\n/>;",
+          "template": [
+            "const ExpandableRows = () => <ExpandableRowsTemplate",
+            {
+              "kind": "attr",
+              "arg": "scrollable",
+              "text": "\n  scrollable={{ x: true }}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Employees\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "scrollable",
+                "aria-label"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ],
+          "description": "Expandable rows. Press Enter from a parent row to toggle its children."
+        },
+        "base-basegrid--custom-renderers": {
+          "id": "base-basegrid--custom-renderers",
+          "name": "Custom cell renderers",
+          "snippet": "const CustomRenderers = () => {\n  const columns: GridLeafColumn[] = [\n    gridColumn({ key: 'name', header: () => 'Name', width: 150 }),\n    gridColumn({\n      key: 'salary',\n      header: () => 'Salary',\n      width: 120,\n      alignment: 'right',\n      cellRenderer: (content) => `$${Number(content()).toLocaleString()}`,\n    }),\n    gridColumn({ key: 'status', header: () => 'Status', width: 100 }),\n  ];\n\n  const rows: GridRowModel[] = [\n    gridRow({\n      key: 'row-1',\n      cells: [\n        gridCell({ columnKey: 'name', content: () => 'Alice' }),\n        gridCell({ columnKey: 'salary', content: () => 95000 }),\n        gridCell({ columnKey: 'status', content: () => 'Active' }),\n      ],\n    }),\n    gridRow({\n      key: 'row-2',\n      cells: [\n        gridCell({ columnKey: 'name', content: () => 'Bob' }),\n        gridCell({ columnKey: 'salary', content: () => 72000 }),\n        gridCell({ columnKey: 'status', content: () => 'Inactive' }),\n      ],\n    }),\n  ];\n\n  return <BaseGrid\n    scrollable={{ x: true }}\n    aria-label=\"Employees\"\n    columns={columns}\n    rows={rows}\n  />;\n};",
+          "template": [
+            "const CustomRenderers = () => {\n  const columns: GridLeafColumn[] = [\n    gridColumn({ key: 'name', header: () => 'Name', width: 150 }),\n    gridColumn({\n      key: 'salary',\n      header: () => 'Salary',\n      width: 120,\n      alignment: 'right',\n      cellRenderer: (content) => `$${Number(content()).toLocaleString()}`,\n    }),\n    gridColumn({ key: 'status', header: () => 'Status', width: 100 }),\n  ];\n\n  const rows: GridRowModel[] = [\n    gridRow({\n      key: 'row-1',\n      cells: [\n        gridCell({ columnKey: 'name', content: () => 'Alice' }),\n        gridCell({ columnKey: 'salary', content: () => 95000 }),\n        gridCell({ columnKey: 'status', content: () => 'Active' }),\n      ],\n    }),\n    gridRow({\n      key: 'row-2',\n      cells: [\n        gridCell({ columnKey: 'name', content: () => 'Bob' }),\n        gridCell({ columnKey: 'salary', content: () => 72000 }),\n        gridCell({ columnKey: 'status', content: () => 'Inactive' }),\n      ],\n    }),\n  ];\n\n  return <BaseGrid",
+            {
+              "kind": "attr",
+              "arg": "scrollable",
+              "text": "\n    scrollable={{ x: true }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Employees\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "columns",
+                "rows",
+                "scrollable",
+                "aria-label"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n    columns={columns}\n    rows={rows}\n  />;\n};"
+          ],
+          "description": "Custom cell renderer demonstrating column-level rendering."
+        },
+        "base-basegrid--column-pinning-story": {
+          "id": "base-basegrid--column-pinning-story",
+          "name": "Column pinning",
+          "snippet": "const ColumnPinningStory = () => <ColumnPinningTemplate\n  scrollable={{ x: true }}\n  aria-label=\"Employees\"\n/>;",
+          "template": [
+            "const ColumnPinningStory = () => <ColumnPinningTemplate",
+            {
+              "kind": "attr",
+              "arg": "scrollable",
+              "text": "\n  scrollable={{ x: true }}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Employees\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "scrollable",
+                "aria-label"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ],
+          "description": "Column pinning with initial left/right pinned columns."
+        },
+        "base-basegrid--row-pinning-story": {
+          "id": "base-basegrid--row-pinning-story",
+          "name": "Row pinning",
+          "snippet": "const RowPinningStory = () => {\n  const rows: GridRowModel[] = Array.from({ length: 20 }, (_, i) =>\n    gridRow({\n      key: `row-${i}`,\n      cells: [\n        gridCell({ columnKey: 'name', content: () => `Person ${i + 1}` }),\n        gridCell({ columnKey: 'email', content: () => `person${i + 1}@example.com` }),\n        gridCell({ columnKey: 'role', content: () => (i % 3 === 0 ? 'Manager' : 'Staff') }),\n        gridCell({ columnKey: 'status', content: () => (i % 2 === 0 ? 'Active' : 'Inactive') }),\n      ],\n    }),\n  );\n\n  return (\n    <BaseGrid\n      aria-label=\"Employees\"\n      columns={sampleColumns}\n      rows={rows}\n      initialRowPinning={\n        new Map([\n          ['row-0', 'top'],\n          ['row-19', 'bottom'],\n        ])\n      }\n      scrollable={{ x: true, y: true, maxBodyHeight: 250 }}\n    />\n  );\n};",
+          "template": [
+            "const RowPinningStory = () => {\n  const rows: GridRowModel[] = Array.from({ length: 20 }, (_, i) =>\n    gridRow({\n      key: `row-${i}`,\n      cells: [\n        gridCell({ columnKey: 'name', content: () => `Person ${i + 1}` }),\n        gridCell({ columnKey: 'email', content: () => `person${i + 1}@example.com` }),\n        gridCell({ columnKey: 'role', content: () => (i % 3 === 0 ? 'Manager' : 'Staff') }),\n        gridCell({ columnKey: 'status', content: () => (i % 2 === 0 ? 'Active' : 'Inactive') }),\n      ],\n    }),\n  );\n\n  return (\n    <BaseGrid",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n      aria-label=\"Employees\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "columns",
+                "rows",
+                "initialRowPinning",
+                "scrollable",
+                "aria-label"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n      columns={sampleColumns}\n      rows={rows}\n      initialRowPinning={\n        new Map([\n          ['row-0', 'top'],\n          ['row-19', 'bottom'],\n        ])\n      }\n      scrollable={{ x: true, y: true, maxBodyHeight: 250 }}\n    />\n  );\n};"
+          ],
+          "description": "Row pinning with top/bottom pinned rows."
+        },
+        "base-basegrid--column-sizing-story": {
+          "id": "base-basegrid--column-sizing-story",
+          "name": "Column sizing",
+          "snippet": "const ColumnSizingStory = () => <ColumnSizingTemplate\n  scrollable={{ x: true }}\n  aria-label=\"Employees\"\n/>;",
+          "template": [
+            "const ColumnSizingStory = () => <ColumnSizingTemplate",
+            {
+              "kind": "attr",
+              "arg": "scrollable",
+              "text": "\n  scrollable={{ x: true }}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Employees\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "scrollable",
+                "aria-label"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ],
+          "description": "Column sizing with initial widths and resize callback."
+        },
+        "base-basegrid--column-order-story": {
+          "id": "base-basegrid--column-order-story",
+          "name": "Column order",
+          "snippet": "const ColumnOrderStory = () => <ColumnOrderTemplate\n  scrollable={{ x: true }}\n  aria-label=\"Employees\"\n/>;",
+          "template": [
+            "const ColumnOrderStory = () => <ColumnOrderTemplate",
+            {
+              "kind": "attr",
+              "arg": "scrollable",
+              "text": "\n  scrollable={{ x: true }}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Employees\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "scrollable",
+                "aria-label"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ],
+          "description": "Column order with reorder callback."
+        },
+        "base-basegrid--sorting-state-story": {
+          "id": "base-basegrid--sorting-state-story",
+          "name": "Sorting state",
+          "snippet": "const SortingStateStory = () => <SortingStateTemplate\n  scrollable={{ x: true }}\n  aria-label=\"Employees\"\n/>;",
+          "template": [
+            "const SortingStateStory = () => <SortingStateTemplate",
+            {
+              "kind": "attr",
+              "arg": "scrollable",
+              "text": "\n  scrollable={{ x: true }}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Employees\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "scrollable",
+                "aria-label"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ],
+          "description": "Header actions sort the employee records by priority. Clearing the sort restores their source order."
+        },
+        "base-basegrid--grouping-story": {
+          "id": "base-basegrid--grouping-story",
+          "name": "Grouping",
+          "snippet": "const GroupingStory = () => <GroupingTemplate\n  scrollable={{ x: true }}\n  aria-label=\"Employees\"\n/>;",
+          "template": [
+            "const GroupingStory = () => <GroupingTemplate",
+            {
+              "kind": "attr",
+              "arg": "scrollable",
+              "text": "\n  scrollable={{ x: true }}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Employees\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "scrollable",
+                "aria-label"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "base-basegrid--grouped-headers": {
+          "id": "base-basegrid--grouped-headers",
+          "name": "Grouped Headers",
+          "snippet": "const GroupedHeaders = () => <GroupedHeadersTemplate\n  scrollable={{ x: true }}\n  aria-label=\"Employees\"\n/>;",
+          "template": [
+            "const GroupedHeaders = () => <GroupedHeadersTemplate",
+            {
+              "kind": "attr",
+              "arg": "scrollable",
+              "text": "\n  scrollable={{ x: true }}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Employees\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "scrollable",
+                "aria-label"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "base-basegrid--saved-view": {
+          "id": "base-basegrid--saved-view",
+          "name": "Controlled filters, visibility and saved views",
+          "snippet": "const SavedView = () => <SavedViewExample grid={BaseGrid} base />;",
+          "template": [
+            "const SavedView = () => <SavedViewExample grid={BaseGrid} base />;"
+          ]
+        },
+        "base-basegrid--uncontrolled-state": {
+          "id": "base-basegrid--uncontrolled-state",
+          "name": "Uncontrolled sorting, filters and visibility",
+          "snippet": "const UncontrolledState = () => <SavedViewExample controlled={false} grid={BaseGrid} base />;",
+          "template": [
+            "const UncontrolledState = () => <SavedViewExample controlled={false} grid={BaseGrid} base />;"
+          ]
+        },
+        "base-basegrid--virtualized-rows": {
+          "id": "base-basegrid--virtualized-rows",
+          "name": "Row virtualization",
+          "snippet": "const VirtualizedRows = () => <VirtualGridExample axis=\"rows\" grid={BaseGrid} base />;",
+          "template": [
+            "const VirtualizedRows = () => <VirtualGridExample axis=\"rows\" grid={BaseGrid} base />;"
+          ]
+        },
+        "base-basegrid--virtualized-columns": {
+          "id": "base-basegrid--virtualized-columns",
+          "name": "Column virtualization",
+          "snippet": "const VirtualizedColumns = () => <VirtualGridExample axis=\"columns\" grid={BaseGrid} base />;",
+          "template": [
+            "const VirtualizedColumns = () => <VirtualGridExample axis=\"columns\" grid={BaseGrid} base />;"
+          ]
+        },
+        "base-basegrid--virtualized-rows-and-columns": {
+          "id": "base-basegrid--virtualized-rows-and-columns",
+          "name": "Row and column virtualization",
+          "snippet": "const VirtualizedRowsAndColumns = () => <VirtualGridExample axis=\"both\" grid={BaseGrid} base />;",
+          "template": [
+            "const VirtualizedRowsAndColumns = () => <VirtualGridExample axis=\"both\" grid={BaseGrid} base />;"
+          ]
+        },
+        "base-basegrid--interactive-row-pinning": {
+          "id": "base-basegrid--interactive-row-pinning",
+          "name": "Row pinning controls and copies",
+          "snippet": "const InteractiveRowPinning = () => <RowPinningExample grid={BaseGrid} base />;",
+          "template": [
+            "const InteractiveRowPinning = () => <RowPinningExample grid={BaseGrid} base />;"
+          ]
+        },
+        "base-basegrid--loading": {
+          "id": "base-basegrid--loading",
+          "name": "Loading, refresh and append",
+          "snippet": "const Loading = () => <LoadingExample grid={BaseGrid} base />;",
+          "template": [
+            "const Loading = () => <LoadingExample grid={BaseGrid} base />;"
+          ]
+        },
+        "base-basegrid--sparse-rows": {
+          "id": "base-basegrid--sparse-rows",
+          "name": "Sparse cells, disabled rows and focus",
+          "snippet": "const SparseRows = () => <SparseRowsExample grid={BaseGrid} base />;",
+          "template": [
+            "const SparseRows = () => <SparseRowsExample grid={BaseGrid} base />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

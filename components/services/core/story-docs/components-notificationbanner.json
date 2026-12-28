@@ -1,0 +1,180 @@
+{
+  "components": {
+    "components-notificationbanner": {
+      "id": "components-notificationbanner",
+      "name": "NotificationBannerRegion",
+      "path": "./src/components/NotificationBanner/stories/NotificationBanner.stories.tsx",
+      "import": "import {\n  BaseBannerNotificationRegion,\n  Button,\n  Example,\n  FlexLayout,\n  NotificationBannerRegion,\n} from 'ui-components';",
+      "stories": {
+        "components-notificationbanner--all-variants": {
+          "id": "components-notificationbanner--all-variants",
+          "name": "All variants",
+          "snippet": "const AllVariants = () => <AllBannerVariants />;",
+          "template": [
+            "const AllVariants = () => <AllBannerVariants",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "All four semantic variants plus the neutral default.\nEach button fires the corresponding `notificationBanner.*()` call.\nThe banner appears at the top of the preview and must be dismissed\n(or will time out if `duration` is set) before the next one shows."
+        },
+        "components-notificationbanner--alert-priority": {
+          "id": "components-notificationbanner--alert-priority",
+          "name": "Alert (assertive)",
+          "snippet": "const AlertPriority = () => <BannerAlertPriorityDemo />;",
+          "template": [
+            "const AlertPriority = () => <BannerAlertPriorityDemo",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "Error and warning banners use `role=\"alert\"` — an assertive live region.\nThis requests higher priority when the banner reaches the front of the queue."
+        },
+        "components-notificationbanner--status-priority": {
+          "id": "components-notificationbanner--status-priority",
+          "name": "Status (polite)",
+          "snippet": "const StatusPriority = () => <BannerStatusPriorityDemo />;",
+          "template": [
+            "const StatusPriority = () => <BannerStatusPriorityDemo",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "Success and info banners use `role=\"status\"` — a polite live region.\nThis requests delivery at the next convenient pause."
+        },
+        "components-notificationbanner--queue": {
+          "id": "components-notificationbanner--queue",
+          "name": "Queue behaviour",
+          "snippet": "const Queue = () => <BannerQueueDemo />;",
+          "template": [
+            "const Queue = () => <BannerQueueDemo",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "Queue demonstration — fire multiple banners quickly.\nEach one queues behind the previous. Dismissing the active banner\nreveals the next one automatically."
+        },
+        "components-notificationbanner--persistent": {
+          "id": "components-notificationbanner--persistent",
+          "name": "Persistent (no auto-dismiss)",
+          "snippet": "const Persistent = () => <BannerPersistentDemo />;",
+          "template": [
+            "const Persistent = () => <BannerPersistentDemo",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "A persistent banner (duration=0) requires explicit user dismissal.\nThis is the recommended default for banners because they are prominent\nand dismissing them carelessly risks missing important information."
+        },
+        "components-notificationbanner--auto-dismiss": {
+          "id": "components-notificationbanner--auto-dismiss",
+          "name": "Auto-dismiss",
+          "snippet": "const AutoDismiss = () => <BannerAutoDismissDemo />;",
+          "template": [
+            "const AutoDismiss = () => <BannerAutoDismissDemo",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "Auto-dismissing banner with a short duration.\nLess appropriate for banners (users may miss them) but supported."
+        },
+        "components-notificationbanner--with-action": {
+          "id": "components-notificationbanner--with-action",
+          "name": "With action",
+          "snippet": "const WithAction = () => <BannerWithActionDemo />;",
+          "template": [
+            "const WithAction = () => <BannerWithActionDemo",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "Banners can include an action button for quick follow-up tasks\nsuch as viewing details, undoing an action, or downloading a file."
+        },
+        "components-notificationbanner--programmatic-dismiss": {
+          "id": "components-notificationbanner--programmatic-dismiss",
+          "name": "Programmatic dismiss",
+          "snippet": "const ProgrammaticDismiss = () => <ProgrammaticDismissDemo />;",
+          "template": [
+            "const ProgrammaticDismiss = () => <ProgrammaticDismissDemo",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-notificationbanner--base-banner-notification-region-usage": {
+          "id": "components-notificationbanner--base-banner-notification-region-usage",
+          "name": "BaseBannerNotificationRegion (unstyled primitive)",
+          "snippet": "const BaseBannerNotificationRegionUsage = () => <BaseBannerNotificationRegionUsageDemo />;",
+          "template": [
+            "const BaseBannerNotificationRegionUsage = () => <BaseBannerNotificationRegionUsageDemo />;"
+          ]
+        },
+        "components-notificationbanner--light-mode": {
+          "id": "components-notificationbanner--light-mode",
+          "name": "Light Mode",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected render to be an arrow function or function expression\nsrc/components/NotificationBanner/stories/NotificationBanner.stories.tsx: (462:10)\n> 462 |   render: AllVariants.render,\n      |           ^"
+          }
+        },
+        "components-notificationbanner--dark-mode": {
+          "id": "components-notificationbanner--dark-mode",
+          "name": "Dark Mode",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected render to be an arrow function or function expression\nsrc/components/NotificationBanner/stories/NotificationBanner.stories.tsx: (477:10)\n> 477 |   render: AllVariants.render,\n      |           ^"
+          }
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

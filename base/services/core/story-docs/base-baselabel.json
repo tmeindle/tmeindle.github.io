@@ -1,0 +1,234 @@
+{
+  "components": {
+    "base-baselabel": {
+      "id": "base-baselabel",
+      "name": "BaseLabel",
+      "path": "./src/components/BaseLabel/stories/BaseLabel.stories.tsx",
+      "import": "import { BaseLabel } from 'ui-base';",
+      "stories": {
+        "base-baselabel--default": {
+          "id": "base-baselabel--default",
+          "name": "Default",
+          "snippet": "const Default = () => <LabelField htmlFor=\"base-label-default-input\">Email address</LabelField>;",
+          "template": [
+            "const Default = () => <LabelField",
+            {
+              "kind": "attr",
+              "arg": "htmlFor",
+              "text": " htmlFor=\"base-label-default-input\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "htmlFor",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Email address"
+            },
+            "</LabelField>;"
+          ]
+        },
+        "base-baselabel--required": {
+          "id": "base-baselabel--required",
+          "name": "Required",
+          "snippet": "const Required = () => <LabelField\n  htmlFor=\"base-label-required-input\"\n  required\n>\n  Full name\n</LabelField>;",
+          "template": [
+            "const Required = () => <LabelField",
+            {
+              "kind": "attr",
+              "arg": "htmlFor",
+              "text": "\n  htmlFor=\"base-label-required-input\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "required",
+              "text": "\n  required",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "htmlFor",
+                "required",
+                "children"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n>",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n  Full name",
+              "space": "\n  "
+            },
+            "\n</LabelField>;"
+          ]
+        },
+        "base-baselabel--custom-required-indicator": {
+          "id": "base-baselabel--custom-required-indicator",
+          "name": "Custom required indicator",
+          "snippet": "const CustomRequiredIndicator = () => <LabelField\n  htmlFor=\"base-label-custom-required-input\"\n  required\n  requiredIndicator={() => ' (required)'}\n>\n  Full name\n</LabelField>;",
+          "template": [
+            "const CustomRequiredIndicator = () => <LabelField",
+            {
+              "kind": "attr",
+              "arg": "htmlFor",
+              "text": "\n  htmlFor=\"base-label-custom-required-input\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "required",
+              "text": "\n  required",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "requiredIndicator",
+              "text": "\n  requiredIndicator={() => ' (required)'}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "htmlFor",
+                "required",
+                "requiredIndicator",
+                "children"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n>",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n  Full name",
+              "space": "\n  "
+            },
+            "\n</LabelField>;"
+          ]
+        },
+        "base-baselabel--with-description": {
+          "id": "base-baselabel--with-description",
+          "name": "With Description",
+          "snippet": "const WithDescription = () => <LabelField\n  htmlFor=\"base-label-description-input\"\n  description={() => 'Must be at least 8 characters'}\n  descriptionId=\"pwd-desc\"\n  password\n>\n  Password\n</LabelField>;",
+          "template": [
+            "const WithDescription = () => <LabelField",
+            {
+              "kind": "attr",
+              "arg": "htmlFor",
+              "text": "\n  htmlFor=\"base-label-description-input\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n  description={() => 'Must be at least 8 characters'}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "descriptionId",
+              "text": "\n  descriptionId=\"pwd-desc\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "password",
+                "htmlFor",
+                "description",
+                "descriptionId",
+                "children"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n  password\n>",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n  Password",
+              "space": "\n  "
+            },
+            "\n</LabelField>;"
+          ]
+        },
+        "base-baselabel--required-with-description": {
+          "id": "base-baselabel--required-with-description",
+          "name": "Required With Description",
+          "snippet": "const RequiredWithDescription = () => <LabelField\n  htmlFor=\"base-label-required-description-input\"\n  required\n  description={() => 'Letters and numbers only'}\n  descriptionId=\"user-desc\"\n>\n  Username\n</LabelField>;",
+          "template": [
+            "const RequiredWithDescription = () => <LabelField",
+            {
+              "kind": "attr",
+              "arg": "htmlFor",
+              "text": "\n  htmlFor=\"base-label-required-description-input\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "required",
+              "text": "\n  required",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n  description={() => 'Letters and numbers only'}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "descriptionId",
+              "text": "\n  descriptionId=\"user-desc\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "htmlFor",
+                "required",
+                "description",
+                "descriptionId",
+                "children"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n>",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n  Username",
+              "space": "\n  "
+            },
+            "\n</LabelField>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

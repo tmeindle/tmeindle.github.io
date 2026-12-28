@@ -1,0 +1,152 @@
+{
+  "components": {
+    "base-baseselect": {
+      "id": "base-baseselect",
+      "name": "BaseSelect",
+      "path": "./src/components/BaseSelect/stories/BaseSelect.stories.tsx",
+      "import": "import { BaseSelect } from 'ui-base';",
+      "stories": {
+        "base-baseselect--default": {
+          "id": "base-baseselect--default",
+          "name": "Default",
+          "snippet": "const Default = () => <BaseSelect aria-label=\"Favorite color\">\n  <option value=\"\">Select a color…</option>\n  <option value=\"red\">Red</option>\n  <option value=\"green\">Green</option>\n  <option value=\"blue\">Blue</option>\n</BaseSelect>;",
+          "template": [
+            "const Default = () => <BaseSelect",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Favorite color\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">\n  <option value=\"\">Select a color…</option>\n  <option value=\"red\">Red</option>\n  <option value=\"green\">Green</option>\n  <option value=\"blue\">Blue</option>\n</BaseSelect>;"
+          ]
+        },
+        "base-baseselect--disabled": {
+          "id": "base-baseselect--disabled",
+          "name": "Disabled",
+          "snippet": "const Disabled = () => <BaseSelect aria-label=\"Favorite color\" disabled>\n  <option value=\"red\">Red</option>\n  <option value=\"green\">Green</option>\n</BaseSelect>;",
+          "template": [
+            "const Disabled = () => <BaseSelect",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Favorite color\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "disabled",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">\n  <option value=\"red\">Red</option>\n  <option value=\"green\">Green</option>\n</BaseSelect>;"
+          ]
+        },
+        "base-baseselect--required": {
+          "id": "base-baseselect--required",
+          "name": "Required",
+          "snippet": "const Required = () => <BaseSelect aria-label=\"Favorite color\" required>\n  <option value=\"\">Choose…</option>\n  <option value=\"red\">Red</option>\n  <option value=\"green\">Green</option>\n</BaseSelect>;",
+          "template": [
+            "const Required = () => <BaseSelect",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Favorite color\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "required",
+              "text": " required",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "required",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">\n  <option value=\"\">Choose…</option>\n  <option value=\"red\">Red</option>\n  <option value=\"green\">Green</option>\n</BaseSelect>;"
+          ]
+        },
+        "base-baseselect--with-optgroups": {
+          "id": "base-baseselect--with-optgroups",
+          "name": "With optgroups",
+          "snippet": "const WithOptgroups = () => <BaseSelect aria-label=\"Vehicle\">\n  <optgroup label=\"Cars\">\n    <option value=\"sedan\">Sedan</option>\n    <option value=\"suv\">SUV</option>\n  </optgroup>\n  <optgroup label=\"Trucks\">\n    <option value=\"pickup\">Pickup</option>\n    <option value=\"semi\">Semi</option>\n  </optgroup>\n</BaseSelect>;",
+          "template": [
+            "const WithOptgroups = () => <BaseSelect",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " aria-label=\"Vehicle\">\n  <optgroup label=\"Cars\">\n    <option value=\"sedan\">Sedan</option>\n    <option value=\"suv\">SUV</option>\n  </optgroup>\n  <optgroup label=\"Trucks\">\n    <option value=\"pickup\">Pickup</option>\n    <option value=\"semi\">Semi</option>\n  </optgroup>\n</BaseSelect>;"
+          ]
+        },
+        "base-baseselect--with-default-value": {
+          "id": "base-baseselect--with-default-value",
+          "name": "With default value",
+          "snippet": "const WithDefaultValue = () => <BaseSelect\n  aria-label=\"Favorite color\"\n  defaultValue=\"green\"\n>\n  <option value=\"red\">Red</option>\n  <option value=\"green\">Green</option>\n  <option value=\"blue\">Blue</option>\n</BaseSelect>;",
+          "template": [
+            "const WithDefaultValue = () => <BaseSelect",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Favorite color\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "defaultValue",
+                "aria-label",
+                "children"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n  defaultValue=\"green\"\n>\n  <option value=\"red\">Red</option>\n  <option value=\"green\">Green</option>\n  <option value=\"blue\">Blue</option>\n</BaseSelect>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

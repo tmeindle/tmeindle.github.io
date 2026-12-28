@@ -1,0 +1,196 @@
+{
+  "components": {
+    "base-basecard": {
+      "id": "base-basecard",
+      "name": "BaseCard",
+      "path": "./src/components/BaseCard/stories/BaseCard.stories.tsx",
+      "import": "import { BaseCard } from 'ui-base';",
+      "stories": {
+        "base-basecard--default": {
+          "id": "base-basecard--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <BaseCard\n    header={({ headingId }) => <h3 id={headingId}>Card Title</h3>}\n    footer={() => <small>Last updated: March 2026</small>}\n  >\n    <p>This is the card body content. It can contain any React nodes.</p>\n  </BaseCard>\n);",
+          "template": [
+            "const Default = () => (\n  <BaseCard",
+            {
+              "kind": "attr",
+              "arg": "header",
+              "text": "\n    header={({ headingId }) => <h3 id={headingId}>Card Title</h3>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "footer",
+              "text": "\n    footer={() => <small>Last updated: March 2026</small>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "header",
+                "footer",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <p>This is the card body content. It can contain any React nodes.</p>",
+              "space": "\n    "
+            },
+            "\n  </BaseCard>\n);"
+          ],
+          "description": "Basic card with header, body, and footer — no styling.\nThe `<article>` is linked to its heading via `aria-labelledby`."
+        },
+        "base-basecard--header-only": {
+          "id": "base-basecard--header-only",
+          "name": "Header Only",
+          "snippet": "const HeaderOnly = () => (\n  <BaseCard header={({ headingId }) => <h3 id={headingId}>Header Only Card</h3>} />\n);",
+          "template": [
+            "const HeaderOnly = () => (\n  <BaseCard",
+            {
+              "kind": "attr",
+              "arg": "header",
+              "text": " header={({ headingId }) => <h3 id={headingId}>Header Only Card</h3>}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "header"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "description": "Card with header only."
+        },
+        "base-basecard--header-and-footer-only": {
+          "id": "base-basecard--header-and-footer-only",
+          "name": "Header And Footer Only",
+          "snippet": "const HeaderAndFooterOnly = () => (\n  <BaseCard\n    header={({ headingId }) => <h3 id={headingId}>Actions without body content</h3>}\n    footer={() => <button type=\"button\">Open details</button>}\n  >\n    {undefined}\n  </BaseCard>\n);",
+          "template": [
+            "const HeaderAndFooterOnly = () => (\n  <BaseCard",
+            {
+              "kind": "attr",
+              "arg": "header",
+              "text": "\n    header={({ headingId }) => <h3 id={headingId}>Actions without body content</h3>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "footer",
+              "text": "\n    footer={() => <button type=\"button\">Open details</button>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "header",
+                "footer",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    {undefined}",
+              "space": "\n    "
+            },
+            "\n  </BaseCard>\n);"
+          ],
+          "description": "Card with a heading and actions and no body slot."
+        },
+        "base-basecard--body-only": {
+          "id": "base-basecard--body-only",
+          "name": "Body Only",
+          "snippet": "const BodyOnly = () => (\n  <BaseCard aria-label=\"Status card\">\n    <p>Body content without a header — uses aria-label instead.</p>\n  </BaseCard>\n);",
+          "template": [
+            "const BodyOnly = () => (\n  <BaseCard",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Status card\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <p>Body content without a header — uses aria-label instead.</p>",
+              "space": "\n    "
+            },
+            "\n  </BaseCard>\n);"
+          ],
+          "description": "Card with body content only and an explicit aria-label."
+        },
+        "base-basecard--full-card": {
+          "id": "base-basecard--full-card",
+          "name": "Full Card",
+          "snippet": "const FullCard = () => (\n  <BaseCard\n    header={({ headingId }) => (\n      <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>\n        <h3 id={headingId}>Product Name</h3>\n        <span>$29.99</span>\n      </div>\n    )}\n    footer={() => (\n      <div style={{ display: 'flex', gap: '0.5rem' }}>\n        <button type=\"button\">Add to Cart</button>\n        <button type=\"button\">Details</button>\n      </div>\n    )}\n  >\n    <p>A detailed product description that explains features and benefits of this item.</p>\n  </BaseCard>\n);",
+          "template": [
+            "const FullCard = () => (\n  <BaseCard",
+            {
+              "kind": "attr",
+              "arg": "header",
+              "text": "\n    header={({ headingId }) => (\n      <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>\n        <h3 id={headingId}>Product Name</h3>\n        <span>$29.99</span>\n      </div>\n    )}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "footer",
+              "text": "\n    footer={() => (\n      <div style={{ display: 'flex', gap: '0.5rem' }}>\n        <button type=\"button\">Add to Cart</button>\n        <button type=\"button\">Details</button>\n      </div>\n    )}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "header",
+                "footer",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <p>A detailed product description that explains features and benefits of this item.</p>",
+              "space": "\n    "
+            },
+            "\n  </BaseCard>\n);"
+          ],
+          "description": "Card with all slots filled."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

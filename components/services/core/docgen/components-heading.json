@@ -1,0 +1,514 @@
+{
+  "components": {
+    "components-heading": {
+      "id": "components-heading",
+      "path": "./src/components/Heading/stories/Heading.stories.tsx",
+      "name": "Heading",
+      "description": "Styled heading component.\n\nSemantic heading level is controlled by `level` (h1–h6).\nVisual typographic size is controlled by `size` and defaults to match `level`.\n\nARIA behaviour lives entirely in `BaseHeading`.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Heading",
+        "exportName": "Heading",
+        "filePath": "src/components/Heading/Heading.tsx",
+        "props": {
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"h1\" | \"h2\" | \"h3\" | \"h4\" | \"h5\" | \"h6\"",
+              "value": [
+                {
+                  "value": "\"h1\""
+                },
+                {
+                  "value": "\"h2\""
+                },
+                {
+                  "value": "\"h3\""
+                },
+                {
+                  "value": "\"h4\""
+                },
+                {
+                  "value": "\"h5\""
+                },
+                {
+                  "value": "\"h6\""
+                }
+              ]
+            },
+            "description": "Visual size of the heading, independent from the semantic `level`.\nUse this when the document outline requires one heading level but the\ndesign calls for a different typographic size.\nDefaults to match `level`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeadingProps",
+              "fileName": "src/components/Heading/Heading.tsx"
+            },
+            "declarations": [
+              {
+                "name": "HeadingProps",
+                "fileName": "src/components/Heading/Heading.tsx"
+              }
+            ]
+          },
+          "weight": {
+            "name": "weight",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"regular\" | \"medium\" | \"semibold\" | \"bold\"",
+              "value": [
+                {
+                  "value": "\"regular\""
+                },
+                {
+                  "value": "\"medium\""
+                },
+                {
+                  "value": "\"semibold\""
+                },
+                {
+                  "value": "\"bold\""
+                }
+              ]
+            },
+            "description": "Font-weight variant.",
+            "defaultValue": {
+              "value": "'semibold'"
+            },
+            "parent": {
+              "name": "HeadingProps",
+              "fileName": "src/components/Heading/Heading.tsx"
+            },
+            "declarations": [
+              {
+                "name": "HeadingProps",
+                "fileName": "src/components/Heading/Heading.tsx"
+              }
+            ]
+          },
+          "level": {
+            "name": "level",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "1 | 2 | 3 | 4 | 5 | 6",
+              "value": [
+                {
+                  "value": "1"
+                },
+                {
+                  "value": "2"
+                },
+                {
+                  "value": "3"
+                },
+                {
+                  "value": "4"
+                },
+                {
+                  "value": "5"
+                },
+                {
+                  "value": "6"
+                }
+              ]
+            },
+            "description": "Semantic heading level — determines the rendered element (h1–h6).",
+            "defaultValue": {
+              "value": "2"
+            },
+            "parent": {
+              "name": "BaseHeadingProps",
+              "fileName": "../ui-base/src/components/BaseHeading/BaseHeading.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseHeadingProps",
+                "fileName": "../ui-base/src/components/BaseHeading/BaseHeading.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Heading content.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseHeadingProps",
+              "fileName": "../ui-base/src/components/BaseHeading/BaseHeading.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseHeadingProps",
+                "fileName": "../ui-base/src/components/BaseHeading/BaseHeading.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS class applied to the heading element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseHeadingProps",
+              "fileName": "../ui-base/src/components/BaseHeading/BaseHeading.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseHeadingProps",
+                "fileName": "../ui-base/src/components/BaseHeading/BaseHeading.tsx"
+              }
+            ]
+          },
+          "id": {
+            "name": "id",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "HTML `id` attribute — required when other elements reference this heading via `aria-labelledby`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseHeadingProps",
+              "fileName": "../ui-base/src/components/BaseHeading/BaseHeading.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseHeadingProps",
+                "fileName": "../ui-base/src/components/BaseHeading/BaseHeading.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "Inline styles applied to the heading element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseHeadingProps",
+              "fileName": "../ui-base/src/components/BaseHeading/BaseHeading.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseHeadingProps",
+                "fileName": "../ui-base/src/components/BaseHeading/BaseHeading.tsx"
+              }
+            ]
+          },
+          "tabIndex": {
+            "name": "tabIndex",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Programmatic focus support.\nSet to `-1` to allow `element.focus()` without including the heading in the\nnatural tab order. Useful for skip-link targets and route-change announcements.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseHeadingProps",
+              "fileName": "../ui-base/src/components/BaseHeading/BaseHeading.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseHeadingProps",
+                "fileName": "../ui-base/src/components/BaseHeading/BaseHeading.tsx"
+              }
+            ]
+          },
+          "aria-label": {
+            "name": "aria-label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Accessible name when the visible heading text is insufficient or absent.\nPrefer visible content; use this only when necessary.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseHeadingProps",
+              "fileName": "../ui-base/src/components/BaseHeading/BaseHeading.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseHeadingProps",
+                "fileName": "../ui-base/src/components/BaseHeading/BaseHeading.tsx"
+              }
+            ]
+          },
+          "aria-labelledby": {
+            "name": "aria-labelledby",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "ID(s) of element(s) whose text provides the accessible name.\nUse when an external element labels this heading.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseHeadingProps",
+              "fileName": "../ui-base/src/components/BaseHeading/BaseHeading.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseHeadingProps",
+                "fileName": "../ui-base/src/components/BaseHeading/BaseHeading.tsx"
+              }
+            ]
+          },
+          "aria-describedby": {
+            "name": "aria-describedby",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Short description of related content, applied as `aria-describedby`.\nIf needed, pass the id of the descriptor element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseHeadingProps",
+              "fileName": "../ui-base/src/components/BaseHeading/BaseHeading.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseHeadingProps",
+                "fileName": "../ui-base/src/components/BaseHeading/BaseHeading.tsx"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLHeadingElement> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../ui-base/src/utilities/forwardRef/index.ts"
+              }
+            ]
+          },
+          "key": {
+            "name": "key",
+            "required": false,
+            "type": {
+              "name": "Key | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Attributes",
+              "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Attributes",
+                "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "size": {
+          "name": "size",
+          "description": "Visual size of the heading, independent from the semantic `level`.\nUse this when the document outline requires one heading level but the\ndesign calls for a different typographic size.\nDefaults to match `level`.",
+          "type": {
+            "required": false,
+            "raw": "\"h1\" | \"h2\" | \"h3\" | \"h4\" | \"h5\" | \"h6\"",
+            "name": "enum",
+            "value": [
+              "h1",
+              "h2",
+              "h3",
+              "h4",
+              "h5",
+              "h6"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"h1\" | \"h2\" | \"h3\" | \"h4\" | \"h5\" | \"h6\""
+            }
+          }
+        },
+        "weight": {
+          "name": "weight",
+          "description": "Font-weight variant.",
+          "type": {
+            "required": false,
+            "raw": "\"regular\" | \"medium\" | \"semibold\" | \"bold\"",
+            "name": "enum",
+            "value": [
+              "regular",
+              "medium",
+              "semibold",
+              "bold"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"regular\" | \"medium\" | \"semibold\" | \"bold\""
+            },
+            "defaultValue": {
+              "summary": "'semibold'"
+            }
+          }
+        },
+        "level": {
+          "name": "level",
+          "description": "Semantic heading level — determines the rendered element (h1–h6).",
+          "type": {
+            "required": false,
+            "raw": "1 | 2 | 3 | 4 | 5 | 6",
+            "name": "enum",
+            "value": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "1 | 2 | 3 | 4 | 5 | 6"
+            },
+            "defaultValue": {
+              "summary": "2"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "Heading content.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "CSS class applied to the heading element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "id": {
+          "name": "id",
+          "description": "HTML `id` attribute — required when other elements reference this heading via `aria-labelledby`.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "Inline styles applied to the heading element.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "tabIndex": {
+          "name": "tabIndex",
+          "description": "Programmatic focus support.\nSet to `-1` to allow `element.focus()` without including the heading in the\nnatural tab order. Useful for skip-link targets and route-change announcements.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "aria-label": {
+          "name": "aria-label",
+          "description": "Accessible name when the visible heading text is insufficient or absent.\nPrefer visible content; use this only when necessary.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-labelledby": {
+          "name": "aria-labelledby",
+          "description": "ID(s) of element(s) whose text provides the accessible name.\nUse when an external element labels this heading.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-describedby": {
+          "name": "aria-describedby",
+          "description": "Short description of related content, applied as `aria-describedby`.\nIf needed, pass the id of the descriptor element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "ref": {
+          "name": "ref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLHeadingElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLHeadingElement> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

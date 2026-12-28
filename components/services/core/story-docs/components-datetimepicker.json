@@ -1,0 +1,227 @@
+{
+  "components": {
+    "components-datetimepicker": {
+      "id": "components-datetimepicker",
+      "name": "DateTimePicker",
+      "path": "./src/components/DateTimePicker/stories/DateTimePicker.stories.tsx",
+      "import": "import { Button, DateTimePicker, Example, ExampleGrid, FlexLayout, Form, FormField } from 'ui-components';",
+      "stories": {
+        "components-datetimepicker--default": {
+          "id": "components-datetimepicker--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <DateTimePicker\n    aria-label=\"Meeting starts\"\n    defaultValue=\"2026-03-15T09:30\"\n    step={900}\n  />\n);",
+          "template": [
+            "const Default = () => (\n  <DateTimePicker",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Meeting starts\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue=\"2026-03-15T09:30\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "step",
+              "text": "\n    step={900}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "defaultValue",
+                "step"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-datetimepicker--showcase": {
+          "id": "components-datetimepicker--showcase",
+          "name": "Sizes and states",
+          "snippet": "const Showcase = () => (\n  <ExampleGrid>\n    {(['sm', 'md', 'lg'] as const).map((size) => (\n      <Example key={size} title={size}>\n        <DateTimePicker aria-label={`${size} appointment`} size={size} defaultValue=\"2026-03-15T09:30\" />\n      </Example>\n    ))}\n    <Example title=\"Read only\">\n      <DateTimePicker aria-label=\"Scheduled\" readOnly value=\"2026-03-15T09:30\" />\n    </Example>\n    <Example title=\"Disabled\">\n      <DateTimePicker aria-label=\"Unavailable\" disabled />\n    </Example>\n    <Example title=\"Invalid\">\n      <DateTimePicker\n        aria-label=\"Invalid appointment\"\n        aria-invalid\n        defaultValue=\"2026-03-15T09:30\"\n        min=\"2026-03-16T09:30\"\n      />\n    </Example>\n  </ExampleGrid>\n);",
+          "template": [
+            "const Showcase = () => (\n  <ExampleGrid>\n    {(['sm', 'md', 'lg'] as const).map((size) => (\n      <Example key={size} title={size}>\n        <DateTimePicker aria-label={`${size} appointment`} size={size} defaultValue=\"2026-03-15T09:30\" />\n      </Example>\n    ))}\n    <Example title=\"Read only\">\n      <DateTimePicker aria-label=\"Scheduled\" readOnly value=\"2026-03-15T09:30\" />\n    </Example>\n    <Example title=\"Disabled\">\n      <DateTimePicker aria-label=\"Unavailable\" disabled />\n    </Example>\n    <Example title=\"Invalid\">\n      <DateTimePicker\n        aria-label=\"Invalid appointment\"\n        aria-invalid\n        defaultValue=\"2026-03-15T09:30\"\n        min=\"2026-03-16T09:30\"\n      />\n    </Example>\n  </ExampleGrid>\n);"
+          ]
+        },
+        "components-datetimepicker--controlled": {
+          "id": "components-datetimepicker--controlled",
+          "name": "Controlled",
+          "snippet": "const Controlled = () => <ControlledAppointment\n  aria-label=\"Meeting starts\"\n  defaultValue={undefined}\n  step={900}\n/>;",
+          "template": [
+            "const Controlled = () => <ControlledAppointment",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Meeting starts\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n  defaultValue={undefined}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "step",
+              "text": "\n  step={900}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "defaultValue",
+                "step"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "components-datetimepicker--seconds": {
+          "id": "components-datetimepicker--seconds",
+          "name": "Seconds",
+          "snippet": "const Seconds = () => (\n  <DateTimePicker\n    aria-label=\"Meeting starts\"\n    defaultValue=\"2026-03-15T09:30:15\"\n    step={15}\n    min=\"2026-03-15T09:00:00\"\n    max=\"2026-03-16T12:00:00\"\n  />\n);",
+          "template": [
+            "const Seconds = () => (\n  <DateTimePicker",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Meeting starts\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue=\"2026-03-15T09:30:15\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "step",
+              "text": "\n    step={15}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "min",
+              "text": "\n    min=\"2026-03-15T09:00:00\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": "\n    max=\"2026-03-16T12:00:00\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "defaultValue",
+                "step",
+                "min",
+                "max"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-datetimepicker--booking-window": {
+          "id": "components-datetimepicker--booking-window",
+          "name": "Booking Window",
+          "snippet": "const BookingWindow = () => (\n  <DateTimePicker\n    aria-label=\"Meeting starts\"\n    defaultValue=\"2026-03-15T09:30\"\n    step={900}\n    min=\"2026-03-15T09:30\"\n    max=\"2026-03-19T17:00\"\n    isDateDisabled={(date) => date === '2026-03-17'}\n    popupDescription={() => 'Choose a 15-minute slot. March 17 is fully booked.'}\n  />\n);",
+          "template": [
+            "const BookingWindow = () => (\n  <DateTimePicker",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Meeting starts\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue=\"2026-03-15T09:30\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "step",
+              "text": "\n    step={900}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "min",
+              "text": "\n    min=\"2026-03-15T09:30\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": "\n    max=\"2026-03-19T17:00\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isDateDisabled",
+              "text": "\n    isDateDisabled={(date) => date === '2026-03-17'}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "popupDescription",
+              "text": "\n    popupDescription={() => 'Choose a 15-minute slot. March 17 is fully booked.'}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "defaultValue",
+                "step",
+                "min",
+                "max",
+                "isDateDisabled",
+                "popupDescription"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-datetimepicker--form-example": {
+          "id": "components-datetimepicker--form-example",
+          "name": "Form Example",
+          "snippet": "const FormExample = () => <ScheduleForm />;",
+          "template": [
+            "const FormExample = () => <ScheduleForm />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

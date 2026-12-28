@@ -1,0 +1,512 @@
+{
+  "components": {
+    "base-baseaccordion": {
+      "id": "base-baseaccordion",
+      "path": "./src/components/BaseAccordion/stories/BaseAccordion.stories.tsx",
+      "name": "BaseAccordion",
+      "description": "Unstyled, accessible accordion primitive.\n\nImplements the [WAI-ARIA Accordion Pattern](https://www.w3.org/WAI/ARIA/apg/patterns/accordion/).\n\nRenders a set of heading+button pairs with collapsible panels.\nSupports single or multiple expand modes, keyboard navigation between headers,\nand controlled/uncontrolled expanded state.",
+      "jsDocTags": {
+        "example": [
+          "```tsx\n<BaseAccordion items={[\n  { name: 'section1', header: () => 'Section 1', children: () => <p>Content 1</p> },\n  { name: 'section2', header: () => 'Section 2', children: () => <p>Content 2</p> },\n]} />\n```"
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "BaseAccordion",
+        "exportName": "BaseAccordion",
+        "filePath": "src/components/BaseAccordion/BaseAccordion.tsx",
+        "props": {
+          "items": {
+            "name": "items",
+            "required": true,
+            "type": {
+              "name": "AccordionItemConfig[]",
+              "element": {
+                "name": "AccordionItemConfig"
+              }
+            },
+            "description": "Accordion section configurations.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseAccordionProps",
+              "fileName": "src/components/BaseAccordion/BaseAccordion.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseAccordionProps",
+                "fileName": "src/components/BaseAccordion/BaseAccordion.tsx"
+              }
+            ]
+          },
+          "expandedKeys": {
+            "name": "expandedKeys",
+            "required": false,
+            "type": {
+              "name": "Set<string>"
+            },
+            "description": "Controlled expanded state: set of expanded item keys.\nPair with `onExpandedChange` to propagate updates.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseAccordionProps",
+              "fileName": "src/components/BaseAccordion/BaseAccordion.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseAccordionProps",
+                "fileName": "src/components/BaseAccordion/BaseAccordion.tsx"
+              }
+            ]
+          },
+          "defaultExpandedKeys": {
+            "name": "defaultExpandedKeys",
+            "required": false,
+            "type": {
+              "name": "Set<string>"
+            },
+            "description": "Initial expanded state for uncontrolled usage.",
+            "defaultValue": {
+              "value": "new Set()"
+            },
+            "parent": {
+              "name": "BaseAccordionProps",
+              "fileName": "src/components/BaseAccordion/BaseAccordion.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseAccordionProps",
+                "fileName": "src/components/BaseAccordion/BaseAccordion.tsx"
+              }
+            ]
+          },
+          "onExpandedChange": {
+            "name": "onExpandedChange",
+            "required": false,
+            "type": {
+              "name": "(expandedKeys: Set<string>) => void"
+            },
+            "description": "Called when the expanded state changes.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseAccordionProps",
+              "fileName": "src/components/BaseAccordion/BaseAccordion.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseAccordionProps",
+                "fileName": "src/components/BaseAccordion/BaseAccordion.tsx"
+              }
+            ]
+          },
+          "multiple": {
+            "name": "multiple",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Whether multiple panels can be open simultaneously.\nWhen `false`, opening one panel closes all others.",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "BaseAccordionProps",
+              "fileName": "src/components/BaseAccordion/BaseAccordion.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseAccordionProps",
+                "fileName": "src/components/BaseAccordion/BaseAccordion.tsx"
+              }
+            ]
+          },
+          "headingLevel": {
+            "name": "headingLevel",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "1 | 2 | 3 | 4 | 5 | 6",
+              "value": [
+                {
+                  "value": "1"
+                },
+                {
+                  "value": "2"
+                },
+                {
+                  "value": "3"
+                },
+                {
+                  "value": "4"
+                },
+                {
+                  "value": "5"
+                },
+                {
+                  "value": "6"
+                }
+              ]
+            },
+            "description": "HTML heading level for accordion headers (1–6).",
+            "defaultValue": {
+              "value": "3"
+            },
+            "parent": {
+              "name": "BaseAccordionProps",
+              "fileName": "src/components/BaseAccordion/BaseAccordion.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseAccordionProps",
+                "fileName": "src/components/BaseAccordion/BaseAccordion.tsx"
+              }
+            ]
+          },
+          "id": {
+            "name": "id",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Base `id` used to derive stable IDs:\nItem keys are encoded to keep generated ID references whitespace-free.\n- Header button: `${id}-${encodedName}-accordion-trigger`\n- Panel: `${id}-${encodedName}-accordion-content`\n\nAuto-generated via `useId` when omitted.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseAccordionProps",
+              "fileName": "src/components/BaseAccordion/BaseAccordion.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseAccordionProps",
+                "fileName": "src/components/BaseAccordion/BaseAccordion.tsx"
+              }
+            ]
+          },
+          "aria-label": {
+            "name": "aria-label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Accessible label for the accordion container.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseAccordionProps",
+              "fileName": "src/components/BaseAccordion/BaseAccordion.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseAccordionProps",
+                "fileName": "src/components/BaseAccordion/BaseAccordion.tsx"
+              }
+            ]
+          },
+          "aria-labelledby": {
+            "name": "aria-labelledby",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "ID of element that labels the accordion.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseAccordionProps",
+              "fileName": "src/components/BaseAccordion/BaseAccordion.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseAccordionProps",
+                "fileName": "src/components/BaseAccordion/BaseAccordion.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS class applied to the root container.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseAccordionProps",
+              "fileName": "src/components/BaseAccordion/BaseAccordion.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseAccordionProps",
+                "fileName": "src/components/BaseAccordion/BaseAccordion.tsx"
+              }
+            ]
+          },
+          "headerClassName": {
+            "name": "headerClassName",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS class applied to each header button.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseAccordionProps",
+              "fileName": "src/components/BaseAccordion/BaseAccordion.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseAccordionProps",
+                "fileName": "src/components/BaseAccordion/BaseAccordion.tsx"
+              }
+            ]
+          },
+          "panelClassName": {
+            "name": "panelClassName",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS class applied to each panel div.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseAccordionProps",
+              "fileName": "src/components/BaseAccordion/BaseAccordion.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseAccordionProps",
+                "fileName": "src/components/BaseAccordion/BaseAccordion.tsx"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLDivElement> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/utilities/forwardRef/index.ts"
+              }
+            ]
+          },
+          "key": {
+            "name": "key",
+            "required": false,
+            "type": {
+              "name": "Key | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Attributes",
+              "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Attributes",
+                "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "items": {
+          "name": "items",
+          "description": "Accordion section configurations.",
+          "type": {
+            "required": true,
+            "raw": "AccordionItemConfig[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "AccordionItemConfig"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "AccordionItemConfig[]"
+            }
+          }
+        },
+        "expandedKeys": {
+          "name": "expandedKeys",
+          "description": "Controlled expanded state: set of expanded item keys.\nPair with `onExpandedChange` to propagate updates.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Set<string>"
+          },
+          "table": {
+            "type": {
+              "summary": "Set<string>"
+            }
+          }
+        },
+        "defaultExpandedKeys": {
+          "name": "defaultExpandedKeys",
+          "description": "Initial expanded state for uncontrolled usage.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Set<string>"
+          },
+          "table": {
+            "type": {
+              "summary": "Set<string>"
+            },
+            "defaultValue": {
+              "summary": "new Set()"
+            }
+          }
+        },
+        "onExpandedChange": {
+          "name": "onExpandedChange",
+          "description": "Called when the expanded state changes.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(expandedKeys: Set<string>) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(expandedKeys: Set<string>) => void"
+            }
+          }
+        },
+        "multiple": {
+          "name": "multiple",
+          "description": "Whether multiple panels can be open simultaneously.\nWhen `false`, opening one panel closes all others.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "headingLevel": {
+          "name": "headingLevel",
+          "description": "HTML heading level for accordion headers (1–6).",
+          "type": {
+            "required": false,
+            "raw": "1 | 2 | 3 | 4 | 5 | 6",
+            "name": "enum",
+            "value": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "1 | 2 | 3 | 4 | 5 | 6"
+            },
+            "defaultValue": {
+              "summary": "3"
+            }
+          }
+        },
+        "id": {
+          "name": "id",
+          "description": "Base `id` used to derive stable IDs:\nItem keys are encoded to keep generated ID references whitespace-free.\n- Header button: `${id}-${encodedName}-accordion-trigger`\n- Panel: `${id}-${encodedName}-accordion-content`\n\nAuto-generated via `useId` when omitted.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-label": {
+          "name": "aria-label",
+          "description": "Accessible label for the accordion container.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-labelledby": {
+          "name": "aria-labelledby",
+          "description": "ID of element that labels the accordion.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "CSS class applied to the root container.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "headerClassName": {
+          "name": "headerClassName",
+          "description": "CSS class applied to each header button.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "panelClassName": {
+          "name": "panelClassName",
+          "description": "CSS class applied to each panel div.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "ref": {
+          "name": "ref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLDivElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLDivElement> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

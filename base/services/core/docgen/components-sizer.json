@@ -1,0 +1,342 @@
+{
+  "components": {
+    "components-sizer": {
+      "id": "components-sizer",
+      "path": "./src/components/Sizer/stories/Sizer.stories.tsx",
+      "name": "Sizer",
+      "description": "Declarative auto-sizer backed by `useBounds`. Renders a full-size container\nand passes the measured `width` and `height` to a function child.\n\nUses the familiar onResize + function-child contract. Dimensions follow useBounds visual-box semantics.\n\n```tsx\n<Sizer onResize={({ width, height }) => console.log(width, height)}>\n  {({ width, height }) => (\n    <VirtualList width={width} height={height} itemCount={100} itemSize={35} />\n  )}\n</Sizer>\n```",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Sizer",
+        "exportName": "Sizer",
+        "filePath": "src/components/Sizer/Sizer.tsx",
+        "props": {
+          "children": {
+            "name": "children",
+            "required": true,
+            "type": {
+              "name": "(size: SizerSize) => ReactNode"
+            },
+            "description": "Render prop receiving the current measured dimensions. Not called until\nafter the first `ResizeObserver` measurement fires — use `defaultWidth` and\n`defaultHeight` when the initial dimensions are known before that measurement.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SizerProps",
+              "fileName": "src/components/Sizer/Sizer.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SizerProps",
+                "fileName": "src/components/Sizer/Sizer.tsx"
+              }
+            ]
+          },
+          "onResize": {
+            "name": "onResize",
+            "required": false,
+            "type": {
+              "name": "(size: SizerSize) => void"
+            },
+            "description": "Called after each measurement change. Does not fire for\n`defaultWidth`/`defaultHeight` renders — only fires on real\n`ResizeObserver` measurements and subsequent changes.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SizerProps",
+              "fileName": "src/components/Sizer/Sizer.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SizerProps",
+                "fileName": "src/components/Sizer/Sizer.tsx"
+              }
+            ]
+          },
+          "box": {
+            "name": "box",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"content-box\" | \"border-box\"",
+              "value": [
+                {
+                  "value": "\"content-box\""
+                },
+                {
+                  "value": "\"border-box\""
+                }
+              ]
+            },
+            "description": "Measurement box forwarded to `useBounds`. The container defaults to\n`boxSizing: 'border-box'` in either measurement mode.\n\n- `'content-box'` *(default)*: visual content dimensions excluding scaled padding and border. Axis-aligned scaling is supported.\n- `'border-box'`: includes padding and border. Use for windowing engines\n  that expect padding-inclusive dimensions.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SizerProps",
+              "fileName": "src/components/Sizer/Sizer.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SizerProps",
+                "fileName": "src/components/Sizer/Sizer.tsx"
+              }
+            ]
+          },
+          "defaultWidth": {
+            "name": "defaultWidth",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Width used for the pre-measurement render, including SSR and initial client\nrendering before `ResizeObserver` reports a measurement. When both `defaultWidth`\nand `defaultHeight` are provided, `children` is called immediately on the\nfirst render with these values.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SizerProps",
+              "fileName": "src/components/Sizer/Sizer.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SizerProps",
+                "fileName": "src/components/Sizer/Sizer.tsx"
+              }
+            ]
+          },
+          "defaultHeight": {
+            "name": "defaultHeight",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Height used for the pre-measurement render.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SizerProps",
+              "fileName": "src/components/Sizer/Sizer.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SizerProps",
+                "fileName": "src/components/Sizer/Sizer.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS class applied to the container `<div>`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SizerProps",
+              "fileName": "src/components/Sizer/Sizer.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SizerProps",
+                "fileName": "src/components/Sizer/Sizer.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "Merged onto the container `<div>` after the default size styles, including\n`boxSizing: 'border-box'`. Use this to override any of those properties.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SizerProps",
+              "fileName": "src/components/Sizer/Sizer.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SizerProps",
+                "fileName": "src/components/Sizer/Sizer.tsx"
+              }
+            ]
+          },
+          "flex": {
+            "name": "flex",
+            "required": false,
+            "type": {
+              "name": "string | number | undefined"
+            },
+            "description": "Sets `flex` on the container `<div>`, enabling safe use as a flex child.\nWhen provided, `height: 100%` is omitted — the flex algorithm drives the\ncontainer's main-axis size instead.\nBoth minimum dimensions default to zero so measured children cannot prevent shrinking.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SizerProps",
+              "fileName": "src/components/Sizer/Sizer.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SizerProps",
+                "fileName": "src/components/Sizer/Sizer.tsx"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLDivElement> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/utilities/forwardRef/index.ts"
+              }
+            ]
+          },
+          "key": {
+            "name": "key",
+            "required": false,
+            "type": {
+              "name": "Key | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Attributes",
+              "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Attributes",
+                "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "children": {
+          "name": "children",
+          "description": "Render prop receiving the current measured dimensions. Not called until\nafter the first `ResizeObserver` measurement fires — use `defaultWidth` and\n`defaultHeight` when the initial dimensions are known before that measurement.",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(size: SizerSize) => ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "(size: SizerSize) => ReactNode"
+            }
+          }
+        },
+        "onResize": {
+          "name": "onResize",
+          "description": "Called after each measurement change. Does not fire for\n`defaultWidth`/`defaultHeight` renders — only fires on real\n`ResizeObserver` measurements and subsequent changes.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(size: SizerSize) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(size: SizerSize) => void"
+            }
+          }
+        },
+        "box": {
+          "name": "box",
+          "description": "Measurement box forwarded to `useBounds`. The container defaults to\n`boxSizing: 'border-box'` in either measurement mode.\n\n- `'content-box'` *(default)*: visual content dimensions excluding scaled padding and border. Axis-aligned scaling is supported.\n- `'border-box'`: includes padding and border. Use for windowing engines\n  that expect padding-inclusive dimensions.",
+          "type": {
+            "required": false,
+            "raw": "\"content-box\" | \"border-box\"",
+            "name": "enum",
+            "value": [
+              "content-box",
+              "border-box"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"content-box\" | \"border-box\""
+            }
+          }
+        },
+        "defaultWidth": {
+          "name": "defaultWidth",
+          "description": "Width used for the pre-measurement render, including SSR and initial client\nrendering before `ResizeObserver` reports a measurement. When both `defaultWidth`\nand `defaultHeight` are provided, `children` is called immediately on the\nfirst render with these values.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "defaultHeight": {
+          "name": "defaultHeight",
+          "description": "Height used for the pre-measurement render.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "CSS class applied to the container `<div>`.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "Merged onto the container `<div>` after the default size styles, including\n`boxSizing: 'border-box'`. Use this to override any of those properties.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "flex": {
+          "name": "flex",
+          "description": "Sets `flex` on the container `<div>`, enabling safe use as a flex child.\nWhen provided, `height: 100%` is omitted — the flex algorithm drives the\ncontainer's main-axis size instead.\nBoth minimum dimensions default to zero so measured children cannot prevent shrinking.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "string | number | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "string | number | undefined"
+            }
+          }
+        },
+        "ref": {
+          "name": "ref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLDivElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLDivElement> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

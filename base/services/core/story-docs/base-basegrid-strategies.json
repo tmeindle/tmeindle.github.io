@@ -1,0 +1,93 @@
+{
+  "components": {
+    "base-basegrid-strategies": {
+      "id": "base-basegrid-strategies",
+      "name": "BaseGrid",
+      "path": "./src/components/BaseGrid/stories/BaseGrid.strategies.stories.tsx",
+      "import": "import { BaseGrid, GridStrategyDemo } from 'ui-base';",
+      "stories": {
+        "base-basegrid-strategies--default": {
+          "id": "base-basegrid-strategies--default",
+          "name": "Keyboard and mouse",
+          "snippet": "const Default = () => <GridStrategyDemo component={BaseGrid} mode=\"default\" base />;",
+          "template": [
+            "const Default = () => <GridStrategyDemo component={BaseGrid} mode=\"default\" base />;"
+          ]
+        },
+        "base-basegrid-strategies--row-selection": {
+          "id": "base-basegrid-strategies--row-selection",
+          "name": "Row Selection",
+          "snippet": "const RowSelection = () => <GridStrategyDemo component={BaseGrid} mode=\"row\" base />;",
+          "template": [
+            "const RowSelection = () => <GridStrategyDemo component={BaseGrid} mode=\"row\" base />;"
+          ]
+        },
+        "base-basegrid-strategies--cell-selection": {
+          "id": "base-basegrid-strategies--cell-selection",
+          "name": "Cell Selection",
+          "snippet": "const CellSelection = () => <GridStrategyDemo component={BaseGrid} mode=\"cell\" base />;",
+          "template": [
+            "const CellSelection = () => <GridStrategyDemo component={BaseGrid} mode=\"cell\" base />;"
+          ]
+        },
+        "base-basegrid-strategies--cell-range-selection": {
+          "id": "base-basegrid-strategies--cell-range-selection",
+          "name": "Rectangular cell selection",
+          "snippet": "const CellRangeSelection = () => <GridStrategyDemo component={BaseGrid} mode=\"range\" base />;",
+          "template": [
+            "const CellRangeSelection = () => <GridStrategyDemo component={BaseGrid} mode=\"range\" base />;"
+          ]
+        },
+        "base-basegrid-strategies--keyboard-only": {
+          "id": "base-basegrid-strategies--keyboard-only",
+          "name": "Keyboard Only",
+          "snippet": "const KeyboardOnly = () => <GridStrategyDemo component={BaseGrid} mode=\"keyboard\" base />;",
+          "template": [
+            "const KeyboardOnly = () => <GridStrategyDemo component={BaseGrid} mode=\"keyboard\" base />;"
+          ]
+        },
+        "base-basegrid-strategies--mouse-only": {
+          "id": "base-basegrid-strategies--mouse-only",
+          "name": "Mouse Only",
+          "snippet": "const MouseOnly = () => <GridStrategyDemo component={BaseGrid} mode=\"mouse\" base />;",
+          "template": [
+            "const MouseOnly = () => <GridStrategyDemo component={BaseGrid} mode=\"mouse\" base />;"
+          ]
+        },
+        "base-basegrid-strategies--single-row-keyboard": {
+          "id": "base-basegrid-strategies--single-row-keyboard",
+          "name": "Single-row keyboard selection",
+          "snippet": "const SingleRowKeyboard = () => <GridStrategyDemo component={BaseGrid} mode=\"single\" base />;",
+          "template": [
+            "const SingleRowKeyboard = () => <GridStrategyDemo component={BaseGrid} mode=\"single\" base />;"
+          ]
+        },
+        "base-basegrid-strategies--wrap-navigation": {
+          "id": "base-basegrid-strategies--wrap-navigation",
+          "name": "Wrapping navigation",
+          "snippet": "const WrapNavigation = () => <GridStrategyDemo component={BaseGrid} mode=\"wrap\" base />;",
+          "template": [
+            "const WrapNavigation = () => <GridStrategyDemo component={BaseGrid} mode=\"wrap\" base />;"
+          ]
+        },
+        "base-basegrid-strategies--hover-highlight": {
+          "id": "base-basegrid-strategies--hover-highlight",
+          "name": "Hover highlighting",
+          "snippet": "const HoverHighlight = () => <GridStrategyDemo component={BaseGrid} mode=\"hover\" base />;",
+          "template": [
+            "const HoverHighlight = () => <GridStrategyDemo component={BaseGrid} mode=\"hover\" base />;"
+          ]
+        },
+        "base-basegrid-strategies--custom-composition": {
+          "id": "base-basegrid-strategies--custom-composition",
+          "name": "Custom composition with Escape",
+          "snippet": "const CustomComposition = () => <GridStrategyDemo component={BaseGrid} mode=\"custom\" base />;",
+          "template": [
+            "const CustomComposition = () => <GridStrategyDemo component={BaseGrid} mode=\"custom\" base />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

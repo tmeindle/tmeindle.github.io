@@ -1,0 +1,134 @@
+{
+  "components": {
+    "base-basecolorpicker": {
+      "id": "base-basecolorpicker",
+      "name": "BaseColorPicker",
+      "path": "./src/components/BaseColorPicker/stories/BaseColorPicker.stories.tsx",
+      "import": "import { BaseColorPicker } from 'ui-base';",
+      "stories": {
+        "base-basecolorpicker--default": {
+          "id": "base-basecolorpicker--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <BaseColorPicker aria-label=\"Choose a color\" defaultValue=\"#3b82f6\" />\n);",
+          "template": [
+            "const Default = () => (\n  <BaseColorPicker",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Choose a color\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": " defaultValue=\"#3b82f6\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "defaultValue"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "base-basecolorpicker--with-label": {
+          "id": "base-basecolorpicker--with-label",
+          "name": "With label",
+          "snippet": "const WithLabel = () => {\n  const field = useFormField({});\n  return (\n    <div>\n      <label htmlFor={field.labelProps.htmlFor}>Brand color</label>\n      <BaseColorPicker defaultValue=\"#ef4444\" {...field.controlProps} />\n    </div>\n  );\n};",
+          "template": [
+            "const WithLabel = () => {\n  const field = useFormField({});\n  return (\n    <div>\n      <label htmlFor={field.labelProps.htmlFor}>Brand color</label>\n      <BaseColorPicker",
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": " defaultValue=\"#ef4444\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "defaultValue"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " {...field.controlProps} />\n    </div>\n  );\n};"
+          ]
+        },
+        "base-basecolorpicker--controlled-text": {
+          "id": "base-basecolorpicker--controlled-text",
+          "name": "Controlled text drafts",
+          "snippet": "const ControlledText = () => <ControlledTextDemo aria-label=\"Accent color\" />;",
+          "template": [
+            "const ControlledText = () => <ControlledTextDemo",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Accent color\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "base-basecolorpicker--disabled": {
+          "id": "base-basecolorpicker--disabled",
+          "name": "Disabled",
+          "snippet": "const Disabled = () => (\n  <BaseColorPicker\n    aria-label=\"Color (disabled)\"\n    disabled\n    defaultValue=\"#22c55e\"\n  />\n);",
+          "template": [
+            "const Disabled = () => (\n  <BaseColorPicker",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Color (disabled)\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue=\"#22c55e\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "disabled",
+                "defaultValue"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

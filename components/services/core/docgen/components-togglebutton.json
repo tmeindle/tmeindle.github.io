@@ -1,0 +1,668 @@
+{
+  "components": {
+    "components-togglebutton": {
+      "id": "components-togglebutton",
+      "path": "./src/components/ToggleButton/stories/ToggleButton.stories.tsx",
+      "name": "ToggleButton",
+      "description": "Styled toggle button. ARIA logic lives in BaseToggleButton.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "ToggleButton",
+        "exportName": "ToggleButton",
+        "filePath": "src/components/ToggleButton/ToggleButton.tsx",
+        "props": {
+          "variant": {
+            "name": "variant",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"default\" | \"outline\"",
+              "value": [
+                {
+                  "value": "\"default\""
+                },
+                {
+                  "value": "\"outline\""
+                }
+              ]
+            },
+            "description": "Visual variant.",
+            "defaultValue": {
+              "value": "'default'"
+            },
+            "parent": {
+              "name": "ToggleButtonProps",
+              "fileName": "src/components/ToggleButton/ToggleButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ToggleButtonProps",
+                "fileName": "src/components/ToggleButton/ToggleButton.tsx"
+              }
+            ]
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"sm\" | \"md\" | \"lg\"",
+              "value": [
+                {
+                  "value": "\"sm\""
+                },
+                {
+                  "value": "\"md\""
+                },
+                {
+                  "value": "\"lg\""
+                }
+              ]
+            },
+            "description": "Size.",
+            "defaultValue": {
+              "value": "'md'"
+            },
+            "parent": {
+              "name": "ToggleButtonProps",
+              "fileName": "src/components/ToggleButton/ToggleButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ToggleButtonProps",
+                "fileName": "src/components/ToggleButton/ToggleButton.tsx"
+              }
+            ]
+          },
+          "iconOnly": {
+            "name": "iconOnly",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Use a square target for a glyph with an accessible name.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "ToggleButtonProps",
+              "fileName": "src/components/ToggleButton/ToggleButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ToggleButtonProps",
+                "fileName": "src/components/ToggleButton/ToggleButton.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Content inside the button.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseToggleButtonProps",
+              "fileName": "../ui-base/src/components/BaseToggleButton/BaseToggleButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseToggleButtonProps",
+                "fileName": "../ui-base/src/components/BaseToggleButton/BaseToggleButton.tsx"
+              }
+            ]
+          },
+          "pressed": {
+            "name": "pressed",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Controlled pressed state.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseToggleButtonProps",
+              "fileName": "../ui-base/src/components/BaseToggleButton/BaseToggleButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseToggleButtonProps",
+                "fileName": "../ui-base/src/components/BaseToggleButton/BaseToggleButton.tsx"
+              }
+            ]
+          },
+          "defaultPressed": {
+            "name": "defaultPressed",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Initial pressed state for uncontrolled usage.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "BaseToggleButtonProps",
+              "fileName": "../ui-base/src/components/BaseToggleButton/BaseToggleButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseToggleButtonProps",
+                "fileName": "../ui-base/src/components/BaseToggleButton/BaseToggleButton.tsx"
+              }
+            ]
+          },
+          "onPressedChange": {
+            "name": "onPressedChange",
+            "required": false,
+            "type": {
+              "name": "(pressed: boolean) => void"
+            },
+            "description": "Called when the pressed state changes.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseToggleButtonProps",
+              "fileName": "../ui-base/src/components/BaseToggleButton/BaseToggleButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseToggleButtonProps",
+                "fileName": "../ui-base/src/components/BaseToggleButton/BaseToggleButton.tsx"
+              }
+            ]
+          },
+          "disabled": {
+            "name": "disabled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Disables the button.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseToggleButtonProps",
+              "fileName": "../ui-base/src/components/BaseToggleButton/BaseToggleButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseToggleButtonProps",
+                "fileName": "../ui-base/src/components/BaseToggleButton/BaseToggleButton.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS class on the button.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseToggleButtonProps",
+              "fileName": "../ui-base/src/components/BaseToggleButton/BaseToggleButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseToggleButtonProps",
+                "fileName": "../ui-base/src/components/BaseToggleButton/BaseToggleButton.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "Inline styles.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseToggleButtonProps",
+              "fileName": "../ui-base/src/components/BaseToggleButton/BaseToggleButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseToggleButtonProps",
+                "fileName": "../ui-base/src/components/BaseToggleButton/BaseToggleButton.tsx"
+              }
+            ]
+          },
+          "id": {
+            "name": "id",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "HTML `id`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseToggleButtonProps",
+              "fileName": "../ui-base/src/components/BaseToggleButton/BaseToggleButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseToggleButtonProps",
+                "fileName": "../ui-base/src/components/BaseToggleButton/BaseToggleButton.tsx"
+              }
+            ]
+          },
+          "aria-label": {
+            "name": "aria-label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Accessible label.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseToggleButtonProps",
+              "fileName": "../ui-base/src/components/BaseToggleButton/BaseToggleButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseToggleButtonProps",
+                "fileName": "../ui-base/src/components/BaseToggleButton/BaseToggleButton.tsx"
+              }
+            ]
+          },
+          "aria-labelledby": {
+            "name": "aria-labelledby",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "ID of the element labelling the button.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseToggleButtonProps",
+              "fileName": "../ui-base/src/components/BaseToggleButton/BaseToggleButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseToggleButtonProps",
+                "fileName": "../ui-base/src/components/BaseToggleButton/BaseToggleButton.tsx"
+              }
+            ]
+          },
+          "aria-describedby": {
+            "name": "aria-describedby",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "ID of an element that describes the button.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseToggleButtonProps",
+              "fileName": "../ui-base/src/components/BaseToggleButton/BaseToggleButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseToggleButtonProps",
+                "fileName": "../ui-base/src/components/BaseToggleButton/BaseToggleButton.tsx"
+              }
+            ]
+          },
+          "tabIndex": {
+            "name": "tabIndex",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Tab index override.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseToggleButtonProps",
+              "fileName": "../ui-base/src/components/BaseToggleButton/BaseToggleButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseToggleButtonProps",
+                "fileName": "../ui-base/src/components/BaseToggleButton/BaseToggleButton.tsx"
+              }
+            ]
+          },
+          "value": {
+            "name": "value",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Group identity. `''` is selectable in multiple mode and clears selection in single mode.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseToggleButtonProps",
+              "fileName": "../ui-base/src/components/BaseToggleButton/BaseToggleButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseToggleButtonProps",
+                "fileName": "../ui-base/src/components/BaseToggleButton/BaseToggleButton.tsx"
+              }
+            ]
+          },
+          "onFocus": {
+            "name": "onFocus",
+            "required": false,
+            "type": {
+              "name": "FocusEventHandler<HTMLButtonElement>"
+            },
+            "description": "Native focus callback, composed by ToggleGroup's roving focus.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseToggleButtonProps",
+              "fileName": "../ui-base/src/components/BaseToggleButton/BaseToggleButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseToggleButtonProps",
+                "fileName": "../ui-base/src/components/BaseToggleButton/BaseToggleButton.tsx"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLButtonElement> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../ui-base/src/utilities/forwardRef/index.ts"
+              }
+            ]
+          },
+          "key": {
+            "name": "key",
+            "required": false,
+            "type": {
+              "name": "Key | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Attributes",
+              "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Attributes",
+                "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "variant": {
+          "name": "variant",
+          "description": "Visual variant.",
+          "type": {
+            "required": false,
+            "raw": "\"default\" | \"outline\"",
+            "name": "enum",
+            "value": [
+              "default",
+              "outline"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"default\" | \"outline\""
+            },
+            "defaultValue": {
+              "summary": "'default'"
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "Size.",
+          "type": {
+            "required": false,
+            "raw": "\"sm\" | \"md\" | \"lg\"",
+            "name": "enum",
+            "value": [
+              "sm",
+              "md",
+              "lg"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"sm\" | \"md\" | \"lg\""
+            },
+            "defaultValue": {
+              "summary": "'md'"
+            }
+          }
+        },
+        "iconOnly": {
+          "name": "iconOnly",
+          "description": "Use a square target for a glyph with an accessible name.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "Content inside the button.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "pressed": {
+          "name": "pressed",
+          "description": "Controlled pressed state.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "defaultPressed": {
+          "name": "defaultPressed",
+          "description": "Initial pressed state for uncontrolled usage.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "onPressedChange": {
+          "name": "onPressedChange",
+          "description": "Called when the pressed state changes.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(pressed: boolean) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(pressed: boolean) => void"
+            }
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "description": "Disables the button.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "CSS class on the button.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "Inline styles.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "id": {
+          "name": "id",
+          "description": "HTML `id`.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-label": {
+          "name": "aria-label",
+          "description": "Accessible label.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-labelledby": {
+          "name": "aria-labelledby",
+          "description": "ID of the element labelling the button.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-describedby": {
+          "name": "aria-describedby",
+          "description": "ID of an element that describes the button.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "tabIndex": {
+          "name": "tabIndex",
+          "description": "Tab index override.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "value": {
+          "name": "value",
+          "description": "Group identity. `''` is selectable in multiple mode and clears selection in single mode.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "onFocus": {
+          "name": "onFocus",
+          "description": "Native focus callback, composed by ToggleGroup's roving focus.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "FocusEventHandler<HTMLButtonElement>"
+          },
+          "table": {
+            "type": {
+              "summary": "FocusEventHandler<HTMLButtonElement>"
+            }
+          }
+        },
+        "ref": {
+          "name": "ref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLButtonElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLButtonElement> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,413 @@
+{
+  "components": {
+    "landmarks-search": {
+      "id": "landmarks-search",
+      "path": "./src/landmarks/Search/stories/Search.stories.tsx",
+      "name": "Search",
+      "description": "Styled search landmark for search functionality.\n\nRenders a native `<search>` landmark containing a native form.\nCustomize via CSS custom properties:\n- `--landmark-search-gap`\n- `--landmark-search-max-width` (when expanded)",
+      "jsDocTags": {
+        "example": [
+          "<Search label=\"Site\" onSubmit={handleSearch}>\n  <label htmlFor=\"site-search-query\">Search the site</label>\n  <input id=\"site-search-query\" type=\"search\" name=\"q\" placeholder=\"Search...\" />\n  <button type=\"submit\">Search</button>\n</Search>"
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "Search",
+        "exportName": "Search",
+        "filePath": "src/landmarks/Search/Search.tsx",
+        "props": {
+          "expanded": {
+            "name": "expanded",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Whether the search should expand to fill available space.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "SearchProps",
+              "fileName": "src/landmarks/Search/Search.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SearchProps",
+                "fileName": "src/landmarks/Search/Search.tsx"
+              }
+            ]
+          },
+          "dangerouslySetInnerHTML": {
+            "name": "dangerouslySetInnerHTML",
+            "required": false,
+            "type": {
+              "name": "undefined"
+            },
+            "description": "Search owns the form child. Supply its controls through children.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseSearchProps",
+              "fileName": "../ui-base/src/landmarks/BaseLandmarks.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSearchProps",
+                "fileName": "../ui-base/src/landmarks/BaseLandmarks.tsx"
+              }
+            ]
+          },
+          "onSubmit": {
+            "name": "onSubmit",
+            "required": false,
+            "type": {
+              "name": "FormEventHandler<HTMLFormElement>"
+            },
+            "description": "Form submission handler.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseSearchProps",
+              "fileName": "../ui-base/src/landmarks/BaseLandmarks.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSearchProps",
+                "fileName": "../ui-base/src/landmarks/BaseLandmarks.tsx"
+              }
+            ]
+          },
+          "action": {
+            "name": "action",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Form action URL (for non-JS form submission).",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseSearchProps",
+              "fileName": "../ui-base/src/landmarks/BaseLandmarks.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSearchProps",
+                "fileName": "../ui-base/src/landmarks/BaseLandmarks.tsx"
+              }
+            ]
+          },
+          "method": {
+            "name": "method",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"get\" | \"post\"",
+              "value": [
+                {
+                  "value": "\"get\""
+                },
+                {
+                  "value": "\"post\""
+                }
+              ]
+            },
+            "description": "Form method.",
+            "defaultValue": {
+              "value": "'get'"
+            },
+            "parent": {
+              "name": "BaseSearchProps",
+              "fileName": "../ui-base/src/landmarks/BaseLandmarks.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSearchProps",
+                "fileName": "../ui-base/src/landmarks/BaseLandmarks.tsx"
+              }
+            ]
+          },
+          "label": {
+            "name": "label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Accessible label for the landmark (aria-label).\nUse when no visible heading exists for the landmark.\nDo NOT include the landmark role in the label (screen readers announce it).",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseLandmarkProps",
+              "fileName": "../ui-base/src/landmarks/BaseLandmarks.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseLandmarkProps",
+                "fileName": "../ui-base/src/landmarks/BaseLandmarks.tsx"
+              }
+            ]
+          },
+          "labelledBy": {
+            "name": "labelledBy",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "ID of element providing the accessible name (aria-labelledby).\nPreferred over `label` when a visible heading exists.\nCan reference multiple IDs separated by spaces for compound labels.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseLandmarkProps",
+              "fileName": "../ui-base/src/landmarks/BaseLandmarks.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseLandmarkProps",
+                "fileName": "../ui-base/src/landmarks/BaseLandmarks.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS class applied to the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseLandmarkProps",
+              "fileName": "../ui-base/src/landmarks/BaseLandmarks.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseLandmarkProps",
+                "fileName": "../ui-base/src/landmarks/BaseLandmarks.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "Inline styles.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseLandmarkProps",
+              "fileName": "../ui-base/src/landmarks/BaseLandmarks.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseLandmarkProps",
+                "fileName": "../ui-base/src/landmarks/BaseLandmarks.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Child content.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseLandmarkProps",
+              "fileName": "../ui-base/src/landmarks/BaseLandmarks.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseLandmarkProps",
+                "fileName": "../ui-base/src/landmarks/BaseLandmarks.tsx"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLElement> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../ui-base/src/utilities/forwardRef/index.ts"
+              }
+            ]
+          }
+        },
+        "hiddenProps": [
+          {
+            "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts",
+            "types": [
+              "DOMAttributes",
+              "AriaAttributes",
+              "HTMLAttributes",
+              "Attributes"
+            ],
+            "count": 259
+          }
+        ]
+      },
+      "argTypes": {
+        "expanded": {
+          "name": "expanded",
+          "description": "Whether the search should expand to fill available space.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "dangerouslySetInnerHTML": {
+          "name": "dangerouslySetInnerHTML",
+          "description": "Search owns the form child. Supply its controls through children.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "undefined"
+            }
+          }
+        },
+        "onSubmit": {
+          "name": "onSubmit",
+          "description": "Form submission handler.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "FormEventHandler<HTMLFormElement>"
+          },
+          "table": {
+            "type": {
+              "summary": "FormEventHandler<HTMLFormElement>"
+            }
+          }
+        },
+        "action": {
+          "name": "action",
+          "description": "Form action URL (for non-JS form submission).",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "method": {
+          "name": "method",
+          "description": "Form method.",
+          "type": {
+            "required": false,
+            "raw": "\"get\" | \"post\"",
+            "name": "enum",
+            "value": [
+              "get",
+              "post"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"get\" | \"post\""
+            },
+            "defaultValue": {
+              "summary": "'get'"
+            }
+          }
+        },
+        "label": {
+          "name": "label",
+          "description": "Accessible label for the landmark (aria-label).\nUse when no visible heading exists for the landmark.\nDo NOT include the landmark role in the label (screen readers announce it).",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "labelledBy": {
+          "name": "labelledBy",
+          "description": "ID of element providing the accessible name (aria-labelledby).\nPreferred over `label` when a visible heading exists.\nCan reference multiple IDs separated by spaces for compound labels.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "CSS class applied to the root element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "Inline styles.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "Child content.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "ref": {
+          "name": "ref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLElement> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,541 @@
+{
+  "components": {
+    "components-text": {
+      "id": "components-text",
+      "path": "./src/components/Text/stories/Text.stories.tsx",
+      "name": "Text",
+      "description": "Styled text component for body copy, labels, captions, and inline prose.\n\nDelegates semantic element selection to `BaseText` via the `as` prop.\nInline markup elements (`<strong>`, `<em>`, `<code>`) are automatically\nstyled via scoped CSS — no extra classes are needed.\n\n### Examples\n\n```tsx\n// Default inline text (renders <span>)\n<Text>Hello world</Text>\n\n// Block paragraph with inline bold/italic/code\n<Text as=\"p\">\n  This is <strong>important</strong>, <em>emphasised</em>, and <code>coded</code>.\n</Text>\n\n// Muted caption\n<Text size=\"sm\" variant=\"muted\">Updated 5 minutes ago</Text>\n\n// Truncated single-line label (renders <div>)\n<Text truncate>Very long text that should be clipped</Text>\n```",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Text",
+        "exportName": "Text",
+        "filePath": "src/components/Text/Text.tsx",
+        "props": {
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Text content. May include inline elements such as `<strong>`, `<em>`, or `<code>`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTextProps",
+              "fileName": "../ui-base/src/components/BaseText/BaseText.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTextProps",
+                "fileName": "../ui-base/src/components/BaseText/BaseText.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS class applied to the element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTextProps",
+              "fileName": "../ui-base/src/components/BaseText/BaseText.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTextProps",
+                "fileName": "../ui-base/src/components/BaseText/BaseText.tsx"
+              }
+            ]
+          },
+          "id": {
+            "name": "id",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "HTML `id` attribute.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTextProps",
+              "fileName": "../ui-base/src/components/BaseText/BaseText.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTextProps",
+                "fileName": "../ui-base/src/components/BaseText/BaseText.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "Inline styles applied to the element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTextProps",
+              "fileName": "../ui-base/src/components/BaseText/BaseText.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTextProps",
+                "fileName": "../ui-base/src/components/BaseText/BaseText.tsx"
+              }
+            ]
+          },
+          "aria-label": {
+            "name": "aria-label",
+            "required": false,
+            "type": {
+              "name": "undefined"
+            },
+            "description": "Text elements cannot have accessible names. Put text alternatives in\nchildren (visible or visually hidden), or label a semantic parent instead.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTextProps",
+              "fileName": "../ui-base/src/components/BaseText/BaseText.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTextProps",
+                "fileName": "../ui-base/src/components/BaseText/BaseText.tsx"
+              }
+            ]
+          },
+          "aria-labelledby": {
+            "name": "aria-labelledby",
+            "required": false,
+            "type": {
+              "name": "undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTextProps",
+              "fileName": "../ui-base/src/components/BaseText/BaseText.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTextProps",
+                "fileName": "../ui-base/src/components/BaseText/BaseText.tsx"
+              }
+            ]
+          },
+          "aria-describedby": {
+            "name": "aria-describedby",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "ID of an element that provides a supplementary description.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTextProps",
+              "fileName": "../ui-base/src/components/BaseText/BaseText.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTextProps",
+                "fileName": "../ui-base/src/components/BaseText/BaseText.tsx"
+              }
+            ]
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"sm\" | \"md\" | \"lg\"",
+              "value": [
+                {
+                  "value": "\"sm\""
+                },
+                {
+                  "value": "\"md\""
+                },
+                {
+                  "value": "\"lg\""
+                }
+              ]
+            },
+            "description": "Type roles scale with the active density.\n- `sm` — supporting text for captions, helper text, and metadata.\n- `md` — body text.\n- `lg` — subheading size for larger body copy.",
+            "defaultValue": {
+              "value": "'md'"
+            },
+            "parent": {
+              "name": "TextVisualProps",
+              "fileName": "src/components/Text/Text.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TextVisualProps",
+                "fileName": "src/components/Text/Text.tsx"
+              }
+            ]
+          },
+          "weight": {
+            "name": "weight",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"regular\" | \"medium\" | \"semibold\" | \"bold\"",
+              "value": [
+                {
+                  "value": "\"regular\""
+                },
+                {
+                  "value": "\"medium\""
+                },
+                {
+                  "value": "\"semibold\""
+                },
+                {
+                  "value": "\"bold\""
+                }
+              ]
+            },
+            "description": "Font-weight variant.",
+            "defaultValue": {
+              "value": "'regular'"
+            },
+            "parent": {
+              "name": "TextVisualProps",
+              "fileName": "src/components/Text/Text.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TextVisualProps",
+                "fileName": "src/components/Text/Text.tsx"
+              }
+            ]
+          },
+          "variant": {
+            "name": "variant",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"default\" | \"muted\" | \"danger\" | \"success\"",
+              "value": [
+                {
+                  "value": "\"default\""
+                },
+                {
+                  "value": "\"muted\""
+                },
+                {
+                  "value": "\"danger\""
+                },
+                {
+                  "value": "\"success\""
+                }
+              ]
+            },
+            "description": "Color intent.\n- `default` — primary foreground color.\n- `muted` — de-emphasised secondary text.\n- `danger` — error or destructive-action text.\n- `success` — confirmation or positive-outcome text.",
+            "defaultValue": {
+              "value": "'default'"
+            },
+            "parent": {
+              "name": "TextVisualProps",
+              "fileName": "src/components/Text/Text.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TextVisualProps",
+                "fileName": "src/components/Text/Text.tsx"
+              }
+            ]
+          },
+          "as": {
+            "name": "as",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"span\" | \"p\" | \"div\"",
+              "value": [
+                {
+                  "value": "\"span\""
+                },
+                {
+                  "value": "\"p\""
+                },
+                {
+                  "value": "\"div\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TextProps",
+              "fileName": "src/components/Text/Text.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/Text/Text.tsx"
+              }
+            ]
+          },
+          "truncate": {
+            "name": "truncate",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "TextProps",
+              "fileName": "src/components/Text/Text.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/Text/Text.tsx"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "TextRefCallback | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TextComponent",
+              "fileName": "../ui-base/src/components/BaseText/BaseText.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../ui-base/src/components/BaseText/BaseText.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "children": {
+          "name": "children",
+          "description": "Text content. May include inline elements such as `<strong>`, `<em>`, or `<code>`.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "CSS class applied to the element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "id": {
+          "name": "id",
+          "description": "HTML `id` attribute.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "Inline styles applied to the element.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "aria-label": {
+          "name": "aria-label",
+          "description": "Text elements cannot have accessible names. Put text alternatives in\nchildren (visible or visually hidden), or label a semantic parent instead.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "undefined"
+            }
+          }
+        },
+        "aria-labelledby": {
+          "name": "aria-labelledby",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "undefined"
+            }
+          }
+        },
+        "aria-describedby": {
+          "name": "aria-describedby",
+          "description": "ID of an element that provides a supplementary description.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "Type roles scale with the active density.\n- `sm` — supporting text for captions, helper text, and metadata.\n- `md` — body text.\n- `lg` — subheading size for larger body copy.",
+          "type": {
+            "required": false,
+            "raw": "\"sm\" | \"md\" | \"lg\"",
+            "name": "enum",
+            "value": [
+              "sm",
+              "md",
+              "lg"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"sm\" | \"md\" | \"lg\""
+            },
+            "defaultValue": {
+              "summary": "'md'"
+            }
+          }
+        },
+        "weight": {
+          "name": "weight",
+          "description": "Font-weight variant.",
+          "type": {
+            "required": false,
+            "raw": "\"regular\" | \"medium\" | \"semibold\" | \"bold\"",
+            "name": "enum",
+            "value": [
+              "regular",
+              "medium",
+              "semibold",
+              "bold"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"regular\" | \"medium\" | \"semibold\" | \"bold\""
+            },
+            "defaultValue": {
+              "summary": "'regular'"
+            }
+          }
+        },
+        "variant": {
+          "name": "variant",
+          "description": "Color intent.\n- `default` — primary foreground color.\n- `muted` — de-emphasised secondary text.\n- `danger` — error or destructive-action text.\n- `success` — confirmation or positive-outcome text.",
+          "type": {
+            "required": false,
+            "raw": "\"default\" | \"muted\" | \"danger\" | \"success\"",
+            "name": "enum",
+            "value": [
+              "default",
+              "muted",
+              "danger",
+              "success"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"default\" | \"muted\" | \"danger\" | \"success\""
+            },
+            "defaultValue": {
+              "summary": "'default'"
+            }
+          }
+        },
+        "as": {
+          "name": "as",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"span\" | \"p\" | \"div\"",
+            "name": "enum",
+            "value": [
+              "span",
+              "p",
+              "div"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"span\" | \"p\" | \"div\""
+            }
+          }
+        },
+        "truncate": {
+          "name": "truncate",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "ref": {
+          "name": "ref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "TextRefCallback | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "TextRefCallback | null | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,240 @@
+{
+  "components": {
+    "components-colorpicker": {
+      "id": "components-colorpicker",
+      "name": "ColorPicker",
+      "path": "./src/components/ColorPicker/stories/ColorPicker.stories.tsx",
+      "import": "import { ColorPicker, Example, ExampleGrid, FormField } from 'ui-components';",
+      "stories": {
+        "components-colorpicker--showcase": {
+          "id": "components-colorpicker--showcase",
+          "name": "Color picker sizes",
+          "snippet": "const Showcase = () => (\n  <ExampleGrid>\n    {sizes.map((size) => (\n      <Example key={size} title={exampleLabel(size)}>\n        <ColorPicker size={size} aria-label=\"Accent color\" defaultValue=\"#0079a8\" fullWidth />\n      </Example>\n    ))}\n  </ExampleGrid>\n);",
+          "template": [
+            "const Showcase = () => (\n  <ExampleGrid>\n    {sizes.map((size) => (\n      <Example key={size} title={exampleLabel(size)}>\n        <ColorPicker size={size} aria-label=\"Accent color\" defaultValue=\"#0079a8\" fullWidth />\n      </Example>\n    ))}\n  </ExampleGrid>\n);"
+          ]
+        },
+        "components-colorpicker--default": {
+          "id": "components-colorpicker--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <ColorPicker aria-label=\"Theme color\" defaultValue=\"#3b82f6\" />\n);",
+          "template": [
+            "const Default = () => (\n  <ColorPicker",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Theme color\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": " defaultValue=\"#3b82f6\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "defaultValue"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "components-colorpicker--with-label": {
+          "id": "components-colorpicker--with-label",
+          "name": "With label",
+          "snippet": "const WithLabel = ({ disabled, readOnly, 'aria-invalid': ariaInvalid, ...args }) => (\n  <FormField\n    title={() => 'Background color'}\n    disabled={disabled}\n    readOnly={readOnly}\n    aria-invalid={ariaInvalid}\n    control={({ controlProps }) => <ColorPicker {...args} {...controlProps} />}\n  />\n);",
+          "template": [
+            "const WithLabel = ({ disabled, readOnly, 'aria-invalid': ariaInvalid, ...args }) => (\n  <FormField\n    title={() => 'Background color'}\n    disabled={disabled}\n    readOnly={readOnly}\n    aria-invalid={ariaInvalid}\n    control={({ controlProps }) => <ColorPicker {...args} {...controlProps} />}\n  />\n);"
+          ]
+        },
+        "components-colorpicker--with-helper-text": {
+          "id": "components-colorpicker--with-helper-text",
+          "name": "With helper text",
+          "snippet": "const WithHelperText = function FieldExample() {\n  const helperText = 'Select your accent color for the theme.';\n  return (\n    <FormField\n      title={() => 'Accent color'}\n      helper={() => helperText}\n      control={({ controlProps }) => (\n        <ColorPicker {...controlProps} defaultValue=\"#8b5cf6\" popupDescription={() => helperText} />\n      )}\n    />\n  );\n};",
+          "template": [
+            "const WithHelperText = function FieldExample() {\n  const helperText = 'Select your accent color for the theme.';\n  return (\n    <FormField\n      title={() => 'Accent color'}\n      helper={() => helperText}\n      control={({ controlProps }) => (\n        <ColorPicker {...controlProps} defaultValue=\"#8b5cf6\" popupDescription={() => helperText} />\n      )}\n    />\n  );\n};"
+          ]
+        },
+        "components-colorpicker--error-state": {
+          "id": "components-colorpicker--error-state",
+          "name": "Error state",
+          "snippet": "const ErrorState = function FieldExample() {\n  const errorMessage = 'Color does not meet contrast requirements.';\n  return (\n    <FormField\n      title={() => 'Text color'}\n      status={() => <span role=\"alert\">{errorMessage}</span>}\n      statusTone=\"error\"\n      aria-invalid\n      control={({ controlProps }) => (\n        <ColorPicker\n          {...controlProps}\n          defaultValue=\"#fef08a\"\n          popupDescription={() => <span role=\"alert\">{errorMessage}</span>}\n        />\n      )}\n    />\n  );\n};",
+          "template": [
+            "const ErrorState = function FieldExample() {\n  const errorMessage = 'Color does not meet contrast requirements.';\n  return (\n    <FormField\n      title={() => 'Text color'}\n      status={() => <span role=\"alert\">{errorMessage}</span>}\n      statusTone=\"error\"\n      aria-invalid\n      control={({ controlProps }) => (\n        <ColorPicker\n          {...controlProps}\n          defaultValue=\"#fef08a\"\n          popupDescription={() => <span role=\"alert\">{errorMessage}</span>}\n        />\n      )}\n    />\n  );\n};"
+          ]
+        },
+        "components-colorpicker--small": {
+          "id": "components-colorpicker--small",
+          "name": "Small",
+          "snippet": "const Small = () => (\n  <ColorPicker size=\"sm\" aria-label=\"Color (small)\" defaultValue=\"#22c55e\" />\n);",
+          "template": [
+            "const Small = () => (\n  <ColorPicker",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"sm\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Color (small)\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": " defaultValue=\"#22c55e\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "size",
+                "aria-label",
+                "defaultValue"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "components-colorpicker--large": {
+          "id": "components-colorpicker--large",
+          "name": "Large",
+          "snippet": "const Large = () => (\n  <ColorPicker size=\"lg\" aria-label=\"Color (large)\" defaultValue=\"#ef4444\" />\n);",
+          "template": [
+            "const Large = () => (\n  <ColorPicker",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"lg\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Color (large)\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": " defaultValue=\"#ef4444\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "size",
+                "aria-label",
+                "defaultValue"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "components-colorpicker--disabled": {
+          "id": "components-colorpicker--disabled",
+          "name": "Disabled",
+          "snippet": "const Disabled = () => (\n  <ColorPicker disabled aria-label=\"Color (disabled)\" defaultValue=\"#94a3b8\" />\n);",
+          "template": [
+            "const Disabled = () => (\n  <ColorPicker",
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Color (disabled)\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": " defaultValue=\"#94a3b8\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "disabled",
+                "aria-label",
+                "defaultValue"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "components-colorpicker--inline-tokens": {
+          "id": "components-colorpicker--inline-tokens",
+          "name": "Inline Tokens",
+          "snippet": "const InlineTokens = () => (\n  <ColorPicker\n    aria-label=\"Locally themed color\"\n    defaultValue=\"#3b82f6\"\n    style={{\n      '--ui-color-picker-popup-bg': 'rgb(238, 247, 250)',\n      '--ui-color-picker-popup-color': 'rgb(15, 40, 50)',\n    }}\n    popupDescription={() => 'Choose an accent color.'}\n  />\n);",
+          "template": [
+            "const InlineTokens = () => (\n  <ColorPicker",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Locally themed color\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue=\"#3b82f6\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "style",
+              "text": "\n    style={{\n      '--ui-color-picker-popup-bg': 'rgb(238, 247, 250)',\n      '--ui-color-picker-popup-color': 'rgb(15, 40, 50)',\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "popupDescription",
+              "text": "\n    popupDescription={() => 'Choose an accent color.'}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "defaultValue",
+                "style",
+                "popupDescription"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

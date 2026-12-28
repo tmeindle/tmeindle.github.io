@@ -1,0 +1,179 @@
+{
+  "components": {
+    "components-alertdialog": {
+      "id": "components-alertdialog",
+      "name": "AlertDialog",
+      "path": "./src/components/AlertDialog/stories/AlertDialog.stories.tsx",
+      "import": "import { AlertDialog, Button, ExampleMatrix } from 'ui-components';",
+      "stories": {
+        "components-alertdialog--showcase": {
+          "id": "components-alertdialog--showcase",
+          "name": "Variants and sizes",
+          "snippet": "const Showcase = () => (\n  <ExampleMatrix\n    label=\"Confirmation dialogs\"\n    rowHeading=\"Variant\"\n    rows={['default', 'dark', 'light'] as const}\n    columns={['small', 'medium', 'large'] as const}\n    cell={(variant, size) => (\n      <DestructiveDemo variant={variant} size={size} triggerLabel={`${exampleLabel(variant)} ${size}`} />\n    )}\n  />\n);",
+          "template": [
+            "const Showcase = () => (\n  <ExampleMatrix\n    label=\"Confirmation dialogs\"\n    rowHeading=\"Variant\"\n    rows={['default', 'dark', 'light'] as const}\n    columns={['small', 'medium', 'large'] as const}\n    cell={(variant, size) => (\n      <DestructiveDemo variant={variant} size={size} triggerLabel={`${exampleLabel(variant)} ${size}`} />\n    )}\n  />\n);"
+          ]
+        },
+        "components-alertdialog--destructive-confirmation": {
+          "id": "components-alertdialog--destructive-confirmation",
+          "name": "Destructive confirmation",
+          "snippet": "const DestructiveConfirmation = () => <DestructiveDemo />;",
+          "template": [
+            "const DestructiveConfirmation = () => <DestructiveDemo",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "The canonical pattern: a destructive action that requires explicit\nconfirmation. Focus is directed to the Cancel button by default so the\nsafe action is one key-press away."
+        },
+        "components-alertdialog--backdrop-disabled": {
+          "id": "components-alertdialog--backdrop-disabled",
+          "name": "Backdrop click disabled (default)",
+          "snippet": "const BackdropDisabled = () => <BackdropDemo />;",
+          "template": [
+            "const BackdropDisabled = () => <BackdropDemo",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "This example accepts dismissal requests. By default, Escape closes the\nalert and backdrop clicks have no effect. Only Got it selects the action."
+        },
+        "components-alertdialog--unsaved-changes": {
+          "id": "components-alertdialog--unsaved-changes",
+          "name": "Unsaved changes",
+          "snippet": "const UnsavedChanges = () => <UnsavedDemo />;",
+          "template": [
+            "const UnsavedChanges = () => <UnsavedDemo",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "The unsaved changes prompt offers Discard changes and Keep editing."
+        },
+        "components-alertdialog--critical-error": {
+          "id": "components-alertdialog--critical-error",
+          "name": "Critical error",
+          "snippet": "const CriticalError = () => <ErrorDemo />;",
+          "template": [
+            "const CriticalError = () => <ErrorDemo",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "The connection error prompt offers Cancel and Retry."
+        },
+        "components-alertdialog--small-size": {
+          "id": "components-alertdialog--small-size",
+          "name": "Size: Small",
+          "snippet": "const SmallSize = () => <SmallDemo size=\"small\" />;",
+          "template": [
+            "const SmallSize = () => <SmallDemo",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"small\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "size"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "Small size — appropriate for brief, urgent single-sentence prompts."
+        },
+        "components-alertdialog--custom-initial-focus": {
+          "id": "components-alertdialog--custom-initial-focus",
+          "name": "Custom initial focus (Clear all)",
+          "snippet": "const CustomInitialFocus = () => <FocusDemo />;",
+          "template": [
+            "const CustomInitialFocus = () => <FocusDemo",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "Custom initial focus — directed to the Clear all button when\nthe confirmation action is the primary intent and there is no safe default."
+        },
+        "components-alertdialog--no-animation": {
+          "id": "components-alertdialog--no-animation",
+          "name": "No animation",
+          "snippet": "const NoAnimation = () => <NoAnimDemo animated={false} />;",
+          "template": [
+            "const NoAnimation = () => <NoAnimDemo",
+            {
+              "kind": "attr",
+              "arg": "animated",
+              "text": " animated={false}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "animated"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "No animation — useful for reduced-motion preferences or testing."
+        },
+        "components-alertdialog--light-mode": {
+          "id": "components-alertdialog--light-mode",
+          "name": "Light Mode",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected render to be an arrow function or function expression\nsrc/components/AlertDialog/stories/AlertDialog.stories.tsx: (420:10)\n> 420 |   render: DestructiveConfirmation.render,\n      |           ^"
+          }
+        },
+        "components-alertdialog--dark-mode": {
+          "id": "components-alertdialog--dark-mode",
+          "name": "Dark Mode",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected render to be an arrow function or function expression\nsrc/components/AlertDialog/stories/AlertDialog.stories.tsx: (435:10)\n> 435 |   render: DestructiveConfirmation.render,\n      |           ^"
+          }
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

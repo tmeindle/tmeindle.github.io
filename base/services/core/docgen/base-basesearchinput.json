@@ -1,0 +1,597 @@
+{
+  "components": {
+    "base-basesearchinput": {
+      "id": "base-basesearchinput",
+      "path": "./src/components/BaseSearchInput/stories/BaseSearchInput.stories.tsx",
+      "name": "BaseSearchInput",
+      "description": "Theme-free native search field with a shared clear transaction.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "BaseSearchInput",
+        "exportName": "BaseSearchInput",
+        "filePath": "src/components/BaseSearchInput/BaseSearchInput.tsx",
+        "props": {
+          "searchLandmark": {
+            "name": "searchLandmark",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Exposes a named search landmark. Disable inside an existing search region.",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "BaseSearchInputProps",
+              "fileName": "src/components/BaseSearchInput/BaseSearchInput.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSearchInputProps",
+                "fileName": "src/components/BaseSearchInput/BaseSearchInput.tsx"
+              }
+            ]
+          },
+          "onClear": {
+            "name": "onClear",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "Notification after the native empty-value proposal from Escape or the clear button.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseSearchInputProps",
+              "fileName": "src/components/BaseSearchInput/BaseSearchInput.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSearchInputProps",
+                "fileName": "src/components/BaseSearchInput/BaseSearchInput.tsx"
+              }
+            ]
+          },
+          "icon": {
+            "name": "icon",
+            "required": false,
+            "type": {
+              "name": "() => ReactNode"
+            },
+            "description": "Decorative leading content.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseSearchInputProps",
+              "fileName": "src/components/BaseSearchInput/BaseSearchInput.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSearchInputProps",
+                "fileName": "src/components/BaseSearchInput/BaseSearchInput.tsx"
+              }
+            ]
+          },
+          "clearIcon": {
+            "name": "clearIcon",
+            "required": false,
+            "type": {
+              "name": "() => ReactNode"
+            },
+            "description": "Decorative content inside the independently named clear button. Defaults to text.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseSearchInputProps",
+              "fileName": "src/components/BaseSearchInput/BaseSearchInput.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSearchInputProps",
+                "fileName": "src/components/BaseSearchInput/BaseSearchInput.tsx"
+              }
+            ]
+          },
+          "rootClassName": {
+            "name": "rootClassName",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Class names for the corresponding anatomical elements. Native className/style target the input.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseSearchInputProps",
+              "fileName": "src/components/BaseSearchInput/BaseSearchInput.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSearchInputProps",
+                "fileName": "src/components/BaseSearchInput/BaseSearchInput.tsx"
+              }
+            ]
+          },
+          "fieldClassName": {
+            "name": "fieldClassName",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseSearchInputProps",
+              "fileName": "src/components/BaseSearchInput/BaseSearchInput.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSearchInputProps",
+                "fileName": "src/components/BaseSearchInput/BaseSearchInput.tsx"
+              }
+            ]
+          },
+          "iconClassName": {
+            "name": "iconClassName",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseSearchInputProps",
+              "fileName": "src/components/BaseSearchInput/BaseSearchInput.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSearchInputProps",
+                "fileName": "src/components/BaseSearchInput/BaseSearchInput.tsx"
+              }
+            ]
+          },
+          "clearButtonClassName": {
+            "name": "clearButtonClassName",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseSearchInputProps",
+              "fileName": "src/components/BaseSearchInput/BaseSearchInput.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseSearchInputProps",
+                "fileName": "src/components/BaseSearchInput/BaseSearchInput.tsx"
+              }
+            ]
+          },
+          "disabled": {
+            "name": "disabled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Disables the native input and suppresses any explicit `aria-disabled`.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "BaseInputProps",
+              "fileName": "src/components/BaseInput/BaseInput.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseInputProps",
+                "fileName": "src/components/BaseInput/BaseInput.tsx"
+              }
+            ]
+          },
+          "required": {
+            "name": "required",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Applies the native required constraint and suppresses any explicit `aria-required`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseInputProps",
+              "fileName": "src/components/BaseInput/BaseInput.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseInputProps",
+                "fileName": "src/components/BaseInput/BaseInput.tsx"
+              }
+            ]
+          },
+          "readOnly": {
+            "name": "readOnly",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Prevents editing while retaining focusability and suppresses any explicit `aria-readonly`.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "BaseInputProps",
+              "fileName": "src/components/BaseInput/BaseInput.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseInputProps",
+                "fileName": "src/components/BaseInput/BaseInput.tsx"
+              }
+            ]
+          },
+          "onHoverStart": {
+            "name": "onHoverStart",
+            "required": false,
+            "type": {
+              "name": "(e: HoverEvent) => void"
+            },
+            "description": "Called when a hover interaction starts (filtered on touch devices).",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseInputProps",
+              "fileName": "src/components/BaseInput/BaseInput.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseInputProps",
+                "fileName": "src/components/BaseInput/BaseInput.tsx"
+              }
+            ]
+          },
+          "onHoverEnd": {
+            "name": "onHoverEnd",
+            "required": false,
+            "type": {
+              "name": "(e: HoverEvent) => void"
+            },
+            "description": "Called when a hover interaction ends.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseInputProps",
+              "fileName": "src/components/BaseInput/BaseInput.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseInputProps",
+                "fileName": "src/components/BaseInput/BaseInput.tsx"
+              }
+            ]
+          },
+          "onHoverChange": {
+            "name": "onHoverChange",
+            "required": false,
+            "type": {
+              "name": "(isHovering: boolean) => void"
+            },
+            "description": "Called when the hover state changes.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseInputProps",
+              "fileName": "src/components/BaseInput/BaseInput.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseInputProps",
+                "fileName": "src/components/BaseInput/BaseInput.tsx"
+              }
+            ]
+          },
+          "onFocusChange": {
+            "name": "onFocusChange",
+            "required": false,
+            "type": {
+              "name": "(isFocused: boolean) => void"
+            },
+            "description": "Called when the focus state changes.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseInputProps",
+              "fileName": "src/components/BaseInput/BaseInput.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseInputProps",
+                "fileName": "src/components/BaseInput/BaseInput.tsx"
+              }
+            ]
+          },
+          "onFocusVisibleChange": {
+            "name": "onFocusVisibleChange",
+            "required": false,
+            "type": {
+              "name": "(isFocusVisible: boolean) => void"
+            },
+            "description": "Called when focus-visible state changes (keyboard vs pointer focus).",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseInputProps",
+              "fileName": "src/components/BaseInput/BaseInput.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseInputProps",
+                "fileName": "src/components/BaseInput/BaseInput.tsx"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLInputElement> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/utilities/forwardRef/index.ts"
+              }
+            ]
+          }
+        },
+        "hiddenProps": [
+          {
+            "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts",
+            "types": [
+              "DOMAttributes",
+              "AriaAttributes",
+              "HTMLAttributes",
+              "InputHTMLAttributes",
+              "Attributes"
+            ],
+            "count": 288
+          }
+        ]
+      },
+      "argTypes": {
+        "searchLandmark": {
+          "name": "searchLandmark",
+          "description": "Exposes a named search landmark. Disable inside an existing search region.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "onClear": {
+          "name": "onClear",
+          "description": "Notification after the native empty-value proposal from Escape or the clear button.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "icon": {
+          "name": "icon",
+          "description": "Decorative leading content.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "() => ReactNode"
+            }
+          }
+        },
+        "clearIcon": {
+          "name": "clearIcon",
+          "description": "Decorative content inside the independently named clear button. Defaults to text.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "() => ReactNode"
+            }
+          }
+        },
+        "rootClassName": {
+          "name": "rootClassName",
+          "description": "Class names for the corresponding anatomical elements. Native className/style target the input.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "fieldClassName": {
+          "name": "fieldClassName",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "iconClassName": {
+          "name": "iconClassName",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "clearButtonClassName": {
+          "name": "clearButtonClassName",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "description": "Disables the native input and suppresses any explicit `aria-disabled`.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "required": {
+          "name": "required",
+          "description": "Applies the native required constraint and suppresses any explicit `aria-required`.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "readOnly": {
+          "name": "readOnly",
+          "description": "Prevents editing while retaining focusability and suppresses any explicit `aria-readonly`.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "onHoverStart": {
+          "name": "onHoverStart",
+          "description": "Called when a hover interaction starts (filtered on touch devices).",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(e: HoverEvent) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(e: HoverEvent) => void"
+            }
+          }
+        },
+        "onHoverEnd": {
+          "name": "onHoverEnd",
+          "description": "Called when a hover interaction ends.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(e: HoverEvent) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(e: HoverEvent) => void"
+            }
+          }
+        },
+        "onHoverChange": {
+          "name": "onHoverChange",
+          "description": "Called when the hover state changes.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(isHovering: boolean) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(isHovering: boolean) => void"
+            }
+          }
+        },
+        "onFocusChange": {
+          "name": "onFocusChange",
+          "description": "Called when the focus state changes.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(isFocused: boolean) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(isFocused: boolean) => void"
+            }
+          }
+        },
+        "onFocusVisibleChange": {
+          "name": "onFocusVisibleChange",
+          "description": "Called when focus-visible state changes (keyboard vs pointer focus).",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(isFocusVisible: boolean) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(isFocusVisible: boolean) => void"
+            }
+          }
+        },
+        "ref": {
+          "name": "ref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLInputElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLInputElement> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

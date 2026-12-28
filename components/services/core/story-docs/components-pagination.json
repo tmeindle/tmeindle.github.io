@@ -1,0 +1,505 @@
+{
+  "components": {
+    "components-pagination": {
+      "id": "components-pagination",
+      "name": "Pagination",
+      "path": "./src/components/Pagination/stories/Pagination.stories.tsx",
+      "import": "import { Example, ExampleGrid, Pagination } from 'ui-components';",
+      "stories": {
+        "components-pagination--showcase": {
+          "id": "components-pagination--showcase",
+          "name": "Pagination sizes",
+          "snippet": "const Showcase = () => (\n  <ExampleGrid>\n    {sizes.map((size) => (\n      <Example key={size} title={exampleLabel(size)}>\n        <ControlledPagination size={size} currentPage={2} totalPages={5} />\n      </Example>\n    ))}\n  </ExampleGrid>\n);",
+          "template": [
+            "const Showcase = () => (\n  <ExampleGrid>\n    {sizes.map((size) => (\n      <Example key={size} title={exampleLabel(size)}>\n        <ControlledPagination size={size} currentPage={2} totalPages={5} />\n      </Example>\n    ))}\n  </ExampleGrid>\n);"
+          ]
+        },
+        "components-pagination--default": {
+          "id": "components-pagination--default",
+          "name": "Default",
+          "snippet": "const Default = () => <ControlledPagination\n  key={currentPage}\n  currentPage={1}\n  totalPages={10}\n  onPageChange={() => undefined}\n  size=\"md\"\n/>;",
+          "template": [
+            "const Default = () => <ControlledPagination",
+            {
+              "kind": "attr",
+              "arg": "key",
+              "text": "\n  key={currentPage}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "currentPage",
+              "text": "\n  currentPage={1}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "totalPages",
+              "text": "\n  totalPages={10}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onPageChange",
+              "text": "\n  onPageChange={() => undefined}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n  size=\"md\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "key",
+                "currentPage",
+                "totalPages",
+                "onPageChange",
+                "size"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "components-pagination--small": {
+          "id": "components-pagination--small",
+          "name": "Small",
+          "snippet": "const Small = () => <ControlledPagination\n  key={currentPage}\n  currentPage={5}\n  totalPages={20}\n  onPageChange={() => undefined}\n  size=\"sm\"\n/>;",
+          "template": [
+            "const Small = () => <ControlledPagination",
+            {
+              "kind": "attr",
+              "arg": "key",
+              "text": "\n  key={currentPage}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "currentPage",
+              "text": "\n  currentPage={5}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "totalPages",
+              "text": "\n  totalPages={20}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onPageChange",
+              "text": "\n  onPageChange={() => undefined}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n  size=\"sm\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "key",
+                "currentPage",
+                "totalPages",
+                "onPageChange",
+                "size"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "components-pagination--large": {
+          "id": "components-pagination--large",
+          "name": "Large",
+          "snippet": "const Large = () => <ControlledPagination\n  key={currentPage}\n  currentPage={3}\n  totalPages={10}\n  onPageChange={() => undefined}\n  size=\"lg\"\n/>;",
+          "template": [
+            "const Large = () => <ControlledPagination",
+            {
+              "kind": "attr",
+              "arg": "key",
+              "text": "\n  key={currentPage}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "currentPage",
+              "text": "\n  currentPage={3}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "totalPages",
+              "text": "\n  totalPages={10}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onPageChange",
+              "text": "\n  onPageChange={() => undefined}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n  size=\"lg\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "key",
+                "currentPage",
+                "totalPages",
+                "onPageChange",
+                "size"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "components-pagination--many-pages": {
+          "id": "components-pagination--many-pages",
+          "name": "Many Pages",
+          "snippet": "const ManyPages = () => <ControlledPagination\n  key={currentPage}\n  currentPage={25}\n  totalPages={50}\n  onPageChange={() => undefined}\n  size=\"md\"\n  siblingCount={2}\n/>;",
+          "template": [
+            "const ManyPages = () => <ControlledPagination",
+            {
+              "kind": "attr",
+              "arg": "key",
+              "text": "\n  key={currentPage}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "currentPage",
+              "text": "\n  currentPage={25}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "totalPages",
+              "text": "\n  totalPages={50}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onPageChange",
+              "text": "\n  onPageChange={() => undefined}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n  size=\"md\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "siblingCount",
+              "text": "\n  siblingCount={2}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "key",
+                "currentPage",
+                "totalPages",
+                "onPageChange",
+                "size",
+                "siblingCount"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "components-pagination--few-pages": {
+          "id": "components-pagination--few-pages",
+          "name": "Few Pages",
+          "snippet": "const FewPages = () => <ControlledPagination\n  key={currentPage}\n  currentPage={2}\n  totalPages={3}\n  onPageChange={() => undefined}\n  size=\"md\"\n/>;",
+          "template": [
+            "const FewPages = () => <ControlledPagination",
+            {
+              "kind": "attr",
+              "arg": "key",
+              "text": "\n  key={currentPage}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "currentPage",
+              "text": "\n  currentPage={2}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "totalPages",
+              "text": "\n  totalPages={3}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onPageChange",
+              "text": "\n  onPageChange={() => undefined}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n  size=\"md\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "key",
+                "currentPage",
+                "totalPages",
+                "onPageChange",
+                "size"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "components-pagination--text-controls": {
+          "id": "components-pagination--text-controls",
+          "name": "Text Controls",
+          "snippet": "const TextControls = () => <ControlledPagination\n  key={currentPage}\n  currentPage={2}\n  totalPages={3}\n  onPageChange={() => undefined}\n  previousControl={{ label: 'Back' }}\n  nextControl={{ label: 'Forward' }}\n/>;",
+          "template": [
+            "const TextControls = () => <ControlledPagination",
+            {
+              "kind": "attr",
+              "arg": "key",
+              "text": "\n  key={currentPage}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "currentPage",
+              "text": "\n  currentPage={2}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "totalPages",
+              "text": "\n  totalPages={3}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onPageChange",
+              "text": "\n  onPageChange={() => undefined}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "previousControl",
+              "text": "\n  previousControl={{ label: 'Back' }}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "nextControl",
+              "text": "\n  nextControl={{ label: 'Forward' }}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "key",
+                "currentPage",
+                "totalPages",
+                "onPageChange",
+                "previousControl",
+                "nextControl"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "components-pagination--localized-icon-controls": {
+          "id": "components-pagination--localized-icon-controls",
+          "name": "Localized Icon Controls",
+          "snippet": "const LocalizedIconControls = () => <ControlledPagination\n  key={currentPage}\n  currentPage={2}\n  totalPages={3}\n  onPageChange={() => undefined}\n  previousControl={{ label: 'Anterior', display: 'icon' }}\n  nextControl={{ label: 'Siguiente', display: 'icon' }}\n/>;",
+          "template": [
+            "const LocalizedIconControls = () => <ControlledPagination",
+            {
+              "kind": "attr",
+              "arg": "key",
+              "text": "\n  key={currentPage}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "currentPage",
+              "text": "\n  currentPage={2}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "totalPages",
+              "text": "\n  totalPages={3}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onPageChange",
+              "text": "\n  onPageChange={() => undefined}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "previousControl",
+              "text": "\n  previousControl={{ label: 'Anterior', display: 'icon' }}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "nextControl",
+              "text": "\n  nextControl={{ label: 'Siguiente', display: 'icon' }}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "key",
+                "currentPage",
+                "totalPages",
+                "onPageChange",
+                "previousControl",
+                "nextControl"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "components-pagination--light-mode": {
+          "id": "components-pagination--light-mode",
+          "name": "Light Mode",
+          "snippet": "const LightMode = () => <ControlledPagination\n  key={currentPage}\n  currentPage={1}\n  totalPages={10}\n  onPageChange={() => undefined}\n/>;",
+          "template": [
+            "const LightMode = () => <ControlledPagination",
+            {
+              "kind": "attr",
+              "arg": "key",
+              "text": "\n  key={currentPage}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "currentPage",
+              "text": "\n  currentPage={1}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "totalPages",
+              "text": "\n  totalPages={10}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onPageChange",
+              "text": "\n  onPageChange={() => undefined}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "key",
+                "currentPage",
+                "totalPages",
+                "onPageChange"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "components-pagination--dark-mode": {
+          "id": "components-pagination--dark-mode",
+          "name": "Dark Mode",
+          "snippet": "const DarkMode = () => <ControlledPagination\n  key={currentPage}\n  currentPage={1}\n  totalPages={10}\n  onPageChange={() => undefined}\n/>;",
+          "template": [
+            "const DarkMode = () => <ControlledPagination",
+            {
+              "kind": "attr",
+              "arg": "key",
+              "text": "\n  key={currentPage}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "currentPage",
+              "text": "\n  currentPage={1}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "totalPages",
+              "text": "\n  totalPages={10}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onPageChange",
+              "text": "\n  onPageChange={() => undefined}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "key",
+                "currentPage",
+                "totalPages",
+                "onPageChange"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

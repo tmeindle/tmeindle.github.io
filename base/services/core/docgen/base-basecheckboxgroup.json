@@ -1,0 +1,832 @@
+{
+  "components": {
+    "base-basecheckboxgroup": {
+      "id": "base-basecheckboxgroup",
+      "path": "./src/components/BaseCheckboxGroup/stories/BaseCheckboxGroup.stories.tsx",
+      "name": "BaseCheckboxGroup",
+      "description": "A named set of independent native checkboxes with shared value and validation ownership.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "BaseCheckboxGroup",
+        "exportName": "BaseCheckboxGroup",
+        "filePath": "src/components/BaseCheckboxGroup/BaseCheckboxGroup.tsx",
+        "props": {
+          "legend": {
+            "name": "legend",
+            "required": true,
+            "type": {
+              "name": "() => ReactNode"
+            },
+            "description": "Accessible group name, rendered in a native legend.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseCheckboxGroupProps",
+              "fileName": "src/components/BaseCheckboxGroup/BaseCheckboxGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseCheckboxGroupProps",
+                "fileName": "src/components/BaseCheckboxGroup/BaseCheckboxGroup.tsx"
+              }
+            ]
+          },
+          "description": {
+            "name": "description",
+            "required": false,
+            "type": {
+              "name": "() => ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseCheckboxGroupProps",
+              "fileName": "src/components/BaseCheckboxGroup/BaseCheckboxGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseCheckboxGroupProps",
+                "fileName": "src/components/BaseCheckboxGroup/BaseCheckboxGroup.tsx"
+              }
+            ]
+          },
+          "error": {
+            "name": "error",
+            "required": false,
+            "type": {
+              "name": "() => ReactNode"
+            },
+            "description": "Application-provided error content for the group.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseCheckboxGroupProps",
+              "fileName": "src/components/BaseCheckboxGroup/BaseCheckboxGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseCheckboxGroupProps",
+                "fileName": "src/components/BaseCheckboxGroup/BaseCheckboxGroup.tsx"
+              }
+            ]
+          },
+          "options": {
+            "name": "options",
+            "required": true,
+            "type": {
+              "name": "readonly CheckboxGroupOption[]",
+              "element": {
+                "name": "CheckboxGroupOption"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseCheckboxGroupProps",
+              "fileName": "src/components/BaseCheckboxGroup/BaseCheckboxGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseCheckboxGroupProps",
+                "fileName": "src/components/BaseCheckboxGroup/BaseCheckboxGroup.tsx"
+              }
+            ]
+          },
+          "name": {
+            "name": "name",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Each checked, enabled option submits a separate entry under this name.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseCheckboxGroupProps",
+              "fileName": "src/components/BaseCheckboxGroup/BaseCheckboxGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseCheckboxGroupProps",
+                "fileName": "src/components/BaseCheckboxGroup/BaseCheckboxGroup.tsx"
+              }
+            ]
+          },
+          "form": {
+            "name": "form",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Associates the group and its options with a form by ID.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseCheckboxGroupProps",
+              "fileName": "src/components/BaseCheckboxGroup/BaseCheckboxGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseCheckboxGroupProps",
+                "fileName": "src/components/BaseCheckboxGroup/BaseCheckboxGroup.tsx"
+              }
+            ]
+          },
+          "formResetRoot": {
+            "name": "formResetRoot",
+            "required": false,
+            "type": {
+              "name": "Document | ShadowRoot | undefined"
+            },
+            "description": "Native tree for reset capture before the first ref in hidden Activity. Defaults to the current document.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseCheckboxGroupProps",
+              "fileName": "src/components/BaseCheckboxGroup/BaseCheckboxGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseCheckboxGroupProps",
+                "fileName": "src/components/BaseCheckboxGroup/BaseCheckboxGroup.tsx"
+              }
+            ]
+          },
+          "value": {
+            "name": "value",
+            "required": false,
+            "type": {
+              "name": "readonly string[]",
+              "element": {
+                "name": "string"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseCheckboxGroupProps",
+              "fileName": "src/components/BaseCheckboxGroup/BaseCheckboxGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseCheckboxGroupProps",
+                "fileName": "src/components/BaseCheckboxGroup/BaseCheckboxGroup.tsx"
+              }
+            ]
+          },
+          "defaultValue": {
+            "name": "defaultValue",
+            "required": false,
+            "type": {
+              "name": "readonly string[]",
+              "element": {
+                "name": "string"
+              }
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "[]"
+            },
+            "parent": {
+              "name": "BaseCheckboxGroupProps",
+              "fileName": "src/components/BaseCheckboxGroup/BaseCheckboxGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseCheckboxGroupProps",
+                "fileName": "src/components/BaseCheckboxGroup/BaseCheckboxGroup.tsx"
+              }
+            ]
+          },
+          "onChange": {
+            "name": "onChange",
+            "required": false,
+            "type": {
+              "name": "(value: string[]) => void"
+            },
+            "description": "Receives the selected values in option order after native checkbox activation.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseCheckboxGroupProps",
+              "fileName": "src/components/BaseCheckboxGroup/BaseCheckboxGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseCheckboxGroupProps",
+                "fileName": "src/components/BaseCheckboxGroup/BaseCheckboxGroup.tsx"
+              }
+            ]
+          },
+          "disabled": {
+            "name": "disabled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "BaseCheckboxGroupProps",
+              "fileName": "src/components/BaseCheckboxGroup/BaseCheckboxGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseCheckboxGroupProps",
+                "fileName": "src/components/BaseCheckboxGroup/BaseCheckboxGroup.tsx"
+              }
+            ]
+          },
+          "readOnly": {
+            "name": "readOnly",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Preserve focus and successful entries while preventing option activation.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "BaseCheckboxGroupProps",
+              "fileName": "src/components/BaseCheckboxGroup/BaseCheckboxGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseCheckboxGroupProps",
+                "fileName": "src/components/BaseCheckboxGroup/BaseCheckboxGroup.tsx"
+              }
+            ]
+          },
+          "required": {
+            "name": "required",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Requires at least one enabled option to be selected.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "BaseCheckboxGroupProps",
+              "fileName": "src/components/BaseCheckboxGroup/BaseCheckboxGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseCheckboxGroupProps",
+                "fileName": "src/components/BaseCheckboxGroup/BaseCheckboxGroup.tsx"
+              }
+            ]
+          },
+          "requiredMessage": {
+            "name": "requiredMessage",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Localized message for a missing required selection.",
+            "defaultValue": {
+              "value": "'Select at least one option.'"
+            },
+            "parent": {
+              "name": "BaseCheckboxGroupProps",
+              "fileName": "src/components/BaseCheckboxGroup/BaseCheckboxGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseCheckboxGroupProps",
+                "fileName": "src/components/BaseCheckboxGroup/BaseCheckboxGroup.tsx"
+              }
+            ]
+          },
+          "checkbox": {
+            "name": "checkbox",
+            "required": false,
+            "type": {
+              "name": "(props: CheckboxGroupInputProps) => ReactNode"
+            },
+            "description": "Render a BaseCheckbox or Checkbox with all supplied props and its native input ref.",
+            "defaultValue": {
+              "value": "renderCheckbox"
+            },
+            "parent": {
+              "name": "BaseCheckboxGroupProps",
+              "fileName": "src/components/BaseCheckboxGroup/BaseCheckboxGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseCheckboxGroupProps",
+                "fileName": "src/components/BaseCheckboxGroup/BaseCheckboxGroup.tsx"
+              }
+            ]
+          },
+          "id": {
+            "name": "id",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseCheckboxGroupProps",
+              "fileName": "src/components/BaseCheckboxGroup/BaseCheckboxGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseCheckboxGroupProps",
+                "fileName": "src/components/BaseCheckboxGroup/BaseCheckboxGroup.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseCheckboxGroupProps",
+              "fileName": "src/components/BaseCheckboxGroup/BaseCheckboxGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseCheckboxGroupProps",
+                "fileName": "src/components/BaseCheckboxGroup/BaseCheckboxGroup.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseCheckboxGroupProps",
+              "fileName": "src/components/BaseCheckboxGroup/BaseCheckboxGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseCheckboxGroupProps",
+                "fileName": "src/components/BaseCheckboxGroup/BaseCheckboxGroup.tsx"
+              }
+            ]
+          },
+          "aria-label": {
+            "name": "aria-label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseCheckboxGroupProps",
+              "fileName": "src/components/BaseCheckboxGroup/BaseCheckboxGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseCheckboxGroupProps",
+                "fileName": "src/components/BaseCheckboxGroup/BaseCheckboxGroup.tsx"
+              }
+            ]
+          },
+          "aria-labelledby": {
+            "name": "aria-labelledby",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseCheckboxGroupProps",
+              "fileName": "src/components/BaseCheckboxGroup/BaseCheckboxGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseCheckboxGroupProps",
+                "fileName": "src/components/BaseCheckboxGroup/BaseCheckboxGroup.tsx"
+              }
+            ]
+          },
+          "aria-describedby": {
+            "name": "aria-describedby",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseCheckboxGroupProps",
+              "fileName": "src/components/BaseCheckboxGroup/BaseCheckboxGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseCheckboxGroupProps",
+                "fileName": "src/components/BaseCheckboxGroup/BaseCheckboxGroup.tsx"
+              }
+            ]
+          },
+          "aria-invalid": {
+            "name": "aria-invalid",
+            "required": false,
+            "type": {
+              "name": "boolean | \"true\" | \"false\" | \"grammar\" | \"spelling\" | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseCheckboxGroupProps",
+              "fileName": "src/components/BaseCheckboxGroup/BaseCheckboxGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseCheckboxGroupProps",
+                "fileName": "src/components/BaseCheckboxGroup/BaseCheckboxGroup.tsx"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLFieldSetElement> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/utilities/forwardRef/index.ts"
+              }
+            ]
+          },
+          "key": {
+            "name": "key",
+            "required": false,
+            "type": {
+              "name": "Key | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Attributes",
+              "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Attributes",
+                "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "legend": {
+          "name": "legend",
+          "description": "Accessible group name, rendered in a native legend.",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "() => ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "() => ReactNode"
+            }
+          }
+        },
+        "description": {
+          "name": "description",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "() => ReactNode"
+            }
+          }
+        },
+        "error": {
+          "name": "error",
+          "description": "Application-provided error content for the group.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "() => ReactNode"
+            }
+          }
+        },
+        "options": {
+          "name": "options",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "readonly CheckboxGroupOption[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "CheckboxGroupOption"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "readonly CheckboxGroupOption[]"
+            }
+          }
+        },
+        "name": {
+          "name": "name",
+          "description": "Each checked, enabled option submits a separate entry under this name.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "form": {
+          "name": "form",
+          "description": "Associates the group and its options with a form by ID.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "formResetRoot": {
+          "name": "formResetRoot",
+          "description": "Native tree for reset capture before the first ref in hidden Activity. Defaults to the current document.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Document | ShadowRoot | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Document | ShadowRoot | undefined"
+            }
+          }
+        },
+        "value": {
+          "name": "value",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "readonly string[]",
+            "name": "array",
+            "value": {
+              "name": "string"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "readonly string[]"
+            }
+          }
+        },
+        "defaultValue": {
+          "name": "defaultValue",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "readonly string[]",
+            "name": "array",
+            "value": {
+              "name": "string"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "readonly string[]"
+            },
+            "defaultValue": {
+              "summary": "[]"
+            }
+          }
+        },
+        "onChange": {
+          "name": "onChange",
+          "description": "Receives the selected values in option order after native checkbox activation.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(value: string[]) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(value: string[]) => void"
+            }
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "readOnly": {
+          "name": "readOnly",
+          "description": "Preserve focus and successful entries while preventing option activation.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "required": {
+          "name": "required",
+          "description": "Requires at least one enabled option to be selected.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "requiredMessage": {
+          "name": "requiredMessage",
+          "description": "Localized message for a missing required selection.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'Select at least one option.'"
+            }
+          }
+        },
+        "checkbox": {
+          "name": "checkbox",
+          "description": "Render a BaseCheckbox or Checkbox with all supplied props and its native input ref.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(props: CheckboxGroupInputProps) => ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "(props: CheckboxGroupInputProps) => ReactNode"
+            },
+            "defaultValue": {
+              "summary": "renderCheckbox"
+            }
+          }
+        },
+        "id": {
+          "name": "id",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "aria-label": {
+          "name": "aria-label",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-labelledby": {
+          "name": "aria-labelledby",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-describedby": {
+          "name": "aria-describedby",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-invalid": {
+          "name": "aria-invalid",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "boolean | \"true\" | \"false\" | \"grammar\" | \"spelling\" | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean | \"true\" | \"false\" | \"grammar\" | \"spelling\" | undefined"
+            }
+          }
+        },
+        "ref": {
+          "name": "ref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLFieldSetElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLFieldSetElement> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

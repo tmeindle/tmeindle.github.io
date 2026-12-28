@@ -1,0 +1,197 @@
+{
+  "components": {
+    "base-basetimerangepicker": {
+      "id": "base-basetimerangepicker",
+      "name": "BaseTimeRangePicker",
+      "path": "./src/components/BaseTimeRangePicker/stories/BaseTimeRangePicker.stories.tsx",
+      "import": "import { BaseTimeRangePicker } from 'ui-base';",
+      "stories": {
+        "base-basetimerangepicker--default": {
+          "id": "base-basetimerangepicker--default",
+          "name": "Default",
+          "snippet": "const Default = () => <div>\n  <BaseTimeRangePicker\n    aria-label=\"Select time range\"\n    defaultStartTime=\"09:00\"\n    defaultEndTime=\"17:00\"\n  />\n  <p>\n    Focus either time field and press ↓ to open. Use ← and → to move between columns and Done. Use ↑ and ↓ to change\n    a value. On Done, press Enter or Space to confirm.\n  </p>\n</div>;",
+          "template": [
+            "const Default = () => <div>\n  <BaseTimeRangePicker",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Select time range\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultStartTime",
+              "text": "\n    defaultStartTime=\"09:00\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultEndTime",
+              "text": "\n    defaultEndTime=\"17:00\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "defaultStartTime",
+                "defaultEndTime"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n  <p>\n    Focus either time field and press ↓ to open. Use ← and → to move between columns and Done. Use ↑ and ↓ to change\n    a value. On Done, press Enter or Space to confirm.\n  </p>\n</div>;"
+          ]
+        },
+        "base-basetimerangepicker--disabled": {
+          "id": "base-basetimerangepicker--disabled",
+          "name": "Disabled",
+          "snippet": "const Disabled = () => (\n  <BaseTimeRangePicker\n    aria-label=\"Time range (disabled)\"\n    disabled\n    defaultStartTime=\"08:00\"\n    defaultEndTime=\"16:00\"\n  />\n);",
+          "template": [
+            "const Disabled = () => (\n  <BaseTimeRangePicker",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Time range (disabled)\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultStartTime",
+              "text": "\n    defaultStartTime=\"08:00\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultEndTime",
+              "text": "\n    defaultEndTime=\"16:00\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "disabled",
+                "defaultStartTime",
+                "defaultEndTime"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "base-basetimerangepicker--seconds-precision": {
+          "id": "base-basetimerangepicker--seconds-precision",
+          "name": "Seconds Precision",
+          "snippet": "const SecondsPrecision = () => (\n  <BaseTimeRangePicker\n    aria-label=\"Clip timing\"\n    defaultStartTime=\"09:00:30\"\n    defaultEndTime=\"09:10:30\"\n    step={30}\n  />\n);",
+          "template": [
+            "const SecondsPrecision = () => (\n  <BaseTimeRangePicker",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Clip timing\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultStartTime",
+              "text": "\n    defaultStartTime=\"09:00:30\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultEndTime",
+              "text": "\n    defaultEndTime=\"09:10:30\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "step",
+              "text": "\n    step={30}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "defaultStartTime",
+                "defaultEndTime",
+                "step"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "base-basetimerangepicker--native-reset": {
+          "id": "base-basetimerangepicker--native-reset",
+          "name": "Native Reset",
+          "snippet": "const NativeReset = () => <form>\n  <BaseTimeRangePicker\n    aria-label=\"Working hours\"\n    defaultStartTime=\"09:00\"\n    defaultEndTime=\"17:00\"\n    startName=\"start\"\n    endName=\"end\"\n  />\n  {/* eslint-disable-next-line react/button-has-type -- Native reset demonstrates the picker's form reset contract. */}\n  <button type=\"reset\">Reset working hours</button>\n</form>;",
+          "template": [
+            "const NativeReset = () => <form>\n  <BaseTimeRangePicker",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Working hours\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultStartTime",
+              "text": "\n    defaultStartTime=\"09:00\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultEndTime",
+              "text": "\n    defaultEndTime=\"17:00\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "startName",
+              "text": "\n    startName=\"start\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "endName",
+              "text": "\n    endName=\"end\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "defaultStartTime",
+                "defaultEndTime",
+                "startName",
+                "endName"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n  {/* eslint-disable-next-line react/button-has-type -- Native reset demonstrates the picker's form reset contract. */}\n  <button type=\"reset\">Reset working hours</button>\n</form>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

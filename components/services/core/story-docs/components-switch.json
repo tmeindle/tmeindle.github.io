@@ -1,0 +1,408 @@
+{
+  "components": {
+    "components-switch": {
+      "id": "components-switch",
+      "name": "Switch",
+      "path": "./src/components/Switch/stories/Switch.stories.tsx",
+      "import": "import { ExampleMatrix, FlexLayout, FormField, Switch } from 'ui-components';",
+      "stories": {
+        "components-switch--showcase": {
+          "id": "components-switch--showcase",
+          "name": "States and sizes",
+          "snippet": "const Showcase = () => (\n  <ExampleMatrix\n    label=\"Switch comparison\"\n    rowHeading=\"State\"\n    rows={['off', 'on', 'loading', 'disabled'] as const}\n    columns={sizes}\n    cell={(state, size) => (\n      <SwitchField\n        size={size}\n        defaultChecked={state === 'on'}\n        loading={state === 'loading'}\n        disabled={state === 'disabled'}\n        aria-label=\"Send delivery updates\"\n      />\n    )}\n  />\n);",
+          "template": [
+            "const Showcase = () => (\n  <ExampleMatrix\n    label=\"Switch comparison\"\n    rowHeading=\"State\"\n    rows={['off', 'on', 'loading', 'disabled'] as const}\n    columns={sizes}\n    cell={(state, size) => (\n      <SwitchField\n        size={size}\n        defaultChecked={state === 'on'}\n        loading={state === 'loading'}\n        disabled={state === 'disabled'}\n        aria-label=\"Send delivery updates\"\n      />\n    )}\n  />\n);"
+          ]
+        },
+        "components-switch--default": {
+          "id": "components-switch--default",
+          "name": "Default",
+          "snippet": "const Default = () => <SwitchField aria-label=\"Notifications\" />;",
+          "template": [
+            "const Default = () => <SwitchField",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Notifications\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-switch--checked": {
+          "id": "components-switch--checked",
+          "name": "Checked",
+          "snippet": "const Checked = () => <SwitchField aria-label=\"Notifications\" defaultChecked />;",
+          "template": [
+            "const Checked = () => <SwitchField",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Notifications\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultChecked",
+              "text": " defaultChecked",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "defaultChecked"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-switch--disabled": {
+          "id": "components-switch--disabled",
+          "name": "Disabled",
+          "snippet": "const Disabled = () => <SwitchField aria-label=\"Unavailable\" disabled />;",
+          "template": [
+            "const Disabled = () => <SwitchField",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Unavailable\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "disabled"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-switch--disabled-checked": {
+          "id": "components-switch--disabled-checked",
+          "name": "Disabled (checked)",
+          "snippet": "const DisabledChecked = () => <SwitchField\n  aria-label=\"Locked on\"\n  checked\n  disabled\n/>;",
+          "template": [
+            "const DisabledChecked = () => <SwitchField",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Locked on\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "checked",
+              "text": "\n  checked",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n  disabled",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "checked",
+                "disabled"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "components-switch--loading": {
+          "id": "components-switch--loading",
+          "name": "Loading",
+          "snippet": "const Loading = () => <SwitchField aria-label=\"Saving…\" loading />;",
+          "template": [
+            "const Loading = () => <SwitchField",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Saving…\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "loading",
+              "text": " loading",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "loading"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-switch--loading-checked": {
+          "id": "components-switch--loading-checked",
+          "name": "Loading (checked)",
+          "snippet": "const LoadingChecked = () => <SwitchField\n  aria-label=\"Updating…\"\n  checked\n  loading\n/>;",
+          "template": [
+            "const LoadingChecked = () => <SwitchField",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Updating…\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "checked",
+              "text": "\n  checked",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "loading",
+              "text": "\n  loading",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "checked",
+                "loading"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "components-switch--small": {
+          "id": "components-switch--small",
+          "name": "Small",
+          "snippet": "const Small = () => <SwitchField aria-label=\"Small switch\" size=\"sm\" />;",
+          "template": [
+            "const Small = () => <SwitchField",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Small switch\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"sm\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "size"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-switch--medium": {
+          "id": "components-switch--medium",
+          "name": "Medium",
+          "snippet": "const Medium = () => <SwitchField aria-label=\"Medium switch\" size=\"md\" />;",
+          "template": [
+            "const Medium = () => <SwitchField",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Medium switch\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"md\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "size"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-switch--large": {
+          "id": "components-switch--large",
+          "name": "Large",
+          "snippet": "const Large = () => <SwitchField aria-label=\"Large switch\" size=\"lg\" />;",
+          "template": [
+            "const Large = () => <SwitchField",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Large switch\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"lg\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "size"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-switch--without-label": {
+          "id": "components-switch--without-label",
+          "name": "Without label (aria-label)",
+          "snippet": "const WithoutLabel = () => <Switch aria-label=\"Toggle dark mode\" />;",
+          "template": [
+            "const WithoutLabel = () => <Switch",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Toggle dark mode\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-switch--uncontrolled": {
+          "id": "components-switch--uncontrolled",
+          "name": "Uncontrolled",
+          "snippet": "const Uncontrolled = () => (\n  <FlexLayout direction=\"column\" gap=\"xs\">\n    <SwitchField aria-label=\"Initially off (uncontrolled)\" defaultChecked={false} />\n    <SwitchField aria-label=\"Initially on (uncontrolled)\" defaultChecked />\n  </FlexLayout>\n);",
+          "template": [
+            "const Uncontrolled = () => (\n  <FlexLayout direction=\"column\" gap=\"xs\">\n    <SwitchField aria-label=\"Initially off (uncontrolled)\" defaultChecked={false} />\n    <SwitchField aria-label=\"Initially on (uncontrolled)\" defaultChecked />\n  </FlexLayout>\n);"
+          ],
+          "description": "Uncontrolled — no `checked` or `onChange` props.\n`defaultChecked` sets the initial state; the track and thumb update on interaction."
+        },
+        "components-switch--light-and-dark-side-by-side": {
+          "id": "components-switch--light-and-dark-side-by-side",
+          "name": "Light & Dark (side by side)",
+          "snippet": "const LightAndDarkSideBySide = () => (\n  <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', minHeight: '100vh' }}>\n    <div\n      data-theme=\"light\"\n      style={{\n        display: 'flex',\n        flexDirection: 'column',\n        gap: '0.75rem',\n        padding: '2rem',\n        background: 'var(--ui-color-background)',\n      }}\n    >\n      <p\n        style={{\n          color: 'var(--ui-color-text-secondary)',\n          fontSize: '0.75rem',\n          fontWeight: 600,\n          textTransform: 'uppercase',\n          letterSpacing: '0.05em',\n          margin: 0,\n        }}\n      >\n        Light Mode\n      </p>\n      <SwitchField aria-label=\"Off\" />\n      <SwitchField defaultChecked aria-label=\"On\" />\n      <SwitchField disabled aria-label=\"Disabled\" />\n      <SwitchField checked disabled aria-label=\"Disabled on\" />\n      <SwitchField loading aria-label=\"Loading…\" />\n      <SwitchField checked loading aria-label=\"Updating…\" />\n      <SwitchField size=\"sm\" aria-label=\"Small\" />\n      <SwitchField size=\"lg\" aria-label=\"Large\" />\n    </div>\n    <div\n      data-theme=\"dark\"\n      style={{\n        display: 'flex',\n        flexDirection: 'column',\n        gap: '0.75rem',\n        padding: '2rem',\n        background: 'var(--ui-color-background)',\n      }}\n    >\n      <p\n        style={{\n          color: 'var(--ui-color-text-secondary)',\n          fontSize: '0.75rem',\n          fontWeight: 600,\n          textTransform: 'uppercase',\n          letterSpacing: '0.05em',\n          margin: 0,\n        }}\n      >\n        Dark Mode\n      </p>\n      <SwitchField aria-label=\"Off\" />\n      <SwitchField defaultChecked aria-label=\"On\" />\n      <SwitchField disabled aria-label=\"Disabled\" />\n      <SwitchField checked disabled aria-label=\"Disabled on\" />\n      <SwitchField loading aria-label=\"Loading…\" />\n      <SwitchField checked loading aria-label=\"Updating…\" />\n      <SwitchField size=\"sm\" aria-label=\"Small\" />\n      <SwitchField size=\"lg\" aria-label=\"Large\" />\n    </div>\n  </div>\n);",
+          "template": [
+            "const LightAndDarkSideBySide = () => (\n  <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', minHeight: '100vh' }}>\n    <div\n      data-theme=\"light\"\n      style={{\n        display: 'flex',\n        flexDirection: 'column',\n        gap: '0.75rem',\n        padding: '2rem',\n        background: 'var(--ui-color-background)',\n      }}\n    >\n      <p\n        style={{\n          color: 'var(--ui-color-text-secondary)',\n          fontSize: '0.75rem',\n          fontWeight: 600,\n          textTransform: 'uppercase',\n          letterSpacing: '0.05em',\n          margin: 0,\n        }}\n      >\n        Light Mode\n      </p>\n      <SwitchField aria-label=\"Off\" />\n      <SwitchField defaultChecked aria-label=\"On\" />\n      <SwitchField disabled aria-label=\"Disabled\" />\n      <SwitchField checked disabled aria-label=\"Disabled on\" />\n      <SwitchField loading aria-label=\"Loading…\" />\n      <SwitchField checked loading aria-label=\"Updating…\" />\n      <SwitchField size=\"sm\" aria-label=\"Small\" />\n      <SwitchField size=\"lg\" aria-label=\"Large\" />\n    </div>\n    <div\n      data-theme=\"dark\"\n      style={{\n        display: 'flex',\n        flexDirection: 'column',\n        gap: '0.75rem',\n        padding: '2rem',\n        background: 'var(--ui-color-background)',\n      }}\n    >\n      <p\n        style={{\n          color: 'var(--ui-color-text-secondary)',\n          fontSize: '0.75rem',\n          fontWeight: 600,\n          textTransform: 'uppercase',\n          letterSpacing: '0.05em',\n          margin: 0,\n        }}\n      >\n        Dark Mode\n      </p>\n      <SwitchField aria-label=\"Off\" />\n      <SwitchField defaultChecked aria-label=\"On\" />\n      <SwitchField disabled aria-label=\"Disabled\" />\n      <SwitchField checked disabled aria-label=\"Disabled on\" />\n      <SwitchField loading aria-label=\"Loading…\" />\n      <SwitchField checked loading aria-label=\"Updating…\" />\n      <SwitchField size=\"sm\" aria-label=\"Small\" />\n      <SwitchField size=\"lg\" aria-label=\"Large\" />\n    </div>\n  </div>\n);"
+          ]
+        },
+        "components-switch--light-mode": {
+          "id": "components-switch--light-mode",
+          "name": "Light Mode",
+          "snippet": "const LightMode = () => <SwitchField aria-label=\"Notifications\" />;",
+          "template": [
+            "const LightMode = () => <SwitchField",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Notifications\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-switch--dark-mode": {
+          "id": "components-switch--dark-mode",
+          "name": "Dark Mode",
+          "snippet": "const DarkMode = () => <SwitchField aria-label=\"Notifications\" />;",
+          "template": [
+            "const DarkMode = () => <SwitchField",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Notifications\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

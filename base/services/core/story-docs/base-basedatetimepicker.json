@@ -1,0 +1,158 @@
+{
+  "components": {
+    "base-basedatetimepicker": {
+      "id": "base-basedatetimepicker",
+      "name": "BaseDateTimePicker",
+      "path": "./src/components/BaseDateTimePicker/stories/BaseDateTimePicker.stories.tsx",
+      "import": "import { BaseDateTimePicker } from 'ui-base';",
+      "stories": {
+        "base-basedatetimepicker--default": {
+          "id": "base-basedatetimepicker--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <BaseDateTimePicker\n    aria-label=\"Meeting starts\"\n    defaultValue=\"2026-03-15T09:30\"\n    step={900}\n  />\n);",
+          "template": [
+            "const Default = () => (\n  <BaseDateTimePicker",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Meeting starts\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue=\"2026-03-15T09:30\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "step",
+              "text": "\n    step={900}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "defaultValue",
+                "step"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "base-basedatetimepicker--seconds": {
+          "id": "base-basedatetimepicker--seconds",
+          "name": "Seconds",
+          "snippet": "const Seconds = () => (\n  <BaseDateTimePicker\n    aria-label=\"Meeting starts\"\n    defaultValue=\"2026-03-15T09:30:15\"\n    step={15}\n    min=\"2026-03-15T09:00:00\"\n    max=\"2026-03-16T12:00:00\"\n  />\n);",
+          "template": [
+            "const Seconds = () => (\n  <BaseDateTimePicker",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Meeting starts\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue=\"2026-03-15T09:30:15\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "step",
+              "text": "\n    step={15}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "min",
+              "text": "\n    min=\"2026-03-15T09:00:00\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": "\n    max=\"2026-03-16T12:00:00\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "defaultValue",
+                "step",
+                "min",
+                "max"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "base-basedatetimepicker--unavailable": {
+          "id": "base-basedatetimepicker--unavailable",
+          "name": "Unavailable",
+          "snippet": "const Unavailable = () => (\n  <BaseDateTimePicker\n    aria-label=\"Meeting starts\"\n    defaultValue=\"\"\n    step={900}\n    isDateDisabled={() => true}\n    popupDescription={() => 'No appointments are available.'}\n  />\n);",
+          "template": [
+            "const Unavailable = () => (\n  <BaseDateTimePicker",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Meeting starts\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue=\"\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "step",
+              "text": "\n    step={900}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isDateDisabled",
+              "text": "\n    isDateDisabled={() => true}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "popupDescription",
+              "text": "\n    popupDescription={() => 'No appointments are available.'}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "defaultValue",
+                "step",
+                "isDateDisabled",
+                "popupDescription"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

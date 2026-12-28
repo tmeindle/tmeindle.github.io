@@ -1,0 +1,155 @@
+{
+  "components": {
+    "landmarks-navigation": {
+      "id": "landmarks-navigation",
+      "name": "Navigation",
+      "path": "./src/landmarks/Navigation/stories/Navigation.stories.tsx",
+      "import": "import { Example, ExampleGrid, FlexLayout, Link, Navigation } from 'ui-components';",
+      "stories": {
+        "landmarks-navigation--showcase": {
+          "id": "landmarks-navigation--showcase",
+          "name": "Directions and current page",
+          "snippet": "const Showcase = () => (\n  <ExampleGrid>\n    <Example title=\"Horizontal navigation\">\n      <Navigation label=\"Workspace\">\n        <Link href=\"#nav-orders\" aria-current=\"page\">\n          Orders\n        </Link>\n        <Link href=\"#nav-inventory\">Inventory</Link>\n      </Navigation>\n    </Example>\n    <Example title=\"Vertical navigation\">\n      <Navigation label=\"Settings\" direction=\"vertical\">\n        <Link href=\"#nav-inventory\" aria-current=\"location\">\n          Stock levels\n        </Link>\n        <Link href=\"#nav-orders\">Open orders</Link>\n      </Navigation>\n    </Example>\n    <div>\n      <p id=\"nav-orders\">Orders awaiting pickup</p>\n      <p id=\"nav-inventory\">Inventory available to ship</p>\n    </div>\n  </ExampleGrid>\n);",
+          "template": [
+            "const Showcase = () => (\n  <ExampleGrid>\n    <Example title=\"Horizontal navigation\">\n      <Navigation label=\"Workspace\">\n        <Link href=\"#nav-orders\" aria-current=\"page\">\n          Orders\n        </Link>\n        <Link href=\"#nav-inventory\">Inventory</Link>\n      </Navigation>\n    </Example>\n    <Example title=\"Vertical navigation\">\n      <Navigation label=\"Settings\" direction=\"vertical\">\n        <Link href=\"#nav-inventory\" aria-current=\"location\">\n          Stock levels\n        </Link>\n        <Link href=\"#nav-orders\">Open orders</Link>\n      </Navigation>\n    </Example>\n    <div>\n      <p id=\"nav-orders\">Orders awaiting pickup</p>\n      <p id=\"nav-inventory\">Inventory available to ship</p>\n    </div>\n  </ExampleGrid>\n);"
+          ]
+        },
+        "landmarks-navigation--default": {
+          "id": "landmarks-navigation--default",
+          "name": "Default",
+          "snippet": "const Default = () => <NavigationExample label=\"Main\" destinations={home} />;",
+          "template": [
+            "const Default = () => <NavigationExample",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Main\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "destinations",
+                "label"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " destinations={home} />;"
+          ]
+        },
+        "landmarks-navigation--horizontal": {
+          "id": "landmarks-navigation--horizontal",
+          "name": "Horizontal",
+          "snippet": "const Horizontal = () => <NavigationExample\n  label=\"Primary\"\n  direction=\"horizontal\"\n  destinations={products}\n/>;",
+          "template": [
+            "const Horizontal = () => <NavigationExample",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n  label=\"Primary\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "direction",
+              "text": "\n  direction=\"horizontal\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "destinations",
+                "label",
+                "direction"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n  destinations={products}\n/>;"
+          ]
+        },
+        "landmarks-navigation--vertical": {
+          "id": "landmarks-navigation--vertical",
+          "name": "Vertical",
+          "snippet": "const Vertical = () => <NavigationExample\n  sidebar\n  label=\"Sidebar\" direction=\"vertical\"\n  destinations={[\n    { title: 'Dashboard', description: 'Today’s activity' },\n    { title: 'Projects', description: 'Active work' },\n    { title: 'Team', description: 'Workspace members' },\n    { title: 'Reports', description: 'Monthly totals' },\n    { title: 'Settings', description: 'Workspace preferences' },\n  ]}\n/>;",
+          "template": [
+            "const Vertical = () => <NavigationExample",
+            {
+              "kind": "attr",
+              "arg": "sidebar",
+              "text": "\n  sidebar",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n  label=\"Sidebar\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "direction",
+              "text": " direction=\"vertical\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "sidebar",
+                "destinations",
+                "label",
+                "direction"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n  destinations={[\n    { title: 'Dashboard', description: 'Today’s activity' },\n    { title: 'Projects', description: 'Active work' },\n    { title: 'Team', description: 'Workspace members' },\n    { title: 'Reports', description: 'Monthly totals' },\n    { title: 'Settings', description: 'Workspace preferences' },\n  ]}\n/>;"
+          ]
+        },
+        "landmarks-navigation--multiple-navigations": {
+          "id": "landmarks-navigation--multiple-navigations",
+          "name": "Multiple Navigations",
+          "snippet": "const MultipleNavigations = () => (\n  <FlexLayout direction=\"column\" gap=\"xl\">\n    <NavigationExample label=\"Primary\" destinations={[home[0], products[0], home[1]]} />\n    <NavigationExample\n      label=\"Footer\"\n      destinations={[\n        { title: 'Privacy', description: 'How we use your data.' },\n        { title: 'Terms', description: 'Workspace terms of use.' },\n        home[3],\n      ]}\n    />\n    <NavigationExample\n      sidebar\n      label=\"Account\"\n      direction=\"vertical\"\n      destinations={[\n        { title: 'Profile', description: 'Your account details.' },\n        { title: 'Settings', description: 'Your personal preferences.' },\n        { title: 'Sign Out', description: 'End your session on this device.' },\n      ]}\n    />\n  </FlexLayout>\n);",
+          "template": [
+            "const MultipleNavigations = () => (\n  <FlexLayout direction=\"column\" gap=\"xl\">\n    <NavigationExample label=\"Primary\" destinations={[home[0], products[0], home[1]]} />\n    <NavigationExample\n      label=\"Footer\"\n      destinations={[\n        { title: 'Privacy', description: 'How we use your data.' },\n        { title: 'Terms', description: 'Workspace terms of use.' },\n        home[3],\n      ]}\n    />\n    <NavigationExample\n      sidebar\n      label=\"Account\"\n      direction=\"vertical\"\n      destinations={[\n        { title: 'Profile', description: 'Your account details.' },\n        { title: 'Settings', description: 'Your personal preferences.' },\n        { title: 'Sign Out', description: 'End your session on this device.' },\n      ]}\n    />\n  </FlexLayout>\n);"
+          ]
+        },
+        "landmarks-navigation--button-styled-links": {
+          "id": "landmarks-navigation--button-styled-links",
+          "name": "Button Styled Links",
+          "snippet": "const ButtonStyledLinks = () => <Navigation\n  label=\"Projects\"\n  style={{ flexWrap: 'wrap' }}\n>\n  <Link href=\"/projects/new\" className={styles.action}>\n    New Project\n  </Link>\n  <Link href=\"/projects/import\" className={styles.action}>\n    Import\n  </Link>\n  <Link href=\"/projects/export\" className={styles.action}>\n    Export\n  </Link>\n</Navigation>;",
+          "template": [
+            "const ButtonStyledLinks = () => <Navigation",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n  label=\"Projects\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "style",
+                "label",
+                "children"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n  style={{ flexWrap: 'wrap' }}\n>\n  <Link href=\"/projects/new\" className={styles.action}>\n    New Project\n  </Link>\n  <Link href=\"/projects/import\" className={styles.action}>\n    Import\n  </Link>\n  <Link href=\"/projects/export\" className={styles.action}>\n    Export\n  </Link>\n</Navigation>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,1424 @@
+{
+  "components": {
+    "components-datetimepicker": {
+      "id": "components-datetimepicker",
+      "path": "./src/components/DateTimePicker/stories/DateTimePicker.stories.tsx",
+      "name": "DateTimePicker",
+      "description": "Styled local date and time field with a combined calendar and clock.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "DateTimePicker",
+        "exportName": "DateTimePicker",
+        "filePath": "src/components/DateTimePicker/index.ts",
+        "props": {
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"sm\" | \"md\" | \"lg\"",
+              "value": [
+                {
+                  "value": "\"sm\""
+                },
+                {
+                  "value": "\"md\""
+                },
+                {
+                  "value": "\"lg\""
+                }
+              ]
+            },
+            "description": "Size of the field and calendar. Defaults to md.",
+            "defaultValue": null,
+            "parent": {
+              "name": "DateTimePickerProps",
+              "fileName": "src/components/DateTimePicker/DateTimePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DateTimePickerProps",
+                "fileName": "src/components/DateTimePicker/DateTimePicker.tsx"
+              }
+            ]
+          },
+          "fullWidth": {
+            "name": "fullWidth",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DateTimePickerProps",
+              "fileName": "src/components/DateTimePicker/DateTimePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DateTimePickerProps",
+                "fileName": "src/components/DateTimePicker/DateTimePicker.tsx"
+              }
+            ]
+          },
+          "value": {
+            "name": "value",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Local Gregorian date and wall-clock time, YYYY-MM-DDTHH:mm or YYYY-MM-DDTHH:mm:ss. Empty clears the field.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDateTimePickerProps",
+              "fileName": "../ui-base/src/components/BaseDateTimePicker/BaseDateTimePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDateTimePickerProps",
+                "fileName": "../ui-base/src/components/BaseDateTimePicker/BaseDateTimePicker.tsx"
+              }
+            ]
+          },
+          "defaultValue": {
+            "name": "defaultValue",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Initial uncontrolled value and native reset baseline.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDateTimePickerProps",
+              "fileName": "../ui-base/src/components/BaseDateTimePicker/BaseDateTimePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDateTimePickerProps",
+                "fileName": "../ui-base/src/components/BaseDateTimePicker/BaseDateTimePicker.tsx"
+              }
+            ]
+          },
+          "onChange": {
+            "name": "onChange",
+            "required": false,
+            "type": {
+              "name": "(value: string) => void"
+            },
+            "description": "Called for complete available edits, clearing, or a confirmed chooser change.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDateTimePickerProps",
+              "fileName": "../ui-base/src/components/BaseDateTimePicker/BaseDateTimePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDateTimePickerProps",
+                "fileName": "../ui-base/src/components/BaseDateTimePicker/BaseDateTimePicker.tsx"
+              }
+            ]
+          },
+          "min": {
+            "name": "min",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Inclusive local date and time. Sets the step origin.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDateTimePickerProps",
+              "fileName": "../ui-base/src/components/BaseDateTimePicker/BaseDateTimePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDateTimePickerProps",
+                "fileName": "../ui-base/src/components/BaseDateTimePicker/BaseDateTimePicker.tsx"
+              }
+            ]
+          },
+          "max": {
+            "name": "max",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Inclusive local date and time.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDateTimePickerProps",
+              "fileName": "../ui-base/src/components/BaseDateTimePicker/BaseDateTimePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDateTimePickerProps",
+                "fileName": "../ui-base/src/components/BaseDateTimePicker/BaseDateTimePicker.tsx"
+              }
+            ]
+          },
+          "step": {
+            "name": "step",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Interval in seconds, measured from min or each midnight. Defaults to 60.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDateTimePickerProps",
+              "fileName": "../ui-base/src/components/BaseDateTimePicker/BaseDateTimePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDateTimePickerProps",
+                "fileName": "../ui-base/src/components/BaseDateTimePicker/BaseDateTimePicker.tsx"
+              }
+            ]
+          },
+          "locale": {
+            "name": "locale",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Calendar label locale. The input and submitted value use ASCII ISO fields.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDateTimePickerProps",
+              "fileName": "../ui-base/src/components/BaseDateTimePicker/BaseDateTimePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDateTimePickerProps",
+                "fileName": "../ui-base/src/components/BaseDateTimePicker/BaseDateTimePicker.tsx"
+              }
+            ]
+          },
+          "placeholder": {
+            "name": "placeholder",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDateTimePickerProps",
+              "fileName": "../ui-base/src/components/BaseDateTimePicker/BaseDateTimePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDateTimePickerProps",
+                "fileName": "../ui-base/src/components/BaseDateTimePicker/BaseDateTimePicker.tsx"
+              }
+            ]
+          },
+          "calendarButtonLabel": {
+            "name": "calendarButtonLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Accessible toggle name. Defaults to Open date and time picker.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDateTimePickerProps",
+              "fileName": "../ui-base/src/components/BaseDateTimePicker/BaseDateTimePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDateTimePickerProps",
+                "fileName": "../ui-base/src/components/BaseDateTimePicker/BaseDateTimePicker.tsx"
+              }
+            ]
+          },
+          "popupLabel": {
+            "name": "popupLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Accessible dropdown name. Defaults to Choose date and time.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDateTimePickerProps",
+              "fileName": "../ui-base/src/components/BaseDateTimePicker/BaseDateTimePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDateTimePickerProps",
+                "fileName": "../ui-base/src/components/BaseDateTimePicker/BaseDateTimePicker.tsx"
+              }
+            ]
+          },
+          "doneButtonContent": {
+            "name": "doneButtonContent",
+            "required": false,
+            "type": {
+              "name": "() => ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDateTimePickerProps",
+              "fileName": "../ui-base/src/components/BaseDateTimePicker/BaseDateTimePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDateTimePickerProps",
+                "fileName": "../ui-base/src/components/BaseDateTimePicker/BaseDateTimePicker.tsx"
+              }
+            ]
+          },
+          "doneButtonLabel": {
+            "name": "doneButtonLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDateTimePickerProps",
+              "fileName": "../ui-base/src/components/BaseDateTimePicker/BaseDateTimePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDateTimePickerProps",
+                "fileName": "../ui-base/src/components/BaseDateTimePicker/BaseDateTimePicker.tsx"
+              }
+            ]
+          },
+          "timeClassName": {
+            "name": "timeClassName",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Applied to the time panel in the portal.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDateTimePickerProps",
+              "fileName": "../ui-base/src/components/BaseDateTimePicker/BaseDateTimePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDateTimePickerProps",
+                "fileName": "../ui-base/src/components/BaseDateTimePicker/BaseDateTimePicker.tsx"
+              }
+            ]
+          },
+          "isDateDisabled": {
+            "name": "isDateDisabled",
+            "required": false,
+            "type": {
+              "name": "(date: string) => boolean"
+            },
+            "description": "Function to determine if a specific date is disabled.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDatePickerProps",
+              "fileName": "../ui-base/src/components/BaseDatePicker/BaseDatePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDatePickerProps",
+                "fileName": "../ui-base/src/components/BaseDatePicker/BaseDatePicker.tsx"
+              }
+            ]
+          },
+          "disabled": {
+            "name": "disabled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Whether the picker is disabled.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDatePickerProps",
+              "fileName": "../ui-base/src/components/BaseDatePicker/BaseDatePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDatePickerProps",
+                "fileName": "../ui-base/src/components/BaseDatePicker/BaseDatePicker.tsx"
+              }
+            ]
+          },
+          "readOnly": {
+            "name": "readOnly",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Whether the picker is read-only.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDatePickerProps",
+              "fileName": "../ui-base/src/components/BaseDatePicker/BaseDatePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDatePickerProps",
+                "fileName": "../ui-base/src/components/BaseDatePicker/BaseDatePicker.tsx"
+              }
+            ]
+          },
+          "weekStartsOn": {
+            "name": "weekStartsOn",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Day the week starts on.",
+            "defaultValue": {
+              "value": "0"
+            },
+            "parent": {
+              "name": "BaseDatePickerProps",
+              "fileName": "../ui-base/src/components/BaseDatePicker/BaseDatePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDatePickerProps",
+                "fileName": "../ui-base/src/components/BaseDatePicker/BaseDatePicker.tsx"
+              }
+            ]
+          },
+          "calendarButtonContent": {
+            "name": "calendarButtonContent",
+            "required": false,
+            "type": {
+              "name": "() => ReactNode"
+            },
+            "description": "Content for the calendar toggle button.",
+            "defaultValue": {
+              "value": "'📅'"
+            },
+            "parent": {
+              "name": "BaseDatePickerProps",
+              "fileName": "../ui-base/src/components/BaseDatePicker/BaseDatePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDatePickerProps",
+                "fileName": "../ui-base/src/components/BaseDatePicker/BaseDatePicker.tsx"
+              }
+            ]
+          },
+          "cancelButtonContent": {
+            "name": "cancelButtonContent",
+            "required": false,
+            "type": {
+              "name": "() => ReactNode"
+            },
+            "description": "Content for the calendar cancellation button.",
+            "defaultValue": {
+              "value": "'Cancel'"
+            },
+            "parent": {
+              "name": "BaseDatePickerProps",
+              "fileName": "../ui-base/src/components/BaseDatePicker/BaseDatePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDatePickerProps",
+                "fileName": "../ui-base/src/components/BaseDatePicker/BaseDatePicker.tsx"
+              }
+            ]
+          },
+          "cancelButtonLabel": {
+            "name": "cancelButtonLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Accessible label for the cancellation button; defaults to its content.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDatePickerProps",
+              "fileName": "../ui-base/src/components/BaseDatePicker/BaseDatePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDatePickerProps",
+                "fileName": "../ui-base/src/components/BaseDatePicker/BaseDatePicker.tsx"
+              }
+            ]
+          },
+          "aria-label": {
+            "name": "aria-label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Accessible label for the input.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDatePickerProps",
+              "fileName": "../ui-base/src/components/BaseDatePicker/BaseDatePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDatePickerProps",
+                "fileName": "../ui-base/src/components/BaseDatePicker/BaseDatePicker.tsx"
+              }
+            ]
+          },
+          "aria-labelledby": {
+            "name": "aria-labelledby",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "ID of element labelling the input.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDatePickerProps",
+              "fileName": "../ui-base/src/components/BaseDatePicker/BaseDatePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDatePickerProps",
+                "fileName": "../ui-base/src/components/BaseDatePicker/BaseDatePicker.tsx"
+              }
+            ]
+          },
+          "aria-describedby": {
+            "name": "aria-describedby",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "ID of element describing the input.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDatePickerProps",
+              "fileName": "../ui-base/src/components/BaseDatePicker/BaseDatePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDatePickerProps",
+                "fileName": "../ui-base/src/components/BaseDatePicker/BaseDatePicker.tsx"
+              }
+            ]
+          },
+          "aria-invalid": {
+            "name": "aria-invalid",
+            "required": false,
+            "type": {
+              "name": "boolean | \"true\" | \"false\" | \"grammar\" | \"spelling\" | undefined"
+            },
+            "description": "Error state.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDatePickerProps",
+              "fileName": "../ui-base/src/components/BaseDatePicker/BaseDatePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDatePickerProps",
+                "fileName": "../ui-base/src/components/BaseDatePicker/BaseDatePicker.tsx"
+              }
+            ]
+          },
+          "required": {
+            "name": "required",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Required field.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDatePickerProps",
+              "fileName": "../ui-base/src/components/BaseDatePicker/BaseDatePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDatePickerProps",
+                "fileName": "../ui-base/src/components/BaseDatePicker/BaseDatePicker.tsx"
+              }
+            ]
+          },
+          "name": {
+            "name": "name",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Input name attribute.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDatePickerProps",
+              "fileName": "../ui-base/src/components/BaseDatePicker/BaseDatePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDatePickerProps",
+                "fileName": "../ui-base/src/components/BaseDatePicker/BaseDatePicker.tsx"
+              }
+            ]
+          },
+          "formResetRoot": {
+            "name": "formResetRoot",
+            "required": false,
+            "type": {
+              "name": "ShadowRoot | Document | undefined"
+            },
+            "description": "Native tree containing the input before its first ref in a hidden subtree. Defaults to document.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDatePickerProps",
+              "fileName": "../ui-base/src/components/BaseDatePicker/BaseDatePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDatePickerProps",
+                "fileName": "../ui-base/src/components/BaseDatePicker/BaseDatePicker.tsx"
+              }
+            ]
+          },
+          "id": {
+            "name": "id",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Base id.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDatePickerProps",
+              "fileName": "../ui-base/src/components/BaseDatePicker/BaseDatePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDatePickerProps",
+                "fileName": "../ui-base/src/components/BaseDatePicker/BaseDatePicker.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDatePickerProps",
+              "fileName": "../ui-base/src/components/BaseDatePicker/BaseDatePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDatePickerProps",
+                "fileName": "../ui-base/src/components/BaseDatePicker/BaseDatePicker.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "Inline styles applied to the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDatePickerProps",
+              "fileName": "../ui-base/src/components/BaseDatePicker/BaseDatePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDatePickerProps",
+                "fileName": "../ui-base/src/components/BaseDatePicker/BaseDatePicker.tsx"
+              }
+            ]
+          },
+          "inputClassName": {
+            "name": "inputClassName",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDatePickerProps",
+              "fileName": "../ui-base/src/components/BaseDatePicker/BaseDatePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDatePickerProps",
+                "fileName": "../ui-base/src/components/BaseDatePicker/BaseDatePicker.tsx"
+              }
+            ]
+          },
+          "inputWrapperClassName": {
+            "name": "inputWrapperClassName",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDatePickerProps",
+              "fileName": "../ui-base/src/components/BaseDatePicker/BaseDatePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDatePickerProps",
+                "fileName": "../ui-base/src/components/BaseDatePicker/BaseDatePicker.tsx"
+              }
+            ]
+          },
+          "calendarButtonClassName": {
+            "name": "calendarButtonClassName",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDatePickerProps",
+              "fileName": "../ui-base/src/components/BaseDatePicker/BaseDatePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDatePickerProps",
+                "fileName": "../ui-base/src/components/BaseDatePicker/BaseDatePicker.tsx"
+              }
+            ]
+          },
+          "cancelButtonClassName": {
+            "name": "cancelButtonClassName",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDatePickerProps",
+              "fileName": "../ui-base/src/components/BaseDatePicker/BaseDatePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDatePickerProps",
+                "fileName": "../ui-base/src/components/BaseDatePicker/BaseDatePicker.tsx"
+              }
+            ]
+          },
+          "popupClassName": {
+            "name": "popupClassName",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDatePickerProps",
+              "fileName": "../ui-base/src/components/BaseDatePicker/BaseDatePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDatePickerProps",
+                "fileName": "../ui-base/src/components/BaseDatePicker/BaseDatePicker.tsx"
+              }
+            ]
+          },
+          "popupLabelLang": {
+            "name": "popupLabelLang",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Language of the dialog name; empty means unknown. Supplied names inherit the popup language; the built-in name uses English.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDatePickerProps",
+              "fileName": "../ui-base/src/components/BaseDatePicker/BaseDatePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDatePickerProps",
+                "fileName": "../ui-base/src/components/BaseDatePicker/BaseDatePicker.tsx"
+              }
+            ]
+          },
+          "popupDescription": {
+            "name": "popupDescription",
+            "required": false,
+            "type": {
+              "name": "() => ReactNode"
+            },
+            "description": "Relevant help or validation feedback rendered inside the active calendar dialog.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDatePickerProps",
+              "fileName": "../ui-base/src/components/BaseDatePicker/BaseDatePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDatePickerProps",
+                "fileName": "../ui-base/src/components/BaseDatePicker/BaseDatePicker.tsx"
+              }
+            ]
+          },
+          "popupPortalTarget": {
+            "name": "popupPortalTarget",
+            "required": false,
+            "type": {
+              "name": "HTMLElement"
+            },
+            "description": "Target for the calendar portal within the input's tree and enclosing modal scope.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDatePickerProps",
+              "fileName": "../ui-base/src/components/BaseDatePicker/BaseDatePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDatePickerProps",
+                "fileName": "../ui-base/src/components/BaseDatePicker/BaseDatePicker.tsx"
+              }
+            ]
+          },
+          "calendarProps": {
+            "name": "calendarProps",
+            "required": false,
+            "type": {
+              "name": "CalendarPresentationProps"
+            },
+            "description": "Calendar presentation and month-change notifications. Selection and constraints belong to the picker.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDatePickerProps",
+              "fileName": "../ui-base/src/components/BaseDatePicker/BaseDatePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDatePickerProps",
+                "fileName": "../ui-base/src/components/BaseDatePicker/BaseDatePicker.tsx"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLInputElement> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../ui-base/src/utilities/forwardRef/index.ts"
+              }
+            ]
+          },
+          "key": {
+            "name": "key",
+            "required": false,
+            "type": {
+              "name": "Key | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Attributes",
+              "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Attributes",
+                "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "size": {
+          "name": "size",
+          "description": "Size of the field and calendar. Defaults to md.",
+          "type": {
+            "required": false,
+            "raw": "\"sm\" | \"md\" | \"lg\"",
+            "name": "enum",
+            "value": [
+              "sm",
+              "md",
+              "lg"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"sm\" | \"md\" | \"lg\""
+            }
+          }
+        },
+        "fullWidth": {
+          "name": "fullWidth",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "value": {
+          "name": "value",
+          "description": "Local Gregorian date and wall-clock time, YYYY-MM-DDTHH:mm or YYYY-MM-DDTHH:mm:ss. Empty clears the field.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "defaultValue": {
+          "name": "defaultValue",
+          "description": "Initial uncontrolled value and native reset baseline.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "onChange": {
+          "name": "onChange",
+          "description": "Called for complete available edits, clearing, or a confirmed chooser change.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(value: string) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(value: string) => void"
+            }
+          }
+        },
+        "min": {
+          "name": "min",
+          "description": "Inclusive local date and time. Sets the step origin.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "max": {
+          "name": "max",
+          "description": "Inclusive local date and time.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "step": {
+          "name": "step",
+          "description": "Interval in seconds, measured from min or each midnight. Defaults to 60.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "locale": {
+          "name": "locale",
+          "description": "Calendar label locale. The input and submitted value use ASCII ISO fields.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "placeholder": {
+          "name": "placeholder",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "calendarButtonLabel": {
+          "name": "calendarButtonLabel",
+          "description": "Accessible toggle name. Defaults to Open date and time picker.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "popupLabel": {
+          "name": "popupLabel",
+          "description": "Accessible dropdown name. Defaults to Choose date and time.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "doneButtonContent": {
+          "name": "doneButtonContent",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "() => ReactNode"
+            }
+          }
+        },
+        "doneButtonLabel": {
+          "name": "doneButtonLabel",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "timeClassName": {
+          "name": "timeClassName",
+          "description": "Applied to the time panel in the portal.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "isDateDisabled": {
+          "name": "isDateDisabled",
+          "description": "Function to determine if a specific date is disabled.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(date: string) => boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "(date: string) => boolean"
+            }
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "description": "Whether the picker is disabled.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "readOnly": {
+          "name": "readOnly",
+          "description": "Whether the picker is read-only.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "weekStartsOn": {
+          "name": "weekStartsOn",
+          "description": "Day the week starts on.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "0"
+            }
+          }
+        },
+        "calendarButtonContent": {
+          "name": "calendarButtonContent",
+          "description": "Content for the calendar toggle button.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "() => ReactNode"
+            },
+            "defaultValue": {
+              "summary": "'📅'"
+            }
+          }
+        },
+        "cancelButtonContent": {
+          "name": "cancelButtonContent",
+          "description": "Content for the calendar cancellation button.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "() => ReactNode"
+            },
+            "defaultValue": {
+              "summary": "'Cancel'"
+            }
+          }
+        },
+        "cancelButtonLabel": {
+          "name": "cancelButtonLabel",
+          "description": "Accessible label for the cancellation button; defaults to its content.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-label": {
+          "name": "aria-label",
+          "description": "Accessible label for the input.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-labelledby": {
+          "name": "aria-labelledby",
+          "description": "ID of element labelling the input.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-describedby": {
+          "name": "aria-describedby",
+          "description": "ID of element describing the input.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-invalid": {
+          "name": "aria-invalid",
+          "description": "Error state.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "boolean | \"true\" | \"false\" | \"grammar\" | \"spelling\" | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean | \"true\" | \"false\" | \"grammar\" | \"spelling\" | undefined"
+            }
+          }
+        },
+        "required": {
+          "name": "required",
+          "description": "Required field.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "name": {
+          "name": "name",
+          "description": "Input name attribute.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "formResetRoot": {
+          "name": "formResetRoot",
+          "description": "Native tree containing the input before its first ref in a hidden subtree. Defaults to document.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ShadowRoot | Document | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "ShadowRoot | Document | undefined"
+            }
+          }
+        },
+        "id": {
+          "name": "id",
+          "description": "Base id.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "Inline styles applied to the root element.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "inputClassName": {
+          "name": "inputClassName",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "inputWrapperClassName": {
+          "name": "inputWrapperClassName",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "calendarButtonClassName": {
+          "name": "calendarButtonClassName",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "cancelButtonClassName": {
+          "name": "cancelButtonClassName",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "popupClassName": {
+          "name": "popupClassName",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "popupLabelLang": {
+          "name": "popupLabelLang",
+          "description": "Language of the dialog name; empty means unknown. Supplied names inherit the popup language; the built-in name uses English.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "popupDescription": {
+          "name": "popupDescription",
+          "description": "Relevant help or validation feedback rendered inside the active calendar dialog.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "() => ReactNode"
+            }
+          }
+        },
+        "popupPortalTarget": {
+          "name": "popupPortalTarget",
+          "description": "Target for the calendar portal within the input's tree and enclosing modal scope.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "HTMLElement"
+          },
+          "table": {
+            "type": {
+              "summary": "HTMLElement"
+            }
+          }
+        },
+        "calendarProps": {
+          "name": "calendarProps",
+          "description": "Calendar presentation and month-change notifications. Selection and constraints belong to the picker.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CalendarPresentationProps"
+          },
+          "table": {
+            "type": {
+              "summary": "CalendarPresentationProps"
+            }
+          }
+        },
+        "ref": {
+          "name": "ref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLInputElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLInputElement> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "components": {
+    "base-basetogglebutton": {
+      "id": "base-basetogglebutton",
+      "name": "BaseToggleButton",
+      "path": "./src/components/BaseToggleButton/stories/BaseToggleButton.stories.tsx",
+      "import": "import { BaseToggleButton } from 'ui-base';",
+      "stories": {
+        "base-basetogglebutton--default": {
+          "id": "base-basetogglebutton--default",
+          "name": "Default",
+          "snippet": "const Default = () => <BaseToggleButton aria-label=\"Bold\">B</BaseToggleButton>;",
+          "template": [
+            "const Default = () => <BaseToggleButton",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Bold\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "B"
+            },
+            "</BaseToggleButton>;"
+          ]
+        },
+        "base-basetogglebutton--default-pressed": {
+          "id": "base-basetogglebutton--default-pressed",
+          "name": "Default Pressed",
+          "snippet": "const DefaultPressed = () => (\n  <BaseToggleButton aria-label=\"Bold\" defaultPressed>\n    B\n  </BaseToggleButton>\n);",
+          "template": [
+            "const DefaultPressed = () => (\n  <BaseToggleButton",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Bold\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultPressed",
+              "text": " defaultPressed",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "defaultPressed",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    B",
+              "space": "\n    "
+            },
+            "\n  </BaseToggleButton>\n);"
+          ]
+        },
+        "base-basetogglebutton--disabled": {
+          "id": "base-basetogglebutton--disabled",
+          "name": "Disabled",
+          "snippet": "const Disabled = () => (\n  <BaseToggleButton aria-label=\"Bold\" disabled>\n    B\n  </BaseToggleButton>\n);",
+          "template": [
+            "const Disabled = () => (\n  <BaseToggleButton",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Bold\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "disabled",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    B",
+              "space": "\n    "
+            },
+            "\n  </BaseToggleButton>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

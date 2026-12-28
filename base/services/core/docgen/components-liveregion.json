@@ -1,0 +1,426 @@
+{
+  "components": {
+    "components-liveregion": {
+      "id": "components-liveregion",
+      "path": "./src/components/LiveRegion/stories/LiveRegion.stories.tsx",
+      "name": "LiveRegion",
+      "description": "Declarative ARIA live region that requests announcements of content changes.\nKeyboard focus stays at its current location.\n\nUse this for dynamic status messages, async result counts, loading states,\nform validation summaries, and route / SPA navigation announcements.\n\n### Politeness\n- Use `politeness=\"polite\"` (default) for most cases to request an announcement\n  at the next suitable opportunity.\n- Use `politeness=\"assertive\"` only for critical errors or urgent messages\n  to request the highest announcement priority. Whether and when it interrupts\n  speech depend on the browser and assistive technology.\n\n### Re-announcing the same text\nA changing counter or timestamp in `children` creates a distinct DOM content\nupdate when React commits the message. The browser and assistive technology\ndetermine whether and when they announce that update.",
+      "jsDocTags": {
+        "example": [
+          "// Announce async search results\n<LiveRegion politeness=\"polite\">\n  {isLoading ? 'Loading results…' : `${count} results found`}\n</LiveRegion>",
+          "// Critical error — requests the highest announcement priority\n{hasError && (\n  <LiveRegion politeness=\"assertive\" role=\"alert\">\n    Form submission failed. Please check your inputs.\n  </LiveRegion>\n)}",
+          "// A ticker role named by its visible heading\n<h2 id=\"market-heading\">Market updates</h2>\n<LiveRegion role=\"marquee\" aria-labelledby=\"market-heading\">\n  Index increased by two percent.\n</LiveRegion>"
+        ],
+        "see": [
+          "https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/ARIA_Live_Regions"
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "LiveRegion",
+        "exportName": "LiveRegion",
+        "filePath": "src/components/LiveRegion/LiveRegion.tsx",
+        "props": {
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "The live-region content. Changes request an announcement from screen readers.",
+            "defaultValue": null,
+            "parent": {
+              "name": "LiveRegionSharedProps",
+              "fileName": "src/components/LiveRegion/LiveRegion.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LiveRegionSharedProps",
+                "fileName": "src/components/LiveRegion/LiveRegion.tsx"
+              }
+            ]
+          },
+          "politeness": {
+            "name": "politeness",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"polite\" | \"assertive\"",
+              "value": [
+                {
+                  "value": "\"polite\""
+                },
+                {
+                  "value": "\"assertive\""
+                }
+              ]
+            },
+            "description": "Sets the announcement priority requested from assistive technologies.\n\n- `'polite'` *(default)* — requests an announcement at the next suitable\n  opportunity.\n- `'assertive'` — requests the highest announcement priority. Reserve for\n  errors and time-sensitive messages.\n\nWhether and when a change interrupts speech depend on the browser and\nassistive technology.",
+            "defaultValue": {
+              "value": "'polite'"
+            },
+            "parent": {
+              "name": "LiveRegionSharedProps",
+              "fileName": "src/components/LiveRegion/LiveRegion.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LiveRegionSharedProps",
+                "fileName": "src/components/LiveRegion/LiveRegion.tsx"
+              }
+            ]
+          },
+          "atomic": {
+            "name": "atomic",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "When `true` (default), requests the entire region's content in an\nannouncement when any part changes. Set to `false` for append-style\nlog regions to request only the changed content.",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "LiveRegionSharedProps",
+              "fileName": "src/components/LiveRegion/LiveRegion.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LiveRegionSharedProps",
+                "fileName": "src/components/LiveRegion/LiveRegion.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS class merged onto the container element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "LiveRegionSharedProps",
+              "fileName": "src/components/LiveRegion/LiveRegion.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LiveRegionSharedProps",
+                "fileName": "src/components/LiveRegion/LiveRegion.tsx"
+              }
+            ]
+          },
+          "id": {
+            "name": "id",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "HTML `id` attribute forwarded to the container element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "LiveRegionSharedProps",
+              "fileName": "src/components/LiveRegion/LiveRegion.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LiveRegionSharedProps",
+                "fileName": "src/components/LiveRegion/LiveRegion.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "Inline styles forwarded to the container element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "LiveRegionSharedProps",
+              "fileName": "src/components/LiveRegion/LiveRegion.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LiveRegionSharedProps",
+                "fileName": "src/components/LiveRegion/LiveRegion.tsx"
+              }
+            ]
+          },
+          "aria-label": {
+            "name": "aria-label",
+            "required": false,
+            "type": {
+              "name": "string | undefined"
+            },
+            "description": "Accessible name for the container, forwarded as the native ARIA attribute.",
+            "defaultValue": null,
+            "parent": {
+              "name": "LiveRegionSharedProps",
+              "fileName": "src/components/LiveRegion/LiveRegion.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LiveRegionSharedProps",
+                "fileName": "src/components/LiveRegion/LiveRegion.tsx"
+              },
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/LiveRegion/LiveRegion.tsx"
+              }
+            ]
+          },
+          "aria-labelledby": {
+            "name": "aria-labelledby",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "ID reference(s) to the element(s) that name the container.",
+            "defaultValue": null,
+            "parent": {
+              "name": "LiveRegionSharedProps",
+              "fileName": "src/components/LiveRegion/LiveRegion.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LiveRegionSharedProps",
+                "fileName": "src/components/LiveRegion/LiveRegion.tsx"
+              },
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/LiveRegion/LiveRegion.tsx"
+              }
+            ]
+          },
+          "role": {
+            "name": "role",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"marquee\" | \"alert\" | \"log\" | \"status\" | \"timer\"",
+              "value": [
+                {
+                  "value": "\"marquee\""
+                },
+                {
+                  "value": "\"alert\""
+                },
+                {
+                  "value": "\"log\""
+                },
+                {
+                  "value": "\"status\""
+                },
+                {
+                  "value": "\"timer\""
+                }
+              ]
+            },
+            "description": "The marquee role requires an author-provided accessible name.",
+            "defaultValue": null,
+            "parent": {
+              "name": "LiveRegionMarqueeProps",
+              "fileName": "src/components/LiveRegion/LiveRegion.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/LiveRegion/LiveRegion.tsx"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLDivElement> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/utilities/forwardRef/index.ts"
+              }
+            ]
+          },
+          "key": {
+            "name": "key",
+            "required": false,
+            "type": {
+              "name": "Key | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Attributes",
+              "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Attributes",
+                "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "children": {
+          "name": "children",
+          "description": "The live-region content. Changes request an announcement from screen readers.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "politeness": {
+          "name": "politeness",
+          "description": "Sets the announcement priority requested from assistive technologies.\n\n- `'polite'` *(default)* — requests an announcement at the next suitable\n  opportunity.\n- `'assertive'` — requests the highest announcement priority. Reserve for\n  errors and time-sensitive messages.\n\nWhether and when a change interrupts speech depend on the browser and\nassistive technology.",
+          "type": {
+            "required": false,
+            "raw": "\"polite\" | \"assertive\"",
+            "name": "enum",
+            "value": [
+              "polite",
+              "assertive"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"polite\" | \"assertive\""
+            },
+            "defaultValue": {
+              "summary": "'polite'"
+            }
+          }
+        },
+        "atomic": {
+          "name": "atomic",
+          "description": "When `true` (default), requests the entire region's content in an\nannouncement when any part changes. Set to `false` for append-style\nlog regions to request only the changed content.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "CSS class merged onto the container element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "id": {
+          "name": "id",
+          "description": "HTML `id` attribute forwarded to the container element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "Inline styles forwarded to the container element.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "aria-label": {
+          "name": "aria-label",
+          "description": "Accessible name for the container, forwarded as the native ARIA attribute.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "string | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "string | undefined"
+            }
+          }
+        },
+        "aria-labelledby": {
+          "name": "aria-labelledby",
+          "description": "ID reference(s) to the element(s) that name the container.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "role": {
+          "name": "role",
+          "description": "The marquee role requires an author-provided accessible name.",
+          "type": {
+            "required": false,
+            "raw": "\"marquee\" | \"alert\" | \"log\" | \"status\" | \"timer\"",
+            "name": "enum",
+            "value": [
+              "marquee",
+              "alert",
+              "log",
+              "status",
+              "timer"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"marquee\" | \"alert\" | \"log\" | \"status\" | \"timer\""
+            }
+          }
+        },
+        "ref": {
+          "name": "ref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLDivElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLDivElement> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

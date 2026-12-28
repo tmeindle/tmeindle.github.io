@@ -1,0 +1,324 @@
+{
+  "components": {
+    "components-table": {
+      "id": "components-table",
+      "name": "Table",
+      "path": "./src/components/Table/stories/Table.stories.tsx",
+      "import": "import {\n  BaseTableBody,\n  BaseTableCaption,\n  BaseTableCell,\n  BaseTableFoot,\n  BaseTableHead,\n  BaseTableHeaderCell,\n  BaseTableRow,\n  ExampleMatrix,\n  Table,\n} from 'ui-components';",
+      "stories": {
+        "components-table--showcase": {
+          "id": "components-table--showcase",
+          "name": "Variants and sizes",
+          "snippet": "const Showcase = () => (\n  <ExampleMatrix\n    label=\"Table comparison\"\n    rowHeading=\"Variant\"\n    rows={['default', 'striped', 'bordered'] as const}\n    columns={sizes}\n    cell={(variant, size) => (\n      <Table variant={variant} size={size} aria-label=\"Workspace roles\">\n        <BaseTableHead>\n          <BaseTableRow>\n            <BaseTableHeaderCell scope=\"col\">Name</BaseTableHeaderCell>\n            <BaseTableHeaderCell scope=\"col\">Role</BaseTableHeaderCell>\n          </BaseTableRow>\n        </BaseTableHead>\n        <BaseTableBody>\n          {sampleData.slice(0, 3).map((row) => (\n            <BaseTableRow key={row.id}>\n              <BaseTableCell>{row.name}</BaseTableCell>\n              <BaseTableCell>{row.role}</BaseTableCell>\n            </BaseTableRow>\n          ))}\n        </BaseTableBody>\n      </Table>\n    )}\n  />\n);",
+          "template": [
+            "const Showcase = () => (\n  <ExampleMatrix\n    label=\"Table comparison\"\n    rowHeading=\"Variant\"\n    rows={['default', 'striped', 'bordered'] as const}\n    columns={sizes}\n    cell={(variant, size) => (\n      <Table variant={variant} size={size} aria-label=\"Workspace roles\">\n        <BaseTableHead>\n          <BaseTableRow>\n            <BaseTableHeaderCell scope=\"col\">Name</BaseTableHeaderCell>\n            <BaseTableHeaderCell scope=\"col\">Role</BaseTableHeaderCell>\n          </BaseTableRow>\n        </BaseTableHead>\n        <BaseTableBody>\n          {sampleData.slice(0, 3).map((row) => (\n            <BaseTableRow key={row.id}>\n              <BaseTableCell>{row.name}</BaseTableCell>\n              <BaseTableCell>{row.role}</BaseTableCell>\n            </BaseTableRow>\n          ))}\n        </BaseTableBody>\n      </Table>\n    )}\n  />\n);"
+          ]
+        },
+        "components-table--default": {
+          "id": "components-table--default",
+          "name": "Default",
+          "snippet": "const Default = () => <Table\n  aria-label=\"Example table\"\n  size=\"md\"\n  variant=\"default\"\n>\n  <BaseTableHead>\n    <BaseTableRow>\n      <BaseTableHeaderCell scope=\"col\">Name</BaseTableHeaderCell>\n      <BaseTableHeaderCell scope=\"col\">Email</BaseTableHeaderCell>\n      <BaseTableHeaderCell scope=\"col\">Role</BaseTableHeaderCell>\n    </BaseTableRow>\n  </BaseTableHead>\n  <BaseTableBody>\n    {sampleData.map((row) => (\n      <BaseTableRow key={row.id}>\n        <BaseTableCell>{row.name}</BaseTableCell>\n        <BaseTableCell>{row.email}</BaseTableCell>\n        <BaseTableCell>{row.role}</BaseTableCell>\n      </BaseTableRow>\n    ))}\n  </BaseTableBody>\n</Table>;",
+          "template": [
+            "const Default = () => <Table",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Example table\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n  size=\"md\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n  variant=\"default\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "size",
+                "variant",
+                "children"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n>\n  <BaseTableHead>\n    <BaseTableRow>\n      <BaseTableHeaderCell scope=\"col\">Name</BaseTableHeaderCell>\n      <BaseTableHeaderCell scope=\"col\">Email</BaseTableHeaderCell>\n      <BaseTableHeaderCell scope=\"col\">Role</BaseTableHeaderCell>\n    </BaseTableRow>\n  </BaseTableHead>\n  <BaseTableBody>\n    {sampleData.map((row) => (\n      <BaseTableRow key={row.id}>\n        <BaseTableCell>{row.name}</BaseTableCell>\n        <BaseTableCell>{row.email}</BaseTableCell>\n        <BaseTableCell>{row.role}</BaseTableCell>\n      </BaseTableRow>\n    ))}\n  </BaseTableBody>\n</Table>;"
+          ]
+        },
+        "components-table--striped": {
+          "id": "components-table--striped",
+          "name": "Striped",
+          "snippet": "const Striped = () => <Table\n  aria-label=\"Example table\"\n  size=\"md\"\n  variant=\"striped\"\n>\n  <BaseTableHead>\n    <BaseTableRow>\n      <BaseTableHeaderCell scope=\"col\">Name</BaseTableHeaderCell>\n      <BaseTableHeaderCell scope=\"col\">Email</BaseTableHeaderCell>\n      <BaseTableHeaderCell scope=\"col\">Role</BaseTableHeaderCell>\n    </BaseTableRow>\n  </BaseTableHead>\n  <BaseTableBody>\n    {sampleData.map((row) => (\n      <BaseTableRow key={row.id}>\n        <BaseTableCell>{row.name}</BaseTableCell>\n        <BaseTableCell>{row.email}</BaseTableCell>\n        <BaseTableCell>{row.role}</BaseTableCell>\n      </BaseTableRow>\n    ))}\n  </BaseTableBody>\n</Table>;",
+          "template": [
+            "const Striped = () => <Table",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Example table\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n  size=\"md\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n  variant=\"striped\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "size",
+                "variant",
+                "children"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n>\n  <BaseTableHead>\n    <BaseTableRow>\n      <BaseTableHeaderCell scope=\"col\">Name</BaseTableHeaderCell>\n      <BaseTableHeaderCell scope=\"col\">Email</BaseTableHeaderCell>\n      <BaseTableHeaderCell scope=\"col\">Role</BaseTableHeaderCell>\n    </BaseTableRow>\n  </BaseTableHead>\n  <BaseTableBody>\n    {sampleData.map((row) => (\n      <BaseTableRow key={row.id}>\n        <BaseTableCell>{row.name}</BaseTableCell>\n        <BaseTableCell>{row.email}</BaseTableCell>\n        <BaseTableCell>{row.role}</BaseTableCell>\n      </BaseTableRow>\n    ))}\n  </BaseTableBody>\n</Table>;"
+          ]
+        },
+        "components-table--bordered": {
+          "id": "components-table--bordered",
+          "name": "Bordered",
+          "snippet": "const Bordered = () => <Table\n  aria-label=\"Example table\"\n  size=\"md\"\n  variant=\"bordered\"\n>\n  <BaseTableHead>\n    <BaseTableRow>\n      <BaseTableHeaderCell scope=\"col\">Name</BaseTableHeaderCell>\n      <BaseTableHeaderCell scope=\"col\">Email</BaseTableHeaderCell>\n    </BaseTableRow>\n  </BaseTableHead>\n  <BaseTableBody>\n    {sampleData.map((row) => (\n      <BaseTableRow key={row.id}>\n        <BaseTableCell>{row.name}</BaseTableCell>\n        <BaseTableCell>{row.email}</BaseTableCell>\n      </BaseTableRow>\n    ))}\n  </BaseTableBody>\n</Table>;",
+          "template": [
+            "const Bordered = () => <Table",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Example table\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n  size=\"md\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n  variant=\"bordered\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "size",
+                "variant",
+                "children"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n>\n  <BaseTableHead>\n    <BaseTableRow>\n      <BaseTableHeaderCell scope=\"col\">Name</BaseTableHeaderCell>\n      <BaseTableHeaderCell scope=\"col\">Email</BaseTableHeaderCell>\n    </BaseTableRow>\n  </BaseTableHead>\n  <BaseTableBody>\n    {sampleData.map((row) => (\n      <BaseTableRow key={row.id}>\n        <BaseTableCell>{row.name}</BaseTableCell>\n        <BaseTableCell>{row.email}</BaseTableCell>\n      </BaseTableRow>\n    ))}\n  </BaseTableBody>\n</Table>;"
+          ]
+        },
+        "components-table--small": {
+          "id": "components-table--small",
+          "name": "Size: sm",
+          "snippet": "const Small = () => <Table\n  aria-label=\"Example table\"\n  size=\"sm\"\n  variant=\"default\"\n>\n  <BaseTableHead>\n    <BaseTableRow>\n      <BaseTableHeaderCell scope=\"col\">Name</BaseTableHeaderCell>\n      <BaseTableHeaderCell scope=\"col\">Role</BaseTableHeaderCell>\n    </BaseTableRow>\n  </BaseTableHead>\n  <BaseTableBody>\n    {sampleData.map((row) => (\n      <BaseTableRow key={row.id}>\n        <BaseTableCell>{row.name}</BaseTableCell>\n        <BaseTableCell>{row.role}</BaseTableCell>\n      </BaseTableRow>\n    ))}\n  </BaseTableBody>\n</Table>;",
+          "template": [
+            "const Small = () => <Table",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Example table\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n  size=\"sm\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n  variant=\"default\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "size",
+                "variant",
+                "children"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n>\n  <BaseTableHead>\n    <BaseTableRow>\n      <BaseTableHeaderCell scope=\"col\">Name</BaseTableHeaderCell>\n      <BaseTableHeaderCell scope=\"col\">Role</BaseTableHeaderCell>\n    </BaseTableRow>\n  </BaseTableHead>\n  <BaseTableBody>\n    {sampleData.map((row) => (\n      <BaseTableRow key={row.id}>\n        <BaseTableCell>{row.name}</BaseTableCell>\n        <BaseTableCell>{row.role}</BaseTableCell>\n      </BaseTableRow>\n    ))}\n  </BaseTableBody>\n</Table>;"
+          ]
+        },
+        "components-table--large": {
+          "id": "components-table--large",
+          "name": "Size: lg",
+          "snippet": "const Large = () => <Table\n  aria-label=\"Example table\"\n  size=\"lg\"\n  variant=\"default\"\n>\n  <BaseTableHead>\n    <BaseTableRow>\n      <BaseTableHeaderCell scope=\"col\">Name</BaseTableHeaderCell>\n      <BaseTableHeaderCell scope=\"col\">Role</BaseTableHeaderCell>\n    </BaseTableRow>\n  </BaseTableHead>\n  <BaseTableBody>\n    {sampleData.map((row) => (\n      <BaseTableRow key={row.id}>\n        <BaseTableCell>{row.name}</BaseTableCell>\n        <BaseTableCell>{row.role}</BaseTableCell>\n      </BaseTableRow>\n    ))}\n  </BaseTableBody>\n</Table>;",
+          "template": [
+            "const Large = () => <Table",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Example table\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n  size=\"lg\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n  variant=\"default\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "size",
+                "variant",
+                "children"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n>\n  <BaseTableHead>\n    <BaseTableRow>\n      <BaseTableHeaderCell scope=\"col\">Name</BaseTableHeaderCell>\n      <BaseTableHeaderCell scope=\"col\">Role</BaseTableHeaderCell>\n    </BaseTableRow>\n  </BaseTableHead>\n  <BaseTableBody>\n    {sampleData.map((row) => (\n      <BaseTableRow key={row.id}>\n        <BaseTableCell>{row.name}</BaseTableCell>\n        <BaseTableCell>{row.role}</BaseTableCell>\n      </BaseTableRow>\n    ))}\n  </BaseTableBody>\n</Table>;"
+          ]
+        },
+        "components-table--with-caption-and-footer": {
+          "id": "components-table--with-caption-and-footer",
+          "name": "Caption + footer",
+          "snippet": "const WithCaptionAndFooter = () => <Table\n  aria-label={undefined}\n  size=\"md\"\n  variant=\"default\"\n>\n  <BaseTableCaption>Team directory — {sampleData.length} members</BaseTableCaption>\n  <BaseTableHead>\n    <BaseTableRow>\n      <BaseTableHeaderCell scope=\"col\">Name</BaseTableHeaderCell>\n      <BaseTableHeaderCell scope=\"col\">Email</BaseTableHeaderCell>\n    </BaseTableRow>\n  </BaseTableHead>\n  <BaseTableBody>\n    {sampleData.map((row) => (\n      <BaseTableRow key={row.id}>\n        <BaseTableCell>{row.name}</BaseTableCell>\n        <BaseTableCell>{row.email}</BaseTableCell>\n      </BaseTableRow>\n    ))}\n  </BaseTableBody>\n  <BaseTableFoot>\n    <BaseTableRow>\n      <BaseTableHeaderCell scope=\"row\">Total</BaseTableHeaderCell>\n      <BaseTableCell>{sampleData.length} members</BaseTableCell>\n    </BaseTableRow>\n  </BaseTableFoot>\n</Table>;",
+          "template": [
+            "const WithCaptionAndFooter = () => <Table",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label={undefined}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n  size=\"md\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n  variant=\"default\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "size",
+                "variant",
+                "children"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n>\n  <BaseTableCaption>Team directory — {sampleData.length} members</BaseTableCaption>\n  <BaseTableHead>\n    <BaseTableRow>\n      <BaseTableHeaderCell scope=\"col\">Name</BaseTableHeaderCell>\n      <BaseTableHeaderCell scope=\"col\">Email</BaseTableHeaderCell>\n    </BaseTableRow>\n  </BaseTableHead>\n  <BaseTableBody>\n    {sampleData.map((row) => (\n      <BaseTableRow key={row.id}>\n        <BaseTableCell>{row.name}</BaseTableCell>\n        <BaseTableCell>{row.email}</BaseTableCell>\n      </BaseTableRow>\n    ))}\n  </BaseTableBody>\n  <BaseTableFoot>\n    <BaseTableRow>\n      <BaseTableHeaderCell scope=\"row\">Total</BaseTableHeaderCell>\n      <BaseTableCell>{sampleData.length} members</BaseTableCell>\n    </BaseTableRow>\n  </BaseTableFoot>\n</Table>;"
+          ]
+        },
+        "components-table--complex-headers": {
+          "id": "components-table--complex-headers",
+          "name": "Complex Headers",
+          "snippet": "const ComplexHeaders = () => <ComplexHeadersExample\n  aria-label={undefined}\n  size=\"md\"\n  variant=\"bordered\"\n/>;",
+          "template": [
+            "const ComplexHeaders = () => <ComplexHeadersExample",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label={undefined}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n  size=\"md\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n  variant=\"bordered\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "size",
+                "variant"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "components-table--right-to-left": {
+          "id": "components-table--right-to-left",
+          "name": "Right To Left",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected render to be an arrow function or function expression\nsrc/components/Table/stories/Table.stories.tsx: (299:10)\n> 299 |   render: WithCaptionAndFooter.render,\n      |           ^"
+          }
+        },
+        "components-table--light-mode": {
+          "id": "components-table--light-mode",
+          "name": "Light Mode",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected render to be an arrow function or function expression\nsrc/components/Table/stories/Table.stories.tsx: (307:10)\n> 307 |   render: Default.render,\n      |           ^"
+          }
+        },
+        "components-table--dark-mode": {
+          "id": "components-table--dark-mode",
+          "name": "Dark Mode",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected render to be an arrow function or function expression\nsrc/components/Table/stories/Table.stories.tsx: (322:10)\n> 322 |   render: Default.render,\n      |           ^"
+          }
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

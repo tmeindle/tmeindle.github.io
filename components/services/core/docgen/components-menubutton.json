@@ -1,0 +1,967 @@
+{
+  "components": {
+    "components-menubutton": {
+      "id": "components-menubutton",
+      "path": "./src/components/MenuButton/stories/MenuButton.stories.tsx",
+      "name": "MenuButton",
+      "description": "Styled menu button; open state, dismissal and focus are owned by BaseMenuButton.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "MenuButton",
+        "exportName": "MenuButton",
+        "filePath": "src/components/MenuButton/MenuButton.tsx",
+        "props": {
+          "items": {
+            "name": "items",
+            "required": true,
+            "type": {
+              "name": "((MenuItemConfigFields & { itemComponent?: ((props: Omit<MenuItemProps<any>, \"ref\">, deprecatedLegacyContext?: any) => ReactNode) | undefined; items?: ((MenuItemConfigFields & ...) | ... 4 more ... | (MenuItemConfigFields & { ...; }))[] | undefined; data?: unknown; }) | ... 4 more ... | (MenuItemConfigFields & { ......",
+              "element": {
+                "name": "(MenuItemConfigFields & { itemComponent?: ((props: Omit<MenuItemProps<any>, \"ref\">, deprecatedLegacyContext?: any) => ReactNode) | undefined; items?: ((MenuItemConfigFields & ...) | ... 4 more ... | (MenuItemConfigFields & { ...; }))[] | undefined; data?: unknown; }) | ... 4 more ... | (MenuItemConfigFields & { ...;..."
+              }
+            },
+            "description": "Menu item configurations.",
+            "defaultValue": null,
+            "parent": {
+              "name": "MenuButtonProps",
+              "fileName": "src/components/MenuButton/MenuButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "MenuButtonProps",
+                "fileName": "src/components/MenuButton/MenuButton.tsx"
+              }
+            ]
+          },
+          "open": {
+            "name": "open",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Controlled visibility of the root menu.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseMenuButtonProps",
+              "fileName": "../ui-base/src/components/BaseMenuButton/BaseMenuButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseMenuButtonProps",
+                "fileName": "../ui-base/src/components/BaseMenuButton/BaseMenuButton.tsx"
+              }
+            ]
+          },
+          "defaultOpen": {
+            "name": "defaultOpen",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Initial visibility of the uncontrolled root menu.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseMenuButtonProps",
+              "fileName": "../ui-base/src/components/BaseMenuButton/BaseMenuButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseMenuButtonProps",
+                "fileName": "../ui-base/src/components/BaseMenuButton/BaseMenuButton.tsx"
+              }
+            ]
+          },
+          "onOpenChange": {
+            "name": "onOpenChange",
+            "required": false,
+            "type": {
+              "name": "(open: boolean, reason: MenuButtonOpenChangeReason) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseMenuButtonProps",
+              "fileName": "../ui-base/src/components/BaseMenuButton/BaseMenuButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseMenuButtonProps",
+                "fileName": "../ui-base/src/components/BaseMenuButton/BaseMenuButton.tsx"
+              }
+            ]
+          },
+          "onSubmenuOpenChange": {
+            "name": "onSubmenuOpenChange",
+            "required": false,
+            "type": {
+              "name": "(key: string, isOpen: boolean) => void"
+            },
+            "description": "Nested branch requests are independent of root menu visibility.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseMenuButtonProps",
+              "fileName": "../ui-base/src/components/BaseMenuButton/BaseMenuButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseMenuButtonProps",
+                "fileName": "../ui-base/src/components/BaseMenuButton/BaseMenuButton.tsx"
+              }
+            ]
+          },
+          "trigger": {
+            "name": "trigger",
+            "required": true,
+            "type": {
+              "name": "(props: MenuButtonTriggerProps) => ReactNode"
+            },
+            "description": "Render function receiving props to spread onto a native button or the library Button.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseMenuButtonProps",
+              "fileName": "../ui-base/src/components/BaseMenuButton/BaseMenuButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseMenuButtonProps",
+                "fileName": "../ui-base/src/components/BaseMenuButton/BaseMenuButton.tsx"
+              }
+            ]
+          },
+          "placement": {
+            "name": "placement",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"auto\" | \"auto-start\" | \"auto-end\" | \"top-start\" | \"top-end\" | \"bottom-start\" | \"bottom-end\" | \"right-start\" | \"right-end\" | \"left-start\" | \"left-end\" | \"bottom\" | \"left\" | \"right\" | \"top\"",
+              "value": [
+                {
+                  "value": "\"auto\""
+                },
+                {
+                  "value": "\"auto-start\""
+                },
+                {
+                  "value": "\"auto-end\""
+                },
+                {
+                  "value": "\"top-start\""
+                },
+                {
+                  "value": "\"top-end\""
+                },
+                {
+                  "value": "\"bottom-start\""
+                },
+                {
+                  "value": "\"bottom-end\""
+                },
+                {
+                  "value": "\"right-start\""
+                },
+                {
+                  "value": "\"right-end\""
+                },
+                {
+                  "value": "\"left-start\""
+                },
+                {
+                  "value": "\"left-end\""
+                },
+                {
+                  "value": "\"bottom\""
+                },
+                {
+                  "value": "\"left\""
+                },
+                {
+                  "value": "\"right\""
+                },
+                {
+                  "value": "\"top\""
+                }
+              ]
+            },
+            "description": "Popup placement relative to trigger.",
+            "defaultValue": {
+              "value": "'bottom-start'"
+            },
+            "parent": {
+              "name": "BaseMenuButtonProps",
+              "fileName": "../ui-base/src/components/BaseMenuButton/BaseMenuButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseMenuButtonProps",
+                "fileName": "../ui-base/src/components/BaseMenuButton/BaseMenuButton.tsx"
+              }
+            ]
+          },
+          "offset": {
+            "name": "offset",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Popup offset in px.",
+            "defaultValue": {
+              "value": "6"
+            },
+            "parent": {
+              "name": "BaseMenuButtonProps",
+              "fileName": "../ui-base/src/components/BaseMenuButton/BaseMenuButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseMenuButtonProps",
+                "fileName": "../ui-base/src/components/BaseMenuButton/BaseMenuButton.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Optional CSS class for root wrapper.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseMenuButtonProps",
+              "fileName": "../ui-base/src/components/BaseMenuButton/BaseMenuButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseMenuButtonProps",
+                "fileName": "../ui-base/src/components/BaseMenuButton/BaseMenuButton.tsx"
+              }
+            ]
+          },
+          "menuClassName": {
+            "name": "menuClassName",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Optional CSS class forwarded to BaseMenu.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseMenuButtonProps",
+              "fileName": "../ui-base/src/components/BaseMenuButton/BaseMenuButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseMenuButtonProps",
+                "fileName": "../ui-base/src/components/BaseMenuButton/BaseMenuButton.tsx"
+              }
+            ]
+          },
+          "triggerId": {
+            "name": "triggerId",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Optional id for trigger element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseMenuButtonProps",
+              "fileName": "../ui-base/src/components/BaseMenuButton/BaseMenuButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseMenuButtonProps",
+                "fileName": "../ui-base/src/components/BaseMenuButton/BaseMenuButton.tsx"
+              }
+            ]
+          },
+          "menuId": {
+            "name": "menuId",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Optional id for menu popup element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseMenuButtonProps",
+              "fileName": "../ui-base/src/components/BaseMenuButton/BaseMenuButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseMenuButtonProps",
+                "fileName": "../ui-base/src/components/BaseMenuButton/BaseMenuButton.tsx"
+              }
+            ]
+          },
+          "popupPortalTarget": {
+            "name": "popupPortalTarget",
+            "required": false,
+            "type": {
+              "name": "HTMLElement"
+            },
+            "description": "Target for root/nested portals, subject to modal ownership and the trigger's shadow/owner-document scope.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseMenuButtonProps",
+              "fileName": "../ui-base/src/components/BaseMenuButton/BaseMenuButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseMenuButtonProps",
+                "fileName": "../ui-base/src/components/BaseMenuButton/BaseMenuButton.tsx"
+              }
+            ]
+          },
+          "onDismiss": {
+            "name": "onDismiss",
+            "required": false,
+            "type": {
+              "name": "(reason: \"escape\" | \"tab\" | \"activation\", event?: KeyboardEvent<HTMLElement> | undefined) => void"
+            },
+            "description": "Request dismissal of a transient root menu, including Enter on checkbox/radio items.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseMenuProps",
+              "fileName": "../ui-base/src/components/BaseMenu/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseMenuProps",
+                "fileName": "../ui-base/src/components/BaseMenu/types.ts"
+              }
+            ]
+          },
+          "emptyContent": {
+            "name": "emptyContent",
+            "required": false,
+            "type": {
+              "name": "() => ReactNode"
+            },
+            "description": "Named, localizable content for the disabled item shown at a level without registered interactive items.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseMenuProps",
+              "fileName": "../ui-base/src/components/BaseMenu/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseMenuProps",
+                "fileName": "../ui-base/src/components/BaseMenu/types.ts"
+              }
+            ]
+          },
+          "aria-label": {
+            "name": "aria-label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Accessible label for the menu.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseMenuProps",
+              "fileName": "../ui-base/src/components/BaseMenu/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseMenuProps",
+                "fileName": "../ui-base/src/components/BaseMenu/types.ts"
+              }
+            ]
+          },
+          "openMenus": {
+            "name": "openMenus",
+            "required": false,
+            "type": {
+              "name": "Set<string>"
+            },
+            "description": "Controlled open submenu keys. The branch and all of its ancestors must be available and open to render it.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseMenuProps",
+              "fileName": "../ui-base/src/components/BaseMenu/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseMenuProps",
+                "fileName": "../ui-base/src/components/BaseMenu/types.ts"
+              }
+            ]
+          },
+          "defaultOpenMenus": {
+            "name": "defaultOpenMenus",
+            "required": false,
+            "type": {
+              "name": "Set<string>"
+            },
+            "description": "Initial uncontrolled open submenu keys. Keys are discarded when their branch becomes unavailable.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseMenuProps",
+              "fileName": "../ui-base/src/components/BaseMenu/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseMenuProps",
+                "fileName": "../ui-base/src/components/BaseMenu/types.ts"
+              }
+            ]
+          },
+          "checkedItems": {
+            "name": "checkedItems",
+            "required": false,
+            "type": {
+              "name": "Record<string, boolean>"
+            },
+            "description": "Controlled checked items state: key → boolean.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseMenuProps",
+              "fileName": "../ui-base/src/components/BaseMenu/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseMenuProps",
+                "fileName": "../ui-base/src/components/BaseMenu/types.ts"
+              }
+            ]
+          },
+          "defaultCheckedItems": {
+            "name": "defaultCheckedItems",
+            "required": false,
+            "type": {
+              "name": "Record<string, boolean>"
+            },
+            "description": "Initial checked items state for uncontrolled usage.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseMenuProps",
+              "fileName": "../ui-base/src/components/BaseMenu/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseMenuProps",
+                "fileName": "../ui-base/src/components/BaseMenu/types.ts"
+              }
+            ]
+          },
+          "onActivate": {
+            "name": "onActivate",
+            "required": false,
+            "type": {
+              "name": "(key: string) => void"
+            },
+            "description": "Called when a leaf menuitem is activated.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseMenuProps",
+              "fileName": "../ui-base/src/components/BaseMenu/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseMenuProps",
+                "fileName": "../ui-base/src/components/BaseMenu/types.ts"
+              }
+            ]
+          },
+          "onCheckedChange": {
+            "name": "onCheckedChange",
+            "required": false,
+            "type": {
+              "name": "(key: string, checked: boolean) => void"
+            },
+            "description": "Called when a checkbox/radio item changes.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseMenuProps",
+              "fileName": "../ui-base/src/components/BaseMenu/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseMenuProps",
+                "fileName": "../ui-base/src/components/BaseMenu/types.ts"
+              }
+            ]
+          },
+          "onTooltipChange": {
+            "name": "onTooltipChange",
+            "required": false,
+            "type": {
+              "name": "(key: string | null) => void"
+            },
+            "description": "Called when the active tooltip item changes. Key is null when the tooltip is dismissed.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseMenuProps",
+              "fileName": "../ui-base/src/components/BaseMenu/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseMenuProps",
+                "fileName": "../ui-base/src/components/BaseMenu/types.ts"
+              }
+            ]
+          },
+          "strategy": {
+            "name": "strategy",
+            "required": false,
+            "type": {
+              "name": "MenuInteractionStrategy"
+            },
+            "description": "Custom interaction strategy. Replaces the default composed strategy.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseMenuProps",
+              "fileName": "../ui-base/src/components/BaseMenu/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseMenuProps",
+                "fileName": "../ui-base/src/components/BaseMenu/types.ts"
+              }
+            ]
+          },
+          "menuComponents": {
+            "name": "menuComponents",
+            "required": false,
+            "type": {
+              "name": "MenuComponentsConfig"
+            },
+            "description": "Additional menu item component types, categorized by behavior.\nMerged with built-in components (BaseMenuItem, BaseMenuItemLink, BaseMenuItemCheckbox, BaseMenuItemRadio, BaseSubMenu).",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseMenuProps",
+              "fileName": "../ui-base/src/components/BaseMenu/types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseMenuProps",
+                "fileName": "../ui-base/src/components/BaseMenu/types.ts"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLDivElement> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../ui-base/src/utilities/forwardRef/index.ts"
+              }
+            ]
+          },
+          "key": {
+            "name": "key",
+            "required": false,
+            "type": {
+              "name": "Key | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Attributes",
+              "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Attributes",
+                "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "items": {
+          "name": "items",
+          "description": "Menu item configurations.",
+          "type": {
+            "required": true,
+            "raw": "((MenuItemConfigFields & { itemComponent?: ((props: Omit<MenuItemProps<any>, \"ref\">, deprecatedLegacyContext?: any) => ReactNode) | undefined; items?: ((MenuItemConfigFields & ...) | ... 4 more ... | (MenuItemConfigFields & { ...; }))[] | undefined; data?: unknown; }) | ... 4 more ... | (MenuItemConfigFields & { ......",
+            "name": "array",
+            "value": {
+              "name": "function",
+              "value": "(MenuItemConfigFields & { itemComponent?: ((props: Omit<MenuItemProps<any>, \"ref\">, deprecatedLegacyContext?: any) => ReactNode) | undefined; items?: ((MenuItemConfigFields & ...) | ... 4 more ... | (MenuItemConfigFields & { ...; }))[] | undefined; data?: unknown; }) | ... 4 more ... | (MenuItemConfigFields & { ...;..."
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "((MenuItemConfigFields & { itemComponent?: ((props: Omit<MenuItemProps<any>, \"ref\">, deprecatedLegacyContext?: any) => ReactNode) | undefined; items?: ((MenuItemConfigFields & ...) | ... 4 more ... | (MenuItemConfigFields & { ...; }))[] | undefined; data?: unknown; }) | ... 4 more ... | (MenuItemConfigFields & { ......"
+            }
+          }
+        },
+        "open": {
+          "name": "open",
+          "description": "Controlled visibility of the root menu.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "defaultOpen": {
+          "name": "defaultOpen",
+          "description": "Initial visibility of the uncontrolled root menu.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "onOpenChange": {
+          "name": "onOpenChange",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(open: boolean, reason: MenuButtonOpenChangeReason) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(open: boolean, reason: MenuButtonOpenChangeReason) => void"
+            }
+          }
+        },
+        "onSubmenuOpenChange": {
+          "name": "onSubmenuOpenChange",
+          "description": "Nested branch requests are independent of root menu visibility.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(key: string, isOpen: boolean) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(key: string, isOpen: boolean) => void"
+            }
+          }
+        },
+        "trigger": {
+          "name": "trigger",
+          "description": "Render function receiving props to spread onto a native button or the library Button.",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(props: MenuButtonTriggerProps) => ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "(props: MenuButtonTriggerProps) => ReactNode"
+            }
+          }
+        },
+        "placement": {
+          "name": "placement",
+          "description": "Popup placement relative to trigger.",
+          "type": {
+            "required": false,
+            "raw": "\"auto\" | \"auto-start\" | \"auto-end\" | \"top-start\" | \"top-end\" | \"bottom-start\" | \"bottom-end\" | \"right-start\" | \"right-end\" | \"left-start\" | \"left-end\" | \"bottom\" | \"left\" | \"right\" | \"top\"",
+            "name": "enum",
+            "value": [
+              "auto",
+              "auto-start",
+              "auto-end",
+              "top-start",
+              "top-end",
+              "bottom-start",
+              "bottom-end",
+              "right-start",
+              "right-end",
+              "left-start",
+              "left-end",
+              "bottom",
+              "left",
+              "right",
+              "top"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"auto\" | \"auto-start\" | \"auto-end\" | \"top-start\" | \"top-end\" | \"bottom-start\" | \"bottom-end\" | \"right-start\" | \"right-end\" | \"left-start\" | \"left-end\" | \"bottom\" | \"left\" | \"right\" | \"top\""
+            },
+            "defaultValue": {
+              "summary": "'bottom-start'"
+            }
+          }
+        },
+        "offset": {
+          "name": "offset",
+          "description": "Popup offset in px.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "6"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "Optional CSS class for root wrapper.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "menuClassName": {
+          "name": "menuClassName",
+          "description": "Optional CSS class forwarded to BaseMenu.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "triggerId": {
+          "name": "triggerId",
+          "description": "Optional id for trigger element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "menuId": {
+          "name": "menuId",
+          "description": "Optional id for menu popup element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "popupPortalTarget": {
+          "name": "popupPortalTarget",
+          "description": "Target for root/nested portals, subject to modal ownership and the trigger's shadow/owner-document scope.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "HTMLElement"
+          },
+          "table": {
+            "type": {
+              "summary": "HTMLElement"
+            }
+          }
+        },
+        "onDismiss": {
+          "name": "onDismiss",
+          "description": "Request dismissal of a transient root menu, including Enter on checkbox/radio items.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(reason: \"escape\" | \"tab\" | \"activation\", event?: KeyboardEvent<HTMLElement> | undefined) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(reason: \"escape\" | \"tab\" | \"activation\", event?: KeyboardEvent<HTMLElement> | undefined) => void"
+            }
+          }
+        },
+        "emptyContent": {
+          "name": "emptyContent",
+          "description": "Named, localizable content for the disabled item shown at a level without registered interactive items.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "() => ReactNode"
+            }
+          }
+        },
+        "aria-label": {
+          "name": "aria-label",
+          "description": "Accessible label for the menu.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "openMenus": {
+          "name": "openMenus",
+          "description": "Controlled open submenu keys. The branch and all of its ancestors must be available and open to render it.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Set<string>"
+          },
+          "table": {
+            "type": {
+              "summary": "Set<string>"
+            }
+          }
+        },
+        "defaultOpenMenus": {
+          "name": "defaultOpenMenus",
+          "description": "Initial uncontrolled open submenu keys. Keys are discarded when their branch becomes unavailable.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Set<string>"
+          },
+          "table": {
+            "type": {
+              "summary": "Set<string>"
+            }
+          }
+        },
+        "checkedItems": {
+          "name": "checkedItems",
+          "description": "Controlled checked items state: key → boolean.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Record<string, boolean>"
+          },
+          "table": {
+            "type": {
+              "summary": "Record<string, boolean>"
+            }
+          }
+        },
+        "defaultCheckedItems": {
+          "name": "defaultCheckedItems",
+          "description": "Initial checked items state for uncontrolled usage.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Record<string, boolean>"
+          },
+          "table": {
+            "type": {
+              "summary": "Record<string, boolean>"
+            }
+          }
+        },
+        "onActivate": {
+          "name": "onActivate",
+          "description": "Called when a leaf menuitem is activated.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(key: string) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(key: string) => void"
+            }
+          }
+        },
+        "onCheckedChange": {
+          "name": "onCheckedChange",
+          "description": "Called when a checkbox/radio item changes.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(key: string, checked: boolean) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(key: string, checked: boolean) => void"
+            }
+          }
+        },
+        "onTooltipChange": {
+          "name": "onTooltipChange",
+          "description": "Called when the active tooltip item changes. Key is null when the tooltip is dismissed.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(key: string | null) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(key: string | null) => void"
+            }
+          }
+        },
+        "strategy": {
+          "name": "strategy",
+          "description": "Custom interaction strategy. Replaces the default composed strategy.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "MenuInteractionStrategy"
+          },
+          "table": {
+            "type": {
+              "summary": "MenuInteractionStrategy"
+            }
+          }
+        },
+        "menuComponents": {
+          "name": "menuComponents",
+          "description": "Additional menu item component types, categorized by behavior.\nMerged with built-in components (BaseMenuItem, BaseMenuItemLink, BaseMenuItemCheckbox, BaseMenuItemRadio, BaseSubMenu).",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "MenuComponentsConfig"
+          },
+          "table": {
+            "type": {
+              "summary": "MenuComponentsConfig"
+            }
+          }
+        },
+        "ref": {
+          "name": "ref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLDivElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLDivElement> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

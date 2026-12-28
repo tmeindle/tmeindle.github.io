@@ -1,0 +1,61 @@
+{
+  "components": {
+    "base-basestatistic": {
+      "id": "base-basestatistic",
+      "name": "BaseStatistic",
+      "path": "./src/components/BaseStatistic/stories/BaseStatistic.stories.tsx",
+      "import": "import { BaseStatistic } from 'ui-base';",
+      "stories": {
+        "base-basestatistic--default": {
+          "id": "base-basestatistic--default",
+          "name": "Default",
+          "snippet": "const Default = (args) => <BaseStatistic {...storyTrendProps(args)} />;",
+          "template": [
+            "const Default = (args) => <BaseStatistic {...storyTrendProps(args)} />;"
+          ]
+        },
+        "base-basestatistic--with-trend-up": {
+          "id": "base-basestatistic--with-trend-up",
+          "name": "With Trend Up",
+          "snippet": "const WithTrendUp = (args) => <BaseStatistic {...storyTrendProps(args)} />;",
+          "template": [
+            "const WithTrendUp = (args) => <BaseStatistic {...storyTrendProps(args)} />;"
+          ]
+        },
+        "base-basestatistic--with-trend-down": {
+          "id": "base-basestatistic--with-trend-down",
+          "name": "With Trend Down",
+          "snippet": "const WithTrendDown = (args) => <BaseStatistic {...storyTrendProps(args)} />;",
+          "template": [
+            "const WithTrendDown = (args) => <BaseStatistic {...storyTrendProps(args)} />;"
+          ]
+        },
+        "base-basestatistic--with-neutral-trend": {
+          "id": "base-basestatistic--with-neutral-trend",
+          "name": "With Neutral Trend",
+          "snippet": "const WithNeutralTrend = (args) => <BaseStatistic {...storyTrendProps(args)} />;",
+          "template": [
+            "const WithNeutralTrend = (args) => <BaseStatistic {...storyTrendProps(args)} />;"
+          ]
+        },
+        "base-basestatistic--rich-content": {
+          "id": "base-basestatistic--rich-content",
+          "name": "Rich Content",
+          "snippet": "const RichContent = (args) => <BaseStatistic {...storyTrendProps(args)} />;",
+          "template": [
+            "const RichContent = (args) => <BaseStatistic {...storyTrendProps(args)} />;"
+          ]
+        },
+        "base-basestatistic--french-trend": {
+          "id": "base-basestatistic--french-trend",
+          "name": "French Trend",
+          "snippet": "const FrenchTrend = (args) => <BaseStatistic {...storyTrendProps(args, 'fr')} />;",
+          "template": [
+            "const FrenchTrend = (args) => <BaseStatistic {...storyTrendProps(args, 'fr')} />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

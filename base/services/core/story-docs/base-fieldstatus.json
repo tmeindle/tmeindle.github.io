@@ -1,0 +1,37 @@
+{
+  "components": {
+    "base-fieldstatus": {
+      "id": "base-fieldstatus",
+      "name": "FieldStatus",
+      "path": "./src/components/FieldStatus/stories/FieldStatus.stories.tsx",
+      "import": "import { FieldLabel, FieldStatus } from 'ui-base';",
+      "stories": {
+        "base-fieldstatus--neutral": {
+          "id": "base-fieldstatus--neutral",
+          "name": "Neutral",
+          "snippet": "function Neutral({ invalid, ...statusProps }: StatusExampleProps) {\n  const inputId = useId();\n\n  return (\n    <div style={{ display: 'grid', gap: 8, maxWidth: 320 }}>\n      <FieldLabel htmlFor={inputId}>Email address</FieldLabel>\n      <input\n        id={inputId}\n        type=\"email\"\n        defaultValue=\"name@example.com\"\n        aria-describedby={statusProps.id}\n        aria-invalid={invalid}\n      />\n      <FieldStatus {...statusProps} />\n    </div>\n  );\n}",
+          "template": [
+            "function Neutral({ invalid, ...statusProps }: StatusExampleProps) {\n  const inputId = useId();\n\n  return (\n    <div style={{ display: 'grid', gap: 8, maxWidth: 320 }}>\n      <FieldLabel htmlFor={inputId}>Email address</FieldLabel>\n      <input\n        id={inputId}\n        type=\"email\"\n        defaultValue=\"name@example.com\"\n        aria-describedby={statusProps.id}\n        aria-invalid={invalid}\n      />\n      <FieldStatus {...statusProps} />\n    </div>\n  );\n}"
+          ]
+        },
+        "base-fieldstatus--warning": {
+          "id": "base-fieldstatus--warning",
+          "name": "Warning",
+          "snippet": "function Warning({ invalid, ...statusProps }: StatusExampleProps) {\n  const inputId = useId();\n\n  return (\n    <div style={{ display: 'grid', gap: 8, maxWidth: 320 }}>\n      <FieldLabel htmlFor={inputId}>Email address</FieldLabel>\n      <input\n        id={inputId}\n        type=\"email\"\n        defaultValue=\"name@example.com\"\n        aria-describedby={statusProps.id}\n        aria-invalid={invalid}\n      />\n      <FieldStatus {...statusProps} />\n    </div>\n  );\n}",
+          "template": [
+            "function Warning({ invalid, ...statusProps }: StatusExampleProps) {\n  const inputId = useId();\n\n  return (\n    <div style={{ display: 'grid', gap: 8, maxWidth: 320 }}>\n      <FieldLabel htmlFor={inputId}>Email address</FieldLabel>\n      <input\n        id={inputId}\n        type=\"email\"\n        defaultValue=\"name@example.com\"\n        aria-describedby={statusProps.id}\n        aria-invalid={invalid}\n      />\n      <FieldStatus {...statusProps} />\n    </div>\n  );\n}"
+          ]
+        },
+        "base-fieldstatus--error": {
+          "id": "base-fieldstatus--error",
+          "name": "Error",
+          "snippet": "function Error({ invalid, ...statusProps }: StatusExampleProps) {\n  const inputId = useId();\n\n  return (\n    <div style={{ display: 'grid', gap: 8, maxWidth: 320 }}>\n      <FieldLabel htmlFor={inputId}>Email address</FieldLabel>\n      <input\n        id={inputId}\n        type=\"email\"\n        defaultValue=\"name@example.com\"\n        aria-describedby={statusProps.id}\n        aria-invalid={invalid}\n      />\n      <FieldStatus {...statusProps} />\n    </div>\n  );\n}",
+          "template": [
+            "function Error({ invalid, ...statusProps }: StatusExampleProps) {\n  const inputId = useId();\n\n  return (\n    <div style={{ display: 'grid', gap: 8, maxWidth: 320 }}>\n      <FieldLabel htmlFor={inputId}>Email address</FieldLabel>\n      <input\n        id={inputId}\n        type=\"email\"\n        defaultValue=\"name@example.com\"\n        aria-describedby={statusProps.id}\n        aria-invalid={invalid}\n      />\n      <FieldStatus {...statusProps} />\n    </div>\n  );\n}"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

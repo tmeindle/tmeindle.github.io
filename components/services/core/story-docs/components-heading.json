@@ -1,0 +1,224 @@
+{
+  "components": {
+    "components-heading": {
+      "id": "components-heading",
+      "name": "Heading",
+      "path": "./src/components/Heading/stories/Heading.stories.tsx",
+      "import": "import { Button, Example, ExampleGrid, FlexLayout, GridLayout, Heading } from 'ui-components';",
+      "stories": {
+        "components-heading--showcase": {
+          "id": "components-heading--showcase",
+          "name": "Heading hierarchy",
+          "snippet": "const Showcase = () => (\n  <ExampleGrid>\n    <Example title=\"Page structure\">\n      <article>\n        <Heading level={2} size=\"h1\">\n          Shipping report\n        </Heading>\n        <Heading level={3} size=\"h3\">\n          Delivery performance\n        </Heading>\n        <p>98% of orders arrived on time this week.</p>\n        <Heading level={4} size=\"h5\">\n          Late shipments\n        </Heading>\n        <p>Two orders are awaiting a carrier update.</p>\n      </article>\n    </Example>\n    <Example title=\"Visual weight\">\n      <Heading level={4} size=\"h4\" weight=\"regular\">\n        Regular\n      </Heading>\n      <Heading level={4} size=\"h4\" weight=\"medium\">\n        Medium\n      </Heading>\n      <Heading level={4} size=\"h4\" weight=\"semibold\">\n        Semibold\n      </Heading>\n      <Heading level={4} size=\"h4\" weight=\"bold\">\n        Bold\n      </Heading>\n    </Example>\n  </ExampleGrid>\n);",
+          "template": [
+            "const Showcase = () => (\n  <ExampleGrid>\n    <Example title=\"Page structure\">\n      <article>\n        <Heading level={2} size=\"h1\">\n          Shipping report\n        </Heading>\n        <Heading level={3} size=\"h3\">\n          Delivery performance\n        </Heading>\n        <p>98% of orders arrived on time this week.</p>\n        <Heading level={4} size=\"h5\">\n          Late shipments\n        </Heading>\n        <p>Two orders are awaiting a carrier update.</p>\n      </article>\n    </Example>\n    <Example title=\"Visual weight\">\n      <Heading level={4} size=\"h4\" weight=\"regular\">\n        Regular\n      </Heading>\n      <Heading level={4} size=\"h4\" weight=\"medium\">\n        Medium\n      </Heading>\n      <Heading level={4} size=\"h4\" weight=\"semibold\">\n        Semibold\n      </Heading>\n      <Heading level={4} size=\"h4\" weight=\"bold\">\n        Bold\n      </Heading>\n    </Example>\n  </ExampleGrid>\n);"
+          ]
+        },
+        "components-heading--default": {
+          "id": "components-heading--default",
+          "name": "Default",
+          "snippet": "const Default = () => <Heading level={2}>Section title</Heading>;",
+          "template": [
+            "const Default = () => <Heading",
+            {
+              "kind": "attr",
+              "arg": "level",
+              "text": " level={2}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "level",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Section title"
+            },
+            "</Heading>;"
+          ]
+        },
+        "components-heading--all-sizes": {
+          "id": "components-heading--all-sizes",
+          "name": "All sizes (h1–h6)",
+          "snippet": "const AllSizes = () => (\n  <FlexLayout direction=\"column\" gap=\"sm\">\n    {(['h1', 'h2', 'h3', 'h4', 'h5', 'h6'] as const).map((size) => (\n      <Heading key={size} level={2} size={size}>\n        Heading size {size}\n      </Heading>\n    ))}\n  </FlexLayout>\n);",
+          "template": [
+            "const AllSizes = () => (\n  <FlexLayout direction=\"column\" gap=\"sm\">\n    {(['h1', 'h2', 'h3', 'h4', 'h5', 'h6'] as const).map((size) => (\n      <Heading key={size} level={2} size={size}>\n        Heading size {size}\n      </Heading>\n    ))}\n  </FlexLayout>\n);"
+          ],
+          "description": "All six visual size variants rendered with the same semantic level.\nUse `size` when design calls for a typographic scale that differs from\nthe semantic heading level."
+        },
+        "components-heading--all-weights": {
+          "id": "components-heading--all-weights",
+          "name": "All weights",
+          "snippet": "const AllWeights = () => (\n  <FlexLayout direction=\"column\" gap=\"sm\">\n    {(['regular', 'medium', 'semibold', 'bold'] as const).map((weight) => (\n      <Heading key={weight} level={2} weight={weight}>\n        Heading — {weight}\n      </Heading>\n    ))}\n  </FlexLayout>\n);",
+          "template": [
+            "const AllWeights = () => (\n  <FlexLayout direction=\"column\" gap=\"sm\">\n    {(['regular', 'medium', 'semibold', 'bold'] as const).map((weight) => (\n      <Heading key={weight} level={2} weight={weight}>\n        Heading — {weight}\n      </Heading>\n    ))}\n  </FlexLayout>\n);"
+          ],
+          "description": "All four weight variants."
+        },
+        "components-heading--decoupled-level-and-size": {
+          "id": "components-heading--decoupled-level-and-size",
+          "name": "Semantic h3, visual h1 size",
+          "snippet": "const DecoupledLevelAndSize = () => (\n  <Heading level={3} size=\"h1\">\n    Hero tagline\n  </Heading>\n);",
+          "template": [
+            "const DecoupledLevelAndSize = () => (\n  <Heading",
+            {
+              "kind": "attr",
+              "arg": "level",
+              "text": " level={3}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"h1\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "level",
+                "size",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Hero tagline",
+              "space": "\n    "
+            },
+            "\n  </Heading>\n);"
+          ],
+          "description": "The semantic level and visual size can be set independently.\nHere the heading is semantically an `<h3>` but appears at `h1` visual scale.\nThis is useful in layouts where the design requires a large typographic\ntreatment but the document outline must not skip from h1 to h3."
+        },
+        "components-heading--skip-link-target": {
+          "id": "components-heading--skip-link-target",
+          "name": "Programmatic focus target",
+          "snippet": "const SkipLinkTarget = () => <HeadingFocusExample level={1} id=\"main-heading\">Main content</HeadingFocusExample>;",
+          "template": [
+            "const SkipLinkTarget = () => <HeadingFocusExample",
+            {
+              "kind": "attr",
+              "arg": "level",
+              "text": " level={1}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": " id=\"main-heading\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "level",
+                "id",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Main content"
+            },
+            "</HeadingFocusExample>;"
+          ]
+        },
+        "components-heading--landmark-label": {
+          "id": "components-heading--landmark-label",
+          "name": "Landmark label via aria-labelledby",
+          "snippet": "const LandmarkLabel = () => (\n  <section aria-labelledby=\"products-heading\">\n    <Heading level={2} id=\"products-heading\">\n      Products\n    </Heading>\n    <p>Landmark region labelled by the heading above.</p>\n  </section>\n);",
+          "template": [
+            "const LandmarkLabel = () => (\n  <section aria-labelledby=\"products-heading\">\n    <Heading level={2} id=\"products-heading\">\n      Products\n    </Heading>\n    <p>Landmark region labelled by the heading above.</p>\n  </section>\n);"
+          ],
+          "description": "A landmark region can use `aria-labelledby` to reference this heading's `id`,\ngiving the region an accessible name without repeating text."
+        },
+        "components-heading--light-mode": {
+          "id": "components-heading--light-mode",
+          "name": "Light Mode",
+          "snippet": "const LightMode = () => <Heading level={2}>Page title</Heading>;",
+          "template": [
+            "const LightMode = () => <Heading",
+            {
+              "kind": "attr",
+              "arg": "level",
+              "text": " level={2}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "level",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Page title"
+            },
+            "</Heading>;"
+          ]
+        },
+        "components-heading--dark-mode": {
+          "id": "components-heading--dark-mode",
+          "name": "Dark Mode",
+          "snippet": "const DarkMode = () => <Heading level={2}>Page title</Heading>;",
+          "template": [
+            "const DarkMode = () => <Heading",
+            {
+              "kind": "attr",
+              "arg": "level",
+              "text": " level={2}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "level",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Page title"
+            },
+            "</Heading>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

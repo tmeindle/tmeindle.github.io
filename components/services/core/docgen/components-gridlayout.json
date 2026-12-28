@@ -1,0 +1,735 @@
+{
+  "components": {
+    "components-gridlayout": {
+      "id": "components-gridlayout",
+      "path": "./src/components/GridLayout/stories/GridLayout.stories.tsx",
+      "name": "GridLayout",
+      "description": "A CSS grid for presentation. Children stay in their native focus order.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "GridLayout",
+        "exportName": "GridLayout",
+        "filePath": "src/components/GridLayout/index.ts",
+        "props": {
+          "rows": {
+            "name": "rows",
+            "required": false,
+            "type": {
+              "name": "string | number | undefined"
+            },
+            "description": "Equal row count or CSS grid-template-rows. Omit for automatic content sizing.",
+            "defaultValue": null,
+            "parent": {
+              "name": "GridLayoutOptions",
+              "fileName": "src/components/GridLayout/GridLayout.tsx"
+            },
+            "declarations": [
+              {
+                "name": "GridLayoutOptions",
+                "fileName": "src/components/GridLayout/GridLayout.tsx"
+              }
+            ]
+          },
+          "autoFlow": {
+            "name": "autoFlow",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"row\" | \"column\"",
+              "value": [
+                {
+                  "value": "\"row\""
+                },
+                {
+                  "value": "\"column\""
+                }
+              ]
+            },
+            "description": "Populate the next row or column in source order. Defaults to row.",
+            "defaultValue": {
+              "value": "'row'"
+            },
+            "parent": {
+              "name": "GridLayoutOptions",
+              "fileName": "src/components/GridLayout/GridLayout.tsx"
+            },
+            "declarations": [
+              {
+                "name": "GridLayoutOptions",
+                "fileName": "src/components/GridLayout/GridLayout.tsx"
+              }
+            ]
+          },
+          "justifyItems": {
+            "name": "justifyItems",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"start\" | \"center\" | \"end\" | \"stretch\" | \"baseline\"",
+              "value": [
+                {
+                  "value": "\"start\""
+                },
+                {
+                  "value": "\"center\""
+                },
+                {
+                  "value": "\"end\""
+                },
+                {
+                  "value": "\"stretch\""
+                },
+                {
+                  "value": "\"baseline\""
+                }
+              ]
+            },
+            "description": "Align children within their cells on the inline axis.",
+            "defaultValue": null,
+            "parent": {
+              "name": "GridLayoutOptions",
+              "fileName": "src/components/GridLayout/GridLayout.tsx"
+            },
+            "declarations": [
+              {
+                "name": "GridLayoutOptions",
+                "fileName": "src/components/GridLayout/GridLayout.tsx"
+              }
+            ]
+          },
+          "gap": {
+            "name": "gap",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"none\" | \"5xs\" | \"4xs\" | \"3xs\" | \"2xs\" | \"xs\" | \"sm\" | \"md\" | \"lg\" | \"xl\" | \"2xl\" | \"3xl\" | \"4xl\" | \"5xl\"",
+              "value": [
+                {
+                  "value": "\"none\""
+                },
+                {
+                  "value": "\"5xs\""
+                },
+                {
+                  "value": "\"4xs\""
+                },
+                {
+                  "value": "\"3xs\""
+                },
+                {
+                  "value": "\"2xs\""
+                },
+                {
+                  "value": "\"xs\""
+                },
+                {
+                  "value": "\"sm\""
+                },
+                {
+                  "value": "\"md\""
+                },
+                {
+                  "value": "\"lg\""
+                },
+                {
+                  "value": "\"xl\""
+                },
+                {
+                  "value": "\"2xl\""
+                },
+                {
+                  "value": "\"3xl\""
+                },
+                {
+                  "value": "\"4xl\""
+                },
+                {
+                  "value": "\"5xl\""
+                }
+              ]
+            },
+            "description": "Theme spacing for both axes. Defaults to no gap.",
+            "defaultValue": null,
+            "parent": {
+              "name": "LayoutProps",
+              "fileName": "src/components/FlexLayout/internal/layout.ts"
+            },
+            "declarations": [
+              {
+                "name": "LayoutProps",
+                "fileName": "src/components/FlexLayout/internal/layout.ts"
+              }
+            ]
+          },
+          "rowGap": {
+            "name": "rowGap",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"none\" | \"5xs\" | \"4xs\" | \"3xs\" | \"2xs\" | \"xs\" | \"sm\" | \"md\" | \"lg\" | \"xl\" | \"2xl\" | \"3xl\" | \"4xl\" | \"5xl\"",
+              "value": [
+                {
+                  "value": "\"none\""
+                },
+                {
+                  "value": "\"5xs\""
+                },
+                {
+                  "value": "\"4xs\""
+                },
+                {
+                  "value": "\"3xs\""
+                },
+                {
+                  "value": "\"2xs\""
+                },
+                {
+                  "value": "\"xs\""
+                },
+                {
+                  "value": "\"sm\""
+                },
+                {
+                  "value": "\"md\""
+                },
+                {
+                  "value": "\"lg\""
+                },
+                {
+                  "value": "\"xl\""
+                },
+                {
+                  "value": "\"2xl\""
+                },
+                {
+                  "value": "\"3xl\""
+                },
+                {
+                  "value": "\"4xl\""
+                },
+                {
+                  "value": "\"5xl\""
+                }
+              ]
+            },
+            "description": "Override the gap between rows.",
+            "defaultValue": null,
+            "parent": {
+              "name": "LayoutProps",
+              "fileName": "src/components/FlexLayout/internal/layout.ts"
+            },
+            "declarations": [
+              {
+                "name": "LayoutProps",
+                "fileName": "src/components/FlexLayout/internal/layout.ts"
+              }
+            ]
+          },
+          "columnGap": {
+            "name": "columnGap",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"none\" | \"5xs\" | \"4xs\" | \"3xs\" | \"2xs\" | \"xs\" | \"sm\" | \"md\" | \"lg\" | \"xl\" | \"2xl\" | \"3xl\" | \"4xl\" | \"5xl\"",
+              "value": [
+                {
+                  "value": "\"none\""
+                },
+                {
+                  "value": "\"5xs\""
+                },
+                {
+                  "value": "\"4xs\""
+                },
+                {
+                  "value": "\"3xs\""
+                },
+                {
+                  "value": "\"2xs\""
+                },
+                {
+                  "value": "\"xs\""
+                },
+                {
+                  "value": "\"sm\""
+                },
+                {
+                  "value": "\"md\""
+                },
+                {
+                  "value": "\"lg\""
+                },
+                {
+                  "value": "\"xl\""
+                },
+                {
+                  "value": "\"2xl\""
+                },
+                {
+                  "value": "\"3xl\""
+                },
+                {
+                  "value": "\"4xl\""
+                },
+                {
+                  "value": "\"5xl\""
+                }
+              ]
+            },
+            "description": "Override the gap between columns.",
+            "defaultValue": null,
+            "parent": {
+              "name": "LayoutProps",
+              "fileName": "src/components/FlexLayout/internal/layout.ts"
+            },
+            "declarations": [
+              {
+                "name": "LayoutProps",
+                "fileName": "src/components/FlexLayout/internal/layout.ts"
+              }
+            ]
+          },
+          "align": {
+            "name": "align",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"start\" | \"center\" | \"end\" | \"stretch\" | \"baseline\"",
+              "value": [
+                {
+                  "value": "\"start\""
+                },
+                {
+                  "value": "\"center\""
+                },
+                {
+                  "value": "\"end\""
+                },
+                {
+                  "value": "\"stretch\""
+                },
+                {
+                  "value": "\"baseline\""
+                }
+              ]
+            },
+            "description": "Align items on the cross axis of a flex layout or the block axis of a grid.",
+            "defaultValue": null,
+            "parent": {
+              "name": "LayoutProps",
+              "fileName": "src/components/FlexLayout/internal/layout.ts"
+            },
+            "declarations": [
+              {
+                "name": "LayoutProps",
+                "fileName": "src/components/FlexLayout/internal/layout.ts"
+              }
+            ]
+          },
+          "justify": {
+            "name": "justify",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"start\" | \"center\" | \"end\" | \"space-between\" | \"space-around\" | \"space-evenly\"",
+              "value": [
+                {
+                  "value": "\"start\""
+                },
+                {
+                  "value": "\"center\""
+                },
+                {
+                  "value": "\"end\""
+                },
+                {
+                  "value": "\"space-between\""
+                },
+                {
+                  "value": "\"space-around\""
+                },
+                {
+                  "value": "\"space-evenly\""
+                }
+              ]
+            },
+            "description": "Distribute flex items on the main axis or grid tracks on the inline axis.",
+            "defaultValue": null,
+            "parent": {
+              "name": "LayoutProps",
+              "fileName": "src/components/FlexLayout/internal/layout.ts"
+            },
+            "declarations": [
+              {
+                "name": "LayoutProps",
+                "fileName": "src/components/FlexLayout/internal/layout.ts"
+              }
+            ]
+          },
+          "inline": {
+            "name": "inline",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Participate in the surrounding inline flow.",
+            "defaultValue": null,
+            "parent": {
+              "name": "LayoutProps",
+              "fileName": "src/components/FlexLayout/internal/layout.ts"
+            },
+            "declarations": [
+              {
+                "name": "LayoutProps",
+                "fileName": "src/components/FlexLayout/internal/layout.ts"
+              }
+            ]
+          },
+          "fullWidth": {
+            "name": "fullWidth",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Fill the available inline size, including padding and borders.",
+            "defaultValue": null,
+            "parent": {
+              "name": "LayoutProps",
+              "fileName": "src/components/FlexLayout/internal/layout.ts"
+            },
+            "declarations": [
+              {
+                "name": "LayoutProps",
+                "fileName": "src/components/FlexLayout/internal/layout.ts"
+              }
+            ]
+          },
+          "columns": {
+            "name": "columns",
+            "required": false,
+            "type": {
+              "name": "string | number | undefined"
+            },
+            "description": "Equal column count or CSS grid-template-columns. Defaults to one column.",
+            "defaultValue": null,
+            "parent": {
+              "name": "GridLayoutProps",
+              "fileName": "src/components/GridLayout/GridLayout.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/GridLayout/GridLayout.tsx"
+              }
+            ]
+          },
+          "minColumnWidth": {
+            "name": "minColumnWidth",
+            "required": false,
+            "type": {
+              "name": "string | undefined"
+            },
+            "description": "Fit as many columns as possible at this preferred CSS length, capped at 100%.",
+            "defaultValue": null,
+            "parent": {
+              "name": "GridLayoutProps",
+              "fileName": "src/components/GridLayout/GridLayout.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/GridLayout/GridLayout.tsx"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLDivElement> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../ui-base/src/utilities/forwardRef/index.ts"
+              }
+            ]
+          }
+        },
+        "hiddenProps": [
+          {
+            "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts",
+            "types": [
+              "DOMAttributes",
+              "AriaAttributes",
+              "HTMLAttributes",
+              "Attributes"
+            ],
+            "count": 264
+          }
+        ]
+      },
+      "argTypes": {
+        "rows": {
+          "name": "rows",
+          "description": "Equal row count or CSS grid-template-rows. Omit for automatic content sizing.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "string | number | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "string | number | undefined"
+            }
+          }
+        },
+        "autoFlow": {
+          "name": "autoFlow",
+          "description": "Populate the next row or column in source order. Defaults to row.",
+          "type": {
+            "required": false,
+            "raw": "\"row\" | \"column\"",
+            "name": "enum",
+            "value": [
+              "row",
+              "column"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"row\" | \"column\""
+            },
+            "defaultValue": {
+              "summary": "'row'"
+            }
+          }
+        },
+        "justifyItems": {
+          "name": "justifyItems",
+          "description": "Align children within their cells on the inline axis.",
+          "type": {
+            "required": false,
+            "raw": "\"start\" | \"center\" | \"end\" | \"stretch\" | \"baseline\"",
+            "name": "enum",
+            "value": [
+              "start",
+              "center",
+              "end",
+              "stretch",
+              "baseline"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"start\" | \"center\" | \"end\" | \"stretch\" | \"baseline\""
+            }
+          }
+        },
+        "gap": {
+          "name": "gap",
+          "description": "Theme spacing for both axes. Defaults to no gap.",
+          "type": {
+            "required": false,
+            "raw": "\"none\" | \"5xs\" | \"4xs\" | \"3xs\" | \"2xs\" | \"xs\" | \"sm\" | \"md\" | \"lg\" | \"xl\" | \"2xl\" | \"3xl\" | \"4xl\" | \"5xl\"",
+            "name": "enum",
+            "value": [
+              "none",
+              "5xs",
+              "4xs",
+              "3xs",
+              "2xs",
+              "xs",
+              "sm",
+              "md",
+              "lg",
+              "xl",
+              "2xl",
+              "3xl",
+              "4xl",
+              "5xl"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"none\" | \"5xs\" | \"4xs\" | \"3xs\" | \"2xs\" | \"xs\" | \"sm\" | \"md\" | \"lg\" | \"xl\" | \"2xl\" | \"3xl\" | \"4xl\" | \"5xl\""
+            }
+          }
+        },
+        "rowGap": {
+          "name": "rowGap",
+          "description": "Override the gap between rows.",
+          "type": {
+            "required": false,
+            "raw": "\"none\" | \"5xs\" | \"4xs\" | \"3xs\" | \"2xs\" | \"xs\" | \"sm\" | \"md\" | \"lg\" | \"xl\" | \"2xl\" | \"3xl\" | \"4xl\" | \"5xl\"",
+            "name": "enum",
+            "value": [
+              "none",
+              "5xs",
+              "4xs",
+              "3xs",
+              "2xs",
+              "xs",
+              "sm",
+              "md",
+              "lg",
+              "xl",
+              "2xl",
+              "3xl",
+              "4xl",
+              "5xl"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"none\" | \"5xs\" | \"4xs\" | \"3xs\" | \"2xs\" | \"xs\" | \"sm\" | \"md\" | \"lg\" | \"xl\" | \"2xl\" | \"3xl\" | \"4xl\" | \"5xl\""
+            }
+          }
+        },
+        "columnGap": {
+          "name": "columnGap",
+          "description": "Override the gap between columns.",
+          "type": {
+            "required": false,
+            "raw": "\"none\" | \"5xs\" | \"4xs\" | \"3xs\" | \"2xs\" | \"xs\" | \"sm\" | \"md\" | \"lg\" | \"xl\" | \"2xl\" | \"3xl\" | \"4xl\" | \"5xl\"",
+            "name": "enum",
+            "value": [
+              "none",
+              "5xs",
+              "4xs",
+              "3xs",
+              "2xs",
+              "xs",
+              "sm",
+              "md",
+              "lg",
+              "xl",
+              "2xl",
+              "3xl",
+              "4xl",
+              "5xl"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"none\" | \"5xs\" | \"4xs\" | \"3xs\" | \"2xs\" | \"xs\" | \"sm\" | \"md\" | \"lg\" | \"xl\" | \"2xl\" | \"3xl\" | \"4xl\" | \"5xl\""
+            }
+          }
+        },
+        "align": {
+          "name": "align",
+          "description": "Align items on the cross axis of a flex layout or the block axis of a grid.",
+          "type": {
+            "required": false,
+            "raw": "\"start\" | \"center\" | \"end\" | \"stretch\" | \"baseline\"",
+            "name": "enum",
+            "value": [
+              "start",
+              "center",
+              "end",
+              "stretch",
+              "baseline"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"start\" | \"center\" | \"end\" | \"stretch\" | \"baseline\""
+            }
+          }
+        },
+        "justify": {
+          "name": "justify",
+          "description": "Distribute flex items on the main axis or grid tracks on the inline axis.",
+          "type": {
+            "required": false,
+            "raw": "\"start\" | \"center\" | \"end\" | \"space-between\" | \"space-around\" | \"space-evenly\"",
+            "name": "enum",
+            "value": [
+              "start",
+              "center",
+              "end",
+              "space-between",
+              "space-around",
+              "space-evenly"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"start\" | \"center\" | \"end\" | \"space-between\" | \"space-around\" | \"space-evenly\""
+            }
+          }
+        },
+        "inline": {
+          "name": "inline",
+          "description": "Participate in the surrounding inline flow.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "fullWidth": {
+          "name": "fullWidth",
+          "description": "Fill the available inline size, including padding and borders.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "columns": {
+          "name": "columns",
+          "description": "Equal column count or CSS grid-template-columns. Defaults to one column.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "string | number | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "string | number | undefined"
+            }
+          }
+        },
+        "minColumnWidth": {
+          "name": "minColumnWidth",
+          "description": "Fit as many columns as possible at this preferred CSS length, capped at 100%.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "string | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "string | undefined"
+            }
+          }
+        },
+        "ref": {
+          "name": "ref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLDivElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLDivElement> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

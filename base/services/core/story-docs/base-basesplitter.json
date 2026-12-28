@@ -1,0 +1,179 @@
+{
+  "components": {
+    "base-basesplitter": {
+      "id": "base-basesplitter",
+      "name": "BaseSplitter",
+      "path": "./src/components/BaseSplitter/stories/BaseSplitter.stories.tsx",
+      "import": "import { BaseSplitter, BaseSplitterExample } from 'ui-base';\nimport styles from './BaseSplitter.stories.module.scss';",
+      "stories": {
+        "base-basesplitter--horizontal": {
+          "id": "base-basesplitter--horizontal",
+          "name": "Horizontal",
+          "snippet": "const Horizontal = () => <BaseSplitterExample\n  separatorClassName={styles.separator}\n  primary={() => <div>Primary pane</div>}\n  secondary={() => <div>Secondary pane</div>}\n  aria-label=\"Editor splitter\"\n/>;",
+          "template": [
+            "const Horizontal = () => <BaseSplitterExample",
+            {
+              "kind": "attr",
+              "arg": "separatorClassName",
+              "text": "\n  separatorClassName={styles.separator}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "primary",
+              "text": "\n  primary={() => <div>Primary pane</div>}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "secondary",
+              "text": "\n  secondary={() => <div>Secondary pane</div>}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Editor splitter\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "separatorClassName",
+                "primary",
+                "secondary",
+                "aria-label"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "base-basesplitter--vertical": {
+          "id": "base-basesplitter--vertical",
+          "name": "Vertical",
+          "snippet": "const Vertical = () => <BaseSplitterExample\n  separatorClassName={styles.separator}\n  primary={() => <div>Primary pane</div>}\n  secondary={() => <div>Secondary pane</div>}\n  aria-label=\"Editor splitter\"\n  orientation=\"vertical\"\n/>;",
+          "template": [
+            "const Vertical = () => <BaseSplitterExample",
+            {
+              "kind": "attr",
+              "arg": "separatorClassName",
+              "text": "\n  separatorClassName={styles.separator}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "primary",
+              "text": "\n  primary={() => <div>Primary pane</div>}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "secondary",
+              "text": "\n  secondary={() => <div>Secondary pane</div>}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Editor splitter\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "orientation",
+              "text": "\n  orientation=\"vertical\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "separatorClassName",
+                "primary",
+                "secondary",
+                "aria-label",
+                "orientation"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "base-basesplitter--collapsible-panes": {
+          "id": "base-basesplitter--collapsible-panes",
+          "name": "Collapsible Panes",
+          "snippet": "const CollapsiblePanes = () => <BaseSplitterExample\n  separatorClassName={styles.separator}\n  primary={() => <button type=\"button\">Primary action</button>}\n  secondary={() => <button type=\"button\">Secondary action</button>}\n  aria-label=\"Editor splitter\"\n  min={0}\n  max={100}\n  defaultValue={40}\n/>;",
+          "template": [
+            "const CollapsiblePanes = () => <BaseSplitterExample",
+            {
+              "kind": "attr",
+              "arg": "separatorClassName",
+              "text": "\n  separatorClassName={styles.separator}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "primary",
+              "text": "\n  primary={() => <button type=\"button\">Primary action</button>}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "secondary",
+              "text": "\n  secondary={() => <button type=\"button\">Secondary action</button>}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Editor splitter\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "min",
+              "text": "\n  min={0}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": "\n  max={100}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n  defaultValue={40}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "separatorClassName",
+                "primary",
+                "secondary",
+                "aria-label",
+                "min",
+                "max",
+                "defaultValue"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,370 @@
+{
+  "components": {
+    "components-cardgroup": {
+      "id": "components-cardgroup",
+      "path": "./src/components/CardGroup/stories/CardGroup.stories.tsx",
+      "name": "CardGroup",
+      "description": "Styled card group component.\n\nWraps `BaseCardGroup` with layout (flex/grid) and spacing presets.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "CardGroup",
+        "exportName": "CardGroup",
+        "filePath": "src/components/CardGroup/CardGroup.tsx",
+        "props": {
+          "aria-label": {
+            "name": "aria-label",
+            "required": false,
+            "type": {
+              "name": "string | undefined"
+            },
+            "description": "Accessible label describing the card collection.",
+            "defaultValue": null,
+            "parent": {
+              "name": "CardGroupPropsWithLabel",
+              "fileName": "src/components/CardGroup/CardGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CardGroupPropsWithLabel",
+                "fileName": "src/components/CardGroup/CardGroup.tsx"
+              }
+            ]
+          },
+          "aria-labelledby": {
+            "name": "aria-labelledby",
+            "required": false,
+            "type": {
+              "name": "string | undefined"
+            },
+            "description": "ID of the element that labels this card collection.",
+            "defaultValue": null,
+            "parent": {
+              "name": "CardGroupPropsWithLabelledBy",
+              "fileName": "src/components/CardGroup/CardGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CardGroupPropsWithLabelledBy",
+                "fileName": "src/components/CardGroup/CardGroup.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Card elements to wrap in list items.",
+            "defaultValue": null,
+            "parent": {
+              "name": "CardGroupPropsBase",
+              "fileName": "src/components/CardGroup/CardGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CardGroupPropsBase",
+                "fileName": "src/components/CardGroup/CardGroup.tsx"
+              }
+            ]
+          },
+          "layout": {
+            "name": "layout",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"flex\" | \"grid\"",
+              "value": [
+                {
+                  "value": "\"flex\""
+                },
+                {
+                  "value": "\"grid\""
+                }
+              ]
+            },
+            "description": "Layout mode.",
+            "defaultValue": {
+              "value": "'flex'"
+            },
+            "parent": {
+              "name": "CardGroupPropsBase",
+              "fileName": "src/components/CardGroup/CardGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CardGroupPropsBase",
+                "fileName": "src/components/CardGroup/CardGroup.tsx"
+              }
+            ]
+          },
+          "spacing": {
+            "name": "spacing",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"sm\" | \"md\" | \"lg\"",
+              "value": [
+                {
+                  "value": "\"sm\""
+                },
+                {
+                  "value": "\"md\""
+                },
+                {
+                  "value": "\"lg\""
+                }
+              ]
+            },
+            "description": "Gap between cards.",
+            "defaultValue": {
+              "value": "'md'"
+            },
+            "parent": {
+              "name": "CardGroupPropsBase",
+              "fileName": "src/components/CardGroup/CardGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CardGroupPropsBase",
+                "fileName": "src/components/CardGroup/CardGroup.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS class applied to the outer element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "CardGroupPropsBase",
+              "fileName": "src/components/CardGroup/CardGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CardGroupPropsBase",
+                "fileName": "src/components/CardGroup/CardGroup.tsx"
+              }
+            ]
+          },
+          "id": {
+            "name": "id",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "HTML `id` attribute.",
+            "defaultValue": null,
+            "parent": {
+              "name": "CardGroupPropsBase",
+              "fileName": "src/components/CardGroup/CardGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CardGroupPropsBase",
+                "fileName": "src/components/CardGroup/CardGroup.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "Inline styles applied to the outer element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "CardGroupPropsBase",
+              "fileName": "src/components/CardGroup/CardGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CardGroupPropsBase",
+                "fileName": "src/components/CardGroup/CardGroup.tsx"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLUListElement> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../ui-base/src/utilities/forwardRef/index.ts"
+              }
+            ]
+          },
+          "key": {
+            "name": "key",
+            "required": false,
+            "type": {
+              "name": "Key | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Attributes",
+              "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Attributes",
+                "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "aria-label": {
+          "name": "aria-label",
+          "description": "Accessible label describing the card collection.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "string | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "string | undefined"
+            }
+          }
+        },
+        "aria-labelledby": {
+          "name": "aria-labelledby",
+          "description": "ID of the element that labels this card collection.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "string | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "string | undefined"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "Card elements to wrap in list items.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "layout": {
+          "name": "layout",
+          "description": "Layout mode.",
+          "type": {
+            "required": false,
+            "raw": "\"flex\" | \"grid\"",
+            "name": "enum",
+            "value": [
+              "flex",
+              "grid"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"flex\" | \"grid\""
+            },
+            "defaultValue": {
+              "summary": "'flex'"
+            }
+          }
+        },
+        "spacing": {
+          "name": "spacing",
+          "description": "Gap between cards.",
+          "type": {
+            "required": false,
+            "raw": "\"sm\" | \"md\" | \"lg\"",
+            "name": "enum",
+            "value": [
+              "sm",
+              "md",
+              "lg"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"sm\" | \"md\" | \"lg\""
+            },
+            "defaultValue": {
+              "summary": "'md'"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "CSS class applied to the outer element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "id": {
+          "name": "id",
+          "description": "HTML `id` attribute.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "Inline styles applied to the outer element.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "ref": {
+          "name": "ref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLUListElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLUListElement> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

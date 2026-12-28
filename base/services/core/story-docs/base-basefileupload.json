@@ -1,0 +1,156 @@
+{
+  "components": {
+    "base-basefileupload": {
+      "id": "base-basefileupload",
+      "name": "BaseFileUpload",
+      "path": "./src/components/BaseFileUpload/stories/BaseFileUpload.stories.tsx",
+      "import": "import { BaseFileUpload } from 'ui-base';",
+      "stories": {
+        "base-basefileupload--default": {
+          "id": "base-basefileupload--default",
+          "name": "Default",
+          "snippet": "const Default = () => <UploadPreview\n  multiple\n  label={() => <span>Drag files here or click to browse</span>}\n/>;",
+          "template": [
+            "const Default = () => <UploadPreview",
+            {
+              "kind": "attr",
+              "arg": "multiple",
+              "text": "\n  multiple",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n  label={() => <span>Drag files here or click to browse</span>}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "multiple",
+                "label"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "base-basefileupload--accept-images": {
+          "id": "base-basefileupload--accept-images",
+          "name": "Image chooser hint",
+          "snippet": "const AcceptImages = () => <UploadPreview\n  accept=\"image/*\"\n  multiple\n  label={() => <span>Browse for images or drop files</span>}\n/>;",
+          "template": [
+            "const AcceptImages = () => <UploadPreview",
+            {
+              "kind": "attr",
+              "arg": "accept",
+              "text": "\n  accept=\"image/*\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "multiple",
+              "text": "\n  multiple",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n  label={() => <span>Browse for images or drop files</span>}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "accept",
+                "multiple",
+                "label"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "base-basefileupload--multiple": {
+          "id": "base-basefileupload--multiple",
+          "name": "Multiple",
+          "snippet": "const Multiple = () => <UploadPreview\n  multiple\n  label={() => <span>Select multiple files</span>}\n/>;",
+          "template": [
+            "const Multiple = () => <UploadPreview",
+            {
+              "kind": "attr",
+              "arg": "multiple",
+              "text": "\n  multiple",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n  label={() => <span>Select multiple files</span>}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "multiple",
+                "label"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "base-basefileupload--disabled": {
+          "id": "base-basefileupload--disabled",
+          "name": "Disabled",
+          "snippet": "const Disabled = () => <UploadPreview\n  disabled\n  label={() => <span>Upload disabled</span>}\n/>;",
+          "template": [
+            "const Disabled = () => <UploadPreview",
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n  disabled",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n  label={() => <span>Upload disabled</span>}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "disabled",
+                "label"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "base-basefileupload--external-form-owner": {
+          "id": "base-basefileupload--external-form-owner",
+          "name": "External form owner",
+          "snippet": "const ExternalFormOwner = function ExternalFormOwnerExample() {\n  const formId = useId();\n  const [submitted, setSubmitted] = useState(false);\n\n  return (\n    <>\n      <UploadPreview\n        form={formId}\n        name=\"attachment\"\n        required\n        onChange={() => setSubmitted(false)}\n        label={() => <span>Choose an attachment</span>}\n      />\n      <form\n        id={formId}\n        aria-label=\"External file form\"\n        onInvalid={() => setSubmitted(false)}\n        onSubmit={(event) => {\n          event.preventDefault();\n          setSubmitted(true);\n        }}\n      >\n        <button type=\"submit\">Submit attachment</button>\n        <output>{submitted && 'Attachment submitted.'}</output>\n      </form>\n    </>\n  );\n};",
+          "template": [
+            "const ExternalFormOwner = function ExternalFormOwnerExample() {\n  const formId = useId();\n  const [submitted, setSubmitted] = useState(false);\n\n  return (\n    <>\n      <UploadPreview\n        form={formId}\n        name=\"attachment\"\n        required\n        onChange={() => setSubmitted(false)}\n        label={() => <span>Choose an attachment</span>}\n      />\n      <form\n        id={formId}\n        aria-label=\"External file form\"\n        onInvalid={() => setSubmitted(false)}\n        onSubmit={(event) => {\n          event.preventDefault();\n          setSubmitted(true);\n        }}\n      >\n        <button type=\"submit\">Submit attachment</button>\n        <output>{submitted && 'Attachment submitted.'}</output>\n      </form>\n    </>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

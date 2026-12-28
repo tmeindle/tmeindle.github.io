@@ -1,0 +1,544 @@
+{
+  "components": {
+    "base-baseinput": {
+      "id": "base-baseinput",
+      "name": "BaseInput",
+      "path": "./src/components/BaseInput/stories/BaseInput.stories.tsx",
+      "import": "import { BaseInput } from 'ui-base';",
+      "stories": {
+        "base-baseinput--focused-number-reset": {
+          "id": "base-baseinput--focused-number-reset",
+          "name": "Focused Number Reset",
+          "snippet": "const FocusedNumberReset = () => <FocusedNumberResetExample />;",
+          "template": [
+            "const FocusedNumberReset = () => <FocusedNumberResetExample />;"
+          ]
+        },
+        "base-baseinput--default": {
+          "id": "base-baseinput--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <BaseInput aria-label=\"Name\" type=\"text\" placeholder=\"Type something…\" />\n);",
+          "template": [
+            "const Default = () => (\n  <BaseInput",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Name\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "type",
+              "text": " type=\"text\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": " placeholder=\"Type something…\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "type",
+                "placeholder"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "description": "Bare text input with no custom styling — native HTML + ARIA."
+        },
+        "base-baseinput--with-value": {
+          "id": "base-baseinput--with-value",
+          "name": "With Value",
+          "snippet": "const WithValue = () => (\n  <BaseInput\n    aria-label=\"Pre-filled input\"\n    type=\"text\"\n    defaultValue=\"Hello, world\"\n  />\n);",
+          "template": [
+            "const WithValue = () => (\n  <BaseInput",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Pre-filled input\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "type",
+              "text": "\n    type=\"text\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue=\"Hello, world\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "type",
+                "defaultValue"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Pre-filled with a value."
+        },
+        "base-baseinput--disabled": {
+          "id": "base-baseinput--disabled",
+          "name": "Disabled",
+          "snippet": "const Disabled = () => (\n  <BaseInput\n    aria-label=\"Disabled input\"\n    type=\"text\"\n    disabled\n    defaultValue=\"Cannot edit this\"\n  />\n);",
+          "template": [
+            "const Disabled = () => (\n  <BaseInput",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Disabled input\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "type",
+              "text": "\n    type=\"text\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue=\"Cannot edit this\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "type",
+                "disabled",
+                "defaultValue"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "A disabled input is excluded from focus and form submission."
+        },
+        "base-baseinput--read-only": {
+          "id": "base-baseinput--read-only",
+          "name": "Read Only",
+          "snippet": "const ReadOnly = () => (\n  <BaseInput\n    aria-label=\"Read-only input\"\n    type=\"text\"\n    readOnly\n    defaultValue=\"Read-only value\"\n  />\n);",
+          "template": [
+            "const ReadOnly = () => (\n  <BaseInput",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Read-only input\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "type",
+              "text": "\n    type=\"text\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "readOnly",
+              "text": "\n    readOnly",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue=\"Read-only value\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "type",
+                "readOnly",
+                "defaultValue"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "A read-only input retains focus and submission while preventing editing."
+        },
+        "base-baseinput--required": {
+          "id": "base-baseinput--required",
+          "name": "Required",
+          "snippet": "const Required = () => (\n  <BaseInput\n    aria-label=\"Required input\"\n    type=\"text\"\n    required\n    placeholder=\"Required field\"\n  />\n);",
+          "template": [
+            "const Required = () => (\n  <BaseInput",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Required input\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "type",
+              "text": "\n    type=\"text\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "required",
+              "text": "\n    required",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Required field\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "type",
+                "required",
+                "placeholder"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Native validation requires a value."
+        },
+        "base-baseinput--invalid": {
+          "id": "base-baseinput--invalid",
+          "name": "Invalid",
+          "snippet": "const Invalid = () => (\n  <BaseInput\n    aria-label=\"Email with error\"\n    type=\"text\"\n    defaultValue=\"bad-value@\"\n    aria-invalid\n  />\n);",
+          "template": [
+            "const Invalid = () => (\n  <BaseInput",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Email with error\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "type",
+              "text": "\n    type=\"text\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue=\"bad-value@\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-invalid",
+              "text": "\n    aria-invalid",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "type",
+                "defaultValue",
+                "aria-invalid"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Invalid state — aria-invalid is set, signalling a validation error."
+        },
+        "base-baseinput--email": {
+          "id": "base-baseinput--email",
+          "name": "Email",
+          "snippet": "const Email = () => (\n  <BaseInput\n    aria-label=\"Email address\"\n    type=\"email\"\n    placeholder=\"you@example.com\"\n  />\n);",
+          "template": [
+            "const Email = () => (\n  <BaseInput",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Email address\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "type",
+              "text": "\n    type=\"email\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"you@example.com\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "type",
+                "placeholder"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "base-baseinput--password": {
+          "id": "base-baseinput--password",
+          "name": "Password",
+          "snippet": "const Password = () => (\n  <BaseInput\n    aria-label=\"Password\"\n    type=\"password\"\n    placeholder=\"Enter password\"\n  />\n);",
+          "template": [
+            "const Password = () => (\n  <BaseInput",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Password\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "type",
+              "text": "\n    type=\"password\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Enter password\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "type",
+                "placeholder"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "base-baseinput--tel": {
+          "id": "base-baseinput--tel",
+          "name": "Tel",
+          "snippet": "const Tel = () => (\n  <BaseInput\n    aria-label=\"Phone number\"\n    type=\"tel\"\n    placeholder=\"+1 (555) 000-0000\"\n  />\n);",
+          "template": [
+            "const Tel = () => (\n  <BaseInput",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Phone number\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "type",
+              "text": "\n    type=\"tel\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"+1 (555) 000-0000\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "type",
+                "placeholder"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "base-baseinput--url": {
+          "id": "base-baseinput--url",
+          "name": "Url",
+          "snippet": "const Url = () => (\n  <BaseInput\n    aria-label=\"Website URL\"\n    type=\"url\"\n    placeholder=\"https://example.com\"\n  />\n);",
+          "template": [
+            "const Url = () => (\n  <BaseInput",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Website URL\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "type",
+              "text": "\n    type=\"url\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"https://example.com\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "type",
+                "placeholder"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "base-baseinput--search": {
+          "id": "base-baseinput--search",
+          "name": "Search",
+          "snippet": "const Search = () => (\n  <BaseInput aria-label=\"Search\" type=\"search\" placeholder=\"Search…\" />\n);",
+          "template": [
+            "const Search = () => (\n  <BaseInput",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Search\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "type",
+              "text": " type=\"search\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": " placeholder=\"Search…\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "type",
+                "placeholder"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "base-baseinput--number-input": {
+          "id": "base-baseinput--number-input",
+          "name": "Number",
+          "snippet": "const NumberInput = () => (\n  <BaseInput\n    aria-label=\"Quantity\"\n    type=\"number\"\n    min={0}\n    max={100}\n    step={1}\n    defaultValue={42}\n  />\n);",
+          "template": [
+            "const NumberInput = () => (\n  <BaseInput",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Quantity\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "type",
+              "text": "\n    type=\"number\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "min",
+              "text": "\n    min={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": "\n    max={100}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "step",
+              "text": "\n    step={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue={42}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "type",
+                "min",
+                "max",
+                "step",
+                "defaultValue"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,269 @@
+{
+  "components": {
+    "base-basecombobox": {
+      "id": "base-basecombobox",
+      "name": "BaseCombobox",
+      "path": "./src/components/BaseCombobox/stories/BaseCombobox.stories.tsx",
+      "import": "import { BaseCombobox } from 'ui-base';",
+      "stories": {
+        "base-basecombobox--default": {
+          "id": "base-basecombobox--default",
+          "name": "Default",
+          "snippet": "const Default = () => <BaseCombobox\n  aria-label=\"Choose a fruit\"\n  items={createFruitItems()}\n  placeholder=\"Type or choose a fruit…\"\n/>;",
+          "template": [
+            "const Default = () => <BaseCombobox",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Choose a fruit\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items",
+                "placeholder",
+                "aria-label"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n  items={createFruitItems()}\n  placeholder=\"Type or choose a fruit…\"\n/>;"
+          ]
+        },
+        "base-basecombobox--select-only": {
+          "id": "base-basecombobox--select-only",
+          "name": "Select-only",
+          "snippet": "const SelectOnly = () => <BaseCombobox\n  aria-label=\"Choose a fruit\"\n  editable={false}\n  items={createFruitItems()}\n  placeholder=\"Select a fruit…\"\n/>;",
+          "template": [
+            "const SelectOnly = () => <BaseCombobox",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Choose a fruit\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "editable",
+              "text": "\n  editable={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items",
+                "placeholder",
+                "aria-label",
+                "editable"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n  items={createFruitItems()}\n  placeholder=\"Select a fruit…\"\n/>;"
+          ]
+        },
+        "base-basecombobox--multi-select": {
+          "id": "base-basecombobox--multi-select",
+          "name": "Multi-select",
+          "snippet": "const MultiSelect = () => <BaseCombobox\n  aria-label=\"Choose fruits\" multiSelect\n  items={createFruitItems()}\n  defaultSelectedKeys={new Set(['apple', 'banana'])}\n  placeholder=\"Choose fruits\"\n/>;",
+          "template": [
+            "const MultiSelect = () => <BaseCombobox",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Choose fruits\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "multiSelect",
+              "text": " multiSelect",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items",
+                "defaultSelectedKeys",
+                "placeholder",
+                "aria-label",
+                "multiSelect"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n  items={createFruitItems()}\n  defaultSelectedKeys={new Set(['apple', 'banana'])}\n  placeholder=\"Choose fruits\"\n/>;"
+          ]
+        },
+        "base-basecombobox--with-default-value": {
+          "id": "base-basecombobox--with-default-value",
+          "name": "Default value",
+          "snippet": "const WithDefaultValue = () => <BaseCombobox\n  aria-label=\"Choose a fruit\"\n  items={createFruitItems()}\n  defaultValue=\"banana\"\n/>;",
+          "template": [
+            "const WithDefaultValue = () => <BaseCombobox",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Choose a fruit\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items",
+                "defaultValue",
+                "aria-label"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n  items={createFruitItems()}\n  defaultValue=\"banana\"\n/>;"
+          ]
+        },
+        "base-basecombobox--grouped": {
+          "id": "base-basecombobox--grouped",
+          "name": "Grouped",
+          "snippet": "const Grouped = () => <BaseCombobox\n  items={createGroupedItems()}\n  aria-label=\"Choose an item\"\n  placeholder=\"Select…\"\n/>;",
+          "template": [
+            "const Grouped = () => <BaseCombobox",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items",
+                "aria-label",
+                "placeholder"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n  items={createGroupedItems()}\n  aria-label=\"Choose an item\"\n  placeholder=\"Select…\"\n/>;"
+          ]
+        },
+        "base-basecombobox--with-disabled-option": {
+          "id": "base-basecombobox--with-disabled-option",
+          "name": "Disabled option",
+          "snippet": "const WithDisabledOption = () => {\n  const items: ComboboxItemConfig[] = [\n    comboboxOption({ name: 'apple', content: 'Apple' }),\n    comboboxOption({ name: 'banana', content: 'Banana', disabled: true }),\n    comboboxOption({ name: 'cherry', content: 'Cherry' }),\n  ];\n  return <BaseCombobox\n    aria-label=\"Choose a fruit\"\n    items={items}\n    placeholder=\"Select…\"\n  />;\n};",
+          "template": [
+            "const WithDisabledOption = () => {\n  const items: ComboboxItemConfig[] = [\n    comboboxOption({ name: 'apple', content: 'Apple' }),\n    comboboxOption({ name: 'banana', content: 'Banana', disabled: true }),\n    comboboxOption({ name: 'cherry', content: 'Cherry' }),\n  ];\n  return <BaseCombobox",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Choose a fruit\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items",
+                "placeholder",
+                "aria-label"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n    items={items}\n    placeholder=\"Select…\"\n  />;\n};"
+          ]
+        },
+        "base-basecombobox--controlled": {
+          "id": "base-basecombobox--controlled",
+          "name": "Controlled",
+          "snippet": "const Controlled = () => <ControlledTemplate aria-label=\"Choose a fruit\" />;",
+          "template": [
+            "const Controlled = () => <ControlledTemplate",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Choose a fruit\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "base-basecombobox--editable-controlled": {
+          "id": "base-basecombobox--editable-controlled",
+          "name": "Editable controlled",
+          "snippet": "const EditableControlled = () => <EditableControlledTemplate\n  aria-label=\"Choose a fruit\"\n  autocomplete=\"both\"\n/>;",
+          "template": [
+            "const EditableControlled = () => <EditableControlledTemplate",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Choose a fruit\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "autocomplete",
+              "text": "\n  autocomplete=\"both\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "autocomplete"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "base-basecombobox--default-open": {
+          "id": "base-basecombobox--default-open",
+          "name": "Default open",
+          "snippet": "const DefaultOpen = () => <BaseCombobox\n  aria-label=\"Choose a fruit\"\n  items={createFruitItems()}\n  defaultOpen\n  placeholder=\"Select…\"\n/>;",
+          "template": [
+            "const DefaultOpen = () => <BaseCombobox",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Choose a fruit\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items",
+                "defaultOpen",
+                "placeholder",
+                "aria-label"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n  items={createFruitItems()}\n  defaultOpen\n  placeholder=\"Select…\"\n/>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

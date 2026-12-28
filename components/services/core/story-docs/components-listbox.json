@@ -1,0 +1,331 @@
+{
+  "components": {
+    "components-listbox": {
+      "id": "components-listbox",
+      "name": "Listbox",
+      "path": "./src/components/Listbox/stories/Listbox.stories.tsx",
+      "import": "import { ExampleMatrix, FlexLayout, Listbox } from 'ui-components';",
+      "stories": {
+        "components-listbox--showcase": {
+          "id": "components-listbox--showcase",
+          "name": "Variants and sizes",
+          "snippet": "const Showcase = () => (\n  <ExampleMatrix\n    label=\"Listbox comparison\"\n    rowHeading=\"Variant\"\n    rows={['default', 'bordered'] as const}\n    columns={sizes}\n    cell={(variant, size) => (\n      <Listbox items={createItems()} variant={variant} size={size} aria-label=\"Choose a fruit\" />\n    )}\n  />\n);",
+          "template": [
+            "const Showcase = () => (\n  <ExampleMatrix\n    label=\"Listbox comparison\"\n    rowHeading=\"Variant\"\n    rows={['default', 'bordered'] as const}\n    columns={sizes}\n    cell={(variant, size) => (\n      <Listbox items={createItems()} variant={variant} size={size} aria-label=\"Choose a fruit\" />\n    )}\n  />\n);"
+          ]
+        },
+        "components-listbox--default": {
+          "id": "components-listbox--default",
+          "name": "Default",
+          "snippet": "const Default = () => <Listbox\n  aria-label=\"Choose a fruit\"\n  items={createItems()}\n/>;",
+          "template": [
+            "const Default = () => <Listbox",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Choose a fruit\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items",
+                "aria-label"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n  items={createItems()}\n/>;"
+          ]
+        },
+        "components-listbox--bordered": {
+          "id": "components-listbox--bordered",
+          "name": "Bordered",
+          "snippet": "const Bordered = () => <Listbox\n  aria-label=\"Choose a fruit\"\n  variant=\"bordered\"\n  items={createItems()}\n/>;",
+          "template": [
+            "const Bordered = () => <Listbox",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Choose a fruit\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n  variant=\"bordered\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items",
+                "aria-label",
+                "variant"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n  items={createItems()}\n/>;"
+          ]
+        },
+        "components-listbox--sizes": {
+          "id": "components-listbox--sizes",
+          "name": "Sizes",
+          "snippet": "const Sizes = () => (\n  <FlexLayout gap=\"xl\">\n    <div>\n      <h4>Small</h4>\n      <Listbox items={createItems()} size=\"sm\" variant=\"bordered\" aria-label=\"Small\" />\n    </div>\n    <div>\n      <h4>Medium</h4>\n      <Listbox items={createItems()} size=\"md\" variant=\"bordered\" aria-label=\"Medium\" />\n    </div>\n    <div>\n      <h4>Large</h4>\n      <Listbox items={createItems()} size=\"lg\" variant=\"bordered\" aria-label=\"Large\" />\n    </div>\n  </FlexLayout>\n);",
+          "template": [
+            "const Sizes = () => (\n  <FlexLayout gap=\"xl\">\n    <div>\n      <h4>Small</h4>\n      <Listbox items={createItems()} size=\"sm\" variant=\"bordered\" aria-label=\"Small\" />\n    </div>\n    <div>\n      <h4>Medium</h4>\n      <Listbox items={createItems()} size=\"md\" variant=\"bordered\" aria-label=\"Medium\" />\n    </div>\n    <div>\n      <h4>Large</h4>\n      <Listbox items={createItems()} size=\"lg\" variant=\"bordered\" aria-label=\"Large\" />\n    </div>\n  </FlexLayout>\n);"
+          ]
+        },
+        "components-listbox--grouped": {
+          "id": "components-listbox--grouped",
+          "name": "Grouped",
+          "snippet": "const Grouped = () => <Listbox\n  items={createGroupedItems()}\n  aria-label=\"Choose an item\"\n  variant=\"bordered\"\n/>;",
+          "template": [
+            "const Grouped = () => <Listbox",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items",
+                "aria-label",
+                "variant"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n  items={createGroupedItems()}\n  aria-label=\"Choose an item\"\n  variant=\"bordered\"\n/>;"
+          ]
+        },
+        "components-listbox--horizontal": {
+          "id": "components-listbox--horizontal",
+          "name": "Horizontal",
+          "snippet": "const Horizontal = () => <Listbox\n  aria-label=\"Choose a fruit\"\n  orientation=\"horizontal\"\n  variant=\"bordered\"\n  items={createItems()}\n/>;",
+          "template": [
+            "const Horizontal = () => <Listbox",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Choose a fruit\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "orientation",
+              "text": "\n  orientation=\"horizontal\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n  variant=\"bordered\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items",
+                "aria-label",
+                "orientation",
+                "variant"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n  items={createItems()}\n/>;"
+          ]
+        },
+        "components-listbox--horizontal-groups": {
+          "id": "components-listbox--horizontal-groups",
+          "name": "Horizontal Groups",
+          "snippet": "const HorizontalGroups = () => <Listbox\n  orientation=\"horizontal\"\n  variant=\"bordered\"\n  items={createGroupedItems()}\n  aria-label=\"Choose an item\"\n/>;",
+          "template": [
+            "const HorizontalGroups = () => <Listbox",
+            {
+              "kind": "attr",
+              "arg": "orientation",
+              "text": "\n  orientation=\"horizontal\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n  variant=\"bordered\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items",
+                "aria-label",
+                "orientation",
+                "variant"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n  items={createGroupedItems()}\n  aria-label=\"Choose an item\"\n/>;"
+          ]
+        },
+        "components-listbox--multi-select": {
+          "id": "components-listbox--multi-select",
+          "name": "Multi-select",
+          "snippet": "const MultiSelect = () => <Listbox\n  aria-label=\"Choose a fruit\"\n  items={createItems()}\n  multiselectable\n  defaultSelectedKeys={new Set(['apple', 'cherry'])}\n  variant=\"bordered\"\n/>;",
+          "template": [
+            "const MultiSelect = () => <Listbox",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n  aria-label=\"Choose a fruit\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items",
+                "multiselectable",
+                "defaultSelectedKeys",
+                "variant",
+                "aria-label"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n  items={createItems()}\n  multiselectable\n  defaultSelectedKeys={new Set(['apple', 'cherry'])}\n  variant=\"bordered\"\n/>;"
+          ]
+        },
+        "components-listbox--controlled": {
+          "id": "components-listbox--controlled",
+          "name": "Controlled",
+          "snippet": "const Controlled = () => <ControlledTemplate aria-label=\"Choose a fruit\" />;",
+          "template": [
+            "const Controlled = () => <ControlledTemplate",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Choose a fruit\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-listbox--with-disabled-option": {
+          "id": "components-listbox--with-disabled-option",
+          "name": "Disabled option",
+          "snippet": "const WithDisabledOption = () => {\n  const items: ListboxItemConfig[] = [\n    listboxOption({ name: 'apple', content: 'Apple' }),\n    listboxOption({ name: 'banana', content: 'Banana', disabled: true }),\n    listboxOption({ name: 'cherry', content: 'Cherry' }),\n  ];\n  return <Listbox\n    aria-label=\"Choose a fruit\"\n    items={items}\n    variant=\"bordered\"\n  />;\n};",
+          "template": [
+            "const WithDisabledOption = () => {\n  const items: ListboxItemConfig[] = [\n    listboxOption({ name: 'apple', content: 'Apple' }),\n    listboxOption({ name: 'banana', content: 'Banana', disabled: true }),\n    listboxOption({ name: 'cherry', content: 'Cherry' }),\n  ];\n  return <Listbox",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Choose a fruit\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items",
+                "variant",
+                "aria-label"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n    items={items}\n    variant=\"bordered\"\n  />;\n};"
+          ]
+        },
+        "components-listbox--long-option-labels": {
+          "id": "components-listbox--long-option-labels",
+          "name": "Long option labels (text truncation)",
+          "snippet": "const LongOptionLabels = () => {\n  const items: ListboxItemConfig[] = [\n    listboxOption({ name: 'short', content: 'Short' }),\n    listboxOption({ name: 'medium', content: 'A moderately long option label' }),\n    listboxOption({\n      name: 'long',\n      content: 'An extremely long option label that demonstrates ellipsis truncation within the list',\n    }),\n    listboxOption({ name: 'normal', content: 'Normal option' }),\n  ];\n  return (\n    <div style={{ width: 240 }}>\n      <Listbox aria-label=\"Choose a fruit\" items={items} variant=\"bordered\" />\n    </div>\n  );\n};",
+          "template": [
+            "const LongOptionLabels = () => {\n  const items: ListboxItemConfig[] = [\n    listboxOption({ name: 'short', content: 'Short' }),\n    listboxOption({ name: 'medium', content: 'A moderately long option label' }),\n    listboxOption({\n      name: 'long',\n      content: 'An extremely long option label that demonstrates ellipsis truncation within the list',\n    }),\n    listboxOption({ name: 'normal', content: 'Normal option' }),\n  ];\n  return (\n    <div style={{ width: 240 }}>\n      <Listbox",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Choose a fruit\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items",
+                "variant",
+                "aria-label"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " items={items} variant=\"bordered\" />\n    </div>\n  );\n};"
+          ]
+        },
+        "components-listbox--multiword-typeahead": {
+          "id": "components-listbox--multiword-typeahead",
+          "name": "Multiword typeahead",
+          "snippet": "const MultiwordTypeahead = () => <Listbox\n  aria-label=\"Cities\"\n  variant=\"bordered\"\n  items={[\n    listboxOption({ name: 'amsterdam', content: 'Amsterdam' }),\n    listboxOption({ name: 'orleans', content: 'New Orleans' }),\n    listboxOption({ name: 'york', content: 'New York' }),\n  ]}\n  multiselectable\n  selectionFollowsFocus={false}\n  defaultSelectedKeys={new Set(['amsterdam'])}\n/>;",
+          "template": [
+            "const MultiwordTypeahead = () => <Listbox",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "variant",
+                "items",
+                "multiselectable",
+                "selectionFollowsFocus",
+                "defaultSelectedKeys"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n  aria-label=\"Cities\"\n  variant=\"bordered\"\n  items={[\n    listboxOption({ name: 'amsterdam', content: 'Amsterdam' }),\n    listboxOption({ name: 'orleans', content: 'New Orleans' }),\n    listboxOption({ name: 'york', content: 'New York' }),\n  ]}\n  multiselectable\n  selectionFollowsFocus={false}\n  defaultSelectedKeys={new Set(['amsterdam'])}\n/>;"
+          ]
+        },
+        "components-listbox--light-mode": {
+          "id": "components-listbox--light-mode",
+          "name": "Light Mode",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected render to be an arrow function or function expression\nsrc/components/Listbox/stories/Listbox.stories.tsx: (213:10)\n> 213 |   render: Default.render,\n      |           ^"
+          }
+        },
+        "components-listbox--dark-mode": {
+          "id": "components-listbox--dark-mode",
+          "name": "Dark Mode",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected render to be an arrow function or function expression\nsrc/components/Listbox/stories/Listbox.stories.tsx: (228:10)\n> 228 |   render: Default.render,\n      |           ^"
+          }
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

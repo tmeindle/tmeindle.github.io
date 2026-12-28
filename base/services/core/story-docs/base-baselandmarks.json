@@ -1,0 +1,29 @@
+{
+  "components": {
+    "base-baselandmarks": {
+      "id": "base-baselandmarks",
+      "name": "BaseMain",
+      "path": "./src/landmarks/stories/BaseLandmarks.stories.tsx",
+      "import": "import {\n  BaseBanner,\n  BaseComplementary,\n  BaseContentInfo,\n  BaseForm,\n  BaseMain,\n  BaseNavigation,\n  BaseRegion,\n  BaseSearch,\n  BaseSkipLink,\n} from 'ui-base';",
+      "stories": {
+        "base-baselandmarks--page-layout": {
+          "id": "base-baselandmarks--page-layout",
+          "name": "Page Layout",
+          "snippet": "const PageLayout = () => (\n  <div style={{ border: '1px solid #d1d5db', borderRadius: 8, overflow: 'hidden' }}>\n    <BaseSkipLink />\n    <BaseBanner\n      label=\"Site header\"\n      style={{ padding: 12, background: '#f3f4f6', color: '#111827', colorScheme: 'light' }}\n    >\n      <strong>BaseBanner</strong>\n    </BaseBanner>\n    <BaseNavigation label=\"Primary navigation\" style={{ padding: 12, borderBottom: '1px solid #e5e7eb' }}>\n      <a href=\"#main-content\" style={{ marginRight: 12 }}>\n        Home\n      </a>\n      <a href=\"#search-docs\" style={{ marginRight: 12 }}>\n        Docs\n      </a>\n      <a href=\"#support\">Support</a>\n    </BaseNavigation>\n    <div style={{ display: 'flex', flexWrap: 'wrap' }}>\n      <BaseMain\n        id=\"main-content\"\n        label=\"Main content\"\n        style={{ flex: '1 1 280px', padding: 12, minWidth: 0, overflowWrap: 'anywhere' }}\n      >\n        <h2 style={{ marginTop: 0 }}>BaseMain</h2>\n        <BaseRegion label=\"Announcements\" style={{ border: '1px solid #e5e7eb', padding: 10, borderRadius: 6 }}>\n          <p style={{ margin: 0 }}>BaseRegion landmark content.</p>\n        </BaseRegion>\n        <ContactExample />\n      </BaseMain>\n      <BaseComplementary\n        label=\"Sidebar\"\n        style={{\n          boxSizing: 'border-box',\n          flex: '0 1 280px',\n          minWidth: 0,\n          padding: 12,\n          borderLeft: '1px solid #e5e7eb',\n        }}\n      >\n        <SearchExample label=\"Search docs\" />\n      </BaseComplementary>\n    </div>\n    <BaseContentInfo label=\"Footer\" style={{ padding: 12, borderTop: '1px solid #e5e7eb' }}>\n      <span id=\"support\" tabIndex={-1}>\n        Support is available on weekdays.\n      </span>\n    </BaseContentInfo>\n  </div>\n);",
+          "template": [
+            "const PageLayout = () => (\n  <div style={{ border: '1px solid #d1d5db', borderRadius: 8, overflow: 'hidden' }}>\n    <BaseSkipLink />\n    <BaseBanner\n      label=\"Site header\"\n      style={{ padding: 12, background: '#f3f4f6', color: '#111827', colorScheme: 'light' }}\n    >\n      <strong>BaseBanner</strong>\n    </BaseBanner>\n    <BaseNavigation label=\"Primary navigation\" style={{ padding: 12, borderBottom: '1px solid #e5e7eb' }}>\n      <a href=\"#main-content\" style={{ marginRight: 12 }}>\n        Home\n      </a>\n      <a href=\"#search-docs\" style={{ marginRight: 12 }}>\n        Docs\n      </a>\n      <a href=\"#support\">Support</a>\n    </BaseNavigation>\n    <div style={{ display: 'flex', flexWrap: 'wrap' }}>\n      <BaseMain\n        id=\"main-content\"\n        label=\"Main content\"\n        style={{ flex: '1 1 280px', padding: 12, minWidth: 0, overflowWrap: 'anywhere' }}\n      >\n        <h2 style={{ marginTop: 0 }}>BaseMain</h2>\n        <BaseRegion label=\"Announcements\" style={{ border: '1px solid #e5e7eb', padding: 10, borderRadius: 6 }}>\n          <p style={{ margin: 0 }}>BaseRegion landmark content.</p>\n        </BaseRegion>\n        <ContactExample />\n      </BaseMain>\n      <BaseComplementary\n        label=\"Sidebar\"\n        style={{\n          boxSizing: 'border-box',\n          flex: '0 1 280px',\n          minWidth: 0,\n          padding: 12,\n          borderLeft: '1px solid #e5e7eb',\n        }}\n      >\n        <SearchExample label=\"Search docs\" />\n      </BaseComplementary>\n    </div>\n    <BaseContentInfo label=\"Footer\" style={{ padding: 12, borderTop: '1px solid #e5e7eb' }}>\n      <span id=\"support\" tabIndex={-1}>\n        Support is available on weekdays.\n      </span>\n    </BaseContentInfo>\n  </div>\n);"
+          ]
+        },
+        "base-baselandmarks--search-only": {
+          "id": "base-baselandmarks--search-only",
+          "name": "BaseSearch only",
+          "snippet": "const SearchOnly = () => <SearchExample label=\"Search site\" />;",
+          "template": [
+            "const SearchOnly = () => <SearchExample label=\"Search site\" />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

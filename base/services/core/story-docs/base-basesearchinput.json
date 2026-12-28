@@ -1,0 +1,173 @@
+{
+  "components": {
+    "base-basesearchinput": {
+      "id": "base-basesearchinput",
+      "name": "BaseSearchInput",
+      "path": "./src/components/BaseSearchInput/stories/BaseSearchInput.stories.tsx",
+      "import": "import { BaseFormField, BaseSearchInput } from 'ui-base';",
+      "stories": {
+        "base-basesearchinput--default": {
+          "id": "base-basesearchinput--default",
+          "name": "Default",
+          "snippet": "const Default = () => <SearchField name=\"query\" fieldTitle=\"Search catalog\" />;",
+          "template": [
+            "const Default = () => <SearchField",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"query\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "fieldTitle",
+                "name"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " fieldTitle=\"Search catalog\" />;"
+          ]
+        },
+        "base-basesearchinput--with-value": {
+          "id": "base-basesearchinput--with-value",
+          "name": "With Value",
+          "snippet": "const WithValue = () => <SearchField\n  name=\"query\"\n  defaultValue=\"Native search\"\n  fieldTitle=\"Search product descriptions\"\n/>;",
+          "template": [
+            "const WithValue = () => <SearchField",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n  name=\"query\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n  defaultValue=\"Native search\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "fieldTitle",
+                "name",
+                "defaultValue"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n  fieldTitle=\"Search product descriptions\"\n/>;"
+          ]
+        },
+        "base-basesearchinput--with-error": {
+          "id": "base-basesearchinput--with-error",
+          "name": "With Error",
+          "snippet": "const WithError = () => <SearchField\n  name=\"query\"\n  defaultValue=\"???\"\n  aria-invalid\n  fieldTitle=\"Search by product name\"\n  errorMessage=\"Use a product name.\"\n/>;",
+          "template": [
+            "const WithError = () => <SearchField",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n  name=\"query\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n  defaultValue=\"???\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-invalid",
+              "text": "\n  aria-invalid",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "fieldTitle",
+                "errorMessage",
+                "name",
+                "defaultValue",
+                "aria-invalid"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n  fieldTitle=\"Search by product name\"\n  errorMessage=\"Use a product name.\"\n/>;"
+          ]
+        },
+        "base-basesearchinput--in-search-region": {
+          "id": "base-basesearchinput--in-search-region",
+          "name": "In Search Region",
+          "snippet": "const InSearchRegion = () => <SearchField\n  name=\"query\"\n  fieldTitle=\"Filter catalog\"\n  regionName=\"Catalog filters\"\n/>;",
+          "template": [
+            "const InSearchRegion = () => <SearchField",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n  name=\"query\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "fieldTitle",
+                "regionName",
+                "name"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n  fieldTitle=\"Filter catalog\"\n  regionName=\"Catalog filters\"\n/>;"
+          ]
+        },
+        "base-basesearchinput--controlled": {
+          "id": "base-basesearchinput--controlled",
+          "name": "Controlled",
+          "snippet": "const Controlled = () => <ControlledSearch name=\"query\" />;",
+          "template": [
+            "const Controlled = () => <ControlledSearch",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"query\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "base-basesearchinput--native-ref-edit": {
+          "id": "base-basesearchinput--native-ref-edit",
+          "name": "Native Ref Edit",
+          "snippet": "const NativeRefEdit = () => <NativeSearchEditExample />;",
+          "template": [
+            "const NativeRefEdit = () => <NativeSearchEditExample />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

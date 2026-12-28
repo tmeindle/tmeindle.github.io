@@ -1,0 +1,64 @@
+{
+  "components": {
+    "base-basetaggroup": {
+      "id": "base-basetaggroup",
+      "name": "BaseTagGroup",
+      "path": "./src/components/BaseTagGroup/stories/BaseTagGroup.stories.tsx",
+      "import": "import { BaseTag, BaseTagGroup } from 'ui-base';",
+      "stories": {
+        "base-basetaggroup--default": {
+          "id": "base-basetaggroup--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <BaseTagGroup aria-label=\"Categories\">\n    <BaseTag>Frontend</BaseTag>\n    <BaseTag>Backend</BaseTag>\n    <BaseTag>Design</BaseTag>\n  </BaseTagGroup>\n);",
+          "template": [
+            "const Default = () => (\n  <BaseTagGroup aria-label=\"Categories\">\n    <BaseTag>Frontend</BaseTag>\n    <BaseTag>Backend</BaseTag>\n    <BaseTag>Design</BaseTag>\n  </BaseTagGroup>\n);"
+          ],
+          "description": "Static category labels use group semantics and do not add a Tab stop."
+        },
+        "base-basetaggroup--removable": {
+          "id": "base-basetaggroup--removable",
+          "name": "Removable",
+          "snippet": "const Removable = () => <RemovableTemplate />;",
+          "template": [
+            "const Removable = () => <RemovableTemplate />;"
+          ]
+        },
+        "base-basetaggroup--single-select": {
+          "id": "base-basetaggroup--single-select",
+          "name": "Single Select",
+          "snippet": "const SingleSelect = () => <SingleSelectTemplate />;",
+          "template": [
+            "const SingleSelect = () => <SingleSelectTemplate />;"
+          ]
+        },
+        "base-basetaggroup--multi-select": {
+          "id": "base-basetaggroup--multi-select",
+          "name": "Multi Select",
+          "snippet": "const MultiSelect = () => <MultiSelectTemplate />;",
+          "template": [
+            "const MultiSelect = () => <MultiSelectTemplate />;"
+          ]
+        },
+        "base-basetaggroup--filtered": {
+          "id": "base-basetaggroup--filtered",
+          "name": "Filtered",
+          "snippet": "const Filtered = () => <FilteredTags />;",
+          "template": [
+            "const Filtered = () => <FilteredTags />;"
+          ],
+          "description": "Filtering out every choice keeps the named group and its selection."
+        },
+        "base-basetaggroup--uncontrolled-single-select": {
+          "id": "base-basetaggroup--uncontrolled-single-select",
+          "name": "Uncontrolled Single Select",
+          "snippet": "const UncontrolledSingleSelect = () => (\n  <BaseTagGroup aria-label=\"Status\" selectionMode=\"single\" defaultSelectedKeys={new Set(['active'])}>\n    <BaseTag value=\"active\">Active</BaseTag>\n    <BaseTag value=\"inactive\">Inactive</BaseTag>\n    <BaseTag value=\"archived\">Archived</BaseTag>\n  </BaseTagGroup>\n);",
+          "template": [
+            "const UncontrolledSingleSelect = () => (\n  <BaseTagGroup aria-label=\"Status\" selectionMode=\"single\" defaultSelectedKeys={new Set(['active'])}>\n    <BaseTag value=\"active\">Active</BaseTag>\n    <BaseTag value=\"inactive\">Inactive</BaseTag>\n    <BaseTag value=\"archived\">Archived</BaseTag>\n  </BaseTagGroup>\n);"
+          ],
+          "description": "Uncontrolled single-select with a default selection."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

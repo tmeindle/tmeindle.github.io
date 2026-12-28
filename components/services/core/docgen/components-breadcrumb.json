@@ -1,0 +1,312 @@
+{
+  "components": {
+    "components-breadcrumb": {
+      "id": "components-breadcrumb",
+      "path": "./src/components/Breadcrumb/stories/Breadcrumb.stories.tsx",
+      "name": "Breadcrumb",
+      "description": "Styled breadcrumb component.\n\nWraps `BaseBreadcrumb` with size styles and a chevron separator.",
+      "jsDocTags": {
+        "example": [
+          "```tsx\n<Breadcrumb items={[\n  { name: 'home', label: () => 'Home', href: '/' },\n  { name: 'products', label: () => 'Products', href: '/products' },\n  { name: 'widget', label: () => 'Widget', href: '/products/widget' },\n]} />\n```"
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "Breadcrumb",
+        "exportName": "Breadcrumb",
+        "filePath": "src/components/Breadcrumb/Breadcrumb.tsx",
+        "props": {
+          "separator": {
+            "name": "separator",
+            "required": false,
+            "type": {
+              "name": "() => ReactNode"
+            },
+            "description": "Decorative separator between items.",
+            "defaultValue": {
+              "value": "() => <ChevronSeparator />"
+            },
+            "parent": {
+              "name": "BreadcrumbProps",
+              "fileName": "src/components/Breadcrumb/Breadcrumb.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BreadcrumbProps",
+                "fileName": "src/components/Breadcrumb/Breadcrumb.tsx"
+              }
+            ]
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"sm\" | \"md\" | \"lg\"",
+              "value": [
+                {
+                  "value": "\"sm\""
+                },
+                {
+                  "value": "\"md\""
+                },
+                {
+                  "value": "\"lg\""
+                }
+              ]
+            },
+            "description": "Size — controls font-size and spacing.",
+            "defaultValue": {
+              "value": "'md'"
+            },
+            "parent": {
+              "name": "BreadcrumbProps",
+              "fileName": "src/components/Breadcrumb/Breadcrumb.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BreadcrumbProps",
+                "fileName": "src/components/Breadcrumb/Breadcrumb.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS class applied to the root wrapper.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BreadcrumbProps",
+              "fileName": "src/components/Breadcrumb/Breadcrumb.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BreadcrumbProps",
+                "fileName": "src/components/Breadcrumb/Breadcrumb.tsx"
+              }
+            ]
+          },
+          "items": {
+            "name": "items",
+            "required": true,
+            "type": {
+              "name": "BreadcrumbItemConfig[]",
+              "element": {
+                "name": "BreadcrumbItemConfig"
+              }
+            },
+            "description": "Breadcrumb item configurations.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseBreadcrumbProps",
+              "fileName": "../ui-base/src/components/BaseBreadcrumb/BaseBreadcrumb.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseBreadcrumbProps",
+                "fileName": "../ui-base/src/components/BaseBreadcrumb/BaseBreadcrumb.tsx"
+              }
+            ]
+          },
+          "aria-label": {
+            "name": "aria-label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Accessible label for the navigation landmark.",
+            "defaultValue": {
+              "value": "'Breadcrumb'"
+            },
+            "parent": {
+              "name": "BaseBreadcrumbProps",
+              "fileName": "../ui-base/src/components/BaseBreadcrumb/BaseBreadcrumb.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseBreadcrumbProps",
+                "fileName": "../ui-base/src/components/BaseBreadcrumb/BaseBreadcrumb.tsx"
+              }
+            ]
+          },
+          "linkComponent": {
+            "name": "linkComponent",
+            "required": false,
+            "type": {
+              "name": "ComponentType<BreadcrumbLinkProps> | undefined"
+            },
+            "description": "Custom link renderer. It receives `href`, `children`, `className`, and `aria-current`.\nRouter components that require `to` need an adapter that maps `href` to `to` and\nforwards `children`, `className`, and `aria-current` to the router's real link.",
+            "defaultValue": {
+              "value": "native `<a>` element"
+            },
+            "parent": {
+              "name": "BaseBreadcrumbProps",
+              "fileName": "../ui-base/src/components/BaseBreadcrumb/BaseBreadcrumb.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseBreadcrumbProps",
+                "fileName": "../ui-base/src/components/BaseBreadcrumb/BaseBreadcrumb.tsx"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLElement> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../ui-base/src/utilities/forwardRef/index.ts"
+              }
+            ]
+          },
+          "key": {
+            "name": "key",
+            "required": false,
+            "type": {
+              "name": "Key | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Attributes",
+              "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Attributes",
+                "fileName": "../../common/temp/node_modules/.pnpm/@types+react@18.3.33/node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "separator": {
+          "name": "separator",
+          "description": "Decorative separator between items.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "() => ReactNode"
+            },
+            "defaultValue": {
+              "summary": "() => <ChevronSeparator />"
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "Size — controls font-size and spacing.",
+          "type": {
+            "required": false,
+            "raw": "\"sm\" | \"md\" | \"lg\"",
+            "name": "enum",
+            "value": [
+              "sm",
+              "md",
+              "lg"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"sm\" | \"md\" | \"lg\""
+            },
+            "defaultValue": {
+              "summary": "'md'"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "CSS class applied to the root wrapper.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "items": {
+          "name": "items",
+          "description": "Breadcrumb item configurations.",
+          "type": {
+            "required": true,
+            "raw": "BreadcrumbItemConfig[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "BreadcrumbItemConfig"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "BreadcrumbItemConfig[]"
+            }
+          }
+        },
+        "aria-label": {
+          "name": "aria-label",
+          "description": "Accessible label for the navigation landmark.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'Breadcrumb'"
+            }
+          }
+        },
+        "linkComponent": {
+          "name": "linkComponent",
+          "description": "Custom link renderer. It receives `href`, `children`, `className`, and `aria-current`.\nRouter components that require `to` need an adapter that maps `href` to `to` and\nforwards `children`, `className`, and `aria-current` to the router's real link.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ComponentType<BreadcrumbLinkProps> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "ComponentType<BreadcrumbLinkProps> | undefined"
+            },
+            "defaultValue": {
+              "summary": "native `<a>` element"
+            }
+          }
+        },
+        "ref": {
+          "name": "ref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLElement> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

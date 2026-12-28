@@ -1,0 +1,344 @@
+{
+  "components": {
+    "components-tag": {
+      "id": "components-tag",
+      "name": "Tag",
+      "path": "./src/components/Tag/stories/Tag.stories.tsx",
+      "import": "import { Button, ExampleMatrix, RemovableTagDemo, Tag } from 'ui-components';",
+      "stories": {
+        "components-tag--showcase": {
+          "id": "components-tag--showcase",
+          "name": "Variants and sizes",
+          "snippet": "const Showcase = () => (\n  <ExampleMatrix\n    label=\"Tag comparison\"\n    rowHeading=\"Variant\"\n    rows={['default', 'info', 'success', 'warning', 'danger'] as const}\n    columns={sizes}\n    cell={(variant, size) => (\n      <Tag variant={variant} size={size}>\n        {\n          { default: 'Design', info: 'Research', success: 'Approved', warning: 'Needs review', danger: 'Blocked' }[\n            variant\n          ]\n        }\n      </Tag>\n    )}\n  />\n);",
+          "template": [
+            "const Showcase = () => (\n  <ExampleMatrix\n    label=\"Tag comparison\"\n    rowHeading=\"Variant\"\n    rows={['default', 'info', 'success', 'warning', 'danger'] as const}\n    columns={sizes}\n    cell={(variant, size) => (\n      <Tag variant={variant} size={size}>\n        {\n          { default: 'Design', info: 'Research', success: 'Approved', warning: 'Needs review', danger: 'Blocked' }[\n            variant\n          ]\n        }\n      </Tag>\n    )}\n  />\n);"
+          ]
+        },
+        "components-tag--default": {
+          "id": "components-tag--default",
+          "name": "Default",
+          "snippet": "const Default = () => <Tag variant=\"default\">Default</Tag>;",
+          "template": [
+            "const Default = () => <Tag",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"default\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Default"
+            },
+            "</Tag>;"
+          ]
+        },
+        "components-tag--info": {
+          "id": "components-tag--info",
+          "name": "Info",
+          "snippet": "const Info = () => <Tag variant=\"info\">Info</Tag>;",
+          "template": [
+            "const Info = () => <Tag",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"info\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Info"
+            },
+            "</Tag>;"
+          ]
+        },
+        "components-tag--success": {
+          "id": "components-tag--success",
+          "name": "Success",
+          "snippet": "const Success = () => <Tag variant=\"success\">Complete</Tag>;",
+          "template": [
+            "const Success = () => <Tag",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"success\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Complete"
+            },
+            "</Tag>;"
+          ]
+        },
+        "components-tag--warning": {
+          "id": "components-tag--warning",
+          "name": "Warning",
+          "snippet": "const Warning = () => <Tag variant=\"warning\">Pending</Tag>;",
+          "template": [
+            "const Warning = () => <Tag",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"warning\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Pending"
+            },
+            "</Tag>;"
+          ]
+        },
+        "components-tag--danger": {
+          "id": "components-tag--danger",
+          "name": "Danger",
+          "snippet": "const Danger = () => <Tag variant=\"danger\">Urgent</Tag>;",
+          "template": [
+            "const Danger = () => <Tag",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"danger\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Urgent"
+            },
+            "</Tag>;"
+          ]
+        },
+        "components-tag--small": {
+          "id": "components-tag--small",
+          "name": "Small",
+          "snippet": "const Small = () => <Tag size=\"sm\">Small</Tag>;",
+          "template": [
+            "const Small = () => <Tag",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"sm\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "size",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Small"
+            },
+            "</Tag>;"
+          ]
+        },
+        "components-tag--medium": {
+          "id": "components-tag--medium",
+          "name": "Medium",
+          "snippet": "const Medium = () => <Tag size=\"md\">Medium</Tag>;",
+          "template": [
+            "const Medium = () => <Tag",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"md\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "size",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Medium"
+            },
+            "</Tag>;"
+          ]
+        },
+        "components-tag--large": {
+          "id": "components-tag--large",
+          "name": "Large",
+          "snippet": "const Large = () => <Tag size=\"lg\">Large</Tag>;",
+          "template": [
+            "const Large = () => <Tag",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"lg\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "size",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Large"
+            },
+            "</Tag>;"
+          ]
+        },
+        "components-tag--removable": {
+          "id": "components-tag--removable",
+          "name": "Removable",
+          "snippet": "const Removable = (args) => (\n  <RemovableTagDemo\n    renderTag={(remove) => (\n      <Tag\n        {...args}\n        onSelect={undefined}\n        selectionRole={undefined}\n        onRemove={remove}\n        removeLabel={args.removeLabel ?? 'Remove tag'}\n      />\n    )}\n    renderRestore={(restore) => <Button onClick={restore}>Restore tag</Button>}\n  />\n);",
+          "template": [
+            "const Removable = (args) => (\n  <RemovableTagDemo\n    renderTag={(remove) => (\n      <Tag\n        {...args}\n        onSelect={undefined}\n        selectionRole={undefined}\n        onRemove={remove}\n        removeLabel={args.removeLabel ?? 'Remove tag'}\n      />\n    )}\n    renderRestore={(restore) => <Button onClick={restore}>Restore tag</Button>}\n  />\n);"
+          ],
+          "description": "Tag with a dismiss button. The remove button has its own accessible label."
+        },
+        "components-tag--removable-danger": {
+          "id": "components-tag--removable-danger",
+          "name": "Removable (danger)",
+          "snippet": "const RemovableDanger = (args) => (\n  <RemovableTagDemo\n    renderTag={(remove) => (\n      <Tag\n        {...args}\n        onSelect={undefined}\n        selectionRole={undefined}\n        onRemove={remove}\n        removeLabel={args.removeLabel ?? 'Remove tag'}\n      />\n    )}\n    renderRestore={(restore) => <Button onClick={restore}>Restore tag</Button>}\n  />\n);",
+          "template": [
+            "const RemovableDanger = (args) => (\n  <RemovableTagDemo\n    renderTag={(remove) => (\n      <Tag\n        {...args}\n        onSelect={undefined}\n        selectionRole={undefined}\n        onRemove={remove}\n        removeLabel={args.removeLabel ?? 'Remove tag'}\n      />\n    )}\n    renderRestore={(restore) => <Button onClick={restore}>Restore tag</Button>}\n  />\n);"
+          ]
+        },
+        "components-tag--light-mode": {
+          "id": "components-tag--light-mode",
+          "name": "Light Mode",
+          "snippet": "const LightMode = () => <Tag>Tag</Tag>;",
+          "template": [
+            "const LightMode = () => <Tag",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Tag"
+            },
+            "</Tag>;"
+          ]
+        },
+        "components-tag--dark-mode": {
+          "id": "components-tag--dark-mode",
+          "name": "Dark Mode",
+          "snippet": "const DarkMode = () => <Tag>Tag</Tag>;",
+          "template": [
+            "const DarkMode = () => <Tag",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Tag"
+            },
+            "</Tag>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

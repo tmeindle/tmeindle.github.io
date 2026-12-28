@@ -1,0 +1,93 @@
+{
+  "components": {
+    "components-grid-strategies": {
+      "id": "components-grid-strategies",
+      "name": "Grid",
+      "path": "./src/components/Grid/stories/Grid.strategies.stories.tsx",
+      "import": "import { Grid, GridStrategyDemo } from 'ui-components';",
+      "stories": {
+        "components-grid-strategies--default": {
+          "id": "components-grid-strategies--default",
+          "name": "Keyboard and mouse",
+          "snippet": "const Default = () => <GridStrategyDemo component={Grid} controls={styledGridControls} mode=\"default\" />;",
+          "template": [
+            "const Default = () => <GridStrategyDemo component={Grid} controls={styledGridControls} mode=\"default\" />;"
+          ]
+        },
+        "components-grid-strategies--row-selection": {
+          "id": "components-grid-strategies--row-selection",
+          "name": "Row Selection",
+          "snippet": "const RowSelection = () => <GridStrategyDemo component={Grid} controls={styledGridControls} mode=\"row\" />;",
+          "template": [
+            "const RowSelection = () => <GridStrategyDemo component={Grid} controls={styledGridControls} mode=\"row\" />;"
+          ]
+        },
+        "components-grid-strategies--cell-selection": {
+          "id": "components-grid-strategies--cell-selection",
+          "name": "Cell Selection",
+          "snippet": "const CellSelection = () => <GridStrategyDemo component={Grid} controls={styledGridControls} mode=\"cell\" />;",
+          "template": [
+            "const CellSelection = () => <GridStrategyDemo component={Grid} controls={styledGridControls} mode=\"cell\" />;"
+          ]
+        },
+        "components-grid-strategies--cell-range-selection": {
+          "id": "components-grid-strategies--cell-range-selection",
+          "name": "Rectangular cell selection",
+          "snippet": "const CellRangeSelection = () => <GridStrategyDemo component={Grid} controls={styledGridControls} mode=\"range\" />;",
+          "template": [
+            "const CellRangeSelection = () => <GridStrategyDemo component={Grid} controls={styledGridControls} mode=\"range\" />;"
+          ]
+        },
+        "components-grid-strategies--keyboard-only": {
+          "id": "components-grid-strategies--keyboard-only",
+          "name": "Keyboard Only",
+          "snippet": "const KeyboardOnly = () => <GridStrategyDemo component={Grid} controls={styledGridControls} mode=\"keyboard\" />;",
+          "template": [
+            "const KeyboardOnly = () => <GridStrategyDemo component={Grid} controls={styledGridControls} mode=\"keyboard\" />;"
+          ]
+        },
+        "components-grid-strategies--mouse-only": {
+          "id": "components-grid-strategies--mouse-only",
+          "name": "Mouse Only",
+          "snippet": "const MouseOnly = () => <GridStrategyDemo component={Grid} controls={styledGridControls} mode=\"mouse\" />;",
+          "template": [
+            "const MouseOnly = () => <GridStrategyDemo component={Grid} controls={styledGridControls} mode=\"mouse\" />;"
+          ]
+        },
+        "components-grid-strategies--single-row-keyboard": {
+          "id": "components-grid-strategies--single-row-keyboard",
+          "name": "Single-row keyboard selection",
+          "snippet": "const SingleRowKeyboard = () => <GridStrategyDemo component={Grid} controls={styledGridControls} mode=\"single\" />;",
+          "template": [
+            "const SingleRowKeyboard = () => <GridStrategyDemo component={Grid} controls={styledGridControls} mode=\"single\" />;"
+          ]
+        },
+        "components-grid-strategies--wrap-navigation": {
+          "id": "components-grid-strategies--wrap-navigation",
+          "name": "Wrapping navigation",
+          "snippet": "const WrapNavigation = () => <GridStrategyDemo component={Grid} controls={styledGridControls} mode=\"wrap\" />;",
+          "template": [
+            "const WrapNavigation = () => <GridStrategyDemo component={Grid} controls={styledGridControls} mode=\"wrap\" />;"
+          ]
+        },
+        "components-grid-strategies--hover-highlight": {
+          "id": "components-grid-strategies--hover-highlight",
+          "name": "Hover highlighting",
+          "snippet": "const HoverHighlight = () => <GridStrategyDemo component={Grid} controls={styledGridControls} mode=\"hover\" />;",
+          "template": [
+            "const HoverHighlight = () => <GridStrategyDemo component={Grid} controls={styledGridControls} mode=\"hover\" />;"
+          ]
+        },
+        "components-grid-strategies--custom-composition": {
+          "id": "components-grid-strategies--custom-composition",
+          "name": "Custom composition with Escape",
+          "snippet": "const CustomComposition = () => <GridStrategyDemo component={Grid} controls={styledGridControls} mode=\"custom\" />;",
+          "template": [
+            "const CustomComposition = () => <GridStrategyDemo component={Grid} controls={styledGridControls} mode=\"custom\" />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,340 @@
+{
+  "components": {
+    "base-basetext": {
+      "id": "base-basetext",
+      "path": "./src/components/BaseText/stories/BaseText.stories.tsx",
+      "name": "BaseText",
+      "description": "Unstyled text primitive.\n\nRenders a `<span>`, `<p>`, or `<div>` element depending on the `as` prop.\nAn explicit spacing and typography reset preserves native display and hidden state.\n\n### Usage\n- `as=\"span\"` (default) — inline text fragment inside a sentence or label.\n- `as=\"p\"` — block paragraph; use for standalone prose content.\n- `as=\"div\"` — generic block container when paragraph semantics are incorrect.\n\n### Inline element styling\nThis component does not style inline children (`<strong>`, `<em>`, `<code>`).\nUse the `Text` styled component, which provides scoped CSS rules for those\nelements via design tokens.",
+      "jsDocTags": {
+        "see": [
+          "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/p"
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "BaseText",
+        "exportName": "BaseText",
+        "filePath": "src/components/BaseText/BaseText.tsx",
+        "props": {
+          "as": {
+            "name": "as",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"span\" | \"p\" | \"div\"",
+              "value": [
+                {
+                  "value": "\"span\""
+                },
+                {
+                  "value": "\"p\""
+                },
+                {
+                  "value": "\"div\""
+                }
+              ]
+            },
+            "description": "HTML element to render. Use `'span'` for inline text, `'p'` for paragraphs.",
+            "defaultValue": {
+              "value": "'span'"
+            },
+            "parent": {
+              "name": "BaseTextProps",
+              "fileName": "src/components/BaseText/BaseText.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTextProps",
+                "fileName": "src/components/BaseText/BaseText.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Text content. May include inline elements such as `<strong>`, `<em>`, or `<code>`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTextProps",
+              "fileName": "src/components/BaseText/BaseText.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTextProps",
+                "fileName": "src/components/BaseText/BaseText.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS class applied to the element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTextProps",
+              "fileName": "src/components/BaseText/BaseText.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTextProps",
+                "fileName": "src/components/BaseText/BaseText.tsx"
+              }
+            ]
+          },
+          "id": {
+            "name": "id",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "HTML `id` attribute.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTextProps",
+              "fileName": "src/components/BaseText/BaseText.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTextProps",
+                "fileName": "src/components/BaseText/BaseText.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "Inline styles applied to the element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTextProps",
+              "fileName": "src/components/BaseText/BaseText.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTextProps",
+                "fileName": "src/components/BaseText/BaseText.tsx"
+              }
+            ]
+          },
+          "aria-label": {
+            "name": "aria-label",
+            "required": false,
+            "type": {
+              "name": "undefined"
+            },
+            "description": "Text elements cannot have accessible names. Put text alternatives in\nchildren (visible or visually hidden), or label a semantic parent instead.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTextProps",
+              "fileName": "src/components/BaseText/BaseText.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTextProps",
+                "fileName": "src/components/BaseText/BaseText.tsx"
+              }
+            ]
+          },
+          "aria-labelledby": {
+            "name": "aria-labelledby",
+            "required": false,
+            "type": {
+              "name": "undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTextProps",
+              "fileName": "src/components/BaseText/BaseText.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTextProps",
+                "fileName": "src/components/BaseText/BaseText.tsx"
+              }
+            ]
+          },
+          "aria-describedby": {
+            "name": "aria-describedby",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "ID of an element that provides a supplementary description.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTextProps",
+              "fileName": "src/components/BaseText/BaseText.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseTextProps",
+                "fileName": "src/components/BaseText/BaseText.tsx"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "TextRefCallback | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TextComponent",
+              "fileName": "src/components/BaseText/BaseText.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/BaseText/BaseText.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "as": {
+          "name": "as",
+          "description": "HTML element to render. Use `'span'` for inline text, `'p'` for paragraphs.",
+          "type": {
+            "required": false,
+            "raw": "\"span\" | \"p\" | \"div\"",
+            "name": "enum",
+            "value": [
+              "span",
+              "p",
+              "div"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"span\" | \"p\" | \"div\""
+            },
+            "defaultValue": {
+              "summary": "'span'"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "Text content. May include inline elements such as `<strong>`, `<em>`, or `<code>`.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "CSS class applied to the element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "id": {
+          "name": "id",
+          "description": "HTML `id` attribute.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "Inline styles applied to the element.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "aria-label": {
+          "name": "aria-label",
+          "description": "Text elements cannot have accessible names. Put text alternatives in\nchildren (visible or visually hidden), or label a semantic parent instead.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "undefined"
+            }
+          }
+        },
+        "aria-labelledby": {
+          "name": "aria-labelledby",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "undefined"
+            }
+          }
+        },
+        "aria-describedby": {
+          "name": "aria-describedby",
+          "description": "ID of an element that provides a supplementary description.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "ref": {
+          "name": "ref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "TextRefCallback | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "TextRefCallback | null | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

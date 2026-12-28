@@ -1,0 +1,222 @@
+{
+  "components": {
+    "components-drawer": {
+      "id": "components-drawer",
+      "name": "Drawer",
+      "path": "./src/components/Drawer/stories/Drawer.stories.tsx",
+      "import": "import { Button, Drawer, ExampleMatrix } from 'ui-components';",
+      "stories": {
+        "components-drawer--showcase": {
+          "id": "components-drawer--showcase",
+          "name": "Placements and sizes",
+          "snippet": "const Showcase = () => (\n  <ExampleMatrix\n    label=\"Drawer placement and size\"\n    rowHeading=\"Placement\"\n    rows={['left', 'right', 'top', 'bottom'] as const}\n    columns={['sm', 'md', 'lg', 'full'] as const}\n    cell={(placement, size) => (\n      <DrawerDemo\n        placement={placement}\n        size={size}\n        aria-label=\"Order details\"\n        triggerLabel={`${exampleLabel(placement)}, ${exampleLabel(size).toLowerCase()}`}\n      />\n    )}\n  />\n);",
+          "template": [
+            "const Showcase = () => (\n  <ExampleMatrix\n    label=\"Drawer placement and size\"\n    rowHeading=\"Placement\"\n    rows={['left', 'right', 'top', 'bottom'] as const}\n    columns={['sm', 'md', 'lg', 'full'] as const}\n    cell={(placement, size) => (\n      <DrawerDemo\n        placement={placement}\n        size={size}\n        aria-label=\"Order details\"\n        triggerLabel={`${exampleLabel(placement)}, ${exampleLabel(size).toLowerCase()}`}\n      />\n    )}\n  />\n);"
+          ]
+        },
+        "components-drawer--default": {
+          "id": "components-drawer--default",
+          "name": "Default",
+          "snippet": "const Default = () => <DrawerDemo />;",
+          "template": [
+            "const Default = () => <DrawerDemo",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-drawer--small": {
+          "id": "components-drawer--small",
+          "name": "Small",
+          "snippet": "const Small = () => <DrawerDemo size=\"sm\" />;",
+          "template": [
+            "const Small = () => <DrawerDemo",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"sm\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "size"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-drawer--large": {
+          "id": "components-drawer--large",
+          "name": "Large",
+          "snippet": "const Large = () => <DrawerDemo size=\"lg\" />;",
+          "template": [
+            "const Large = () => <DrawerDemo",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"lg\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "size"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-drawer--full": {
+          "id": "components-drawer--full",
+          "name": "Full",
+          "snippet": "const Full = () => <DrawerDemo size=\"full\" />;",
+          "template": [
+            "const Full = () => <DrawerDemo",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"full\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "size"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-drawer--left-placement": {
+          "id": "components-drawer--left-placement",
+          "name": "Left Placement",
+          "snippet": "const LeftPlacement = () => <DrawerDemo placement=\"left\" />;",
+          "template": [
+            "const LeftPlacement = () => <DrawerDemo",
+            {
+              "kind": "attr",
+              "arg": "placement",
+              "text": " placement=\"left\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "placement"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-drawer--top-placement": {
+          "id": "components-drawer--top-placement",
+          "name": "Top Placement",
+          "snippet": "const TopPlacement = () => <DrawerDemo placement=\"top\" />;",
+          "template": [
+            "const TopPlacement = () => <DrawerDemo",
+            {
+              "kind": "attr",
+              "arg": "placement",
+              "text": " placement=\"top\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "placement"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-drawer--bottom-placement": {
+          "id": "components-drawer--bottom-placement",
+          "name": "Bottom Placement",
+          "snippet": "const BottomPlacement = () => <DrawerDemo placement=\"bottom\" />;",
+          "template": [
+            "const BottomPlacement = () => <DrawerDemo",
+            {
+              "kind": "attr",
+              "arg": "placement",
+              "text": " placement=\"bottom\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "placement"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-drawer--light-mode": {
+          "id": "components-drawer--light-mode",
+          "name": "Light Mode",
+          "snippet": "const LightMode = () => <DrawerDemo />;",
+          "template": [
+            "const LightMode = () => <DrawerDemo",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-drawer--dark-mode": {
+          "id": "components-drawer--dark-mode",
+          "name": "Dark Mode",
+          "snippet": "const DarkMode = () => <DrawerDemo />;",
+          "template": [
+            "const DarkMode = () => <DrawerDemo",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}
